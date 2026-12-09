@@ -165,6 +165,98 @@
       ],
       "difficulty": 1,
       "prerequisites": []
+    },
+    {
+      "id": "p_price",
+      "title": "Menanyakan harga",
+      "function": "Menanyakan harga barang",
+      "formula": "(Benda) + 多少钱？ / (Benda) + 多少钱 + satuan？",
+      "slots": [
+        {
+          "name": "benda",
+          "type": "nama barang",
+          "examples": [
+            "苹果",
+            "这个"
+          ]
+        },
+        {
+          "name": "satuan",
+          "type": "satuan barang",
+          "examples": [
+            "一斤",
+            "一个"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "meaning": "Ini harganya berapa?"
+        },
+        {
+          "hanzi": "这个苹果多少钱一斤？",
+          "pinyin": "Zhège píngguǒ duōshao qián yì jīn?",
+          "meaning": "Berapa harga apel ini per 斤?"
+        }
+      ],
+      "common_mistakes": [
+        "多少钱 berarti berapa harga; jangan tertukar dengan 多少 yang hanya menanyakan jumlah."
+      ],
+      "chunk_ids": [
+        "ask_price"
+      ],
+      "drill_ids": [],
+      "difficulty": 1,
+      "prerequisites": []
+    },
+    {
+      "id": "p_quantity",
+      "title": "Menyebut jumlah barang",
+      "function": "Menyatakan jumlah yang ingin dibeli",
+      "formula": "Subjek + 要 + angka + satuan",
+      "slots": [
+        {
+          "name": "angka",
+          "type": "jumlah",
+          "examples": [
+            "一",
+            "两",
+            "三"
+          ]
+        },
+        {
+          "name": "satuan",
+          "type": "satuan barang",
+          "examples": [
+            "斤",
+            "个",
+            "杯"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我要两斤。",
+          "pinyin": "Wǒ yào liǎng jīn.",
+          "meaning": "Saya mau dua 斤."
+        },
+        {
+          "hanzi": "我要三个苹果。",
+          "pinyin": "Wǒ yào sān ge píngguǒ.",
+          "meaning": "Saya mau tiga buah apel."
+        }
+      ],
+      "common_mistakes": [
+        "Gunakan 两 sebelum satuan untuk menyatakan dua unit; 两斤 berarti dua 斤."
+      ],
+      "chunk_ids": [
+        "buy_quantity"
+      ],
+      "drill_ids": [],
+      "difficulty": 1,
+      "prerequisites": []
     }
   ]
 }
