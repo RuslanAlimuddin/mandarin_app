@@ -3,7 +3,7 @@
   "stages": [
     {
       "stage_id": "starter_01",
-      "title_id": "Salam dan perkenalan",
+      "title": "Salam dan perkenalan",
       "objective": "Mampu menyapa dan memperkenalkan nama secara singkat.",
       "order": 1,
       "chunk_ids": [
@@ -35,7 +35,7 @@
     },
     {
       "stage_id": "starter_02",
-      "title_id": "Menyatakan keinginan",
+      "title": "Menyatakan keinginan",
       "objective": "Menyatakan minuman/makanan yang diinginkan dan menjawab pertanyaan sederhana.",
       "order": 2,
       "chunk_ids": [
