@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0.0",
+  "items": [
+    {
+      "id": "greet_hello",
+      "situation_id": "greetings",
+      "function": "menyapa",
+      "hanzi": "你好！",
+      "pinyin": "Nǐ hǎo!",
+      "meaning_id": "Halo!",
+      "context": "Sapaan umum saat bertemu seseorang.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "您好！",
+          "pinyin": "Nín hǎo!",
+          "meaning_id": "Halo (lebih sopan)."
+        }
+      ],
+      "pattern_ids": [
+        "p_basic_greeting"
+      ],
+      "audio_text": "你好",
+      "level_estimate": 1,
+      "tags": [
+        "awal",
+        "salam"
+      ]
+    },
+    {
+      "id": "greet_morning",
+      "situation_id": "greetings",
+      "function": "menyapa pagi",
+      "hanzi": "早上好！",
+      "pinyin": "Zǎoshang hǎo!",
+      "meaning_id": "Selamat pagi!",
+      "context": "Sapaan pada pagi hari.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_basic_greeting"
+      ],
+      "audio_text": "早上好",
+      "level_estimate": 1,
+      "tags": [
+        "awal",
+        "salam"
+      ]
+    },
+    {
+      "id": "greet_thanks",
+      "situation_id": "greetings",
+      "function": "berterima kasih",
+      "hanzi": "谢谢你。",
+      "pinyin": "Xièxie nǐ.",
+      "meaning_id": "Terima kasih.",
+      "context": "Ungkapan terima kasih dalam situasi sehari-hari.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "非常感谢！",
+          "pinyin": "Fēicháng gǎnxiè!",
+          "meaning_id": "Terima kasih banyak!"
+        }
+      ],
+      "pattern_ids": [],
+      "audio_text": "谢谢你",
+      "level_estimate": 1,
+      "tags": [
+        "salam"
+      ]
+    },
+    {
+      "id": "intro_name",
+      "situation_id": "introduction",
+      "function": "memperkenalkan nama",
+      "hanzi": "我叫安娜。",
+      "pinyin": "Wǒ jiào Ānnà.",
+      "meaning_id": "Nama saya Anna.",
+      "context": "Ganti 安娜 dengan nama sendiri.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_name"
+      ],
+      "audio_text": "我叫安娜",
+      "level_estimate": 1,
+      "tags": [
+        "perkenalan"
+      ]
+    },
+    {
+      "id": "intro_ask_name",
+      "situation_id": "introduction",
+      "function": "menanyakan nama",
+      "hanzi": "你叫什么名字？",
+      "pinyin": "Nǐ jiào shénme míngzi?",
+      "meaning_id": "Siapa namamu?",
+      "context": "Pertanyaan umum saat berkenalan.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "您贵姓？",
+          "pinyin": "Nín guìxìng?",
+          "meaning_id": "Siapa nama keluarga Anda? (lebih sopan/formal)"
+        }
+      ],
+      "pattern_ids": [
+        "p_name"
+      ],
+      "audio_text": "你叫什么名字",
+      "level_estimate": 1,
+      "tags": [
+        "perkenalan",
+        "pertanyaan"
+      ]
+    },
+    {
+      "id": "intro_country",
+      "situation_id": "introduction",
+      "function": "menyatakan asal",
+      "hanzi": "我是印度尼西亚人。",
+      "pinyin": "Wǒ shì Yìndùníxīyà rén.",
+      "meaning_id": "Saya orang Indonesia.",
+      "context": "印度尼西亚 berarti Indonesia; 人 berarti orang.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_identity"
+      ],
+      "audio_text": "我是印度尼西亚人",
+      "level_estimate": 1,
+      "tags": [
+        "perkenalan"
+      ]
+    },
+    {
+      "id": "want_water",
+      "situation_id": "needs",
+      "function": "menyatakan keinginan",
+      "hanzi": "我想喝水。",
+      "pinyin": "Wǒ xiǎng hē shuǐ.",
+      "meaning_id": "Saya ingin minum air.",
+      "context": "想 + kata kerja menyatakan ingin melakukan sesuatu.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "我想喝茶。",
+          "pinyin": "Wǒ xiǎng hē chá.",
+          "meaning_id": "Saya ingin minum teh."
+        }
+      ],
+      "pattern_ids": [
+        "p_want"
+      ],
+      "audio_text": "我想喝水",
+      "level_estimate": 1,
+      "tags": [
+        "kebutuhan",
+        "keinginan"
+      ]
+    },
+    {
+      "id": "want_ask",
+      "situation_id": "needs",
+      "function": "menanyakan keinginan",
+      "hanzi": "你想喝什么？",
+      "pinyin": "Nǐ xiǎng hē shénme?",
+      "meaning_id": "Kamu ingin minum apa?",
+      "context": "Pertanyaan terbuka untuk mengetahui pilihan minuman.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_want"
+      ],
+      "audio_text": "你想喝什么",
+      "level_estimate": 1,
+      "tags": [
+        "kebutuhan",
+        "pertanyaan"
+      ]
+    },
+    {
+      "id": "ask_where",
+      "situation_id": "location",
+      "function": "menanyakan lokasi",
+      "hanzi": "洗手间在哪儿？",
+      "pinyin": "Xǐshǒujiān zài nǎr?",
+      "meaning_id": "Toilet ada di mana?",
+      "context": "在哪儿 dipakai untuk menanyakan lokasi.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "厕所在哪儿？",
+          "pinyin": "Cèsuǒ zài nǎr?",
+          "meaning_id": "Toilet ada di mana?"
+        }
+      ],
+      "pattern_ids": [
+        "p_location"
+      ],
+      "audio_text": "洗手间在哪儿",
+      "level_estimate": 1,
+      "tags": [
+        "lokasi",
+        "pertanyaan"
+      ]
+    },
+    {
+      "id": "polite_help",
+      "situation_id": "help",
+      "function": "meminta bantuan",
+      "hanzi": "请帮帮我。",
+      "pinyin": "Qǐng bāngbang wǒ.",
+      "meaning_id": "Tolong bantu saya.",
+      "context": "请 membuat permintaan terdengar lebih sopan.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "可以帮我吗？",
+          "pinyin": "Kěyǐ bāng wǒ ma?",
+          "meaning_id": "Bisakah membantu saya?"
+        }
+      ],
+      "pattern_ids": [],
+      "audio_text": "请帮帮我",
+      "level_estimate": 1,
+      "tags": [
+        "bantuan",
+        "permintaan"
+      ]
+    }
+  ]
+}
