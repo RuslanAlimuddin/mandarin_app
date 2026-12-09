@@ -73,7 +73,7 @@
       "id": "c_order_drink",
       "situation_id": "needs",
       "title": "Memesan minuman sederhana",
-      "objective": "Menyatakan keinginan dan menjawab pertanyaan tentang pilihan minuman.",
+      "objective": "Memesan minuman, memilih tambahan gula, dan merespons penjual dalam beberapa giliran.",
       "roles": [
         {
           "id": "A",
@@ -115,7 +115,11 @@
                   "hanzi": "好的，一杯茶。",
                   "pinyin": "Hǎo de, yì bēi chá.",
                   "meaning": "Baik, satu cangkir teh."
-                }
+                },
+                "accepted_forms": [
+                  "我想喝一杯茶。",
+                  "我要一杯茶。"
+                ]
               },
               {
                 "hanzi": "我想喝水。",
@@ -125,7 +129,11 @@
                   "hanzi": "好的，一杯水。",
                   "pinyin": "Hǎo de, yì bēi shuǐ.",
                   "meaning": "Baik, satu gelas air."
-                }
+                },
+                "accepted_forms": [
+                  "我想喝一杯水。",
+                  "我要一杯水。"
+                ]
               },
               {
                 "hanzi": "我想喝咖啡。",
@@ -135,6 +143,55 @@
                   "hanzi": "好的，一杯咖啡。",
                   "pinyin": "Hǎo de, yì bēi kāfēi.",
                   "meaning": "Baik, satu cangkir kopi."
+                },
+                "accepted_forms": [
+                  "我想喝一杯咖啡。",
+                  "我要一杯咖啡。"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "要不要加糖？",
+          "pinyin": "Yào bú yào jiā táng?",
+          "meaning": "Mau ditambah gula atau tidak?",
+          "audio_text": "要不要加糖",
+          "response_input": {
+            "instruction": "Penjual bertanya apakah kamu ingin gula. Ketik jawaban singkat dalam bahasa Mandarin.",
+            "placeholder": "Ketik: 要。 atau 不要。",
+            "hint": "要 = mau; 不要 = tidak mau. Kamu juga dapat menjawab 要加糖。 atau 不要加糖。",
+            "feedback_incorrect": "Jawaban belum cocok. Gunakan 要 / 不要 atau bentuk lengkapnya.",
+            "accepted_answers": [
+              {
+                "hanzi": "要。",
+                "accepted_forms": [
+                  "要",
+                  "要加糖。",
+                  "要加糖"
+                ],
+                "pinyin": "Yào.",
+                "meaning": "Ya, mau ditambah gula.",
+                "followup": {
+                  "hanzi": "好的，给你加糖。",
+                  "pinyin": "Hǎo de, gěi nǐ jiā táng.",
+                  "meaning": "Baik, saya tambahkan gula."
+                }
+              },
+              {
+                "hanzi": "不要。",
+                "accepted_forms": [
+                  "不要",
+                  "不要加糖。",
+                  "不要加糖"
+                ],
+                "pinyin": "Bú yào.",
+                "meaning": "Tidak, tidak perlu gula.",
+                "followup": {
+                  "hanzi": "好的，不加糖。",
+                  "pinyin": "Hǎo de, bù jiā táng.",
+                  "meaning": "Baik, tanpa gula."
                 }
               }
             ]
@@ -142,9 +199,9 @@
         },
         {
           "speaker": "A",
-          "hanzi": "好的，请稍等。",
-          "pinyin": "Hǎo de, qǐng shāo děng.",
-          "meaning": "Baik, silakan tunggu sebentar.",
+          "hanzi": "好的，请稍等！",
+          "pinyin": "Hǎo de, qǐng shāo děng!",
+          "meaning": "Baik, silakan tunggu sebentar!",
           "audio_text": "好的，请稍等",
           "response_options": [
             {
