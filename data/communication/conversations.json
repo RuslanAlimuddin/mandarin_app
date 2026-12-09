@@ -105,12 +105,22 @@
             {
               "hanzi": "我想喝茶。",
               "pinyin": "Wǒ xiǎng hē chá.",
-              "meaning": "Saya ingin minum teh."
+              "meaning": "Saya ingin minum teh.",
+              "followup": {
+                "hanzi": "好的，一杯茶。",
+                "pinyin": "Hǎo de, yì bēi chá.",
+                "meaning": "Baik, satu cangkir teh."
+              }
             },
             {
               "hanzi": "我想喝水。",
               "pinyin": "Wǒ xiǎng hē shuǐ.",
-              "meaning": "Saya ingin minum air."
+              "meaning": "Saya ingin minum air.",
+              "followup": {
+                "hanzi": "好的，一杯水。",
+                "pinyin": "Hǎo de, yì bēi shuǐ.",
+                "meaning": "Baik, satu gelas air."
+              }
             }
           ]
         },
