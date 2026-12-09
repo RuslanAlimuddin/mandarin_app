@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "items": [
+    {
+      "id": "c_first_meeting",
+      "situation_id": "introduction",
+      "title_id": "Berkenalan pertama kali",
+      "objective": "Menyapa, menanyakan nama, dan memperkenalkan diri.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Orang yang ditemui"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning_id": "Halo!",
+          "audio_text": "你好",
+          "expected_user_response_ids": [
+            "d_greet_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "meaning_id": "Siapa namamu?",
+          "audio_text": "你叫什么名字",
+          "expected_user_response_ids": [
+            "d_name_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "很高兴认识你！",
+          "pinyin": "Hěn gāoxìng rènshi nǐ!",
+          "meaning_id": "Senang berkenalan denganmu!",
+          "audio_text": "很高兴认识你",
+          "response_options": [
+            {
+              "hanzi": "我也很高兴。",
+              "pinyin": "Wǒ yě hěn gāoxìng.",
+              "meaning_id": "Saya juga senang."
+            },
+            {
+              "hanzi": "谢谢！",
+              "pinyin": "Xièxie!",
+              "meaning_id": "Terima kasih!"
+            }
+          ]
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_basic_greeting",
+        "p_name"
+      ],
+      "chunk_ids": [
+        "greet_hello",
+        "intro_name",
+        "intro_ask_name"
+      ],
+      "estimated_duration": 3
+    },
+    {
+      "id": "c_order_drink",
+      "situation_id": "needs",
+      "title_id": "Memesan minuman sederhana",
+      "objective": "Menyatakan keinginan dan menjawab pertanyaan tentang pilihan minuman.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Penjual"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！你想喝什么？",
+          "pinyin": "Nǐ hǎo! Nǐ xiǎng hē shénme?",
+          "meaning_id": "Halo! Kamu ingin minum apa?",
+          "audio_text": "你好，你想喝什么",
+          "expected_user_response_ids": [
+            "d_want_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你想喝茶还是水？",
+          "pinyin": "Nǐ xiǎng hē chá háishi shuǐ?",
+          "meaning_id": "Kamu ingin minum teh atau air?",
+          "audio_text": "你想喝茶还是水",
+          "response_options": [
+            {
+              "hanzi": "我想喝茶。",
+              "pinyin": "Wǒ xiǎng hē chá.",
+              "meaning_id": "Saya ingin minum teh."
+            },
+            {
+              "hanzi": "我想喝水。",
+              "pinyin": "Wǒ xiǎng hē shuǐ.",
+              "meaning_id": "Saya ingin minum air."
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，请稍等。",
+          "pinyin": "Hǎo de, qǐng shāo děng.",
+          "meaning_id": "Baik, silakan tunggu sebentar.",
+          "audio_text": "好的，请稍等",
+          "response_options": [
+            {
+              "hanzi": "谢谢！",
+              "pinyin": "Xièxie!",
+              "meaning_id": "Terima kasih!"
+            }
+          ]
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_want"
+      ],
+      "chunk_ids": [
+        "want_water",
+        "want_ask"
+      ],
+      "estimated_duration": 3
+    }
+  ]
+}
