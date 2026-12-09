@@ -221,6 +221,182 @@
         "want_ask"
       ],
       "estimated_duration": 3
+    },
+    {
+      "id": "c_shop_fruit",
+      "situation_id": "shopping",
+      "title": "Membeli buah di toko",
+      "objective": "Menyatakan barang yang ingin dibeli, menanyakan harga, menentukan jumlah, dan membayar.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Penjual"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Halo!",
+          "audio_text": "你好",
+          "response_options": [
+            {
+              "hanzi": "你好！",
+              "pinyin": "Nǐ hǎo!",
+              "meaning": "Halo!"
+            },
+            {
+              "hanzi": "您好！",
+              "pinyin": "Nín hǎo!",
+              "meaning": "Halo! (lebih sopan)"
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你想买什么？",
+          "pinyin": "Nǐ xiǎng mǎi shénme?",
+          "meaning": "Kamu ingin membeli apa?",
+          "audio_text": "你想买什么",
+          "response_input": {
+            "instruction": "Katakan bahwa kamu ingin membeli apel, lalu tanyakan harganya per setengah kilogram (斤).",
+            "placeholder": "Ketik kalimat untuk membeli apel dan bertanya harga.",
+            "hints": [
+              "Gunakan 我想买…… untuk menyatakan barang yang ingin dibeli.",
+              "Untuk bertanya harga gunakan 多少钱？ Tambahkan 一斤 untuk harga per 斤.",
+              "Contoh lengkap: 我想买苹果。这个苹果多少钱一斤？"
+            ],
+            "feedback_incorrect": "Jawaban belum cocok. Perhatikan pola kalimat dan coba lagi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我想买苹果。这个苹果多少钱一斤？",
+                "accepted_forms": [
+                  "我要买苹果。这个苹果多少钱一斤？",
+                  "我想买苹果，这个多少钱一斤？"
+                ],
+                "pinyin": "Wǒ xiǎng mǎi píngguǒ. Zhège píngguǒ duōshao qián yì jīn?",
+                "meaning": "Saya ingin membeli apel. Berapa harga apel ini per 斤?",
+                "followup": {
+                  "hanzi": "苹果十块钱一斤。",
+                  "pinyin": "Píngguǒ shí kuài qián yì jīn.",
+                  "meaning": "Apel harganya 10 yuan per 斤."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你要几斤？",
+          "pinyin": "Nǐ yào jǐ jīn?",
+          "meaning": "Kamu mau berapa 斤?",
+          "audio_text": "你要几斤",
+          "response_input": {
+            "instruction": "Tentukan jumlah apel yang ingin kamu beli.",
+            "placeholder": "Contoh: 我要两斤。",
+            "hints": [
+              "Gunakan 我要 + jumlah + 斤。",
+              "两斤 berarti dua 斤. Satu 斤 sama dengan 500 gram di Tiongkok daratan.",
+              "Contoh: 我要两斤。"
+            ],
+            "feedback_incorrect": "Jawaban belum cocok. Perhatikan pola kalimat dan coba lagi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我要两斤。",
+                "accepted_forms": [
+                  "给我两斤。",
+                  "我买两斤。"
+                ],
+                "pinyin": "Wǒ yào liǎng jīn.",
+                "meaning": "Saya mau satu kilogram (dua 斤).",
+                "followup": {
+                  "hanzi": "好的，两斤一共二十块。",
+                  "pinyin": "Hǎo de, liǎng jīn yígòng èrshí kuài.",
+                  "meaning": "Baik, total dua 斤 adalah 20 yuan."
+                }
+              },
+              {
+                "hanzi": "我要一斤。",
+                "accepted_forms": [
+                  "给我一斤。",
+                  "我买一斤。"
+                ],
+                "pinyin": "Wǒ yào yì jīn.",
+                "meaning": "Saya mau setengah kilogram (satu 斤).",
+                "followup": {
+                  "hanzi": "好的，一斤一共十块。",
+                  "pinyin": "Hǎo de, yì jīn yígòng shí kuài.",
+                  "meaning": "Baik, total satu 斤 adalah 10 yuan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你怎么付款？",
+          "pinyin": "Nǐ zěnme fùkuǎn?",
+          "meaning": "Kamu membayar dengan cara apa?",
+          "audio_text": "你怎么付款",
+          "response_input": {
+            "instruction": "Pilih cara pembayaran.",
+            "placeholder": "Ketik cara pembayaran yang kamu pilih.",
+            "hints": [
+              "Gunakan 我用……支付 untuk menyatakan cara membayar.",
+              "手机支付 berarti pembayaran lewat ponsel; 现金 berarti uang tunai.",
+              "Contoh: 我用手机支付。"
+            ],
+            "feedback_incorrect": "Jawaban belum cocok. Perhatikan pola kalimat dan coba lagi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我用手机支付。",
+                "accepted_forms": [
+                  "我扫码支付。",
+                  "我用手机付款。"
+                ],
+                "pinyin": "Wǒ yòng shǒujī zhīfù.",
+                "meaning": "Saya membayar dengan ponsel.",
+                "followup": {
+                  "hanzi": "好的，欢迎下次再来！",
+                  "pinyin": "Hǎo de, huānyíng xià cì zài lái!",
+                  "meaning": "Baik, sampai datang kembali!"
+                }
+              },
+              {
+                "hanzi": "我付现金。",
+                "accepted_forms": [
+                  "我用现金支付。",
+                  "我付现金吧。"
+                ],
+                "pinyin": "Wǒ fù xiànjīn.",
+                "meaning": "Saya membayar tunai.",
+                "followup": {
+                  "hanzi": "好的，谢谢！",
+                  "pinyin": "Hǎo de, xièxie!",
+                  "meaning": "Baik, terima kasih!"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_want",
+        "p_price",
+        "p_quantity"
+      ],
+      "chunk_ids": [
+        "buy_apple",
+        "ask_price",
+        "buy_quantity"
+      ],
+      "estimated_duration": 5
     }
   ]
 }
