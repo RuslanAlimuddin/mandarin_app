@@ -128,33 +128,33 @@ Setiap objek memiliki ID stabil. Referensi antar-file memakai ID, bukan menyalin
 ### Kontrak data minimum
 
 **Chunk**
-- id, situation_id, function, hanzi, pinyin, meaning_id
+- id, situation_id, function, hanzi, pinyin, meaning
 - context, politeness, variants[]
 - pattern_ids[], vocabulary_ids[]
 - audio_text, level_estimate, tags[]
 
 **Pattern**
-- id, title_id, function, formula
+- id, title, function, formula
 - slots[] (nama, tipe, contoh nilai)
-- examples[] (hanzi, pinyin, meaning_id)
+- examples[] (hanzi, pinyin, meaning)
 - common_mistakes[], chunk_ids[], drill_ids[], conversation_ids[]
 - difficulty, prerequisites[]
 
 **Drill**
-- id, prompt_hanzi, prompt_pinyin, prompt_meaning_id
+- id, prompt_hanzi, prompt_pinyin, prompt_meaning
 - expected_answers[] (teks, normalisasi, catatan)
 - hint, pattern_ids[], chunk_ids[]
 - response_type (choice, build, text, recall)
 - difficulty, feedback_correct, feedback_incorrect
 
 **Conversation**
-- id, situation_id, title_id, objective
+- id, situation_id, title, objective
 - roles[], turns[]
-- Setiap turn: speaker, hanzi, pinyin, meaning_id, audio_text, expected_user_response_ids[] atau response_options[]
+- Setiap turn: speaker, hanzi, pinyin, meaning, audio_text, expected_user_response_ids[] atau response_options[]
 - support_level, pattern_ids[], chunk_ids[], estimated_duration
 
 **Curriculum**
-- stage_id, title_id, objective, order
+- stage_id, title, objective, order
 - chunk_ids[], pattern_ids[], drill_ids[], conversation_ids[]
 - prerequisites[], completion_criteria
 
