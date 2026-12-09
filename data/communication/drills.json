@@ -52,7 +52,11 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Bagus. Pola 我叫… dipakai untuk menyebut nama.",
-      "feedback_incorrect": "Gunakan pola 我叫 + nama."
+      "feedback_incorrect": "Gunakan pola 我叫 + nama.",
+      "validation": {
+        "type": "prefix",
+        "prefix": "我叫"
+      }
     },
     {
       "id": "d_name_2",
