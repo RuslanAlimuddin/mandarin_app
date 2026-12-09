@@ -339,6 +339,91 @@
         },
         {
           "speaker": "A",
+          "hanzi": "这个价格可以吗？",
+          "pinyin": "Zhège jiàgé kěyǐ ma?",
+          "meaning": "Apakah harga ini cocok?",
+          "audio_text": "这个价格可以吗？",
+          "audit15_marker": "price_negotiation",
+          "response_input": {
+            "instruction": "Kamu dapat menerima harga atau mencoba menawar dengan sopan.",
+            "placeholder": "Ketik persetujuan atau tawaran harga…",
+            "hints": [
+              "Untuk menawar, gunakan 可以便宜一点吗？ (Bisakah lebih murah sedikit?)",
+              "Untuk menerima, gunakan 好，就按这个价格买。 (Baik, saya beli dengan harga ini.)",
+              "Perhatikan jumlah yang kamu pilih: satu 斤 atau dua 斤."
+            ],
+            "feedback_incorrect": "Gunakan ungkapan menerima harga atau meminta potongan harga dengan sopan.",
+            "accepted_answers": [
+              {
+                "hanzi": "可以便宜一点吗？",
+                "accepted_forms": [
+                  "能便宜一点吗？",
+                  "可以少一点吗？",
+                  "便宜一点，可以吗？"
+                ],
+                "pinyin": "Kěyǐ piányi yìdiǎn ma?",
+                "meaning": "Bisakah lebih murah sedikit?",
+                "followup": {
+                  "hanzi": "好吧，九块钱一斤。",
+                  "pinyin": "Hǎo ba, jiǔ kuài qián yì jīn.",
+                  "meaning": "Baiklah, 9 yuan per 斤. Harga turun dari 10 menjadi 9 yuan per 斤."
+                }
+              },
+              {
+                "hanzi": "好，就按这个价格买。",
+                "accepted_forms": [
+                  "可以，就这个价格。",
+                  "好，我买。",
+                  "行，就这样。"
+                ],
+                "pinyin": "Hǎo, jiù àn zhège jiàgé mǎi.",
+                "meaning": "Baik, saya beli dengan harga ini.",
+                "followup": {
+                  "hanzi": "好的，就按十块钱一斤。",
+                  "pinyin": "Hǎo de, jiù àn shí kuài qián yì jīn.",
+                  "meaning": "Baik, harganya tetap 10 yuan per 斤."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那就按刚才说的价格，可以吗？",
+          "pinyin": "Nà jiù àn gāngcái shuō de jiàgé, kěyǐ ma?",
+          "meaning": "Kalau begitu, kita gunakan harga yang tadi disepakati, ya?",
+          "audio_text": "那就按刚才说的价格可以吗？",
+          "audit15_marker": "confirm_negotiated_price",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa kamu setuju dengan harga yang sudah disepakati.",
+            "placeholder": "Ketik persetujuan…",
+            "hints": [
+              "Gunakan 好的。 (Baik.)",
+              "Kamu juga dapat mengatakan 好，就这样。 (Baik, jadi begitu.)"
+            ],
+            "feedback_incorrect": "Konfirmasikan persetujuan dengan 好的 atau 好，就这样。",
+            "accepted_answers": [
+              {
+                "hanzi": "好的。",
+                "accepted_forms": [
+                  "好。",
+                  "好，就这样。",
+                  "可以。",
+                  "行。"
+                ],
+                "pinyin": "Hǎo de.",
+                "meaning": "Baik, saya setuju.",
+                "followup": {
+                  "hanzi": "好的，谢谢！",
+                  "pinyin": "Hǎo de, xièxie!",
+                  "meaning": "Baik, terima kasih!"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
           "hanzi": "你怎么付款？",
           "pinyin": "Nǐ zěnme fùkuǎn?",
           "meaning": "Kamu membayar dengan cara apa?",
