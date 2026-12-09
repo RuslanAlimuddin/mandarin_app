@@ -7,14 +7,14 @@
       "function": "menyapa",
       "hanzi": "你好！",
       "pinyin": "Nǐ hǎo!",
-      "meaning_id": "Halo!",
+      "meaning": "Halo!",
       "context": "Sapaan umum saat bertemu seseorang.",
       "politeness": "netral",
       "variants": [
         {
           "hanzi": "您好！",
           "pinyin": "Nín hǎo!",
-          "meaning_id": "Halo (lebih sopan)."
+          "meaning": "Halo (lebih sopan)."
         }
       ],
       "pattern_ids": [
@@ -33,7 +33,7 @@
       "function": "menyapa pagi",
       "hanzi": "早上好！",
       "pinyin": "Zǎoshang hǎo!",
-      "meaning_id": "Selamat pagi!",
+      "meaning": "Selamat pagi!",
       "context": "Sapaan pada pagi hari.",
       "politeness": "netral",
       "variants": [],
@@ -53,14 +53,14 @@
       "function": "berterima kasih",
       "hanzi": "谢谢你。",
       "pinyin": "Xièxie nǐ.",
-      "meaning_id": "Terima kasih.",
+      "meaning": "Terima kasih.",
       "context": "Ungkapan terima kasih dalam situasi sehari-hari.",
       "politeness": "netral",
       "variants": [
         {
           "hanzi": "非常感谢！",
           "pinyin": "Fēicháng gǎnxiè!",
-          "meaning_id": "Terima kasih banyak!"
+          "meaning": "Terima kasih banyak!"
         }
       ],
       "pattern_ids": [],
@@ -76,7 +76,7 @@
       "function": "memperkenalkan nama",
       "hanzi": "我叫安娜。",
       "pinyin": "Wǒ jiào Ānnà.",
-      "meaning_id": "Nama saya Anna.",
+      "meaning": "Nama saya Anna.",
       "context": "Ganti 安娜 dengan nama sendiri.",
       "politeness": "netral",
       "variants": [],
@@ -95,14 +95,14 @@
       "function": "menanyakan nama",
       "hanzi": "你叫什么名字？",
       "pinyin": "Nǐ jiào shénme míngzi?",
-      "meaning_id": "Siapa namamu?",
+      "meaning": "Siapa namamu?",
       "context": "Pertanyaan umum saat berkenalan.",
       "politeness": "netral",
       "variants": [
         {
           "hanzi": "您贵姓？",
           "pinyin": "Nín guìxìng?",
-          "meaning_id": "Siapa nama keluarga Anda? (lebih sopan/formal)"
+          "meaning": "Siapa nama keluarga Anda? (lebih sopan/formal)"
         }
       ],
       "pattern_ids": [
@@ -121,7 +121,7 @@
       "function": "menyatakan asal",
       "hanzi": "我是印度尼西亚人。",
       "pinyin": "Wǒ shì Yìndùníxīyà rén.",
-      "meaning_id": "Saya orang Indonesia.",
+      "meaning": "Saya orang Indonesia.",
       "context": "印度尼西亚 berarti Indonesia; 人 berarti orang.",
       "politeness": "netral",
       "variants": [],
@@ -140,14 +140,14 @@
       "function": "menyatakan keinginan",
       "hanzi": "我想喝水。",
       "pinyin": "Wǒ xiǎng hē shuǐ.",
-      "meaning_id": "Saya ingin minum air.",
+      "meaning": "Saya ingin minum air.",
       "context": "想 + kata kerja menyatakan ingin melakukan sesuatu.",
       "politeness": "netral",
       "variants": [
         {
           "hanzi": "我想喝茶。",
           "pinyin": "Wǒ xiǎng hē chá.",
-          "meaning_id": "Saya ingin minum teh."
+          "meaning": "Saya ingin minum teh."
         }
       ],
       "pattern_ids": [
@@ -166,7 +166,7 @@
       "function": "menanyakan keinginan",
       "hanzi": "你想喝什么？",
       "pinyin": "Nǐ xiǎng hē shénme?",
-      "meaning_id": "Kamu ingin minum apa?",
+      "meaning": "Kamu ingin minum apa?",
       "context": "Pertanyaan terbuka untuk mengetahui pilihan minuman.",
       "politeness": "netral",
       "variants": [],
@@ -186,14 +186,14 @@
       "function": "menanyakan lokasi",
       "hanzi": "洗手间在哪儿？",
       "pinyin": "Xǐshǒujiān zài nǎr?",
-      "meaning_id": "Toilet ada di mana?",
+      "meaning": "Toilet ada di mana?",
       "context": "在哪儿 dipakai untuk menanyakan lokasi.",
       "politeness": "netral",
       "variants": [
         {
           "hanzi": "厕所在哪儿？",
           "pinyin": "Cèsuǒ zài nǎr?",
-          "meaning_id": "Toilet ada di mana?"
+          "meaning": "Toilet ada di mana?"
         }
       ],
       "pattern_ids": [
@@ -212,14 +212,14 @@
       "function": "meminta bantuan",
       "hanzi": "请帮帮我。",
       "pinyin": "Qǐng bāngbang wǒ.",
-      "meaning_id": "Tolong bantu saya.",
+      "meaning": "Tolong bantu saya.",
       "context": "请 membuat permintaan terdengar lebih sopan.",
       "politeness": "sopan",
       "variants": [
         {
           "hanzi": "可以帮我吗？",
           "pinyin": "Kěyǐ bāng wǒ ma?",
-          "meaning_id": "Bisakah membantu saya?"
+          "meaning": "Bisakah membantu saya?"
         }
       ],
       "pattern_ids": [],
