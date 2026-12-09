@@ -4,6 +4,7 @@ const names=['chunks','patterns','drills','conversations','curriculum'], S={data
 let progress={}; try{progress=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(progress));$('save-status').textContent='Progres tersimpan di perangkat ini'}catch(e){$('save-status').textContent='Progres tidak tersimpan; latihan tetap berjalan.'}};
 const normalizeAnswer=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase();
+const findAcceptedAnswer=(cfg,value)=>{const v=normalizeAnswer(value);if(!v)return null;return (cfg.accepted_answers||[]).find(a=>[a.hanzi,...(a.accepted_forms||[])].some(form=>normalizeAnswer(form)===v))||null};
 const correct=(d,value)=>{const norm=normalizeAnswer;const v=norm(value);if(!v)return false;const answers=[...(d.expected_answers||[]),...(d.accepted_answers||[])];if(answers.some(a=>norm(a.normalized||a.text)===v))return true;if(d.validation?.type==='prefix'){const prefixes=(d.validation.prefixes||[d.validation.prefix]).filter(Boolean).map(norm);const suffixChars=d.validation.suffix_pattern==='name'?/^[\p{Script=Han}A-Za-z·]{1,8}$/u:/^.{1,12}$/u;return prefixes.some(prefix=>v.startsWith(prefix)&&suffixChars.test(v.slice(prefix.length)))}return false};
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}, btn=(txt,fn,cls='btn')=>{const b=el('button',cls,txt);b.type='button';b.onclick=fn;return b}, get=(name,id)=>(S.data[name].items||[]).find(x=>x.id===id);
 const speak=t=>{if(typeof window.speak==='function')window.speak(t);else if('speechSynthesis'in window){const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';speechSynthesis.cancel();speechSynthesis.speak(u)}else alert('Suara tidak tersedia pada perangkat ini. Latihan tetap berjalan.')};
@@ -22,7 +23,7 @@ function play(){const c=S.data.conversations.items[S.conv],t=c.turns[S.turn];sec
 const cfg=t.response_input,input=el('input','answer-input'),fb=el('p','feedback','');
 input.placeholder=cfg.placeholder||'Ketik jawaban Mandarin tanpa pilihan…';
 box.append(el('p','muted',cfg.instruction||'Jawab dengan kalimatmu sendiri.'),input,btn('Kirim jawaban',()=>{
-const chosen=cfg.accepted_answers.find(a=>normalizeAnswer(a.hanzi)===normalizeAnswer(input.value));
+const chosen=findAcceptedAnswer(cfg,input.value);
 if(chosen)advance(chosen.hanzi,chosen.followup||null,{pinyin:chosen.pinyin,meaning:chosen.meaning});
 else{fb.textContent=cfg.feedback_incorrect||'Jawaban belum cocok. Periksa pola kalimat atau petunjuk.';fb.className='feedback incorrect'}
 },'btn btn-primary'),fb);
