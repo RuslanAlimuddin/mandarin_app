@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "stages": [
+    {
+      "stage_id": "starter_01",
+      "title_id": "Salam dan perkenalan",
+      "objective": "Mampu menyapa dan memperkenalkan nama secara singkat.",
+      "order": 1,
+      "chunk_ids": [
+        "greet_hello",
+        "greet_morning",
+        "greet_thanks",
+        "intro_name",
+        "intro_ask_name",
+        "intro_country"
+      ],
+      "pattern_ids": [
+        "p_basic_greeting",
+        "p_name"
+      ],
+      "drill_ids": [
+        "d_greet_1",
+        "d_name_1",
+        "d_name_2",
+        "d_country_1"
+      ],
+      "conversation_ids": [
+        "c_first_meeting"
+      ],
+      "prerequisites": [],
+      "completion_criteria": {
+        "minimum_drills_completed": 3,
+        "conversation_completed": true
+      }
+    },
+    {
+      "stage_id": "starter_02",
+      "title_id": "Menyatakan keinginan",
+      "objective": "Menyatakan minuman/makanan yang diinginkan dan menjawab pertanyaan sederhana.",
+      "order": 2,
+      "chunk_ids": [
+        "want_water",
+        "want_ask",
+        "polite_help"
+      ],
+      "pattern_ids": [
+        "p_want"
+      ],
+      "drill_ids": [
+        "d_want_1",
+        "d_want_2",
+        "d_help_1"
+      ],
+      "conversation_ids": [
+        "c_order_drink"
+      ],
+      "prerequisites": [
+        "starter_01"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 2,
+        "conversation_completed": true
+      }
+    }
+  ]
+}
