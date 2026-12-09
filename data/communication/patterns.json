@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "items": [
+    {
+      "id": "p_basic_greeting",
+      "title_id": "Sapaan sederhana",
+      "function": "Menyapa orang",
+      "formula": "Ungkapan sapaan",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning_id": "Halo!"
+        },
+        {
+          "hanzi": "早上好！",
+          "pinyin": "Zǎoshang hǎo!",
+          "meaning_id": "Selamat pagi!"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menerjemahkan sapaan kata demi kata jika konteksnya berbeda."
+      ],
+      "chunk_ids": [
+        "greet_hello",
+        "greet_morning"
+      ],
+      "drill_ids": [
+        "d_greet_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
+    },
+    {
+      "id": "p_name",
+      "title_id": "Menyebut dan menanyakan nama",
+      "function": "Berkenalan",
+      "formula": "Subjek + 叫 + nama / 你 + 叫 + 什么名字？",
+      "slots": [
+        {
+          "name": "nama",
+          "type": "nama orang",
+          "examples": [
+            "安娜",
+            "大卫"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我叫安娜。",
+          "pinyin": "Wǒ jiào Ānnà.",
+          "meaning_id": "Nama saya Anna."
+        },
+        {
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "meaning_id": "Siapa namamu?"
+        }
+      ],
+      "common_mistakes": [
+        "叫 di sini berarti bernama, bukan selalu memanggil."
+      ],
+      "chunk_ids": [
+        "intro_name",
+        "intro_ask_name"
+      ],
+      "drill_ids": [
+        "d_name_1",
+        "d_name_2"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
+    },
+    {
+      "id": "p_want",
+      "title_id": "Menyatakan keinginan",
+      "function": "Mengatakan apa yang diinginkan",
+      "formula": "Subjek + 想 + kata kerja + objek",
+      "slots": [
+        {
+          "name": "subjek",
+          "type": "kata ganti",
+          "examples": [
+            "我",
+            "你"
+          ]
+        },
+        {
+          "name": "kata kerja",
+          "type": "kata kerja",
+          "examples": [
+            "喝",
+            "吃"
+          ]
+        },
+        {
+          "name": "objek",
+          "type": "benda",
+          "examples": [
+            "水",
+            "茶",
+            "米饭"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我想喝水。",
+          "pinyin": "Wǒ xiǎng hē shuǐ.",
+          "meaning_id": "Saya ingin minum air."
+        },
+        {
+          "hanzi": "我想吃米饭。",
+          "pinyin": "Wǒ xiǎng chī mǐfàn.",
+          "meaning_id": "Saya ingin makan nasi."
+        }
+      ],
+      "common_mistakes": [
+        "想 diletakkan sebelum kata kerja; jangan menambahkan 是 di antara subjek dan 想."
+      ],
+      "chunk_ids": [
+        "want_water",
+        "want_ask"
+      ],
+      "drill_ids": [
+        "d_want_1",
+        "d_want_2"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
+    },
+    {
+      "id": "p_location",
+      "title_id": "Menanyakan lokasi",
+      "function": "Menanyakan tempat",
+      "formula": "Benda/tempat + 在哪儿？",
+      "slots": [
+        {
+          "name": "tempat",
+          "type": "nama tempat",
+          "examples": [
+            "洗手间",
+            "车站",
+            "学校"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "洗手间在哪儿？",
+          "pinyin": "Xǐshǒujiān zài nǎr?",
+          "meaning_id": "Toilet ada di mana?"
+        }
+      ],
+      "common_mistakes": [
+        "哪儿 berarti di mana; 在 menunjukkan lokasi."
+      ],
+      "chunk_ids": [
+        "ask_where"
+      ],
+      "drill_ids": [
+        "d_where_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
+    }
+  ]
+}
