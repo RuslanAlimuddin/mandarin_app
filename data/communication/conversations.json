@@ -474,12 +474,14 @@
       "pattern_ids": [
         "p_want",
         "p_price",
-        "p_quantity"
+        "p_quantity",
+        "p_bargain"
       ],
       "chunk_ids": [
         "buy_apple",
         "ask_price",
-        "buy_quantity"
+        "buy_quantity",
+        "bargain_price"
       ],
       "estimated_duration": 5
     }
