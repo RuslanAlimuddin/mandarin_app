@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "items": [
+    {
+      "id": "d_greet_1",
+      "prompt_hanzi": "别人说“你好！”，你怎么回答？",
+      "prompt_pinyin": "Biérén shuō “Nǐ hǎo!”, nǐ zěnme huídá?",
+      "prompt_meaning_id": "Orang lain berkata “Halo!”, bagaimana kamu menjawab?",
+      "expected_answers": [
+        {
+          "text": "你好",
+          "normalized": "你好",
+          "note": "Balas dengan sapaan yang sama."
+        },
+        {
+          "text": "你好！",
+          "normalized": "你好",
+          "note": "Tanda baca boleh berbeda."
+        }
+      ],
+      "hint": "Gunakan sapaan yang sama.",
+      "pattern_ids": [
+        "p_basic_greeting"
+      ],
+      "chunk_ids": [
+        "greet_hello"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Tepat. Sapaan dapat dibalas dengan 你好。",
+      "feedback_incorrect": "Coba jawab dengan 你好。"
+    },
+    {
+      "id": "d_name_1",
+      "prompt_hanzi": "你叫什么名字？",
+      "prompt_pinyin": "Nǐ jiào shénme míngzi?",
+      "prompt_meaning_id": "Siapa namamu?",
+      "expected_answers": [
+        {
+          "text": "我叫安娜",
+          "normalized": "我叫安娜",
+          "note": "Nama dapat diganti."
+        }
+      ],
+      "hint": "Mulai dengan 我叫…",
+      "pattern_ids": [
+        "p_name"
+      ],
+      "chunk_ids": [
+        "intro_name"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Bagus. Pola 我叫… dipakai untuk menyebut nama.",
+      "feedback_incorrect": "Gunakan pola 我叫 + nama."
+    },
+    {
+      "id": "d_name_2",
+      "prompt_hanzi": "Lengkapi: 我___安娜。",
+      "prompt_pinyin": "Wǒ ___ Ānnà.",
+      "prompt_meaning_id": "Lengkapi: Nama saya Anna.",
+      "expected_answers": [
+        {
+          "text": "叫",
+          "normalized": "叫",
+          "note": "叫 berarti bernama dalam pola ini."
+        }
+      ],
+      "hint": "Kata kerja untuk menyebut nama.",
+      "pattern_ids": [
+        "p_name"
+      ],
+      "chunk_ids": [
+        "intro_name"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Benar.",
+      "feedback_incorrect": "Kata yang tepat adalah 叫."
+    },
+    {
+      "id": "d_want_1",
+      "prompt_hanzi": "你想喝什么？",
+      "prompt_pinyin": "Nǐ xiǎng hē shénme?",
+      "prompt_meaning_id": "Kamu ingin minum apa?",
+      "expected_answers": [
+        {
+          "text": "我想喝水",
+          "normalized": "我想喝水",
+          "note": "Jawaban lain seperti 我想喝茶 juga benar."
+        },
+        {
+          "text": "我想喝茶",
+          "normalized": "我想喝茶",
+          "note": "Pilihan minuman lain."
+        }
+      ],
+      "hint": "我想喝 + nama minuman.",
+      "pattern_ids": [
+        "p_want"
+      ],
+      "chunk_ids": [
+        "want_water"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Bagus. Kamu menjawab dengan pola 想 + kata kerja.",
+      "feedback_incorrect": "Coba gunakan 我想喝水 atau 我想喝茶."
+    },
+    {
+      "id": "d_want_2",
+      "prompt_hanzi": "Bagaimana mengatakan “Saya ingin makan nasi”?",
+      "prompt_pinyin": "Wǒ xiǎng chī mǐfàn.",
+      "prompt_meaning_id": "Terjemahkan ke Mandarin.",
+      "expected_answers": [
+        {
+          "text": "我想吃米饭",
+          "normalized": "我想吃米饭",
+          "note": "Susunan: 我 + 想 + 吃 + 米饭."
+        }
+      ],
+      "hint": "Gunakan 想 sebelum kata kerja 吃.",
+      "pattern_ids": [
+        "p_want"
+      ],
+      "chunk_ids": [
+        "want_water"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Tepat.",
+      "feedback_incorrect": "Susun: 我 + 想 + 吃 + 米饭。"
+    },
+    {
+      "id": "d_where_1",
+      "prompt_hanzi": "洗手间在哪儿？",
+      "prompt_pinyin": "Xǐshǒujiān zài nǎr?",
+      "prompt_meaning_id": "Toilet ada di mana?",
+      "expected_answers": [
+        {
+          "text": "在那儿",
+          "normalized": "在那儿",
+          "note": "Artinya ada di sana."
+        },
+        {
+          "text": "在这里",
+          "normalized": "在这里",
+          "note": "Artinya ada di sini."
+        }
+      ],
+      "hint": "Jawab lokasi dengan 在…",
+      "pattern_ids": [
+        "p_location"
+      ],
+      "chunk_ids": [
+        "ask_where"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Benar. 在… dapat menyatakan lokasi.",
+      "feedback_incorrect": "Contoh jawaban: 在那儿。"
+    },
+    {
+      "id": "d_country_1",
+      "prompt_hanzi": "你是哪国人？",
+      "prompt_pinyin": "Nǐ shì nǎ guó rén?",
+      "prompt_meaning_id": "Kamu orang negara mana?",
+      "expected_answers": [
+        {
+          "text": "我是印度尼西亚人",
+          "normalized": "我是印度尼西亚人",
+          "note": "Saya orang Indonesia."
+        }
+      ],
+      "hint": "Mulai dengan 我是…人。",
+      "pattern_ids": [],
+      "chunk_ids": [
+        "intro_country"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Bagus. 我是…人 menyatakan identitas kebangsaan.",
+      "feedback_incorrect": "Contoh: 我是印度尼西亚人。"
+    },
+    {
+      "id": "d_help_1",
+      "prompt_hanzi": "你可以帮我吗？",
+      "prompt_pinyin": "Nǐ kěyǐ bāng wǒ ma?",
+      "prompt_meaning_id": "Bisakah kamu membantu saya?",
+      "expected_answers": [
+        {
+          "text": "可以",
+          "normalized": "可以",
+          "note": "Bisa."
+        },
+        {
+          "text": "可以，我帮你",
+          "normalized": "可以我帮你",
+          "note": "Bisa, saya bantu kamu."
+        }
+      ],
+      "hint": "Jawab singkat: bisa atau tidak bisa.",
+      "pattern_ids": [],
+      "chunk_ids": [
+        "polite_help"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Tepat. 可以 adalah jawaban afirmatif yang wajar.",
+      "feedback_incorrect": "Jawaban singkat yang sesuai: 可以。"
+    }
+  ]
+}
