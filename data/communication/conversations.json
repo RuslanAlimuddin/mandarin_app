@@ -97,32 +97,48 @@
         },
         {
           "speaker": "A",
-          "hanzi": "你想喝茶还是水？",
-          "pinyin": "Nǐ xiǎng hē chá háishi shuǐ?",
-          "meaning": "Kamu ingin minum teh atau air?",
-          "audio_text": "你想喝茶还是水",
-          "response_options": [
-            {
-              "hanzi": "我想喝茶。",
-              "pinyin": "Wǒ xiǎng hē chá.",
-              "meaning": "Saya ingin minum teh.",
-              "followup": {
-                "hanzi": "好的，一杯茶。",
-                "pinyin": "Hǎo de, yì bēi chá.",
-                "meaning": "Baik, satu cangkir teh."
+          "hanzi": "你想喝什么？",
+          "pinyin": "Nǐ xiǎng hē shénme?",
+          "meaning": "Kamu ingin minum apa?",
+          "audio_text": "你想喝什么",
+          "response_input": {
+            "instruction": "Penjual menanyakan pilihanmu. Ketik jawaban sendiri dalam bahasa Mandarin.",
+            "placeholder": "Contoh pola: 我想喝……",
+            "hint": "Gunakan pola 我想喝 + nama minuman. Contoh: 我想喝茶。",
+            "feedback_incorrect": "Belum cocok dengan jawaban yang diterima pada latihan ini. Coba gunakan pola 我想喝 + minuman.",
+            "accepted_answers": [
+              {
+                "hanzi": "我想喝茶。",
+                "pinyin": "Wǒ xiǎng hē chá.",
+                "meaning": "Saya ingin minum teh.",
+                "followup": {
+                  "hanzi": "好的，一杯茶。",
+                  "pinyin": "Hǎo de, yì bēi chá.",
+                  "meaning": "Baik, satu cangkir teh."
+                }
+              },
+              {
+                "hanzi": "我想喝水。",
+                "pinyin": "Wǒ xiǎng hē shuǐ.",
+                "meaning": "Saya ingin minum air.",
+                "followup": {
+                  "hanzi": "好的，一杯水。",
+                  "pinyin": "Hǎo de, yì bēi shuǐ.",
+                  "meaning": "Baik, satu gelas air."
+                }
+              },
+              {
+                "hanzi": "我想喝咖啡。",
+                "pinyin": "Wǒ xiǎng hē kāfēi.",
+                "meaning": "Saya ingin minum kopi.",
+                "followup": {
+                  "hanzi": "好的，一杯咖啡。",
+                  "pinyin": "Hǎo de, yì bēi kāfēi.",
+                  "meaning": "Baik, satu cangkir kopi."
+                }
               }
-            },
-            {
-              "hanzi": "我想喝水。",
-              "pinyin": "Wǒ xiǎng hē shuǐ.",
-              "meaning": "Saya ingin minum air.",
-              "followup": {
-                "hanzi": "好的，一杯水。",
-                "pinyin": "Hǎo de, yì bēi shuǐ.",
-                "meaning": "Baik, satu gelas air."
-              }
-            }
-          ]
+            ]
+          }
         },
         {
           "speaker": "A",
