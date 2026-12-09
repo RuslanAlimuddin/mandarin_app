@@ -73,29 +73,3 @@ Navigasi baru menambahkan pintu latihan komunikatif, bukan menggantikan seluruh 
 - Pemeriksaan ini belum menggantikan uji browser manual. Validasi prefix masih bersifat aturan sederhana, bukan penilaian semantik bahasa alami.
 
 
-## Checkpoint Audit 10 — Integrasi fondasi dan progres kurikulum (2026-12-09)
-
-### Temuan kontrak modul lama
-- Kamus mendukung deep-link resmi melalui URL hash `#search=...`; `kamus/kamus-init.js` memproses hash setelah data kamus selesai dimuat, lalu menjalankan pencarian.
-- Tombol `+ Flashcard` di panel detail Kamus memasukkan ID kata yang dipilih ke SRS lama pada key `mandarin_srs_v1`. Karena itu, jalur aman dari ungkapan baru adalah membuka kata di Kamus dan membiarkan pengguna memeriksa hasil sebelum menambahkannya ke SRS.
-- Flashcard memakai SRS yang sama (`mandarin_srs_v1`); tidak dibuat storage SRS kedua.
-- Word Builder menerima handoff `wb_ref_pattern` dan `wb_ref_word`, tetapi skema pola komunikasi baru tidak identik dengan ID 34 pola Word Builder. Belum dibuat pemetaan otomatis yang berisiko salah pola.
-- Koleksi kalimat Word Builder disimpan terpisah pada `mandarin_wb_saved`; tidak disamakan dengan SRS kosakata.
-
-### Perubahan
-1. Setiap kartu Ungkapan kini memiliki tautan **Cari di Kamus / simpan ke Flashcard**. Tautan memakai format hash resmi Kamus, mengisi pencarian setelah data siap. Pengguna tetap memilih hasil yang tepat dan menekan tombol Flashcard sendiri.
-2. Perbaikan pemilihan tahap kurikulum: sebelumnya halaman membaca `progress['stage:'+id]`, tetapi progres tahap tidak pernah diturunkan dari hasil drill/dialog. Kini tahap dihitung dari kriteria yang ada pada `curriculum.json`: jumlah minimum drill selesai dan status percakapan.
-3. Tahap berikutnya hanya diprioritaskan setelah prasyarat tahap sebelumnya selesai. Status tahap dihitung dari rekaman drill/dialog yang sudah ada; tidak menghapus atau menimpa data SRS lama.
-
-### Validasi
-- Sintaks JavaScript mesin komunikasi diperiksa melalui kompilasi V8 setelah perubahan.
-- Referensi ID drill, percakapan, dan prasyarat pada kurikulum diperiksa terhadap JSON masing-masing.
-- Kontrak deep-link Kamus dan key SRS diverifikasi dari kode sumber modul yang sudah ada.
-- Belum ada uji browser end-to-end, uji pada HP pengguna, atau verifikasi perilaku TTS/offline melalui perangkat nyata.
-
-### Batasan yang dipertahankan
-- Hanya branch `audit-pengembangan` yang diubah.
-- Tidak ada perubahan pada `main`.
-- Tidak ada perubahan pada data kamus/flashcard lama atau skema SRS.
-- Tidak ada pemetaan otomatis ke pola Word Builder sebelum kesetaraan pola dibuktikan.
-- Tidak ada skrip Python legacy yang dijalankan.
