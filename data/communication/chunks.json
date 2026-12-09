@@ -308,6 +308,38 @@
         "belanja",
         "jumlah"
       ]
+    },
+    {
+      "id": "bargain_price",
+      "situation_id": "shopping",
+      "function": "menawar harga dengan sopan",
+      "hanzi": "可以便宜一点吗？",
+      "pinyin": "Kěyǐ piányi yìdiǎn ma?",
+      "meaning": "Bisakah lebih murah sedikit?",
+      "context": "Gunakan 可以……吗？ untuk meminta sesuatu dengan sopan; 便宜一点 berarti lebih murah sedikit.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "能便宜一点吗？",
+          "pinyin": "Néng piányi yìdiǎn ma?",
+          "meaning": "Bisakah lebih murah sedikit?"
+        },
+        {
+          "hanzi": "可以少一点吗？",
+          "pinyin": "Kěyǐ shǎo yìdiǎn ma?",
+          "meaning": "Bisakah harganya dikurangi sedikit?"
+        }
+      ],
+      "pattern_ids": [
+        "p_bargain"
+      ],
+      "audio_text": "可以便宜一点吗",
+      "level_estimate": 1,
+      "tags": [
+        "belanja",
+        "harga",
+        "menawar"
+      ]
     }
   ]
 }
