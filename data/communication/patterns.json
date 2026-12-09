@@ -257,6 +257,46 @@
       "drill_ids": [],
       "difficulty": 1,
       "prerequisites": []
+    },
+    {
+      "id": "p_bargain",
+      "title": "Menawar harga dengan sopan",
+      "function": "Meminta penjual menurunkan harga",
+      "formula": "可以 + tindakan/keadaan + 一点 + 吗？",
+      "slots": [
+        {
+          "name": "tindakan/keadaan",
+          "type": "ungkapan permintaan",
+          "examples": [
+            "便宜",
+            "少"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "可以便宜一点吗？",
+          "pinyin": "Kěyǐ piányi yìdiǎn ma?",
+          "meaning": "Bisakah lebih murah sedikit?"
+        },
+        {
+          "hanzi": "可以少一点吗？",
+          "pinyin": "Kěyǐ shǎo yìdiǎn ma?",
+          "meaning": "Bisakah harganya dikurangi sedikit?"
+        }
+      ],
+      "common_mistakes": [
+        "一点 membuat permintaan terdengar lebih halus; gunakan nada sopan saat menawar.",
+        "Jangan menganggap penjual pasti menerima tawaran; tunggu jawaban penjual."
+      ],
+      "chunk_ids": [
+        "bargain_price"
+      ],
+      "drill_ids": [],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_price"
+      ]
     }
   ]
 }
