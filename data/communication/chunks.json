@@ -229,6 +229,85 @@
         "bantuan",
         "permintaan"
       ]
+    },
+    {
+      "id": "buy_apple",
+      "situation_id": "shopping",
+      "function": "menyatakan barang yang ingin dibeli",
+      "hanzi": "我想买苹果。",
+      "pinyin": "Wǒ xiǎng mǎi píngguǒ.",
+      "meaning": "Saya ingin membeli apel.",
+      "context": "Gunakan 想买 + nama barang untuk menyatakan keinginan membeli.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "我要买苹果。",
+          "pinyin": "Wǒ yào mǎi píngguǒ.",
+          "meaning": "Saya mau membeli apel."
+        }
+      ],
+      "pattern_ids": [
+        "p_want"
+      ],
+      "audio_text": "我想买苹果",
+      "level_estimate": 1,
+      "tags": [
+        "belanja",
+        "keinginan"
+      ]
+    },
+    {
+      "id": "ask_price",
+      "situation_id": "shopping",
+      "function": "menanyakan harga",
+      "hanzi": "这个苹果多少钱一斤？",
+      "pinyin": "Zhège píngguǒ duōshao qián yì jīn?",
+      "meaning": "Berapa harga apel ini per 斤 (500 gram)?",
+      "context": "多少钱 menanyakan harga; 一斤 menyatakan satu satuan berat 斤.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "meaning": "Ini harganya berapa?"
+        }
+      ],
+      "pattern_ids": [
+        "p_price"
+      ],
+      "audio_text": "这个苹果多少钱一斤",
+      "level_estimate": 1,
+      "tags": [
+        "belanja",
+        "harga",
+        "pertanyaan"
+      ]
+    },
+    {
+      "id": "buy_quantity",
+      "situation_id": "shopping",
+      "function": "menyebut jumlah barang",
+      "hanzi": "我要两斤。",
+      "pinyin": "Wǒ yào liǎng jīn.",
+      "meaning": "Saya mau dua 斤 (1 kilogram).",
+      "context": "Gunakan 我要 + jumlah + satuan untuk menyebut jumlah barang.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "给我两斤。",
+          "pinyin": "Gěi wǒ liǎng jīn.",
+          "meaning": "Berikan saya dua 斤."
+        }
+      ],
+      "pattern_ids": [
+        "p_quantity"
+      ],
+      "audio_text": "我要两斤",
+      "level_estimate": 1,
+      "tags": [
+        "belanja",
+        "jumlah"
+      ]
     }
   ]
 }
