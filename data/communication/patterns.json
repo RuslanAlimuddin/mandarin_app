@@ -3,7 +3,7 @@
   "items": [
     {
       "id": "p_basic_greeting",
-      "title_id": "Sapaan sederhana",
+      "title": "Sapaan sederhana",
       "function": "Menyapa orang",
       "formula": "Ungkapan sapaan",
       "slots": [],
@@ -11,12 +11,12 @@
         {
           "hanzi": "你好！",
           "pinyin": "Nǐ hǎo!",
-          "meaning_id": "Halo!"
+          "meaning": "Halo!"
         },
         {
           "hanzi": "早上好！",
           "pinyin": "Zǎoshang hǎo!",
-          "meaning_id": "Selamat pagi!"
+          "meaning": "Selamat pagi!"
         }
       ],
       "common_mistakes": [
@@ -34,7 +34,7 @@
     },
     {
       "id": "p_name",
-      "title_id": "Menyebut dan menanyakan nama",
+      "title": "Menyebut dan menanyakan nama",
       "function": "Berkenalan",
       "formula": "Subjek + 叫 + nama / 你 + 叫 + 什么名字？",
       "slots": [
@@ -51,12 +51,12 @@
         {
           "hanzi": "我叫安娜。",
           "pinyin": "Wǒ jiào Ānnà.",
-          "meaning_id": "Nama saya Anna."
+          "meaning": "Nama saya Anna."
         },
         {
           "hanzi": "你叫什么名字？",
           "pinyin": "Nǐ jiào shénme míngzi?",
-          "meaning_id": "Siapa namamu?"
+          "meaning": "Siapa namamu?"
         }
       ],
       "common_mistakes": [
@@ -75,7 +75,7 @@
     },
     {
       "id": "p_want",
-      "title_id": "Menyatakan keinginan",
+      "title": "Menyatakan keinginan",
       "function": "Mengatakan apa yang diinginkan",
       "formula": "Subjek + 想 + kata kerja + objek",
       "slots": [
@@ -109,12 +109,12 @@
         {
           "hanzi": "我想喝水。",
           "pinyin": "Wǒ xiǎng hē shuǐ.",
-          "meaning_id": "Saya ingin minum air."
+          "meaning": "Saya ingin minum air."
         },
         {
           "hanzi": "我想吃米饭。",
           "pinyin": "Wǒ xiǎng chī mǐfàn.",
-          "meaning_id": "Saya ingin makan nasi."
+          "meaning": "Saya ingin makan nasi."
         }
       ],
       "common_mistakes": [
@@ -133,7 +133,7 @@
     },
     {
       "id": "p_location",
-      "title_id": "Menanyakan lokasi",
+      "title": "Menanyakan lokasi",
       "function": "Menanyakan tempat",
       "formula": "Benda/tempat + 在哪儿？",
       "slots": [
@@ -151,7 +151,7 @@
         {
           "hanzi": "洗手间在哪儿？",
           "pinyin": "Xǐshǒujiān zài nǎr?",
-          "meaning_id": "Toilet ada di mana?"
+          "meaning": "Toilet ada di mana?"
         }
       ],
       "common_mistakes": [
