@@ -5,7 +5,7 @@
       "id": "d_greet_1",
       "prompt_hanzi": "别人说“你好！”，你怎么回答？",
       "prompt_pinyin": "Biérén shuō “Nǐ hǎo!”, nǐ zěnme huídá?",
-      "prompt_meaning_id": "Orang lain berkata “Halo!”, bagaimana kamu menjawab?",
+      "prompt_meaning": "Orang lain berkata “Halo!”, bagaimana kamu menjawab?",
       "expected_answers": [
         {
           "text": "你好",
@@ -34,7 +34,7 @@
       "id": "d_name_1",
       "prompt_hanzi": "你叫什么名字？",
       "prompt_pinyin": "Nǐ jiào shénme míngzi?",
-      "prompt_meaning_id": "Siapa namamu?",
+      "prompt_meaning": "Siapa namamu?",
       "expected_answers": [
         {
           "text": "我叫安娜",
@@ -58,7 +58,7 @@
       "id": "d_name_2",
       "prompt_hanzi": "Lengkapi: 我___安娜。",
       "prompt_pinyin": "Wǒ ___ Ānnà.",
-      "prompt_meaning_id": "Lengkapi: Nama saya Anna.",
+      "prompt_meaning": "Lengkapi: Nama saya Anna.",
       "expected_answers": [
         {
           "text": "叫",
@@ -82,7 +82,7 @@
       "id": "d_want_1",
       "prompt_hanzi": "你想喝什么？",
       "prompt_pinyin": "Nǐ xiǎng hē shénme?",
-      "prompt_meaning_id": "Kamu ingin minum apa?",
+      "prompt_meaning": "Kamu ingin minum apa?",
       "expected_answers": [
         {
           "text": "我想喝水",
@@ -111,7 +111,7 @@
       "id": "d_want_2",
       "prompt_hanzi": "Bagaimana mengatakan “Saya ingin makan nasi”?",
       "prompt_pinyin": "Wǒ xiǎng chī mǐfàn.",
-      "prompt_meaning_id": "Terjemahkan ke Mandarin.",
+      "prompt_meaning": "Terjemahkan ke Mandarin.",
       "expected_answers": [
         {
           "text": "我想吃米饭",
@@ -135,7 +135,7 @@
       "id": "d_where_1",
       "prompt_hanzi": "洗手间在哪儿？",
       "prompt_pinyin": "Xǐshǒujiān zài nǎr?",
-      "prompt_meaning_id": "Toilet ada di mana?",
+      "prompt_meaning": "Toilet ada di mana?",
       "expected_answers": [
         {
           "text": "在那儿",
@@ -164,7 +164,7 @@
       "id": "d_country_1",
       "prompt_hanzi": "你是哪国人？",
       "prompt_pinyin": "Nǐ shì nǎ guó rén?",
-      "prompt_meaning_id": "Kamu orang negara mana?",
+      "prompt_meaning": "Kamu orang negara mana?",
       "expected_answers": [
         {
           "text": "我是印度尼西亚人",
@@ -186,7 +186,7 @@
       "id": "d_help_1",
       "prompt_hanzi": "你可以帮我吗？",
       "prompt_pinyin": "Nǐ kěyǐ bāng wǒ ma?",
-      "prompt_meaning_id": "Bisakah kamu membantu saya?",
+      "prompt_meaning": "Bisakah kamu membantu saya?",
       "expected_answers": [
         {
           "text": "可以",
