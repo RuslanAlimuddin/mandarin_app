@@ -63,3 +63,11 @@ Navigasi baru menambahkan pintu latihan komunikatif, bukan menggantikan seluruh 
 - Jangan menghapus atau menimpa dataset lama.
 - Jangan menjalankan skrip Python legacy.
 - Jangan menyatakan uji lokal telah berhasil sebelum benar-benar dilakukan.
+
+## Tambahan pemeriksaan lanjutan (2026-12-09)
+- Pemeriksaan branch menemukan bahwa halaman `latihan.html` dan mesin `communication/engine.js` sudah tersedia pada branch; implementasi yang dipakai adalah mesin tersebut, bukan salinan JS/CSS alternatif.
+- Dua berkas duplikat yang tidak dirujuk oleh HTML telah dibuang agar tidak ada dua implementasi UI yang membingungkan.
+- Fungsi validasi fleksibel `correct()` yang mendukung aturan prefix untuk pola nama sebelumnya sudah didefinisikan tetapi belum dipakai pada handler latihan dan percakapan. Kedua handler kini menggunakan fungsi tersebut.
+- Pemeriksaan sintaks mesin JS setelah perbaikan: lulus.
+- Halaman latihan tetap menggunakan CSS inline yang sudah ada, shared audio helper, dan tautan fondasi ke Kamus, Flashcard, Word Builder, Tata Bahasa, Peta Bahasa, Bacaan, serta Tone.
+- Pemeriksaan ini belum menggantikan uji browser manual. Validasi prefix masih bersifat aturan sederhana, bukan penilaian semantik bahasa alami.
