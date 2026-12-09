@@ -40,6 +40,11 @@
           "text": "我叫安娜",
           "normalized": "我叫安娜",
           "note": "Nama dapat diganti."
+        },
+        {
+          "text": "我的名字叫安娜",
+          "normalized": "我的名字叫安娜",
+          "note": "Alternatif alami untuk memperkenalkan nama."
         }
       ],
       "hint": "Mulai dengan 我叫…",
@@ -55,7 +60,11 @@
       "feedback_incorrect": "Gunakan pola 我叫 + nama.",
       "validation": {
         "type": "prefix",
-        "prefix": "我叫"
+        "prefixes": [
+          "我叫",
+          "我的名字叫"
+        ],
+        "suffix_pattern": "name"
       }
     },
     {
@@ -97,6 +106,21 @@
           "text": "我想喝茶",
           "normalized": "我想喝茶",
           "note": "Pilihan minuman lain."
+        },
+        {
+          "text": "我想喝咖啡",
+          "normalized": "我想喝咖啡",
+          "note": "Saya ingin minum kopi."
+        },
+        {
+          "text": "我想喝牛奶",
+          "normalized": "我想喝牛奶",
+          "note": "Saya ingin minum susu."
+        },
+        {
+          "text": "我想喝果汁",
+          "normalized": "我想喝果汁",
+          "note": "Saya ingin minum jus."
         }
       ],
       "hint": "我想喝 + nama minuman.",
@@ -109,7 +133,7 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Bagus. Kamu menjawab dengan pola 想 + kata kerja.",
-      "feedback_incorrect": "Coba gunakan 我想喝水 atau 我想喝茶."
+      "feedback_incorrect": "Contoh: 我想喝水、我想喝茶、我想喝咖啡. Jawaban lain dengan pola 我想喝 + minuman juga dapat diterima jika terdaftar."
     },
     {
       "id": "d_want_2",
