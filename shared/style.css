@@ -54,6 +54,91 @@
   --srs-mudah-bg: rgba(52, 152, 219, 0.15); --srs-mudah-text: #3498DB;
 }
 
+
+/* ── 2A. FONT HANZI LOKAL (dipakai lintas halaman) ─────────────
+   Pilihan font disimpan oleh halaman Latihan dan dibaca shared/core.js.
+   Font Latin tetap mengikuti font bawaan masing-masing komponen.
+*/
+@font-face {
+  font-family: "NotoSansSCLocal";
+  src: url("../assets/fonts/NotoSansSC-Local.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NotoSerifSCLocal";
+  src: url("../assets/fonts/NotoSerifSC-Local.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LXGWWenKaiLiteLocal";
+  src: url("../assets/fonts/LXGWWenKaiLite-Local.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MaShanZhengLocal";
+  src: url("../assets/fonts/MaShanZheng-Simplified-Chinese.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+html { --hanzi-font-family: "NotoSansSCLocal", "Microsoft YaHei", "微软雅黑", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
+html[data-hanzi-font="serif"] {
+  --hanzi-font-family: "NotoSerifSCLocal", "SimSun", "宋体", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+}
+html[data-hanzi-font="kai"] {
+  --hanzi-font-family: "LXGWWenKaiLiteLocal", "NotoSerifSCLocal", "KaiTi", "楷体", "STKaiti", "Kaiti SC", serif;
+}
+html[data-hanzi-font="brush"] {
+  --hanzi-font-family: "MaShanZhengLocal", "YShiWritten-Regular", "方正字迹-朱涛毛笔正楷简体", "STXingkai", "华文行楷", "FZKai-Z03", "KaiTi", cursive;
+}
+
+/* Target Hanzi only. No font-size, line-height, weight, or layout overrides. */
+.result-hanzi,
+.table-hanzi,
+#d-hanzi,
+.nuance-hanzi,
+.comp-hanzi,
+.comp-char,
+.comp-result,
+.pola-zh,
+.landing-hanzi,
+.fc-front-hanzi,
+.fc-back-hanzi,
+.fc-back-comp-char,
+.tg-option-hanzi,
+.gr-word,
+.ex-question-hanzi,
+.ex-passage-context,
+.wb-output-chinese,
+.wb-spot-char,
+.tone-hanzi-btn,
+.tone-feedback-word,
+.tb-pattern-contoh,
+.tb-ref-form,
+.tb-ref-contoh,
+.tb-kesalahan-salah,
+.tb-kesalahan-benar,
+.tb-detail-title,
+.pelajaran-content .hz,
+.tb-textarea,
+.tb-passage-text,
+.tb-word,
+.tb-lookup-cn,
+.tb-wordlist-cn,
+.hero-bg-char,
+.hero-title .accent,
+.wotd-hanzi,
+.hanzi-logo {
+  font-family: var(--hanzi-font-family);
+}
+
 /* ── 2. RESET & BASE ─────────────────────────────────────────── */
 *, *::before, *::after {
   box-sizing: border-box;
