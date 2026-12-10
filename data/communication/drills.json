@@ -426,6 +426,35 @@
       "difficulty": 2,
       "feedback_correct": "Bagus. Ini cara sopan untuk meminta harga lebih murah.",
       "feedback_incorrect": "Contoh: 可以便宜一点吗？"
+    },
+    {
+      "id": "d_payment_1",
+      "prompt_hanzi": "你怎么付款？",
+      "prompt_pinyin": "Nǐ zěnme fùkuǎn?",
+      "prompt_meaning": "Kamu membayar dengan cara apa?",
+      "expected_answers": [
+        {
+          "text": "我用手机支付",
+          "normalized": "我用手机支付",
+          "note": "Saya membayar dengan ponsel."
+        },
+        {
+          "text": "我付现金",
+          "normalized": "我付现金",
+          "note": "Saya membayar tunai."
+        }
+      ],
+      "hint": "Gunakan 我用 + cara pembayaran + 支付, atau 我付现金。",
+      "pattern_ids": [
+        "p_payment"
+      ],
+      "chunk_ids": [
+        "payment_method"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Bagus. Kamu sudah menyebutkan cara pembayaran.",
+      "feedback_incorrect": "Contoh: 我用手机支付。 atau 我付现金。"
     }
   ]
 }
