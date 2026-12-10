@@ -21,7 +21,7 @@ const evaluatorStart=source.indexOf('const evaluateAnswer=');
 const evaluatorEnd=source.indexOf(';const correct=',evaluatorStart);
 assert.ok(evaluatorStart>=0&&evaluatorEnd>evaluatorStart,'production answer evaluator must exist');
 const evaluatorExpression=source.slice(evaluatorStart+'const evaluateAnswer='.length,evaluatorEnd);
-const normalizeAnswer=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'').toLowerCase();
+const normalizeAnswer=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase();
 const evaluateAnswer=new Function('normalizeAnswer','evaluateSemanticResponse',`return (${evaluatorExpression});`)(normalizeAnswer,evaluateSemanticResponse);
 
 const cases=[
