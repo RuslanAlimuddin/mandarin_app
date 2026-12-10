@@ -362,7 +362,9 @@
                 "hanzi": "我想买苹果。这个苹果多少钱一斤？",
                 "accepted_forms": [
                   "我要买苹果。这个苹果多少钱一斤？",
-                  "我想买苹果，这个多少钱一斤？"
+                  "我想买苹果，这个多少钱一斤？",
+                  "我想买苹果，多少钱一斤？",
+                  "我要苹果，多少钱一斤？"
                 ],
                 "pinyin": "Wǒ xiǎng mǎi píngguǒ. Zhège píngguǒ duōshao qián yì jīn?",
                 "meaning": "Saya ingin membeli apel. Berapa harga apel ini per 斤?",
@@ -395,7 +397,10 @@
                 "hanzi": "我要两斤。",
                 "accepted_forms": [
                   "给我两斤。",
-                  "我买两斤。"
+                  "我买两斤。",
+                  "我想要两斤。",
+                  "我要两斤苹果。",
+                  "来两斤。"
                 ],
                 "pinyin": "Wǒ yào liǎng jīn.",
                 "meaning": "Saya mau satu kilogram (dua 斤).",
@@ -409,7 +414,10 @@
                 "hanzi": "我要一斤。",
                 "accepted_forms": [
                   "给我一斤。",
-                  "我买一斤。"
+                  "我买一斤。",
+                  "我想要一斤。",
+                  "我要一斤苹果。",
+                  "来一斤。"
                 ],
                 "pinyin": "Wǒ yào yì jīn.",
                 "meaning": "Saya mau setengah kilogram (satu 斤).",
@@ -423,7 +431,10 @@
                 "hanzi": "我要三斤。",
                 "accepted_forms": [
                   "给我三斤。",
-                  "我买三斤。"
+                  "我买三斤。",
+                  "我想要三斤。",
+                  "我要三斤苹果。",
+                  "来三斤。"
                 ],
                 "pinyin": "Wǒ yào sān jīn.",
                 "meaning": "Saya mau tiga 斤 (1,5 kilogram).",
@@ -458,7 +469,10 @@
                 "accepted_forms": [
                   "能便宜一点吗？",
                   "可以少一点吗？",
-                  "便宜一点，可以吗？"
+                  "便宜一点，可以吗？",
+                  "可以便宜点吗？",
+                  "能不能便宜一点？",
+                  "便宜一点行吗？"
                 ],
                 "pinyin": "Kěyǐ piányi yìdiǎn ma?",
                 "meaning": "Bisakah lebih murah sedikit?",
@@ -473,7 +487,9 @@
                 "accepted_forms": [
                   "可以，就这个价格。",
                   "好，我买。",
-                  "行，就这样。"
+                  "行，就这样。",
+                  "好的，我买。",
+                  "那就这样吧。"
                 ],
                 "pinyin": "Hǎo, jiù àn zhège jiàgé mǎi.",
                 "meaning": "Baik, saya beli dengan harga ini.",
@@ -508,7 +524,9 @@
                   "好。",
                   "好，就这样。",
                   "可以。",
-                  "行。"
+                  "行。",
+                  "没问题。",
+                  "好的，没问题。"
                 ],
                 "pinyin": "Hǎo de.",
                 "meaning": "Baik, saya setuju.",
@@ -541,7 +559,9 @@
                 "hanzi": "我用手机支付。",
                 "accepted_forms": [
                   "我扫码支付。",
-                  "我用手机付款。"
+                  "我用手机付款。",
+                  "我用微信支付。",
+                  "我用支付宝支付。"
                 ],
                 "pinyin": "Wǒ yòng shǒujī zhīfù.",
                 "meaning": "Saya membayar dengan ponsel.",
@@ -555,7 +575,9 @@
                 "hanzi": "我付现金。",
                 "accepted_forms": [
                   "我用现金支付。",
-                  "我付现金吧。"
+                  "我付现金吧。",
+                  "我用现金付。",
+                  "现金支付。"
                 ],
                 "pinyin": "Wǒ fù xiànjīn.",
                 "meaning": "Saya membayar tunai.",
