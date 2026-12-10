@@ -42,7 +42,8 @@
       "chunk_ids": [
         "want_water",
         "want_ask",
-        "polite_help"
+        "polite_help",
+        "want_food"
       ],
       "pattern_ids": [
         "p_want"
