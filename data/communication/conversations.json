@@ -400,9 +400,9 @@
                 "pinyin": "Wǒ yào liǎng jīn.",
                 "meaning": "Saya mau satu kilogram (dua 斤).",
                 "followup": {
-                  "hanzi": "好的，两斤一共二十块。",
-                  "pinyin": "Hǎo de, liǎng jīn yígòng èrshí kuài.",
-                  "meaning": "Baik, total dua 斤 adalah 20 yuan."
+                  "hanzi": "好的，两斤。",
+                  "pinyin": "Hǎo de, liǎng jīn.",
+                  "meaning": "Baik, 2 斤."
                 }
               },
               {
@@ -414,9 +414,9 @@
                 "pinyin": "Wǒ yào yì jīn.",
                 "meaning": "Saya mau setengah kilogram (satu 斤).",
                 "followup": {
-                  "hanzi": "好的，一斤一共十块。",
-                  "pinyin": "Hǎo de, yì jīn yígòng shí kuài.",
-                  "meaning": "Baik, total satu 斤 adalah 10 yuan."
+                  "hanzi": "好的，一斤。",
+                  "pinyin": "Hǎo de, yì jīn.",
+                  "meaning": "Baik, 1 斤."
                 }
               },
               {
@@ -428,9 +428,9 @@
                 "pinyin": "Wǒ yào sān jīn.",
                 "meaning": "Saya mau tiga 斤 (1,5 kilogram).",
                 "followup": {
-                  "hanzi": "好的，三斤一共三十块。",
-                  "pinyin": "Hǎo de, sān jīn yígòng sānshí kuài.",
-                  "meaning": "Baik, total tiga 斤 adalah 30 yuan dengan harga awal 10 yuan per 斤."
+                  "hanzi": "好的，三斤。",
+                  "pinyin": "Hǎo de, sān jīn.",
+                  "meaning": "Baik, 3 斤."
                 }
               }
             ]
