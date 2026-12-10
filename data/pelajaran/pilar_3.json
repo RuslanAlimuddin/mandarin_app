@@ -1,0 +1,2112 @@
+{
+"pilar": 3,
+"judul": "KATA BANTU BILANGAN (量词 - Liàngcí)",
+"ringkasan": "Kata bantu bilangan atau satuan hitung (量词 - liàngcí) menjadi jembatan antara jumlah dan kata benda dalam bahasa Mandarin. Penggunaannya bukan sekadar aturan tata bahasa, tetapi juga mencerminkan cara benda dikategorikan berdasarkan bentuk, ukuran, fungsi, wadah, kelompok, pasangan, peristiwa, tindakan, perspektif, tingkat formalitas, dan konteks sosial. Menguasai 量词 berarti bukan hanya mengetahui bahwa satu benda membutuhkan satu kata bantu tertentu, tetapi memahami mengapa penutur memilih 个, 本, 张, 条, 只, 位, 名, 件, 双, 场, 次, 遍, dan kata bantu lainnya dalam konteks yang berbeda.",
+"bagian": [
+{
+"judul": "1. Konsep Dasar: Mengapa Mandarin Membutuhkan 量词",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Dalam bahasa Mandarin modern, ketika jumlah konkret dinyatakan bersama kata benda, struktur yang paling umum adalah Angka + Kata Bantu Bilangan + Kata Benda. Kata bantu bilangan disebut 量词 (liàngcí), secara sederhana dapat dipahami sebagai satuan yang menjembatani angka dengan benda atau konsep yang dihitung. Bahasa Indonesia dapat mengatakan tiga buku tanpa menyisipkan satuan khusus di antara tiga dan buku, sedangkan Mandarin menggunakan 三本书 (sān běn shū). Kata bantu bukan sekadar tambahan mekanis. 本 pada 三本书 mengelompokkan 书 sebagai benda yang secara konvensional dihitung berdasarkan volume atau unit buku. Karena itu, pembelajar sebaiknya tidak menghafalkan 量词 sebagai terjemahan satu-ke-satu dari kata Indonesia. Cara yang lebih kuat adalah menghafalkan sebuah benda bersama pasangan 量词 alaminya. Untuk benda tertentu, 个 memang dapat menjadi pilihan umum, tetapi untuk benda dengan kata bantu yang sangat lazim, bentuk spesifik lebih natural. Kata bantu juga dapat berubah ketika sudut pandang terhadap benda berubah. Ikan utuh dapat disebut 一条鱼, sedangkan bagian ikan yang sudah dipotong dapat disebut 一块鱼. Jadi, 量词 tidak hanya menjawab pertanyaan berapa banyak, tetapi juga membantu menjawab benda itu sedang dipandang sebagai apa.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Pola",
+"Fungsi",
+"Contoh",
+"Arti"
+],
+"baris": [
+[
+"Angka + 量词 + benda",
+"Menyatakan jumlah konkret",
+"三本书",
+"tiga buku"
+],
+[
+"几 + 量词 + benda",
+"Menanyakan jumlah kecil atau tidak banyak",
+"几个人",
+"berapa orang"
+],
+[
+"多少 + 量词 + benda",
+"Menanyakan jumlah tanpa batas kecil yang jelas",
+"多少本书",
+"berapa banyak buku"
+],
+[
+"这/那 + 量词 + benda",
+"Menunjuk satu unit tertentu",
+"这本书",
+"buku ini"
+],
+[
+"哪 + 量词 + benda",
+"Menanyakan pilihan unit",
+"哪本书",
+"buku yang mana"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "三本书",
+"pinyin": "sān běn shū",
+"arti": "tiga buku",
+"catatan": "Struktur dasar angka + 本 + 书."
+},
+{
+"hanzi": "两个人",
+"pinyin": "liǎng gè rén",
+"arti": "dua orang",
+"catatan": "个 merupakan kata bantu umum untuk manusia."
+},
+{
+"hanzi": "这张照片",
+"pinyin": "zhè zhāng zhàopiàn",
+"arti": "foto ini",
+"catatan": "张 juga muncul setelah kata penunjuk, bukan hanya setelah angka."
+},
+{
+"hanzi": "哪辆车？",
+"pinyin": "nǎ liàng chē?",
+"arti": "mobil yang mana?",
+"catatan": "哪 diikuti kata bantu yang sesuai sebelum kata benda."
+},
+{
+"hanzi": "三个人在门口等我。",
+"pinyin": "sān gè rén zài ménkǒu děng wǒ.",
+"arti": "Tiga orang menungguku di depan pintu.",
+"catatan": "Jumlah dan kata bantu membentuk satu frasa nominal."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menerjemahkan langsung pola Indonesia menjadi 三书 untuk tiga buku dalam Mandarin modern. Bentuk 三书 memang dapat muncul dalam konteks khusus atau gaya klasik tertentu, tetapi bukan pola percakapan standar untuk menyatakan tiga buku. Untuk penggunaan sehari-hari, gunakan 三本书. Sebaliknya, jangan menganggap setiap kata benda selalu wajib memiliki 量词 spesifik yang unik; 个 sangat luas penggunaannya, dan pilihan yang paling natural bergantung pada benda serta konteks."
+}
+]
+},
+{
+"judul": "2. Angka Satu, Kata Penunjuk, dan Posisi 量词",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "量词 tidak hanya digunakan setelah angka. Pola yang sama muncul dalam banyak struktur nominal: 一 + 量词 + benda, 这 + 量词 + benda, 那 + 量词 + benda, 哪 + 量词 + benda, bahkan demonstratif seperti 每 + 量词 + benda. Dalam percakapan, 一 kadang dapat dihilangkan dalam konstruksi tertentu, tetapi penghilangan tersebut tidak berarti bahwa 量词 secara otomatis berarti satu. Misalnya, 本书 dapat berarti buku ini dalam konteks tertentu, terutama ketika 本 berfungsi sebagai kata bantu dalam struktur yang lebih besar, tetapi 本书 juga sangat lazim sebagai bentuk formal atau tulisan untuk berarti buku tersebut atau buku yang dimaksud. Karena itu, pembelajar sebaiknya tidak menghafalkan 本书 sebagai terjemahan tetap satu buku. Untuk menyatakan satu buku secara jelas, 一本书 adalah bentuk yang aman. Hal serupa berlaku pada 个人. Bentuk 一个 人 tidak selalu dapat dipendekkan menjadi 个人 dengan arti satu orang dalam semua konteks, karena 个人 juga merupakan kata dengan makna orang secara individual atau pribadi dalam struktur lain. Prinsip pentingnya adalah melihat keseluruhan kalimat, bukan menganggap setiap kombinasi 量词 + benda sebagai angka satu yang tersembunyi.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Struktur",
+"Fungsi",
+"Contoh",
+"Catatan"
+],
+"baris": [
+[
+"一 + 量词 + benda",
+"Satu unit secara eksplisit",
+"一本书",
+"Bentuk paling jelas"
+],
+[
+"这 + 量词 + benda",
+"Unit yang ditunjuk dekat",
+"这本书",
+"buku ini"
+],
+[
+"那 + 量词 + benda",
+"Unit yang ditunjuk jauh",
+"那辆车",
+"mobil itu"
+],
+[
+"哪 + 量词 + benda",
+"Menanyakan unit mana",
+"哪位老师",
+"guru yang mana"
+],
+[
+"每 + 量词 + benda",
+"Setiap unit",
+"每个人",
+"setiap orang"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一本书",
+"pinyin": "yì běn shū",
+"arti": "satu buku",
+"catatan": "Cara paling jelas menyatakan satu buku."
+},
+{
+"hanzi": "这本书很好看。",
+"pinyin": "zhè běn shū hěn hǎokàn.",
+"arti": "Buku ini sangat menarik.",
+"catatan": "这 + 本 + 书."
+},
+{
+"hanzi": "那辆车是谁的？",
+"pinyin": "nà liàng chē shì shéi de?",
+"arti": "Mobil itu milik siapa?",
+"catatan": "那 + 辆 + 车."
+},
+{
+"hanzi": "每个人都要参加。",
+"pinyin": "měi gè rén dōu yào cānjiā.",
+"arti": "Setiap orang harus ikut.",
+"catatan": "每 juga membutuhkan kata bantu dalam pola ini."
+},
+{
+"hanzi": "哪位老师来了？",
+"pinyin": "nǎ wèi lǎoshī lái le?",
+"arti": "Guru yang mana yang datang?",
+"catatan": "位 memberikan nuansa hormat."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menyimpulkan bahwa setiap bentuk 量词 + kata benda tanpa 一 selalu berarti satu. Perhatikan apakah 量词 tersebut sedang berada dalam struktur demonstratif, pertanyaan, generalisasi, atau ungkapan tetap. Khususnya, 个人 memiliki penggunaan leksikal lain selain sebagai bentuk singkat dari 一个人."
+}
+]
+},
+{
+"judul": "3. 个 dan 种: Dua Kata Bantu Dasar yang Harus Dikuasai",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "个 (gè) adalah kata bantu paling umum dalam Mandarin dan sangat penting bagi pembelajar pemula. Ia digunakan untuk manusia dan banyak kata benda konkret maupun abstrak. Karena cakupannya luas, 个 sering menjadi kata bantu penyelamat ketika pembelajar belum mengetahui kata bantu yang lebih spesifik. Namun, kata penyelamat tidak sama dengan kata yang selalu paling alami. 三个学生 sangat natural, 一个问题 juga natural, dan 一个苹果 dapat digunakan dengan baik. Untuk benda yang memiliki kata bantu spesifik yang sangat mapan, pilihan spesifik biasanya lebih presisi. 种 (zhǒng) memiliki fungsi berbeda karena yang dihitung bukan benda individual, melainkan jenis, tipe, atau kategori. Perbedaan ini penting. 三个颜色 dapat berarti tiga warna sebagai tiga entitas warna dalam konteks tertentu, sedangkan 三种颜色 secara eksplisit mengarahkan perhatian pada tiga jenis atau kategori warna. Demikian pula 一种语言 berarti satu jenis atau sistem bahasa, bukan satu objek bahasa. Jadi, pemilihan 个 atau 种 dapat mengubah unit yang sebenarnya sedang dihitung: 个 menghitung entitas atau unit individual, sedangkan 种 mengelompokkan berdasarkan jenis.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Fokus",
+"Contoh",
+"Makna"
+],
+"baris": [
+[
+"个",
+"gè",
+"Entitas atau unit individual",
+"一个问题",
+"satu pertanyaan atau masalah"
+],
+[
+"个",
+"gè",
+"Manusia",
+"三个学生",
+"tiga murid"
+],
+[
+"种",
+"zhǒng",
+"Jenis atau kategori",
+"一种语言",
+"satu jenis bahasa"
+],
+[
+"种",
+"zhǒng",
+"Jenis atau variasi",
+"三种颜色",
+"tiga jenis warna"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一个人",
+"pinyin": "yí gè rén",
+"arti": "satu orang",
+"catatan": "个 adalah bentuk netral yang sangat umum."
+},
+{
+"hanzi": "三个学生",
+"pinyin": "sān gè xuésheng",
+"arti": "tiga murid",
+"catatan": "Penggunaan standar untuk manusia."
+},
+{
+"hanzi": "一个问题",
+"pinyin": "yí gè wèntí",
+"arti": "satu pertanyaan atau masalah",
+"catatan": "Masalah abstrak juga dapat dihitung dengan 个."
+},
+{
+"hanzi": "一种语言",
+"pinyin": "yì zhǒng yǔyán",
+"arti": "satu jenis bahasa",
+"catatan": "Fokusnya adalah kategori bahasa."
+},
+{
+"hanzi": "我们研究三种方法。",
+"pinyin": "wǒmen yánjiū sān zhǒng fāngfǎ.",
+"arti": "Kami meneliti tiga metode.",
+"catatan": "Yang dihitung adalah tiga jenis metode."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Kesalahan umum pembelajar adalah menganggap 个 sebagai pengganti otomatis semua 量词. Secara pragmatis 个 memang sering menyelamatkan komunikasi, tetapi jika benda mempunyai pasangan 量词 yang sangat lazim, bentuk spesifik akan terdengar lebih natural dan menunjukkan penguasaan yang lebih baik."
+}
+]
+},
+{
+"judul": "4. Manusia: 个, 位, 名, 口 dan Nuansa Sosial",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Untuk manusia, pilihan 量词 tidak hanya menyatakan jumlah tetapi juga dapat menyampaikan hubungan sosial dan gaya bahasa. 个 adalah bentuk netral dan paling umum. 位 (wèi) membawa nuansa sopan atau hormat dan sangat lazim untuk guru, tamu, dokter, pelanggan, pejabat, atau orang yang sedang diperlakukan dengan hormat. 名 (míng) lebih formal dan sering muncul dalam berita, laporan, daftar resmi, administrasi, atau deskripsi profesi. 口 (kǒu) berbeda lagi karena digunakan untuk menghitung anggota satu keluarga atau satu rumah tangga, seperti 三口人. Penting untuk tidak mengubah aturan ini menjadi larangan absolut. 位 tidak berarti hanya boleh digunakan untuk orang lain dan tidak pernah boleh untuk diri sendiri; yang menentukan adalah fungsi sosial dan konteks. Misalnya, dalam kalimat formal seseorang dapat menyebut 一位患者 tanpa masalah. Perbedaan utama yang perlu dirasakan adalah tingkat perspektif: 个 bersifat netral, 位 memberi penghormatan, 名 terasa administratif atau jurnalistik, sedangkan 口 mengelompokkan manusia sebagai anggota keluarga. Bagi pembelajar Indonesia, perbedaan ini sangat berguna karena bahasa Indonesia biasanya cukup menggunakan orang atau anggota tanpa perubahan kata berdasarkan tingkat penghormatan.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Nuansa",
+"Konteks khas",
+"Contoh"
+],
+"baris": [
+[
+"个",
+"gè",
+"Netral",
+"Percakapan umum",
+"三个学生"
+],
+[
+"位",
+"wèi",
+"Sopan atau hormat",
+"Tamu, guru, pelanggan, dokter",
+"一位老师"
+],
+[
+"名",
+"míng",
+"Formal atau resmi",
+"Berita, laporan, daftar",
+"一名记者"
+],
+[
+"口",
+"kǒu",
+"Unit keluarga",
+"Anggota rumah tangga",
+"三口人"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "三个学生在教室里。",
+"pinyin": "sān gè xuésheng zài jiàoshì lǐ.",
+"arti": "Tiga murid berada di kelas.",
+"catatan": "Netral."
+},
+{
+"hanzi": "一位老师来找你。",
+"pinyin": "yí wèi lǎoshī lái zhǎo nǐ.",
+"arti": "Seorang guru datang mencarimu.",
+"catatan": "位 memberikan nuansa hormat."
+},
+{
+"hanzi": "两位客人已经到了。",
+"pinyin": "liǎng wèi kèrén yǐjīng dào le.",
+"arti": "Dua tamu sudah tiba.",
+"catatan": "Tamu diperlakukan secara sopan."
+},
+{
+"hanzi": "警方逮捕了两名嫌疑人。",
+"pinyin": "jǐngfāng dàibǔ le liǎng míng xiányírén.",
+"arti": "Polisi menangkap dua tersangka.",
+"catatan": "名 cocok untuk gaya pemberitaan atau laporan."
+},
+{
+"hanzi": "我家有五口人。",
+"pinyin": "wǒ jiā yǒu wǔ kǒu rén.",
+"arti": "Keluargaku terdiri dari lima orang.",
+"catatan": "口 menghitung anggota keluarga."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menerjemahkan 个, 位, dan 名 sebagai tiga sinonim yang sepenuhnya dapat dipertukarkan. Ketiganya memang dapat menunjuk manusia, tetapi register (tingkat keformalan) dan sikap sosialnya berbeda. Gunakan 个 sebagai pilihan netral, 位 ketika ingin terdengar sopan atau menghormati, dan 名 ketika konteks terasa administratif, formal, atau jurnalistik."
+}
+]
+},
+{
+"judul": "5. Kata Bantu Berdasarkan Bentuk: 只, 条, 张, 颗, 粒, 根, 棵, 朵, 座, 层",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Salah satu cara paling berguna untuk mempelajari 量词 adalah melihat bentuk fisik atau citra mental benda. 条 (tiáo) sering digunakan untuk benda yang panjang dan melengkung atau memiliki bentuk memanjang, seperti ikan, ular, sungai, jalan, celana, dan dasi. 张 (zhāng) berhubungan dengan permukaan datar atau benda yang dapat dibentangkan, seperti kertas, tiket, foto, meja, dan tempat tidur. 根 (gēn) menekankan benda ramping dan memanjang seperti tongkat, jarum, tali, pisang, atau rambut. 颗 (kē) lazim untuk benda kecil yang dipandang sebagai butiran atau unit bulat, seperti mutiara, gigi, bintang, dan beberapa biji. 粒 (lì) lebih kuat untuk butiran kecil, seperti beras, pasir, pil, atau butiran tertentu. 只 (zhī) digunakan untuk banyak hewan dan juga satu bagian dari pasangan, misalnya 一只手 atau 一只眼睛. 棵 (kē) digunakan untuk pohon dan tumbuhan tertentu, 朵 (duǒ) untuk bunga serta bentuk seperti awan, sedangkan 座 (zuò) sering digunakan untuk benda besar atau struktur yang dipandang sebagai satu bangunan atau massa, seperti gunung, kota, jembatan, patung, dan bangunan tertentu. 层 (céng) mengukur lapisan atau tingkat, sehingga fokusnya bukan benda individual tetapi susunan bertingkat.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Gambaran utama",
+"Contoh",
+"Ide yang perlu diingat"
+],
+"baris": [
+[
+"只",
+"zhī",
+"Hewan atau satu sisi pasangan",
+"一只狗, 一只手",
+"Satu unit dari hewan atau pasangan"
+],
+[
+"条",
+"tiáo",
+"Panjang atau melengkung",
+"一条鱼, 一条河",
+"Memanjang"
+],
+[
+"张",
+"zhāng",
+"Pipih atau terbentang",
+"一张纸, 一张照片",
+"Permukaan"
+],
+[
+"颗",
+"kē",
+"Kecil dan bulat atau seperti butiran",
+"一颗星星, 一颗牙",
+"Unit kecil"
+],
+[
+"粒",
+"lì",
+"Butiran sangat kecil",
+"一粒米, 一粒药",
+"Granular"
+],
+[
+"根",
+"gēn",
+"Ramping dan panjang",
+"一根香蕉, 一根头发",
+"Memanjang dan sempit"
+],
+[
+"棵",
+"kē",
+"Pohon atau tumbuhan tertentu",
+"一棵树",
+"Tumbuhan sebagai unit"
+],
+[
+"朵",
+"duǒ",
+"Bunga atau bentuk bunga",
+"一朵花, 一朵云",
+"Bentuk seperti bunga"
+],
+[
+"座",
+"zuò",
+"Besar, kokoh, atau megah",
+"一座山, 一座桥",
+"Massa atau struktur besar"
+],
+[
+"层",
+"céng",
+"Lapisan atau tingkat",
+"一层楼, 一层皮",
+"Level atau lapisan"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一只狗",
+"pinyin": "yì zhī gǒu",
+"arti": "seekor anjing",
+"catatan": "只 adalah kata bantu umum untuk hewan."
+},
+{
+"hanzi": "一条鱼",
+"pinyin": "yì tiáo yú",
+"arti": "seekor ikan",
+"catatan": "Ikan sering dihitung dengan 条."
+},
+{
+"hanzi": "一张照片",
+"pinyin": "yì zhāng zhàopiàn",
+"arti": "sebuah foto",
+"catatan": "Foto dipandang sebagai lembar atau permukaan datar."
+},
+{
+"hanzi": "一粒米",
+"pinyin": "yí lì mǐ",
+"arti": "sebutir beras",
+"catatan": "粒 menekankan butiran kecil."
+},
+{
+"hanzi": "一根头发",
+"pinyin": "yì gēn tóufa",
+"arti": "sehelai rambut",
+"catatan": "Rambut dipandang sebagai benda tipis dan memanjang."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan membuat rumus bentuk yang terlalu kaku. 量词 memang sering memiliki hubungan dengan bentuk fisik, tetapi penggunaan aktual juga ditentukan oleh kebiasaan leksikal. Tidak semua benda panjang otomatis menggunakan 条, dan tidak semua benda bulat otomatis menggunakan 颗. Hafalkan pasangan yang paling umum sambil menggunakan logika bentuk sebagai alat bantu mengingat, bukan sebagai hukum matematika."
+}
+]
+},
+{
+"judul": "6. Kendaraan, Mesin, dan Benda Berstruktur: 辆, 架, 艘",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Kelompok kendaraan memperlihatkan bahwa 量词 sering didasarkan pada kategori benda yang sudah dibentuk oleh kebiasaan bahasa. 辆 (liàng) digunakan terutama untuk kendaraan beroda seperti mobil, bus, sepeda, sepeda motor dalam banyak penggunaan umum, dan kendaraan sejenis. 架 (jià) digunakan untuk pesawat dan juga sejumlah benda atau mesin yang dipandang sebagai struktur berkerangka atau perangkat, misalnya piano dalam contoh umum 一架钢琴. 艘 (sōu) digunakan untuk kapal dan perahu. Pembelajar Indonesia sering tergoda menggunakan 个 karena merasa kendaraan adalah satu benda, tetapi bentuk seperti 一个飞机 tidak merupakan pilihan standar yang sebaiknya dijadikan kebiasaan. Perbedaan ini menunjukkan bahwa 量词 merupakan bagian dari kolokasi (pasangan kata yang lazim muncul bersama). Semakin sering sebuah kata benda ditemui bersama 量词 tertentu, semakin otomatis pilihan itu seharusnya muncul. Dalam percakapan nyata, bentuk yang tepat juga membuat kalimat terdengar lebih natural dan tidak seperti hasil terjemahan langsung.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Kategori",
+"Contoh",
+"Arti"
+],
+"baris": [
+[
+"辆",
+"liàng",
+"Kendaraan beroda",
+"一辆车",
+"satu mobil"
+],
+[
+"架",
+"jià",
+"Pesawat dan sejumlah perangkat atau benda berkerangka",
+"一架飞机",
+"satu pesawat"
+],
+[
+"架",
+"jià",
+"Piano dalam penggunaan lazim",
+"一架钢琴",
+"sebuah piano"
+],
+[
+"艘",
+"sōu",
+"Kapal atau perahu",
+"一艘船",
+"satu kapal"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一辆车停在门口。",
+"pinyin": "yí liàng chē tíng zài ménkǒu.",
+"arti": "Sebuah mobil berhenti di depan pintu.",
+"catatan": "辆 digunakan untuk kendaraan beroda."
+},
+{
+"hanzi": "两辆公交车来了。",
+"pinyin": "liǎng liàng gōngjiāo chē lái le.",
+"arti": "Dua bus datang.",
+"catatan": "辆 tetap digunakan meskipun kendaraan bukan mobil pribadi."
+},
+{
+"hanzi": "机场有三架飞机。",
+"pinyin": "jīchǎng yǒu sān jià fēijī.",
+"arti": "Ada tiga pesawat di bandara.",
+"catatan": "架 digunakan untuk pesawat."
+},
+{
+"hanzi": "港口停着一艘船。",
+"pinyin": "gǎngkǒu tíngzhe yì sōu chuán.",
+"arti": "Sebuah kapal sedang berlabuh di pelabuhan.",
+"catatan": "艘 digunakan untuk kapal."
+},
+{
+"hanzi": "大厅里放着一架钢琴。",
+"pinyin": "dàtīng lǐ fàngzhe yí jià gāngqín.",
+"arti": "Ada sebuah piano di aula.",
+"catatan": "架 juga digunakan untuk piano."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Hindari membangun kebiasaan seperti 一个飞机 hanya karena 个 terasa serbaguna. Dalam pembelajaran aktif, hafalkan 飞机 bersama 架 dan 车 bersama 辆. Bentuk pasangan seperti 一架飞机 dan 一辆车 jauh lebih berguna daripada menghafalkan daftar 量词 secara terpisah."
+}
+]
+},
+{
+"judul": "7. Pakaian dan Aksesori: 件, 双, 条, 顶 serta Perbedaan Unit",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Pakaian memperlihatkan bahwa 量词 dapat mengikuti bentuk, fungsi, dan cara benda dikenakan. 件 (jiàn) digunakan untuk berbagai pakaian seperti baju, kemeja, jas, dan juga memiliki penggunaan abstrak untuk hal atau perkara, misalnya 一件事. 双 (shuāng) menyatakan satu pasangan alami yang terdiri dari dua bagian yang berfungsi bersama, seperti sepatu, kaus kaki, sarung tangan, atau sumpit. 条 (tiáo) digunakan untuk pakaian atau aksesori yang berbentuk memanjang seperti celana, dasi, dan syal. 顶 (dǐng) lazim untuk topi. Perbedaan ini penting karena bahasa Indonesia sering memakai kata potong, pasang, helai, atau langsung kata bendanya, sedangkan Mandarin mengodekan unit tersebut melalui 量词. Satu pasangan sepatu adalah 一双鞋, sedangkan satu sepatu individual adalah 一只鞋. Jadi, perubahan 量词 bukan sekadar variasi gaya, melainkan dapat mengubah unit yang dihitung. Untuk pembelajar, strategi terbaik adalah membandingkan pasangan satu benda versus satu pasangan dan mengamati kapan kata bantu menyatakan keseluruhan atau satu bagian.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Unit",
+"Contoh",
+"Makna"
+],
+"baris": [
+[
+"件",
+"jiàn",
+"Satu pakaian atau satu perkara",
+"一件衣服",
+"satu baju"
+],
+[
+"双",
+"shuāng",
+"Satu pasangan",
+"一双鞋",
+"sepasang sepatu"
+],
+[
+"只",
+"zhī",
+"Satu bagian dari pasangan",
+"一只鞋",
+"sebuah sepatu"
+],
+[
+"条",
+"tiáo",
+"Benda pakaian panjang",
+"一条围巾",
+"sebuah syal"
+],
+[
+"顶",
+"dǐng",
+"Topi atau benda yang dikenakan di kepala",
+"一顶帽子",
+"sebuah topi"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一件衣服",
+"pinyin": "yí jiàn yīfu",
+"arti": "satu potong pakaian",
+"catatan": "件 merupakan kata bantu umum untuk pakaian."
+},
+{
+"hanzi": "一双鞋",
+"pinyin": "yì shuāng xié",
+"arti": "sepasang sepatu",
+"catatan": "双 menghitung pasangan lengkap."
+},
+{
+"hanzi": "一只鞋",
+"pinyin": "yì zhī xié",
+"arti": "sebuah sepatu",
+"catatan": "只 menghitung satu sisi atau satu bagian dari pasangan."
+},
+{
+"hanzi": "一条围巾",
+"pinyin": "yì tiáo wéijīn",
+"arti": "sebuah syal",
+"catatan": "条 mengikuti bentuk panjang."
+},
+{
+"hanzi": "一顶帽子",
+"pinyin": "yì dǐng màozi",
+"arti": "sebuah topi",
+"catatan": "顶 merupakan pasangan yang sangat lazim dengan 帽子."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Perhatikan perbedaan 一双鞋 dan 一只鞋. Yang pertama adalah satu pasangan lengkap, sedangkan yang kedua adalah satu sepatu individual. Kesalahan ini sering terjadi ketika pembelajar menganggap 量词 hanya menunjukkan jumlah benda tanpa memperhatikan apakah yang dihitung adalah keseluruhan, pasangan, atau bagian."
+}
+]
+},
+{
+"judul": "8. Kelompok, Tumpukan, Set, dan Pasangan: 群, 堆, 套, 副",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Tidak semua 量词 menghitung satu objek. Beberapa menghitung kumpulan atau konfigurasi objek. 群 (qún) digunakan untuk kelompok makhluk hidup yang dipandang sebagai satu kumpulan, misalnya 一群人 atau 一群羊. 堆 (duī) mengubah benda-benda lepas menjadi satu unit berbentuk tumpukan, misalnya 一堆垃圾. 套 (tào) menghitung satu set atau seperangkat benda yang bersama-sama membentuk satu sistem, seperti satu set buku, satu set pakaian, satu set furnitur, atau satu rangkaian perlengkapan. 副 (fù) digunakan untuk beberapa benda yang dipandang sebagai satu perangkat atau satu kesatuan berpasangan, misalnya 一副眼镜 dan 一副笑脸. Perbedaan antara 群 dan 套 sangat penting: 群 berfokus pada kumpulan makhluk atau objek yang berada bersama, sedangkan 套 menekankan kelengkapan atau kesatuan fungsi. 堆 menekankan bentuk fisik berupa tumpukan. 副 dapat menekankan konfigurasi bagian-bagian yang bersama-sama membentuk satu unit. Dengan demikian, 量词 di sini bekerja seperti lensa yang menentukan bagaimana beberapa elemen dipaketkan oleh penutur menjadi satu unit konseptual.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Unit yang dihitung",
+"Contoh",
+"Fokus"
+],
+"baris": [
+[
+"群",
+"qún",
+"Kelompok makhluk hidup",
+"一群人",
+"Kumpulan"
+],
+[
+"堆",
+"duī",
+"Tumpukan benda",
+"一堆垃圾",
+"Tumpukan fisik"
+],
+[
+"套",
+"tào",
+"Set atau seperangkat",
+"一套书",
+"Kelengkapan fungsi"
+],
+[
+"副",
+"fù",
+"Perangkat atau kesatuan berpasangan",
+"一副眼镜",
+"Kesatuan bagian"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一群孩子在公园里玩。",
+"pinyin": "yì qún háizi zài gōngyuán lǐ wán.",
+"arti": "Sekelompok anak bermain di taman.",
+"catatan": "群 mengelompokkan manusia sebagai satu kumpulan."
+},
+{
+"hanzi": "门口有一群人。",
+"pinyin": "ménkǒu yǒu yì qún rén.",
+"arti": "Ada sekelompok orang di depan pintu.",
+"catatan": "Berbeda dari 一群 sebagai jumlah individual."
+},
+{
+"hanzi": "地上有一堆垃圾。",
+"pinyin": "dìshang yǒu yì duī lājī.",
+"arti": "Ada satu tumpukan sampah di lantai.",
+"catatan": "堆 menekankan bentuk tumpukan."
+},
+{
+"hanzi": "我买了一套书。",
+"pinyin": "wǒ mǎi le yí tào shū.",
+"arti": "Saya membeli satu set buku.",
+"catatan": "套 menghitung keseluruhan set."
+},
+{
+"hanzi": "他戴着一副眼镜。",
+"pinyin": "tā dàizhe yí fù yǎnjìng.",
+"arti": "Dia memakai kacamata.",
+"catatan": "副 memandang kacamata sebagai satu perangkat."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menerjemahkan 群, 堆, 套, dan 副 hanya sebagai banyak. Masing-masing mengubah cara kumpulan dipandang. 群 adalah kelompok, 堆 adalah tumpukan, 套 adalah set lengkap, dan 副 adalah perangkat atau konfigurasi yang dipandang sebagai satu kesatuan."
+}
+]
+},
+{
+"judul": "9. Kata Bantu yang Berasal dari Wadah dan Cara Pengemasan",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Mandarin memiliki banyak kata yang secara leksikal juga merupakan nama benda atau wadah tetapi dapat berfungsi sebagai 量词. Contohnya 包 (bāo), 盒 (hé), 瓶 (píng), 碗 (wǎn), dan 杯 (bēi). Secara konseptual, kata-kata ini menunjukkan bahwa jumlah suatu benda dapat diukur berdasarkan bentuk penyajian atau wadahnya. 一包糖 berarti satu bungkus gula atau permen sesuai konteks, bukan sejumlah butiran tertentu. 一瓶水 berarti satu botol air, dan volumenya ditentukan oleh botol tersebut. 一杯咖啡 berarti satu cangkir kopi, bukan satu jenis ukuran matematis yang selalu sama. Karena itu, 量词 jenis ini sangat penting dalam situasi restoran, belanja, memasak, dan kehidupan sehari-hari. Ada perbedaan antara menghitung isi berdasarkan unit benda dan menghitungnya berdasarkan wadah. Misalnya, 一瓶水 mengukur air melalui satu botol, sedangkan 一杯水 mengukur air melalui satu gelas. Dua frasa tersebut dapat menunjuk benda yang sama, yaitu air, tetapi unit yang dipakai berbeda. Dalam praktik, penutur memilih 量词 berdasarkan bagaimana barang itu dikemas, disajikan, atau diberikan.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Unit",
+"Contoh",
+"Fokus"
+],
+"baris": [
+[
+"包",
+"bāo",
+"Bungkus",
+"一包糖",
+"Kemasan"
+],
+[
+"盒",
+"hé",
+"Kotak",
+"一盒饼干",
+"Wadah kotak"
+],
+[
+"瓶",
+"píng",
+"Botol",
+"一瓶水",
+"Wadah botol"
+],
+[
+"碗",
+"wǎn",
+"Mangkuk",
+"一碗饭",
+"Penyajian"
+],
+[
+"杯",
+"bēi",
+"Gelas atau cangkir",
+"一杯咖啡",
+"Penyajian minuman"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一包糖",
+"pinyin": "yì bāo táng",
+"arti": "satu bungkus permen atau gula",
+"catatan": "包 menunjukkan kemasan."
+},
+{
+"hanzi": "一盒饼干",
+"pinyin": "yì hé bǐnggān",
+"arti": "satu kotak biskuit",
+"catatan": "盒 menunjukkan unit kotak."
+},
+{
+"hanzi": "一瓶水",
+"pinyin": "yì píng shuǐ",
+"arti": "satu botol air",
+"catatan": "瓶 mengukur air berdasarkan botol."
+},
+{
+"hanzi": "一碗饭",
+"pinyin": "yì wǎn fàn",
+"arti": "satu mangkuk nasi",
+"catatan": "碗 menunjukkan unit penyajian."
+},
+{
+"hanzi": "一杯咖啡",
+"pinyin": "yì bēi kāfēi",
+"arti": "satu cangkir kopi",
+"catatan": "杯 menunjukkan jumlah berdasarkan cangkir."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menganggap 包, 盒, 瓶, 碗, dan 杯 sebagai ukuran volume yang selalu identik di semua tempat. Ukuran fisik wadah dapat berbeda. 量词 tersebut terutama memberi tahu unit penyajian atau kemasan, bukan angka volume universal."
+}
+]
+},
+{
+"judul": "10. Kata Bantu Tindakan: 次, 遍, 下, 回 dan Perbedaan Sudut Pandang",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "量词 juga digunakan untuk kata kerja. Di sini pembelajar Indonesia sering menerjemahkan semuanya sebagai kali, padahal Mandarin membedakan cara suatu tindakan dihitung. 次 (cì) adalah kata bantu frekuensi umum dan hanya menjawab berapa kali suatu tindakan terjadi. 遍 (biàn) menekankan satu putaran tindakan yang dilakukan dari awal sampai akhir secara lengkap. Karena itu, 读三遍 berarti membaca teks tiga kali sampai selesai setiap putaran, sedangkan 读三次 hanya menyatakan bahwa tindakan membaca terjadi tiga kali tanpa menonjolkan kelengkapan setiap putaran. 下 (xià) muncul dalam banyak ungkapan percakapan untuk tindakan singkat atau sejenak, seperti 看一下, 等一下, atau 说一下. 回 (huí) dapat digunakan untuk menghitung kejadian atau kunjungan dalam gaya percakapan tertentu dan sering terasa lebih lisan daripada 次. Perbedaan ini sangat penting karena pemilihan 量词 mengubah fokus: 次 menghitung frekuensi, 遍 menghitung putaran lengkap, 下 menyoroti tindakan singkat, dan 回 dapat memberi nuansa satu kejadian atau satu kali pengalaman.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Fokus",
+"Contoh",
+"Arti"
+],
+"baris": [
+[
+"次",
+"cì",
+"Frekuensi umum",
+"去三次",
+"pergi tiga kali"
+],
+[
+"遍",
+"biàn",
+"Satu putaran lengkap",
+"读三遍",
+"membaca tiga kali sampai selesai"
+],
+[
+"下",
+"xià",
+"Tindakan singkat",
+"看一下",
+"lihat sebentar"
+],
+[
+"回",
+"huí",
+"Satu kejadian atau frekuensi lisan tertentu",
+"去一回",
+"pergi sekali"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "我去过北京三次。",
+"pinyin": "wǒ qù guo Běijīng sān cì.",
+"arti": "Saya pernah pergi ke Beijing tiga kali.",
+"catatan": "次 menghitung jumlah kunjungan."
+},
+{
+"hanzi": "请再读一遍。",
+"pinyin": "qǐng zài dú yí biàn.",
+"arti": "Tolong baca sekali lagi sampai selesai.",
+"catatan": "遍 menekankan satu putaran lengkap."
+},
+{
+"hanzi": "你等一下。",
+"pinyin": "nǐ děng yíxià.",
+"arti": "Tunggu sebentar.",
+"catatan": "一下 adalah bentuk sangat umum dalam percakapan."
+},
+{
+"hanzi": "我再去一回。",
+"pinyin": "wǒ zài qù yì huí.",
+"arti": "Saya pergi sekali lagi.",
+"catatan": "回 dapat digunakan secara lisan untuk satu kali kejadian."
+},
+{
+"hanzi": "这篇文章我看了两遍。",
+"pinyin": "zhè piān wénzhāng wǒ kàn le liǎng biàn.",
+"arti": "Artikel ini sudah saya baca dua kali sampai selesai.",
+"catatan": "遍 cocok ketika keseluruhan artikel dilalui setiap kali."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Kesalahan klasik adalah menganggap 次 dan 遍 sama persis. Jika guru meminta membaca sebuah teks sampai selesai tiga kali, 读三遍 lebih tepat karena setiap遍 merupakan satu putaran lengkap. Jika hanya ingin menyatakan bahwa Anda melakukan aktivitas membaca sebanyak tiga kejadian, 次 lebih netral."
+}
+]
+},
+{
+"judul": "11. 量词 yang Mengubah Perspektif terhadap Benda yang Sama",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Salah satu konsep tingkat lanjut yang paling penting adalah bahwa satu kata benda dapat berpasangan dengan beberapa 量词 tanpa berarti salah. Perbedaan tersebut muncul karena penutur memilih perspektif yang berbeda. Ikan dapat dipandang sebagai satu ekor atau satu bentuk utuh dengan 条, tetapi bagian ikan yang telah dipotong dapat dihitung dengan 块. Kertas dapat dipandang sebagai satu lembar dengan 张, sebagai potongan tipis dengan 片, sebagai tumpukan dengan 叠, atau sebagai satu buku dengan 本 ketika yang dimaksud sebenarnya adalah buku yang terbuat dari atau berisi kertas. Hal ini menunjukkan bahwa 量词 memiliki fungsi semantik (makna dan cara benda dikonseptualisasikan), bukan hanya fungsi sintaksis (posisi dalam struktur kalimat). Pembelajar tingkat lanjut sebaiknya bertanya: apa yang sedang dihitung sebenarnya? Apakah benda utuh, bagian, permukaan, tumpukan, set, wadah, atau unit fungsional? Pertanyaan tersebut sering lebih berguna daripada bertanya kata bantu apa yang harus dipakai untuk benda ini. Dengan pendekatan tersebut, daftar 量词 yang tampak sangat besar menjadi sistem yang lebih mudah dipahami.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Benda",
+"量词",
+"Contoh",
+"Perspektif",
+"Arti"
+],
+"baris": [
+[
+"鱼",
+"条",
+"一条鱼",
+"Ikan sebagai unit utuh atau bentuk memanjang",
+"seekor ikan"
+],
+[
+"鱼",
+"块",
+"一块鱼",
+"Ikan sebagai potongan",
+"sepotong ikan"
+],
+[
+"纸",
+"张",
+"一张纸",
+"Satu lembar utuh",
+"selembar kertas"
+],
+[
+"纸",
+"片",
+"一片纸",
+"Potongan atau bidang tipis",
+"sepotong kertas"
+],
+[
+"纸",
+"叠",
+"一叠纸",
+"Beberapa lembar yang ditumpuk",
+"satu tumpukan kertas"
+],
+[
+"书",
+"本",
+"一本书",
+"Satu unit buku",
+"satu buku"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一条鱼",
+"pinyin": "yì tiáo yú",
+"arti": "seekor ikan",
+"catatan": "Fokus pada ikan sebagai unit utuh."
+},
+{
+"hanzi": "一块鱼",
+"pinyin": "yí kuài yú",
+"arti": "sepotong ikan",
+"catatan": "Fokus pada bagian ikan yang telah dipotong."
+},
+{
+"hanzi": "一张纸",
+"pinyin": "yì zhāng zhǐ",
+"arti": "selembar kertas",
+"catatan": "Fokus pada satu lembar utuh."
+},
+{
+"hanzi": "一叠纸",
+"pinyin": "yì dié zhǐ",
+"arti": "satu tumpukan kertas",
+"catatan": "Yang dihitung adalah tumpukan."
+},
+{
+"hanzi": "桌上有一片纸。",
+"pinyin": "zhuō shàng yǒu yí piàn zhǐ.",
+"arti": "Ada sepotong kertas di atas meja.",
+"catatan": "片 menekankan bagian atau bidang tipis."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menghafalkan kata bantu sebagai pasangan permanen seperti 纸 = 张 dan berhenti di sana. Bentuk tersebut memang sangat lazim, tetapi ketika perspektif berubah, 量词 lain dapat menjadi tepat. Prinsip yang benar adalah benda + perspektif + unit yang sedang dihitung."
+}
+]
+},
+{
+"judul": "12. Kata Bantu untuk Benda Abstrak, Peristiwa, Suara, Makan, dan Surat",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "量词 tidak terbatas pada benda yang dapat disentuh. Mandarin memiliki sistem yang kaya untuk menghitung kejadian dan pengalaman. 场 (chǎng) digunakan untuk berbagai peristiwa atau kejadian yang dipandang sebagai satu rangkaian, misalnya 一场雨, 一场战争, atau 一场比赛. 阵 (zhèn) menekankan suatu rentang singkat atau gelombang kejadian seperti angin, tawa, batuk, atau rasa tertentu. 顿 (dùn) sering menghitung satu sesi tindakan atau pengalaman yang cukup terpisah, seperti 一顿饭 untuk satu kali makan dan 一顿骂 untuk satu sesi omelan. 封 (fēng) digunakan untuk surat dan email karena secara historis berkaitan dengan surat yang disegel atau dibungkus. Perbedaan ini menunjukkan bahwa 量词 mengategorikan pengalaman, bukan hanya benda. Satu hujan dapat dipandang sebagai sebuah peristiwa dengan 场, sedangkan hembusan angin singkat lebih cocok dengan 阵. Makan bukan sekadar benda makanan, tetapi satu sesi makan sehingga digunakan 顿. Bagi pembelajar Indonesia, kategori ini penting karena bahasa Indonesia cenderung memakai satuan seperti kali, sesi, buah, atau langsung kata benda tanpa sistem yang sama luas.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Kata bantu",
+"Pinyin",
+"Yang dihitung",
+"Contoh",
+"Fokus"
+],
+"baris": [
+[
+"场",
+"chǎng",
+"Peristiwa",
+"一场雨",
+"Satu kejadian"
+],
+[
+"阵",
+"zhèn",
+"Gelombang atau kejadian singkat",
+"一阵风",
+"Rentang singkat"
+],
+[
+"顿",
+"dùn",
+"Sesi tindakan atau pengalaman",
+"一顿饭",
+"Satu sesi"
+],
+[
+"封",
+"fēng",
+"Surat atau email",
+"一封信",
+"Satu surat"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "昨天下了一场大雨。",
+"pinyin": "zuótiān xià le yì chǎng dàyǔ.",
+"arti": "Kemarin turun hujan deras.",
+"catatan": "场 memandang hujan sebagai satu peristiwa."
+},
+{
+"hanzi": "一阵风吹过来了。",
+"pinyin": "yí zhèn fēng chuī guò lái le.",
+"arti": "Satu hembusan angin bertiup melewati.",
+"catatan": "阵 menekankan episode singkat."
+},
+{
+"hanzi": "我们吃了一顿饭。",
+"pinyin": "wǒmen chī le yí dùn fàn.",
+"arti": "Kami makan satu kali.",
+"catatan": "顿 menghitung satu sesi makan."
+},
+{
+"hanzi": "我收到了一封信。",
+"pinyin": "wǒ shōudào le yì fēng xìn.",
+"arti": "Saya menerima sebuah surat.",
+"catatan": "封 merupakan kata bantu yang sangat lazim untuk surat."
+},
+{
+"hanzi": "他挨了一顿骂。",
+"pinyin": "tā ái le yí dùn mà.",
+"arti": "Dia mendapat satu sesi omelan.",
+"catatan": "顿 dapat menghitung tindakan intens seperti omelan."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menerjemahkan 场, 阵, dan 顿 semuanya sebagai satu kali. Ketiganya memandang kejadian dari sudut berbeda. 场 berhubungan dengan peristiwa, 阵 dengan episode atau gelombang singkat, sedangkan 顿 sering membingkai satu sesi tindakan atau pengalaman."
+}
+]
+},
+{
+"judul": "13. Kata Bantu Ganda: Menghitung Wadah Sekaligus Isinya",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Bahasa Mandarin dapat menampilkan dua tingkat 量词 sekaligus ketika sebuah benda dihitung berdasarkan kelompok atau wadah dan kemudian berdasarkan unit yang berada di dalamnya. Polanya dapat dipahami sebagai Angka + 量词 kelompok atau wadah + Angka + 量词 isi + benda. Contoh 一箱十二瓶啤酒 berarti satu kardus yang berisi dua belas botol bir. 箱 menghitung kardus sebagai unit luar, 瓶 menghitung botol sebagai unit isi, dan 啤酒 menyatakan isi. Struktur seperti ini sangat berguna dalam konteks perdagangan, gudang, logistik, belanja, restoran, dan inventaris. Konsepnya mirip dengan bahasa Indonesia satu kardus berisi dua belas botol, tetapi Mandarin menempatkan kedua satuan tersebut secara padat dalam frasa nominal. Kata bantu pertama dan kedua tidak saling menggantikan karena mereka mengukur dua tingkat yang berbeda. Struktur ini juga dapat diperluas dengan berbagai kemasan lain. Pembelajar sebaiknya belajar membaca frasa tersebut dari luar ke dalam: unit besar apa yang dihitung, berapa unit kecil di dalamnya, dan apa benda akhirnya.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Tingkat",
+"Unsur",
+"Fungsi",
+"Contoh"
+],
+"baris": [
+[
+"1",
+"箱",
+"Menghitung kardus",
+"一箱"
+],
+[
+"2",
+"十二瓶",
+"Menghitung botol di dalam kardus",
+"十二瓶"
+],
+[
+"3",
+"啤酒",
+"Menentukan benda atau isi",
+"啤酒"
+],
+[
+"Gabungan",
+"一箱十二瓶啤酒",
+"Satu kardus yang berisi 12 botol bir",
+"一箱十二瓶啤酒"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一箱十二瓶啤酒",
+"pinyin": "yì xiāng shí'èr píng píjiǔ",
+"arti": "satu kardus berisi dua belas botol bir",
+"catatan": "Contoh klasik dua tingkat penghitungan."
+},
+{
+"hanzi": "两箱矿泉水",
+"pinyin": "liǎng xiāng kuàngquánshuǐ",
+"arti": "dua kardus air mineral",
+"catatan": "Yang dihitung adalah kardus, bukan botol individual."
+},
+{
+"hanzi": "三盒十粒药",
+"pinyin": "sān hé shí lì yào",
+"arti": "tiga kotak, masing-masing berisi sepuluh pil",
+"catatan": "盒 adalah unit luar dan 粒 adalah unit pil."
+},
+{
+"hanzi": "一袋五十斤米",
+"pinyin": "yí dài wǔshí jīn mǐ",
+"arti": "satu karung berisi lima puluh jin beras",
+"catatan": "Contoh menunjukkan wadah dan satuan isi dapat digabung."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menghilangkan salah satu 量词 jika dua tingkat penghitungan memang ingin dinyatakan. 一箱十二瓶啤酒 berbeda struktur dari hanya 十二瓶啤酒. Yang pertama menyatakan satu kardus sebagai unit luar dan dua belas botol sebagai isi; yang kedua hanya menyatakan dua belas botol."
+}
+]
+},
+{
+"judul": "14. Pengecualian, Idiom, dan Bentuk yang Tidak Boleh Digeneralisasikan",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Sistem 量词 Mandarin modern memiliki bentuk-bentuk yang tampak melanggar rumus biasa, terutama dalam idiom empat karakter, ungkapan tetap, gaya formal, dan bahasa klasik. 成语 (chéngyǔ) seperti 三心二意 tidak boleh dianalisis sebagai kalimat percakapan biasa. Bentuk tersebut sudah membeku secara historis dan mempertahankan struktur yang lebih tua. Hal serupa berlaku pada beberapa ungkapan ringkas dan istilah tertulis yang menghilangkan unsur yang dalam bahasa percakapan akan lebih eksplisit. Ini menjelaskan mengapa pembelajar dapat menemukan angka langsung di depan kata benda dalam teks tanpa 量词. Fenomena tersebut bukan bukti bahwa aturan 量词 tidak penting, tetapi menunjukkan bahwa bahasa mempunyai beberapa lapisan sejarah dan register. Bentuk 三人, misalnya, dapat ditemukan dalam tulisan, daftar, judul, atau konteks formal tertentu, sementara 三个人 lebih umum dalam percakapan sehari-hari. Karena itu, pembelajar harus membedakan tata bahasa produktif (aturan yang masih bebas digunakan untuk membuat kalimat baru) dari bentuk leksikal beku (ungkapan yang harus dipelajari sebagai satu paket).",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Bentuk",
+"Jenis",
+"Status",
+"Contoh",
+"Catatan"
+],
+"baris": [
+[
+"三个人",
+"Mandarin modern",
+"Produktif dan umum",
+"三个人来了",
+"Tiga orang datang"
+],
+[
+"三人",
+"Tulisan atau konteks formal",
+"Dapat digunakan",
+"三人小组",
+"Lebih ringkas"
+],
+[
+"三心二意",
+"成语",
+"Ungkapan tetap",
+"三心二意",
+"Tidak boleh dijadikan pola produktif"
+],
+[
+"三书",
+"Bentuk biasa modern",
+"Bukan pilihan percakapan standar",
+"三本书",
+"Gunakan 本 untuk buku"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "三心二意",
+"pinyin": "sān xīn èr yì",
+"arti": "ragu-ragu atau tidak fokus",
+"catatan": "成语 yang sudah membeku."
+},
+{
+"hanzi": "三人小组",
+"pinyin": "sān rén xiǎozǔ",
+"arti": "kelompok yang terdiri dari tiga orang",
+"catatan": "Bentuk ringkas yang cocok dalam tulisan atau komposisi nominal tertentu."
+},
+{
+"hanzi": "三个人一起走。",
+"pinyin": "sān gè rén yìqǐ zǒu.",
+"arti": "Tiga orang pergi bersama.",
+"catatan": "Bentuk percakapan modern yang natural."
+},
+{
+"hanzi": "三本书",
+"pinyin": "sān běn shū",
+"arti": "tiga buku",
+"catatan": "Bentuk standar untuk penggunaan modern."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan meniru bentuk 成语 atau bahasa tertulis secara langsung ketika berbicara. Jika Anda menemukan angka + kata benda tanpa 量词 dalam idiom atau judul, perlakukan sebagai bentuk khusus sampai Anda mengetahui bahwa struktur tersebut memang produktif dalam Mandarin modern."
+}
+]
+},
+{
+"judul": "15. Bahasa Gaul, Internet, dan Kreativitas 量词 Modern",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Dalam bahasa internet dan percakapan santai, penutur Mandarin kadang menggunakan 量词 secara kreatif untuk menghasilkan efek lucu, imut, ironis, genit, atau merendahkan. Contoh yang disebut dalam materi sumber adalah 枚 (méi), yang secara tradisional digunakan untuk benda kecil atau pipih seperti medali, tetapi dalam internet dapat muncul pada orang dengan efek bercanda seperti 一枚宅男. 只 (zhī), yang secara dasar digunakan untuk hewan atau satu bagian dari pasangan, juga dapat digunakan secara metaforis dalam ungkapan seperti 一只小仙女 untuk menghasilkan kesan playful atau genit. Kreativitas semacam ini tidak berarti fungsi dasar 量词 berubah secara permanen. Justru efek humor muncul karena penutur sengaja memakai kategori yang biasanya tidak cocok dengan manusia. Karena itu, penggunaan tersebut sangat bergantung pada hubungan antarpenutur dan konteks. Dalam tulisan formal, berita, dokumen pekerjaan, atau komunikasi dengan orang yang belum akrab, penggunaan kreatif semacam itu sebaiknya dihindari. Bagi pembelajar, memahami fenomena ini berguna untuk membaca internet dan memahami meme, komentar, atau percakapan santai, tetapi tidak perlu menjadikannya fondasi tata bahasa.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Bentuk",
+"Pinyin",
+"Fungsi dasar",
+"Penggunaan kreatif",
+"Nuansa"
+],
+"baris": [
+[
+"枚",
+"méi",
+"Benda kecil atau pipih tertentu",
+"一枚宅男",
+"Bercanda atau ironis"
+],
+[
+"只",
+"zhī",
+"Hewan atau satu bagian pasangan",
+"一只小仙女",
+"Genit, imut, atau playful"
+],
+[
+"个",
+"gè",
+"Umum dan netral",
+"Tetap sangat produktif",
+"Netral"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一枚宅男",
+"pinyin": "yì méi zháinán",
+"arti": "seorang pria rumahan atau otaku, dengan nuansa bercanda",
+"catatan": "Penggunaan kreatif internet; bukan bentuk netral untuk manusia."
+},
+{
+"hanzi": "一只小仙女",
+"pinyin": "yì zhī xiǎoxiānnǚ",
+"arti": "seorang gadis cantik, dengan nuansa playful atau genit",
+"catatan": "只 dipakai secara metaforis."
+},
+{
+"hanzi": "我看到一枚网友发的评论。",
+"pinyin": "wǒ kàndào yì méi wǎngyǒu fā de pínglùn.",
+"arti": "Saya melihat komentar yang dibuat seorang netizen, dengan gaya bercanda.",
+"catatan": "Contoh menunjukkan kreativitas register internet."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan menganggap penggunaan internet sebagai bentuk standar. 量词 kreatif dapat terdengar lucu kepada teman tetapi kasar kepada orang lain. Nuansanya bergantung pada komunitas, generasi, hubungan sosial, dan konteks. Untuk belajar bahasa formal, prioritaskan fungsi dasar terlebih dahulu."
+}
+]
+},
+{
+"judul": "16. Variasi Formal, Informal, dan Regional",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Perbedaan register sangat relevan dalam penggunaan 量词. Mandarin percakapan sehari-hari cenderung memilih bentuk yang lengkap dan mudah dipahami, sedangkan tulisan formal, berita, daftar, judul, formulir, dan bahasa administratif sering menggunakan bentuk yang lebih ringkas. Karena itu, 三个人 lebih cocok sebagai bentuk percakapan umum, sementara 三人 dapat muncul dalam komposisi tertulis seperti 三人小组 atau konteks administratif. 名 juga lebih terasa formal dibanding 个. 位 sering dipilih ketika penutur ingin memberikan penghormatan. Variasi regional juga ada, tetapi inti sistem 量词 tetap sangat stabil dalam Mandarin Standar. Di Taiwan, misalnya, beberapa pilihan kosakata dan kebiasaan penggunaan dapat berbeda dari Tiongkok Daratan, tetapi pola dasar Angka + 量词 + benda tetap sama. Di Singapura dan Malaysia, Mandarin lokal juga dapat menunjukkan pengaruh bahasa lokal dan kebiasaan komunitas, tetapi pembelajar tidak perlu membuat daftar aturan regional terpisah untuk kata bantu dasar. Hong Kong lebih kompleks karena bahasa sehari-hari dominannya Kantonis dan sistem kata pengukurnya tidak selalu identik dengan Mandarin Standar. Jadi, untuk pembelajar Mandarin, prioritas sebaiknya Mandarin Standar terlebih dahulu, kemudian mengenali bahwa variasi regional dapat memengaruhi pilihan tertentu.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Konteks",
+"Kecenderungan",
+"Contoh",
+"Nuansa"
+],
+"baris": [
+[
+"Percakapan umum",
+"Bentuk lengkap",
+"三个人",
+"Natural dan jelas"
+],
+[
+"Tulisan formal",
+"Bentuk ringkas lebih mungkin",
+"三人",
+"Administratif atau tertulis"
+],
+[
+"Berita",
+"名 sering digunakan untuk manusia",
+"两名记者",
+"Jurnalistik"
+],
+[
+"Sopan",
+"位 untuk orang yang dihormati",
+"一位客人",
+"Hormat"
+],
+[
+"Internet",
+"Kreativitas 量词",
+"一枚宅男",
+"Bercanda atau ironis"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "三个人正在开会。",
+"pinyin": "sān gè rén zhèngzài kāihuì.",
+"arti": "Tiga orang sedang rapat.",
+"catatan": "Bentuk percakapan umum."
+},
+{
+"hanzi": "三人小组",
+"pinyin": "sān rén xiǎozǔ",
+"arti": "kelompok tiga orang",
+"catatan": "Bentuk ringkas yang sangat cocok sebagai komposisi tertulis."
+},
+{
+"hanzi": "两名记者到达现场。",
+"pinyin": "liǎng míng jìzhě dàodá xiànchǎng.",
+"arti": "Dua wartawan tiba di lokasi.",
+"catatan": "名 bernuansa berita atau formal."
+},
+{
+"hanzi": "欢迎各位客人。",
+"pinyin": "huānyíng gèwèi kèrén.",
+"arti": "Selamat datang para tamu.",
+"catatan": "位 memberi nuansa penghormatan."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan mengubah variasi regional menjadi aturan absolut untuk semua penutur Mandarin. Untuk tujuan pembelajaran, Mandarin Standar adalah titik awal paling aman. Ketika mendengar bentuk yang berbeda di Taiwan, Singapura, Malaysia, Hong Kong, atau komunitas Tionghoa lain, periksa apakah perbedaannya memang merupakan 量词 Mandarin Standar atau pengaruh bahasa dan dialek setempat."
+}
+]
+},
+{
+"judul": "17. Kesalahan Umum Pembelajar Indonesia: Salah vs Benar",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Kesalahan pembelajar Indonesia pada 量词 biasanya muncul karena bahasa Indonesia tidak memiliki sistem yang sama luas. Pembelajar cenderung menerjemahkan langsung: tiga buku menjadi 三书, dua orang menjadi 二人 dalam percakapan, satu mobil menjadi 一个车, atau satu pasang sepatu menjadi 一只鞋. Kesalahan lain adalah menganggap 个 selalu aman, menggunakan 二 ketika 两 lebih natural di depan 量词, atau menyamakan semua kata yang berarti kali. Masalahnya bukan sekadar hafalan kosakata, tetapi cara memetakan unit. Untuk memperbaikinya, gunakan teknik chunking (menghafal dalam kelompok kata), misalnya 一本书, 一张纸, 一辆车, 一位老师, 一双鞋. Dengan demikian, otak tidak perlu menghitung ulang aturan setiap kali membuat kalimat. Perhatikan juga bahwa beberapa kesalahan yang secara tata bahasa tidak selalu mustahil tetap terasa kurang natural. Tujuan pembelajaran bukan hanya menghasilkan kalimat yang dapat dipahami, tetapi membangun pola yang secara otomatis terasa benar.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Salah atau kurang natural",
+"Benar",
+"Pinyin",
+"Mengapa"
+],
+"baris": [
+[
+"三书",
+"三本书",
+"sān běn shū",
+"Buku biasanya dihitung dengan 本"
+],
+[
+"一个飞机",
+"一架飞机",
+"yí jià fēijī",
+"Pesawat lazim dihitung dengan 架"
+],
+[
+"一个树",
+"一棵树",
+"yì kē shù",
+"Pohon lazim dihitung dengan 棵"
+],
+[
+"二个人",
+"两个人",
+"liǎng gè rén",
+"两 lebih natural untuk jumlah konkret di depan 量词"
+],
+[
+"一只鞋 untuk satu pasang",
+"一双鞋",
+"yì shuāng xié",
+"双 menghitung pasangan"
+],
+[
+"读三次 untuk menekankan tiga putaran lengkap",
+"读三遍",
+"dú sān biàn",
+"遍 menekankan selesai dari awal sampai akhir"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "我买了三本书。",
+"pinyin": "wǒ mǎi le sān běn shū.",
+"arti": "Saya membeli tiga buku.",
+"catatan": "Gunakan 本 untuk buku."
+},
+{
+"hanzi": "门口有一辆车。",
+"pinyin": "ménkǒu yǒu yí liàng chē.",
+"arti": "Ada sebuah mobil di depan pintu.",
+"catatan": "Gunakan 辆 untuk kendaraan beroda."
+},
+{
+"hanzi": "我买了一双鞋。",
+"pinyin": "wǒ mǎi le yì shuāng xié.",
+"arti": "Saya membeli sepasang sepatu.",
+"catatan": "双 menunjukkan pasangan lengkap."
+},
+{
+"hanzi": "请读三遍。",
+"pinyin": "qǐng dú sān biàn.",
+"arti": "Tolong baca tiga kali sampai selesai.",
+"catatan": "遍 digunakan untuk putaran lengkap."
+},
+{
+"hanzi": "我有两个问题。",
+"pinyin": "wǒ yǒu liǎng gè wèntí.",
+"arti": "Saya punya dua pertanyaan atau masalah.",
+"catatan": "两 + 个 + kata benda."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan hanya mengoreksi karakter yang salah. Cari unit yang sedang dihitung. Jika kesalahan terjadi karena Anda menerjemahkan kata per kata dari bahasa Indonesia, ubah strategi menjadi hafalan berpasangan seperti 一个人, 一本书, 一张纸, 一辆车, 一双鞋, 一位老师."
+}
+]
+},
+{
+"judul": "18. Strategi Memilih 量词 Tanpa Menghafal Ratusan Kata Secara Buta",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Bahasa Mandarin memiliki jauh lebih banyak 量词 daripada daftar dasar dalam pelajaran pemula. Namun pembelajar tidak perlu menghafal seluruhnya sekaligus. Strategi yang lebih efektif adalah membangun sistem prioritas. Pertama, kuasai kata bantu yang sangat produktif seperti 个, 件, 张, 本, 条, 只, 辆, 双, 杯, 瓶, 种, 次, 遍, dan beberapa lainnya. Kedua, kelompokkan berdasarkan kategori: manusia, benda pipih, benda panjang, hewan, kendaraan, pakaian, wadah, kelompok, peristiwa, dan tindakan. Ketiga, pelajari pasangan benda + 量词 sebagai satu unit kosakata. Keempat, perhatikan perubahan perspektif. Kelima, baru pelajari bentuk formal, idiom, dan variasi internet. Pendekatan ini mengubah pembelajaran dari hafalan acak menjadi sistem klasifikasi. Ketika menemukan kata benda baru, tanyakan apakah ada pola bentuk atau kategori yang sudah dikenal. Misalnya jika mengetahui 纸 menggunakan 张, maka 张 dapat mengingatkan Anda pada banyak benda yang dipandang sebagai lembaran atau permukaan. Namun tetap lakukan verifikasi karena kebiasaan leksikal tidak selalu dapat diprediksi hanya dari bentuk. Tujuan akhirnya adalah automaticity (kemampuan menghasilkan bentuk secara otomatis tanpa menghitung aturan secara sadar).",
+"teks2": ""
+},
+{
+"tipe": "poin",
+"daftar": [
+"Prioritas pertama: 个, 本, 张, 条, 只, 件, 辆, 双, 杯, 瓶, 种.",
+"Prioritas kedua: kelompok manusia seperti 位, 名, 口.",
+"Prioritas ketiga: bentuk fisik seperti 颗, 粒, 根, 棵, 朵, 座, 层.",
+"Prioritas keempat: kelompok dan set seperti 群, 堆, 套, 副.",
+"Prioritas kelima: tindakan seperti 次, 遍, 下, 回.",
+"Prioritas keenam: peristiwa dan abstraksi seperti 场, 阵, 顿, 封.",
+"Prioritas lanjutan: kemasan dan ukuran seperti 包, 盒, 瓶, 杯 serta struktur 量词 ganda.",
+"Tahap terakhir: idiom, bahasa klasik, dan kreativitas internet."
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一本书",
+"pinyin": "yì běn shū",
+"arti": "satu buku",
+"catatan": "Hafalkan sebagai satu paket."
+},
+{
+"hanzi": "一张票",
+"pinyin": "yì zhāng piào",
+"arti": "satu tiket",
+"catatan": "张 diperluas dari konsep benda pipih atau lembaran."
+},
+{
+"hanzi": "一条路",
+"pinyin": "yì tiáo lù",
+"arti": "sebuah jalan",
+"catatan": "条 cocok dengan konsep memanjang."
+},
+{
+"hanzi": "一场比赛",
+"pinyin": "yì chǎng bǐsài",
+"arti": "satu pertandingan",
+"catatan": "场 menghitung peristiwa."
+},
+{
+"hanzi": "一次机会",
+"pinyin": "yí cì jīhuì",
+"arti": "satu kesempatan",
+"catatan": "次 juga digunakan untuk frekuensi atau kejadian tertentu."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Jangan membuat aturan palsu seperti semua benda panjang harus 条 atau semua benda kecil harus 颗. Gunakan logika kategori sebagai alat prediksi, lalu konfirmasi melalui penggunaan nyata. Dalam bahasa, kebiasaan penutur dapat mengalahkan logika bentuk."
+}
+]
+},
+{
+"judul": "19. Tabel Perbandingan Lengkap 量词 Utama",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Tabel berikut merangkum sistem inti Pilar 3. Jangan mempelajarinya hanya sebagai daftar hafalan. Bacalah kolom fungsi dan perspektif karena kolom tersebut menjelaskan mengapa satu benda memakai kata bantu tertentu. Beberapa kata bantu muncul di lebih dari satu kategori karena fungsi 量词 tidak selalu terbatas pada satu kelas benda. 条 misalnya dapat digunakan untuk ikan, sungai, jalan, celana, syal, dan berbagai benda lain yang secara konvensional dipandang memanjang. 个 dapat digunakan sangat luas, sedangkan 位, 名, dan 口 menunjukkan bahwa kategori manusia pun dapat dibedakan berdasarkan nuansa sosial atau hubungan keluarga. Dengan menggunakan tabel ini sebagai peta, pembelajar dapat menghubungkan contoh yang sudah dipelajari dengan kategori yang lebih luas.",
+"teks2": ""
+},
+{
+"tipe": "tabel",
+"kolom": [
+"量词",
+"Pinyin",
+"Kategori utama",
+"Contoh",
+"Nuansa inti"
+],
+"baris": [
+[
+"个",
+"gè",
+"Umum dan manusia",
+"一个人",
+"Netral dan serbaguna"
+],
+[
+"种",
+"zhǒng",
+"Jenis",
+"一种语言",
+"Kategori atau tipe"
+],
+[
+"位",
+"wèi",
+"Manusia",
+"一位老师",
+"Hormat"
+],
+[
+"名",
+"míng",
+"Manusia",
+"一名记者",
+"Formal"
+],
+[
+"口",
+"kǒu",
+"Keluarga",
+"三口人",
+"Anggota keluarga"
+],
+[
+"只",
+"zhī",
+"Hewan atau bagian pasangan",
+"一只狗",
+"Unit individual"
+],
+[
+"条",
+"tiáo",
+"Benda panjang",
+"一条鱼",
+"Memanjang"
+],
+[
+"张",
+"zhāng",
+"Benda datar",
+"一张纸",
+"Permukaan"
+],
+[
+"颗",
+"kē",
+"Benda kecil dan bulat",
+"一颗星星",
+"Unit kecil"
+],
+[
+"粒",
+"lì",
+"Butiran",
+"一粒米",
+"Sangat kecil"
+],
+[
+"根",
+"gēn",
+"Ramping dan panjang",
+"一根香蕉",
+"Memanjang"
+],
+[
+"棵",
+"kē",
+"Pohon",
+"一棵树",
+"Tumbuhan"
+],
+[
+"朵",
+"duǒ",
+"Bunga atau bentuk bunga",
+"一朵花",
+"Bentuk bunga"
+],
+[
+"座",
+"zuò",
+"Benda besar atau megah",
+"一座山",
+"Massa atau struktur"
+],
+[
+"层",
+"céng",
+"Lapisan atau lantai",
+"一层楼",
+"Tingkat"
+],
+[
+"辆",
+"liàng",
+"Kendaraan beroda",
+"一辆车",
+"Kendaraan"
+],
+[
+"架",
+"jià",
+"Pesawat atau perangkat tertentu",
+"一架飞机",
+"Struktur atau perangkat"
+],
+[
+"艘",
+"sōu",
+"Kapal",
+"一艘船",
+"Kapal atau perahu"
+],
+[
+"件",
+"jiàn",
+"Pakaian atau perkara",
+"一件衣服",
+"Unit pakaian atau hal"
+],
+[
+"双",
+"shuāng",
+"Pasangan",
+"一双鞋",
+"Dua bagian sebagai satu unit"
+],
+[
+"顶",
+"dǐng",
+"Topi",
+"一顶帽子",
+"Benda kepala"
+],
+[
+"群",
+"qún",
+"Kelompok makhluk hidup",
+"一群人",
+"Kumpulan"
+],
+[
+"堆",
+"duī",
+"Tumpukan",
+"一堆垃圾",
+"Tumpukan fisik"
+],
+[
+"套",
+"tào",
+"Set",
+"一套书",
+"Perangkat lengkap"
+],
+[
+"副",
+"fù",
+"Perangkat atau pasangan",
+"一副眼镜",
+"Kesatuan komponen"
+],
+[
+"次",
+"cì",
+"Frekuensi",
+"三次",
+"Berapa kali"
+],
+[
+"遍",
+"biàn",
+"Putaran lengkap",
+"三遍",
+"Dari awal sampai akhir"
+],
+[
+"下",
+"xià",
+"Tindakan singkat",
+"等一下",
+"Sebentar"
+],
+[
+"回",
+"huí",
+"Kejadian atau frekuensi lisan",
+"一回",
+"Satu kali kejadian"
+],
+[
+"包",
+"bāo",
+"Bungkusan",
+"一包糖",
+"Kemasan"
+],
+[
+"盒",
+"hé",
+"Kotak",
+"一盒饼干",
+"Wadah"
+],
+[
+"瓶",
+"píng",
+"Botol",
+"一瓶水",
+"Wadah"
+],
+[
+"碗",
+"wǎn",
+"Mangkuk",
+"一碗饭",
+"Penyajian"
+],
+[
+"杯",
+"bēi",
+"Gelas atau cangkir",
+"一杯咖啡",
+"Penyajian"
+],
+[
+"场",
+"chǎng",
+"Peristiwa",
+"一场雨",
+"Satu kejadian"
+],
+[
+"阵",
+"zhèn",
+"Episode singkat",
+"一阵风",
+"Gelombang singkat"
+],
+[
+"顿",
+"dùn",
+"Sesi tindakan",
+"一顿饭",
+"Satu sesi"
+],
+[
+"封",
+"fēng",
+"Surat atau email",
+"一封信",
+"Satu surat"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "一个问题",
+"pinyin": "yí gè wèntí",
+"arti": "satu pertanyaan atau masalah",
+"catatan": "个 untuk konsep umum."
+},
+{
+"hanzi": "一张票",
+"pinyin": "yì zhāng piào",
+"arti": "satu tiket",
+"catatan": "张 untuk benda lembaran atau pipih."
+},
+{
+"hanzi": "一双手",
+"pinyin": "yì shuāng shǒu",
+"arti": "sepasang tangan",
+"catatan": "双 menghitung dua tangan sebagai satu pasangan."
+},
+{
+"hanzi": "一封邮件",
+"pinyin": "yì fēng yóujiàn",
+"arti": "sebuah email",
+"catatan": "封 dapat digunakan untuk surat dan email."
+},
+{
+"hanzi": "一场比赛",
+"pinyin": "yì chǎng bǐsài",
+"arti": "satu pertandingan",
+"catatan": "场 menghitung peristiwa pertandingan."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Tabel ini adalah peta inti, bukan daftar lengkap seluruh 量词 Mandarin. Bahasa Mandarin mempunyai banyak 量词 khusus yang muncul pada benda, profesi, teks, makanan, senjata, suara, tanaman, arsitektur, dan bidang tertentu. Tujuan tabel adalah membangun fondasi produktif sehingga kata baru dapat dipelajari secara sistematis."
+}
+]
+},
+{
+"judul": "20. Latihan Singkat dan Rekap Akhir Pilar 3",
+"isi": [
+{
+"tipe": "paragraf",
+"teks": "Untuk menguasai 量词, latihan terbaik bukan sekadar menghafal arti kata bantu, tetapi memilih unit yang benar berdasarkan konteks. Sebelum menjawab, tanyakan tiga hal: apa yang sedang dihitung, bagaimana benda itu dipandang, dan apakah konteksnya netral, formal, sopan, atau informal. Setelah itu pilih 量词. Dalam percakapan sehari-hari, prioritaskan bentuk yang paling umum dan natural. Untuk manusia, pikirkan 个 sebagai netral, 位 sebagai hormat, 名 sebagai formal, dan 口 sebagai anggota keluarga. Untuk benda konkret, gunakan bentuk yang sudah menjadi pasangan lazim seperti 一本书, 一张纸, 一辆车, 一双鞋. Untuk tindakan, bedakan 次, 遍, 下, dan 回. Untuk peristiwa, bedakan 场, 阵, dan 顿. Setelah fondasi ini otomatis, barulah variasi idiom dan internet dipelajari sebagai lapisan tambahan. Penguasaan 量词 tidak diukur dari jumlah karakter yang dihafal, tetapi dari kemampuan memilih unit yang tepat tanpa menerjemahkan secara mekanis dari bahasa Indonesia.",
+"teks2": ""
+},
+{
+"tipe": "poin",
+"daftar": [
+"Pertanyaan 1: Terjemahkan tiga buku ke Mandarin.",
+"Pertanyaan 2: Pilih yang paling natural untuk satu pasang sepatu: 一只鞋 atau 一双鞋.",
+"Pertanyaan 3: Terjemahkan Saya sudah membaca artikel itu tiga kali sampai selesai dengan penekanan pada tiga putaran lengkap.",
+"Pertanyaan 4: Pilih 量词 yang paling tepat untuk seorang guru yang ingin disebut secara sopan.",
+"Pertanyaan 5: Terjemahkan satu botol air dan satu gelas kopi.",
+"Pertanyaan 6: Jelaskan perbedaan 一条鱼 dan 一块鱼.",
+"Pertanyaan 7: Jelaskan mengapa 三个人 lebih cocok dalam percakapan umum daripada menjadikan 三人 sebagai satu-satunya bentuk yang harus digunakan.",
+"Pertanyaan 8: Buat satu kalimat menggunakan 一场雨.",
+"Pertanyaan 9: Buat satu kalimat menggunakan 一封信.",
+"Pertanyaan 10: Jelaskan perbedaan fungsi 个 dan 种."
+]
+},
+{
+"tipe": "tabel",
+"kolom": [
+"Konsep",
+"Rumus atau kata kunci",
+"Contoh utama",
+"Yang harus diingat"
+],
+"baris": [
+[
+"Struktur dasar",
+"Angka + 量词 + benda",
+"三本书",
+"Jangan menerjemahkan langsung dari Indonesia"
+],
+[
+"Umum",
+"个",
+"三个人",
+"Serbaguna tetapi bukan universal"
+],
+[
+"Jenis",
+"种",
+"三种颜色",
+"Menghitung kategori"
+],
+[
+"Manusia",
+"个, 位, 名, 口",
+"一位老师",
+"Perhatikan nuansa sosial"
+],
+[
+"Bentuk",
+"条, 张, 颗, 粒, 根",
+"一张纸",
+"Gunakan bentuk sebagai petunjuk"
+],
+[
+"Pasangan",
+"双",
+"一双鞋",
+"Satu pasangan, bukan satu benda"
+],
+[
+"Kelompok",
+"群, 堆, 套, 副",
+"一群人",
+"Tentukan bagaimana kumpulan dipandang"
+],
+[
+"Wadah",
+"包, 盒, 瓶, 碗, 杯",
+"一瓶水",
+"Menghitung berdasarkan kemasan atau penyajian"
+],
+[
+"Tindakan",
+"次, 遍, 下, 回",
+"读三遍",
+"Bedakan frekuensi dan kelengkapan"
+],
+[
+"Peristiwa",
+"场, 阵, 顿, 封",
+"一场雨",
+"Kejadian juga memiliki 量词"
+],
+[
+"Perspektif",
+"量词 dapat berubah",
+"一条鱼 / 一块鱼",
+"Unit yang dipandang dapat berubah"
+],
+[
+"Kata bantu ganda",
+"Wadah + isi",
+"一箱十二瓶啤酒",
+"Dua tingkat unit"
+],
+[
+"Idiom",
+"成语",
+"三心二意",
+"Jangan digeneralisasikan"
+],
+[
+"Internet",
+"Penggunaan kreatif",
+"一枚宅男",
+"Kontekstual dan tidak formal"
+]
+]
+},
+{
+"tipe": "contoh",
+"daftar": [
+{
+"hanzi": "三本书",
+"pinyin": "sān běn shū",
+"arti": "tiga buku",
+"catatan": "Jawaban latihan struktur dasar."
+},
+{
+"hanzi": "一双鞋",
+"pinyin": "yì shuāng xié",
+"arti": "sepasang sepatu",
+"catatan": "Jawaban untuk unit pasangan."
+},
+{
+"hanzi": "我已经读了三遍。",
+"pinyin": "wǒ yǐjīng dú le sān biàn.",
+"arti": "Saya sudah membacanya tiga kali sampai selesai.",
+"catatan": "遍 menekankan putaran lengkap."
+},
+{
+"hanzi": "一位老师",
+"pinyin": "yí wèi lǎoshī",
+"arti": "seorang guru",
+"catatan": "位 memberi nuansa hormat."
+},
+{
+"hanzi": "一瓶水和一杯咖啡",
+"pinyin": "yì píng shuǐ hé yì bēi kāfēi",
+"arti": "sebotol air dan secangkir kopi",
+"catatan": "瓶 dan 杯 mengukur berdasarkan wadah atau penyajian."
+},
+{
+"hanzi": "昨天下了一场大雨。",
+"pinyin": "zuótiān xià le yì chǎng dàyǔ.",
+"arti": "Kemarin turun hujan deras.",
+"catatan": "场 digunakan untuk peristiwa hujan."
+}
+]
+},
+{
+"tipe": "peringatan",
+"teks": "Kesalahan terbesar pada tahap akhir adalah menganggap penguasaan 量词 berarti harus menghafal seluruh ratusan kata bantu. Yang lebih penting adalah memahami sistem: jumlah membutuhkan unit, unit dipilih berdasarkan kategori atau perspektif, dan konteks dapat mengubah pilihan. Kuasai pasangan dasar seperti 一个人, 一本书, 一张纸, 一条鱼, 一辆车, 一双鞋, 一位老师, 一场雨, 一封信, lalu perluas secara bertahap. Jangan menjadikan idiom, bahasa klasik, atau bahasa internet sebagai pola tata bahasa umum."
+}
+]
+}
+]
+}
