@@ -25,7 +25,12 @@ input.placeholder=cfg.placeholder||'Ketik jawaban Mandarin tanpa pilihan…';
 box.append(el('p','muted',cfg.instruction||'Jawab dengan kalimatmu sendiri.'),input,btn('Kirim jawaban',()=>{
 const chosen=findAcceptedAnswer(cfg,input.value);
 if(chosen)advance(chosen.hanzi,chosen.followup||null,{pinyin:chosen.pinyin,meaning:chosen.meaning});
-else{fb.textContent=cfg.feedback_incorrect||'Jawaban belum cocok. Periksa pola kalimat atau petunjuk.';fb.className='feedback incorrect'}
+else if(cfg.validation?.type==='semantic_slot'){
+const result=window.MandarinSemanticValidator.validateSemanticSlot({drill:{validation:cfg.validation},answer:input.value,categories:S.data.semantic_categories});
+const messages={empty:'Jawaban masih kosong.',prefix:'Gunakan pola kalimat yang diminta.',slot_format:'Isi slot harus berupa nama minuman dalam Hanzi.',unknown_term:'Susunan kalimat terbaca, tetapi minuman ini belum ada dalam kategori terkurasi. Jawaban belum dinilai; kosakata perlu ditinjau.',category_conflict:'Kosakata memiliki klasifikasi ganda dan perlu ditinjau.',ambiguous_category:'Kosakata ini bergantung konteks dan perlu ditinjau.',wrong_category:'Kata tersebut dikenal, tetapi bukan minuman siap diminum.'};
+fb.textContent=messages[result.reason]||'Jawaban perlu ditinjau.';
+fb.className='feedback '+(result.status==='needs_review'?'needs-review':'incorrect');
+}else{fb.textContent=cfg.feedback_incorrect||'Jawaban belum cocok. Periksa pola kalimat atau petunjuk.';fb.className='feedback incorrect'}
 },'btn btn-primary'),fb);
 const hints=Array.isArray(cfg.hints)&&cfg.hints.length?cfg.hints:(cfg.hint?[cfg.hint]:[]);let hintIndex=0;if(hints.length)box.append(btn('Petunjuk bertahap',()=>{const i=Math.min(hintIndex,hints.length-1);fb.textContent='Petunjuk '+(i+1)+'/'+hints.length+': '+hints[i];fb.className='feedback';hintIndex=Math.min(hintIndex+1,hints.length-1)},'text-btn'));
 }else if(t.expected_user_response_ids&&t.expected_user_response_ids.length){const d=get('drills',t.expected_user_response_ids[0]),input=el('input','answer-input'),fb=el('p','feedback','');input.placeholder='Jawab dalam Mandarin…';box.append(input,btn('Kirim jawaban',()=>{if(correct(d,input.value))advance(input.value.trim());else fb.textContent='Belum cocok. Coba lagi atau lihat petunjuk.'},'btn btn-primary'),fb,btn('Petunjuk',()=>fb.textContent=d.hint,'text-btn'))}else if(t.response_options&&t.response_options.length)t.response_options.forEach(o=>box.append(btn(o.hanzi+' — '+o.meaning,()=>advance(o.hanzi,o.followup||null,{pinyin:o.pinyin,meaning:o.meaning}),'choice-btn')));else box.append(btn('Lanjutkan',advance,'btn btn-primary'));root.append(box,links())}
