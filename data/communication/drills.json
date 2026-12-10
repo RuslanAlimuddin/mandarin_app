@@ -311,9 +311,9 @@
     },
     {
       "id": "d_bargain_1",
-      "prompt_hanzi": "这个苹果十块钱一斤。你想便宜一点吗？",
-      "prompt_pinyin": "Zhège píngguǒ shí kuài qián yì jīn. Nǐ xiǎng piányi yìdiǎn ma?",
-      "prompt_meaning": "Apel ini 10 yuan per 斤. Kamu ingin menawar?",
+      "prompt_hanzi": "你想跟老板讲价，怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng gēn lǎobǎn jiǎngjià, zěnme shuō?",
+      "prompt_meaning": "Kamu ingin menawar kepada penjual. Bagaimana mengatakannya?",
       "expected_answers": [
         {
           "text": "可以便宜一点吗",
