@@ -12,27 +12,30 @@ echo.
 
 start "Mandarin Offline - Server" powershell.exe -NoExit -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\mandarin_local_server.ps1"
 
-set "READY="
-for /L %%i in (1,1,25) do (
-  powershell.exe -NoProfile -Command "try { $r=Invoke-WebRequest -UseBasicParsing 'http://127.0.0.1:8765/__tts/status' -TimeoutSec 1; if ($r.StatusCode -eq 200) { exit 0 } else { exit 1 } } catch { exit 1 }" >nul 2>&1
-  if not errorlevel 1 (
-    set "READY=1"
-    goto :open
-  )
-  timeout /t 1 /nobreak >nul
-)
+echo Menunggu server lokal siap (maksimal 40 detik)...
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$deadline=(Get-Date).AddSeconds(40); do { try { $r=Invoke-WebRequest -UseBasicParsing 'http://127.0.0.1:8765/__tts/status' -TimeoutSec 2; if ($r.StatusCode -eq 200) { exit 0 } } catch {}; Start-Sleep -Milliseconds 500 } while ((Get-Date) -lt $deadline); exit 1"
 
-:open
-if not defined READY (
+if errorlevel 1 (
   echo.
-  echo PERINGATAN: server belum memberi respons.
-  echo Periksa jendela PowerShell yang terbuka.
+  echo PERINGATAN: server belum dapat dihubungi setelah 40 detik.
+  echo Periksa jendela PowerShell server untuk pesan kesalahan.
+  echo Jika tertulis Server aktif, uji alamat ini di browser:
+  echo http://127.0.0.1:8765/__tts/status
   pause
   exit /b 1
 )
 
-echo Membuka aplikasi...
+echo.
+echo Server siap. Membuka aplikasi...
 start "" "http://127.0.0.1:8765/index.html"
+if errorlevel 1 (
+  echo Browser gagal dibuka otomatis.
+  echo Buka alamat berikut secara manual:
+  echo http://127.0.0.1:8765/index.html
+  pause
+  exit /b 1
+)
+
 echo.
 echo Aplikasi dibuka di browser.
 echo Untuk menghentikan layanan suara, tutup jendela PowerShell server.
