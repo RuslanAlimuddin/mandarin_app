@@ -238,6 +238,103 @@
       "difficulty": 1,
       "feedback_correct": "Tepat. 可以 adalah jawaban afirmatif yang wajar.",
       "feedback_incorrect": "Jawaban singkat yang sesuai: 可以。"
+    },
+    {
+      "id": "d_price_1",
+      "prompt_hanzi": "这个苹果多少钱一斤？",
+      "prompt_pinyin": "Zhège píngguǒ duōshao qián yì jīn?",
+      "prompt_meaning": "Berapa harga apel ini per 斤?",
+      "expected_answers": [
+        {
+          "text": "苹果十块钱一斤",
+          "normalized": "苹果十块钱一斤",
+          "note": "Apel harganya 10 yuan per 斤."
+        },
+        {
+          "text": "十块钱一斤",
+          "normalized": "十块钱一斤",
+          "note": "Sepuluh yuan per 斤."
+        }
+      ],
+      "hint": "Jawab dengan harga + 块钱 + satuan.",
+      "pattern_ids": [
+        "p_price"
+      ],
+      "chunk_ids": [
+        "ask_price"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Tepat. Harga dapat dinyatakan dengan angka + 块钱 + satuan.",
+      "feedback_incorrect": "Contoh: 苹果十块钱一斤。"
+    },
+    {
+      "id": "d_quantity_1",
+      "prompt_hanzi": "你要几斤？",
+      "prompt_pinyin": "Nǐ yào jǐ jīn?",
+      "prompt_meaning": "Kamu mau berapa 斤?",
+      "expected_answers": [
+        {
+          "text": "我要一斤",
+          "normalized": "我要一斤",
+          "note": "Saya mau satu 斤."
+        },
+        {
+          "text": "我要两斤",
+          "normalized": "我要两斤",
+          "note": "Saya mau dua 斤."
+        },
+        {
+          "text": "我要三斤",
+          "normalized": "我要三斤",
+          "note": "Saya mau tiga 斤."
+        }
+      ],
+      "hint": "Gunakan 我要 + angka + 斤。两斤 berarti dua 斤.",
+      "pattern_ids": [
+        "p_quantity"
+      ],
+      "chunk_ids": [
+        "buy_quantity"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Benar. 两 digunakan untuk menyebut dua satuan.",
+      "feedback_incorrect": "Contoh: 我要两斤。"
+    },
+    {
+      "id": "d_bargain_1",
+      "prompt_hanzi": "这个苹果十块钱一斤。你想便宜一点吗？",
+      "prompt_pinyin": "Zhège píngguǒ shí kuài qián yì jīn. Nǐ xiǎng piányi yìdiǎn ma?",
+      "prompt_meaning": "Apel ini 10 yuan per 斤. Kamu ingin menawar?",
+      "expected_answers": [
+        {
+          "text": "可以便宜一点吗",
+          "normalized": "可以便宜一点吗",
+          "note": "Bisakah lebih murah sedikit?"
+        },
+        {
+          "text": "能便宜一点吗",
+          "normalized": "能便宜一点吗",
+          "note": "Bisakah lebih murah sedikit?"
+        },
+        {
+          "text": "可以少一点吗",
+          "normalized": "可以少一点吗",
+          "note": "Bisakah dikurangi sedikit?"
+        }
+      ],
+      "hint": "Gunakan 可以/能 + 便宜一点 + 吗？",
+      "pattern_ids": [
+        "p_bargain"
+      ],
+      "chunk_ids": [
+        "bargain_price"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Bagus. Ini cara sopan untuk meminta harga lebih murah.",
+      "feedback_incorrect": "Contoh: 可以便宜一点吗？"
     }
   ]
 }
