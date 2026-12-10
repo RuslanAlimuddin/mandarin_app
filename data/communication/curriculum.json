@@ -73,17 +73,20 @@
         "buy_apple",
         "ask_price",
         "buy_quantity",
-        "bargain_price"
+        "bargain_price",
+        "payment_method"
       ],
       "pattern_ids": [
         "p_price",
         "p_quantity",
-        "p_bargain"
+        "p_bargain",
+        "p_payment"
       ],
       "drill_ids": [
         "d_price_1",
         "d_quantity_1",
-        "d_bargain_1"
+        "d_bargain_1",
+        "d_payment_1"
       ],
       "conversation_ids": [
         "c_shop_fruit"
