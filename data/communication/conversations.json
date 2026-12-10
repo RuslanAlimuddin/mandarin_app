@@ -412,6 +412,20 @@
                   "pinyin": "Hǎo de, yì jīn yígòng shí kuài.",
                   "meaning": "Baik, total satu 斤 adalah 10 yuan."
                 }
+              },
+              {
+                "hanzi": "我要三斤。",
+                "accepted_forms": [
+                  "给我三斤。",
+                  "我买三斤。"
+                ],
+                "pinyin": "Wǒ yào sān jīn.",
+                "meaning": "Saya mau tiga 斤 (1,5 kilogram).",
+                "followup": {
+                  "hanzi": "好的，三斤一共三十块。",
+                  "pinyin": "Hǎo de, sān jīn yígòng sānshí kuài.",
+                  "meaning": "Baik, total tiga 斤 adalah 30 yuan dengan harga awal 10 yuan per 斤."
+                }
               }
             ]
           }
