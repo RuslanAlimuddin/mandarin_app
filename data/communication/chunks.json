@@ -360,6 +360,32 @@
         "harga",
         "menawar"
       ]
+    },
+    {
+      "id": "payment_method",
+      "situation_id": "shopping",
+      "function": "menyatakan cara pembayaran",
+      "hanzi": "我用手机支付。",
+      "pinyin": "Wǒ yòng shǒujī zhīfù.",
+      "meaning": "Saya membayar dengan ponsel.",
+      "context": "Gunakan saat penjual menanyakan cara pembayaran.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "我付现金。",
+          "pinyin": "Wǒ fù xiànjīn.",
+          "meaning": "Saya membayar tunai."
+        }
+      ],
+      "pattern_ids": [
+        "p_payment"
+      ],
+      "audio_text": "我用手机支付",
+      "level_estimate": 1,
+      "tags": [
+        "belanja",
+        "pembayaran"
+      ]
     }
   ]
 }
