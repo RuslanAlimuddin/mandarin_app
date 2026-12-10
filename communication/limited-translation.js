@@ -104,11 +104,11 @@ function ensureDialog() {
 
 function localizeWeightUnits(meaning) {
   return String(meaning || '')
-    .replace(/Satuan berat Tiongkok daratan;\\s*1 斤 = 500 gram\\./g, 'Satuan berat Tiongkok daratan; satuan ini setara dengan 500 gram.')
-    .replace(/Satu 斤\\s*\\(500 gram di Tiongkok daratan\\)\\.?/g, '500 gram.')
-    .replace(/Dua 斤\\s*\\(1 kilogram di Tiongkok daratan\\)\\.?/g, '1 kilogram.')
-    .replace(/斤\\s*\\(\\s*500 gram\\s*\\)/g, '500 gram')
-    .replace(/斤\\s*\\(\\s*1 kilogram\\s*\\)/g, '1 kilogram')
+    .replace(/Satuan berat Tiongkok daratan;\s*1 斤 = 500 gram\./g, 'Satuan berat Tiongkok daratan; satuan ini setara dengan 500 gram.')
+    .replace(/Satu 斤\s*\(500 gram di Tiongkok daratan\)\.?/g, '500 gram.')
+    .replace(/Dua 斤\s*\(1 kilogram di Tiongkok daratan\)\.?/g, '1 kilogram.')
+    .replace(/斤\s*\(\s*500 gram\s*\)/g, '500 gram')
+    .replace(/斤\s*\(\s*1 kilogram\s*\)/g, '1 kilogram')
     .replace(/斤/g, '500 gram');
 }
 
