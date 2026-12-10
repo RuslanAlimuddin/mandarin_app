@@ -34,6 +34,14 @@ Kasus:
 
 Hasil: PASS dalam JavaScript isolate dengan validator dan helper produksi yang diekstrak langsung dari `engine.js`. Ini bukan browser end-to-end dan tidak membuktikan klik UI atau perubahan DOM.
 
+## Temuan dan perbaikan settlement percakapan buah
+
+Saat menguji integrasi, ditemukan bahwa `advance()` menghitung settlement setelah menyimpan jawaban/follow-up ke `S.responses`. Hasil hitung hanya berada pada variabel lokal sehingga tidak muncul pada riwayat dialog.
+
+Perbaikan: ekstrak `resolveFruitSettlement()` dan jalankan sebelum menyimpan respons giliran. Hasil settlement sekarang menjadi follow-up yang benar-benar tersimpan dan dirender.
+
+Test baru: `communication/tests/fruit-conversation.test.js`. Enam kombinasi 1/2/3 斤 × 9/10 yuan, kondisi data harga belum tersedia, percakapan lain, dan urutan penyimpanan diperiksa. Hasil: PASS dalam JavaScript isolate.
+
 ## Offline dan audio
 
 - Halaman latihan memakai script lokal relatif dan enam file JSON lokal; tidak ditemukan kebutuhan CDN pada halaman yang diperiksa.
@@ -49,6 +57,7 @@ Pengujian yang tersedia dan hasil terakhir:
 - Kontrak halaman/data: PASS.
 - Fallback semantik produksi: 5 kondisi utama — PASS.
 - Settlement buah: 6 kombinasi jumlah/harga — PASS.
+- Integrasi settlement ke respons dialog: 6 kombinasi + kondisi tanpa data + isolasi percakapan lain — PASS.
 
 Seluruh hasil eksekusi di atas dijalankan dalam JavaScript isolate; bukan Node.js CLI, GitHub Actions, atau browser nyata.
 
