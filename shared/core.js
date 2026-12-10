@@ -13,6 +13,20 @@
    Tidak ada alias tersisa — semua halaman sekarang pakai $() saja.
 ═══════════════════════════════════════════════════════════════ */
 
+/* ── PREFERENSI FONT HANZI LINTAS HALAMAN ────────────────────
+   Baca pilihan yang disimpan halaman Latihan sebelum konten dirender.
+   Disimpan pada <html> agar CSS bersama dapat memakainya sejak awal.
+*/
+(() => {
+  const allowed = new Set(['sans', 'serif', 'kai', 'brush']);
+  try {
+    const saved = localStorage.getItem('mandarin_hanzi_font_v1');
+    if (allowed.has(saved)) document.documentElement.dataset.hanziFont = saved;
+  } catch (_) {
+    // Font default Noto Sans tetap digunakan jika storage tidak tersedia.
+  }
+})();
+
 /* ── SELECTOR ──────────────────────────────────────────────── */
 function $(id) {
   return document.getElementById(id);
