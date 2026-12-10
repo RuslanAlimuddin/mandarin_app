@@ -7,9 +7,12 @@ let trie = { next: Object.create(null), entries: [] };
 let ready = false;
 
 function add(hanzi, pinyin, meaning) {
-  const key = normalize(hanzi);
+  const source = String(hanzi).trim();
+  const key = normalize(source);
   if (!key || !meaning) return;
-  const item = { hanzi: String(hanzi).trim(), pinyin: String(pinyin || '').trim(), meaning: String(meaning).trim() };
+  // Jangan mengubah satu karakter yang kebetulan berasal dari kalimat berpungtuasi menjadi entri kata tunggal.
+  if (Array.from(key).length === 1 && Array.from(source).length !== 1) return;
+  const item = { hanzi: source, pinyin: String(pinyin || '').trim(), meaning: String(meaning).trim() };
   const existing = entries.get(key) || [];
   if (!existing.some(x => x.meaning === item.meaning && x.pinyin === item.pinyin)) existing.push(item);
   entries.set(key, existing);
