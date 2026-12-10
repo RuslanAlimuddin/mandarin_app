@@ -276,3 +276,33 @@ Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `acce
 1. Audit kosakata/POS kamus dan tentukan apakah kategori percakapan dapat diturunkan dari metadata yang benar-benar tersedia.
 2. Audit kualitas variasi jawaban pada seluruh dialog dan pastikan setiap jawaban yang diterima memiliki respons lanjutan yang tepat.
 3. Setelah audit data selesai, lakukan satu putaran pengujian runtime terarah pada latihan perkenalan, minuman, dan belanja.
+
+
+## Addendum 10 — Audit metadata POS dan indeks semantik kamus (2026-12-10)
+
+### Hasil utama
+- `data/app_words.json` berisi 11.983 entri; 11.733 (97,91%) memiliki array `pos` terisi dan 250 tidak memiliki POS terisi.
+- Tag POS meliputi kode seperti `n`, `v`, `a`, `vn`, `d`, dan `q`. Field `pos_id` belum sepenuhnya terstandardisasi: sebagian nilai berupa label Indonesia, sebagian masih kode mentah.
+- Sampel minuman menunjukkan kata seperti 水, 茶, 咖啡, 牛奶, 果汁, 豆浆, dan 奶茶 umumnya ditandai sebagai kata benda; 茶 juga memiliki tag tambahan. Namun 蜂蜜 dan 汤 juga kata benda tanpa otomatis menjadi minuman. 可乐 memiliki beberapa POS dan makna, sehingga tidak boleh dinilai hanya dari satu tag.
+- `data/cidict_semantic_index.json` berisi 122.342 entri dan 196.436 makna. Struktur makna hanya memiliki `id`, `idn`, `context`, dan `examples`; seluruh konteks yang diperiksa bernilai `unknown` dan daftar contoh kosong. Indeks ini tidak menyediakan POS atau kategori semantik siap pakai.
+- `data/cidict_index.json` di branch adalah pointer Git LFS; berkas terkompresi `cidict_index.json.gz` tersedia. `dictionary.txt` berisi data karakter/komponen, bukan POS kata.
+
+### Keputusan desain
+- POS dari `app_words.json` layak digunakan sebagai filter gramatikal awal, bukan sebagai klasifikasi makna.
+- Kategori seperti `drink_ready_to_consume` tetap harus dikurasi secara semantik per konteks. Jangan memasukkan semua kata benda ke kategori minuman.
+- Kata yang memiliki banyak makna/kategori atau belum cukup bukti harus tetap berstatus `needs_review` sampai pemetaan semantiknya diperiksa.
+- Belum ada perubahan pada data kamus, semantic index, maupun aturan validator. Tidak ada jawaban baru yang otomatis diterima.
+
+### Berkas laporan
+- Ditambahkan `docs/AUDIT_POS_KAMUS_SEMANTIK.md`.
+- Commit laporan: `bc0e2f480deec90d54efa19da5bded0cb0cbff4d`.
+
+### Batas pemeriksaan
+- Statistik dihitung dengan mem-parsing isi lengkap `app_words.json` dan `cidict_semantic_index.json` dari branch kerja.
+- Ini audit metadata, bukan audit linguistik menyeluruh atas semua entri dan bukan uji runtime/browser.
+- Branch `main` tetap tidak disentuh.
+
+### Langkah berikutnya
+1. Rancang pemetaan semantik terkurasi untuk kosakata minuman yang mengacu pada entri kamus dan makna yang relevan.
+2. Pisahkan status kategori yang pasti, ambigu, dan belum dikenal agar validator tetap konservatif.
+3. Uji pemetaan pada contoh minuman, bahan, makanan, serta istilah multi-makna sebelum integrasi engine.
