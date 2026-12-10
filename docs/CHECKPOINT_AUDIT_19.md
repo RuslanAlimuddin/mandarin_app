@@ -89,3 +89,25 @@ Langkah berikutnya tetap: audit jawaban seluruh percakapan, audit linguistik dia
 - Jawaban menawar menghasilkan tawaran 9 yuan per 斤.
 - Jawaban menerima harga awal tetap 10 yuan per 斤.
 - Respons total pada pilihan jumlah terjadi sebelum negosiasi dan secara eksplisit menyebut harga awal; jangan menganggap total itu sebagai total akhir setelah negosiasi.
+
+
+## Addendum 3 — Audit linguistik dan konsistensi petunjuk (2026-12-10)
+
+### Hasil audit dialog
+- `c_first_meeting`: sapaan, pertanyaan nama, dan respons perkenalan wajar untuk percakapan dasar. `我也很高兴。` dan `谢谢！` dapat diterima sebagai respons, dengan nuansa makna yang berbeda.
+- `c_order_drink`: pola pemesanan `我想喝 + minuman`, pertanyaan tambahan gula `要不要加糖？`, serta respons `要/不要` secara gramatikal dan alami untuk konteks layanan sederhana.
+- `c_shop_fruit`: pertanyaan harga per 斤, pilihan jumlah, tawar-menawar, konfirmasi, dan pembayaran secara umum dapat dipahami dan sesuai konteks.
+- Pinyin pada frasa yang diperiksa konsisten dengan Hanzi, termasuk `三斤一共三十块` = `Sān jīn yígòng sānshí kuài`.
+- Tidak ditemukan alasan linguistik yang cukup kuat untuk mengganti ungkapan inti hanya demi preferensi gaya.
+
+### Ketidaksesuaian petunjuk yang diperbaiki
+- Petunjuk drill/dialog jumlah kini secara eksplisit menyebut satu, dua, dan tiga 斤; sebelumnya contoh/petunjuk hanya menampilkan dua 斤 atau menyebut satu dan dua 斤 meskipun tiga 斤 sudah diterima.
+- Harga 30 yuan untuk tiga 斤 tetap merupakan total pada harga awal 10 yuan per 斤 sebelum tawar-menawar. Cabang tawar-menawar memberi harga 9 yuan per 斤; cabang menerima harga mempertahankan 10 yuan per 斤.
+
+### Batas audit
+- Pemeriksaan ini adalah audit isi dan konsistensi data, bukan uji browser atau uji audio.
+- Validator input bebas belum dinyatakan menerima semua kalimat Mandarin yang secara linguistik benar. Daftar `accepted_answers` dan `accepted_forms` menunjukkan jawaban yang dikurasi; perilaku runtime untuk variasi di luar daftar masih perlu diperiksa pada kode engine.
+- Percakapan belanja belum menghitung ulang total akhir setelah negosiasi berdasarkan jumlah yang dipilih. Jangan menampilkan total sebelum negosiasi sebagai total akhir.
+
+### Commit
+- Petunjuk percakapan diperjelas: `4b4dc1a736d9ec9c94108a6e02706d930d01dcd2`.
