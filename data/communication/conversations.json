@@ -228,7 +228,13 @@
                   "我要一杯奶茶。"
                 ]
               }
-            ]
+            ],
+            "validation": {
+              "type": "semantic_slot",
+              "prefix": "我想喝",
+              "category_id": "drink_ready_to_consume",
+              "max_suffix_chars": 8
+            }
           }
         },
         {
