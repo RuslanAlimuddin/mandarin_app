@@ -7,7 +7,7 @@ const source=fs.readFileSync(require.resolve('../engine.js'),'utf8');
 const helperStart=source.indexOf('const evaluateSemanticResponse=');
 const helperEnd=source.indexOf(';\nconst evaluateAnswer=',helperStart);
 assert.ok(helperStart>=0&&helperEnd>helperStart,'shared semantic evaluator must exist');
-const helperExpression=source.slice(helperStart,helperEnd+1);
+const helperExpression=source.slice(helperStart+'const evaluateSemanticResponse='.length,helperEnd);
 const S={data:{semantic_categories:{categories:[
 {id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'水'},{hanzi:'豆浆'}]},
 {id:'drink_base_or_ingredient',status:'curated',terms:[{hanzi:'蜂蜜'}]},
@@ -20,7 +20,7 @@ const evaluateSemanticResponse=new Function('window','S',`return (${helperExpres
 const evaluatorStart=source.indexOf('const evaluateAnswer=');
 const evaluatorEnd=source.indexOf(';const correct=',evaluatorStart);
 assert.ok(evaluatorStart>=0&&evaluatorEnd>evaluatorStart,'production answer evaluator must exist');
-const evaluatorExpression=source.slice(evaluatorStart,evaluatorEnd);
+const evaluatorExpression=source.slice(evaluatorStart+'const evaluateAnswer='.length,evaluatorEnd);
 const normalizeAnswer=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'').toLowerCase();
 const evaluateAnswer=new Function('normalizeAnswer','evaluateSemanticResponse',`return (${evaluatorExpression});`)(normalizeAnswer,evaluateSemanticResponse);
 
