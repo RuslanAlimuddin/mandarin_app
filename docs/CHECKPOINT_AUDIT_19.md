@@ -192,3 +192,34 @@ Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `acce
 ### Batas pemeriksaan
 - Temuan berasal dari pembacaan struktur data dan alur engine; belum ada pengujian browser end-to-end.
 - Tidak ada perubahan pada dialog buah dalam addendum ini. Perubahan runtime ditunda sampai alur penyimpanan pilihan dan kalkulasi total dirancang sebagai satu kesatuan, agar tidak memperbaiki satu giliran sambil meninggalkan total akhir yang salah.
+
+
+## Addendum 7 — Total belanja buah dihitung setelah negosiasi (2026-12-10)
+
+### Implementasi
+- Ditambahkan `communication/fruit-pricing.js` sebagai kalkulator deterministik untuk kuantitas 1/2/3 斤 dan harga satuan 9/10 yuan.
+- Helper dimuat dari `latihan.html` setelah `validator.js` dan sebelum `engine.js`.
+- Pada giliran kuantitas, respons penjual sekarang hanya mengonfirmasi jumlah; belum menyebut total sebelum negosiasi.
+- Pada giliran konfirmasi harga, engine membaca jumlah yang sudah dipilih dan harga satuan dari respons penjual pada cabang negosiasi, lalu membangun total akhir. Cabang tawar memakai 9 yuan/斤; cabang menerima harga memakai 10 yuan/斤.
+- File data: `data/communication/conversations.json`; engine: `communication/engine.js`.
+
+### Enam kombinasi yang diverifikasi
+| Kuantitas | Harga satuan | Total |
+|---:|---:|---:|
+| 1 斤 | 9 yuan | 9 yuan |
+| 1 斤 | 10 yuan | 10 yuan |
+| 2 斤 | 9 yuan | 18 yuan |
+| 2 斤 | 10 yuan | 20 yuan |
+| 3 斤 | 9 yuan | 27 yuan |
+| 3 斤 | 10 yuan | 30 yuan |
+
+### Tes dan batas
+- Ditambahkan `communication/tests/fruit-pricing.test.js` untuk enam kombinasi di atas serta dua kasus input tidak didukung.
+- Pemeriksaan logika enam kombinasi dan pemeriksaan sumber (helper dimuat sebelum engine, hook kalkulasi tersedia, total tidak disebut pada tahap kuantitas) berhasil.
+- Skrip Node `node communication/tests/fruit-pricing.test.js` belum dijalankan dalam lingkungan Node; file tes sudah disiapkan tetapi belum diklaim lulus.
+- Belum dilakukan browser end-to-end. Belum diuji perilaku percakapan pada perangkat pengguna.
+- Tidak ada perubahan pada branch `main`.
+
+### Langkah berikutnya
+- Uji integrasi browser untuk kedua cabang harga × tiga kuantitas, lalu periksa apakah tampilan riwayat dialog menunjukkan total akhir tepat satu kali.
+- Setelah alur harga stabil, lanjutkan audit bahasa dan validasi variasi jawaban per-slot untuk buah, tanpa menerima kalimat yang tidak memiliki respons lanjutan terkurasi.
