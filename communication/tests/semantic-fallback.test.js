@@ -4,7 +4,7 @@ const fs=require('node:fs');
 require('../validator.js');
 const source=fs.readFileSync(require.resolve('../engine.js'),'utf8');
 const start=source.indexOf('const normalizeAnswer=');
-const end=source.indexOf(';const evaluateAnswer=',start);
+const end=source.indexOf('\nconst evaluateAnswer=',start);
 assert.ok(start>=0&&end>start,'production answer helpers must exist');
 const helpers=source.slice(start,end);
 const S={data:{semantic_categories:{categories:[
