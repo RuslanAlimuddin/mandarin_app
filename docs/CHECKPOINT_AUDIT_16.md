@@ -92,3 +92,9 @@ Keenam modul merupakan ruang belajar berbeda yang berbagi data berdasarkan ID/te
 5. Rancang pemisahan UI Conversation Patterns dan Percakapan Dua Arah tanpa menggandakan sumber dialog.
 6. Implementasi bertahap di branch kerja; pertahankan fitur lama dan jangan merge ke main.
 
+
+## 8. Audit lanjutan kategori semantik (temuan tambahan)
+
+Pemeriksaan `data/index_theme.json` menemukan 134 tema. Tema `ext_beverage` berisi 69 kata tetapi tercampur dengan banyak makanan, bahan, dan aktivitas makan (misalnya 包子, 午餐, 月饼, 海鲜, 火锅, 盐, 羊肉, 面包, 饺子). Karena itu theme ini tidak aman dipakai langsung untuk mengesahkan slot minuman.
+
+Audit terpisah disimpan di `docs/AUDIT_POS_SEMANTIK_V1.md`. Rekomendasi: kategori semantik produktif harus dikurasi dan dipisahkan dari tema sumber; POS hanya filter kasar. Kategori perlu membedakan minuman siap konsumsi, bahan minuman, makanan, dan item ambigu. `蜂蜜` tidak otomatis menjadi minuman; `蜂蜜水` dapat diterima jika konstruksi dan maknanya diverifikasi.
