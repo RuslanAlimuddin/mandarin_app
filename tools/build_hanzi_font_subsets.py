@@ -80,9 +80,7 @@ def subset_font(source: Path, destination: Path, codepoints: set[int]) -> None:
     options = subset.Options()
     options.flavor = "woff2"
     options.layout_features = ["*"]
-    options.name_IDs = ["*"]
     options.name_legacy = True
-    options.name_languages = ["*"]
     options.notdef_glyph = True
     options.notdef_outline = True
     options.recommended_glyphs = True
