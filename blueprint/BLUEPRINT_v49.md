@@ -1,8 +1,6 @@
 # BLUEPRINT v49 — Mandarin Interaktif
 # Dibuat akhir sesi 27 Nov 2026. Baca ini di awal percakapan baru.
 
----
-
 ## 0. CARA KERJA SESI INI (PENTING — dibahas & disepakati 27 Nov 2026)
 
 Sesi-sesi terakhir terasa cepat habis token karena Claude menarik (clone) seluruh

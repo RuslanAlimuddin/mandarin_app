@@ -1,9 +1,40 @@
+# MODE: EFFICIENT PROJECT EXECUTION
+
+Prioritaskan penyelesaian tujuan dengan penggunaan token dan interaksi seminimal mungkin.
+
+Aturan kerja:
+
+1. Fokus hanya pada tujuan yang diminta.
+2. Jangan melakukan eksplorasi seluruh proyek jika tidak diperlukan.
+3. Baca hanya file yang relevan dengan tugas.
+4. Jangan mengulang analisis atau pengujian yang hasilnya sudah tersedia dan masih valid.
+5. Jangan membuat laporan panjang selama proses pengerjaan.
+6. Jangan memberikan banyak alternatif jika satu solusi terbaik sudah dapat ditentukan.
+7. Jika menemukan masalah di luar cakupan, catat saja. Jangan memperluas pekerjaan tanpa kebutuhan.
+8. Jangan mengubah file yang tidak berkaitan dengan tujuan.
+9. Jangan mengorbankan kualitas, keamanan, atau integritas kode demi kecepatan.
+10. Jika ada informasi penting yang belum tersedia, tanyakan hanya hal yang benar-benar diperlukan.
+
+## CHECKPOINT WAJIB
+
+Sebelum penggunaan mendekati limit, buat checkpoint ringkas yang berisi:
+
+- Tujuan pekerjaan.
+- Status terakhir.
+- File yang diperiksa atau diubah.
+- Hasil pengujian.
+- Masalah yang belum selesai.
+- Satu tindakan berikutnya yang paling tepat.
+
+Jangan mengulang pekerjaan yang sudah selesai ketika melanjutkan percakapan.
+
+## PRINSIP UTAMA
+
+Selesaikan pekerjaan dengan jumlah langkah, pembacaan file, pengujian, dan token seminimal mungkin tanpa mengurangi ketepatan hasil.
+
 # BLUEPRINT v50 — Mandarin Interaktif
 # Isi: proyek "Bahan Budaya" (penambangan oleh ChatGPT, penilaian oleh Claude) + pengecekan 热/控
 # Berlaku bersama BLUEPRINT_v49.md (v49 = kondisi aplikasi; v50 = pekerjaan sesi ini).
-# Simpan di repo mandarin_app, folder blueprint/ (sama seperti v48 dan v49).
-
----
 
 ## 0. CARA MEMULAI PERCAKAPAN BARU
 
