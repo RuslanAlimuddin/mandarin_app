@@ -39,6 +39,7 @@ HANZI_RANGES = (
     (0x2B740, 0x2B81F),     # Extension D
     (0x2B820, 0x2CEAF),     # Extension E
     (0x2CEB0, 0x2EBEF),     # Extension F
+    (0x2EBF0, 0x2EE5F),     # Extension I
     (0x30000, 0x3134F),     # Extension G
     (0x31350, 0x323AF),     # Extension H
 )
@@ -111,14 +112,14 @@ def main() -> int:
 
     all_passed = True
     for filename in FONT_FILES:
-        print(f"\\n=== {filename} — HANZI ===")
+        print(f"\n=== {filename} — HANZI ===")
         passed, _, _ = check_font(
             root / "assets" / "fonts" / filename, hanzi, args.sample_limit
         )
         all_passed = all_passed and passed
 
         if args.all_characters:
-            print(f"\\n=== {filename} — ALL PRINTABLE CHARACTERS ===")
+            print(f"\n=== {filename} — ALL PRINTABLE CHARACTERS ===")
             passed_all, _, _ = check_font(
                 root / "assets" / "fonts" / filename,
                 all_codepoints,
@@ -126,7 +127,7 @@ def main() -> int:
             )
             all_passed = all_passed and passed_all
 
-    print("\\nRESULT: " + (
+    print("\nRESULT: " + (
         "HANZI COVERAGE PASSED" if all_passed else "HANZI COVERAGE NEEDS REVIEW"
     ))
     return 0 if all_passed else 1
