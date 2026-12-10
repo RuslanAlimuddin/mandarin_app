@@ -446,36 +446,6 @@
           "text": "便宜一点行吗？",
           "normalized": "便宜一点行吗",
           "note": "Variasi yang juga diterima pada dialog tawar-menawar."
-        },
-        {
-          "text": "好，就按这个价格买。",
-          "normalized": "好就按这个价格买",
-          "note": "Variasi yang juga diterima pada dialog tawar-menawar."
-        },
-        {
-          "text": "可以，就这个价格。",
-          "normalized": "可以就这个价格",
-          "note": "Variasi yang juga diterima pada dialog tawar-menawar."
-        },
-        {
-          "text": "好，我买。",
-          "normalized": "好我买",
-          "note": "Variasi yang juga diterima pada dialog tawar-menawar."
-        },
-        {
-          "text": "行，就这样。",
-          "normalized": "行就这样",
-          "note": "Variasi yang juga diterima pada dialog tawar-menawar."
-        },
-        {
-          "text": "好的，我买。",
-          "normalized": "好的我买",
-          "note": "Variasi yang juga diterima pada dialog tawar-menawar."
-        },
-        {
-          "text": "那就这样吧。",
-          "normalized": "那就这样吧",
-          "note": "Variasi yang juga diterima pada dialog tawar-menawar."
         }
       ]
     },
