@@ -62,6 +62,38 @@
         "minimum_drills_completed": 2,
         "conversation_completed": true
       }
+    },
+    {
+      "stage_id": "starter_03",
+      "title": "Belanja dan tawar-menawar sederhana",
+      "objective": "Menyebut barang dan jumlah, menanyakan harga, menawar dengan sopan, lalu menyelesaikan pembayaran.",
+      "order": 3,
+      "chunk_ids": [
+        "buy_apple",
+        "ask_price",
+        "buy_quantity",
+        "bargain_price"
+      ],
+      "pattern_ids": [
+        "p_price",
+        "p_quantity",
+        "p_bargain"
+      ],
+      "drill_ids": [
+        "d_price_1",
+        "d_quantity_1",
+        "d_bargain_1"
+      ],
+      "conversation_ids": [
+        "c_shop_fruit"
+      ],
+      "prerequisites": [
+        "starter_02"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 3,
+        "conversation_completed": true
+      }
     }
   ]
 }
