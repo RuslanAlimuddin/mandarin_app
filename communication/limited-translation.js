@@ -26,6 +26,10 @@ function collect(value) {
 function build(data) {
   entries.clear();
   Object.keys(data || {}).forEach(key => collect(data[key]));
+  // Satuan penting yang muncul di materi belanja; definisi dibuat eksplisit agar tidak salah diterjemahkan.
+  add('斤', 'jīn', 'Satuan berat Tiongkok daratan; 1 斤 = 500 gram.');
+  add('一斤', 'yì jīn', 'Satu 斤 (500 gram di Tiongkok daratan).');
+  add('两斤', 'liǎng jīn', 'Dua 斤 (1 kilogram di Tiongkok daratan).');
   trie = { next: Object.create(null), entries: [] };
   entries.forEach((values, key) => {
     let node = trie;
