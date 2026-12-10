@@ -1,5 +1,5 @@
 'use strict';
-const assert=require('node:assert/strict');require('./validator.js');
+const assert=require('node:assert/strict');require('../validator.js');
 const check=globalThis.MandarinSemanticValidator.validateSemanticSlot;
 const drill={validation:{prefix:'我想喝',category_id:'drink_ready_to_consume',max_suffix_chars:8}};
 const categories={categories:[
