@@ -133,7 +133,14 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Bagus. Kamu menjawab dengan pola 想 + kata kerja.",
-      "feedback_incorrect": "Contoh: 我想喝水、我想喝茶、我想喝咖啡. Jawaban lain dengan pola 我想喝 + minuman juga dapat diterima jika terdaftar."
+      "feedback_incorrect": "Contoh: 我想喝水、我想喝茶、我想喝咖啡. Jawaban lain dengan pola 我想喝 + minuman juga dapat diterima jika terdaftar.",
+      "validation": {
+        "type": "semantic_slot",
+        "prefix": "我想喝",
+        "category_id": "drink_ready_to_consume",
+        "unknown_policy": "needs_review",
+        "max_suffix_chars": 8
+      }
     },
     {
       "id": "d_want_2",
