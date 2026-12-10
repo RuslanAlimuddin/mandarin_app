@@ -24,7 +24,7 @@ const cfg=t.response_input,input=el('input','answer-input'),fb=el('p','feedback'
 input.placeholder=cfg.placeholder||'Ketik jawaban Mandarin tanpa pilihan…';
 box.append(el('p','muted',cfg.instruction||'Jawab dengan kalimatmu sendiri.'),input,btn('Kirim jawaban',()=>{
 const chosen=findAcceptedAnswer(cfg,input.value);
-if(chosen)advance(chosen.hanzi,chosen.followup||null,{pinyin:chosen.pinyin,meaning:chosen.meaning});
+if(chosen){const typed=input.value.trim(),isCanonical=normalizeAnswer(chosen.hanzi)===normalizeAnswer(typed);advance(typed,chosen.followup||null,{pinyin:isCanonical?chosen.pinyin:'',meaning:chosen.meaning});}
 else if(cfg.validation?.type==='semantic_slot'){
 const result=window.MandarinSemanticValidator.validateSemanticSlot({drill:{validation:cfg.validation},answer:input.value,categories:S.data.semantic_categories});
 const messages={empty:'Jawaban masih kosong.',prefix:'Gunakan pola kalimat yang diminta.',slot_format:'Isi slot harus berupa nama minuman dalam Hanzi.',unknown_term:'Susunan kalimat terbaca, tetapi minuman ini belum ada dalam kategori terkurasi. Jawaban belum dinilai; kosakata perlu ditinjau.',category_conflict:'Kosakata memiliki klasifikasi ganda dan perlu ditinjau.',ambiguous_category:'Kosakata ini bergantung konteks dan perlu ditinjau.',wrong_category:'Kata tersebut dikenal, tetapi bukan minuman siap diminum.'};
