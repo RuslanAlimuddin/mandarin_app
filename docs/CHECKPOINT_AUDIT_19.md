@@ -48,3 +48,20 @@ Matriks di atas adalah hasil yang diharapkan dari logika, bukan laporan uji brow
 4. Integrasikan hanya setelah lulus tes; jangan menerapkan kategori minuman ke slot berbeda.
 
 Branch `main` tetap tidak disentuh dan tidak boleh di-merge tanpa instruksi eksplisit.
+
+
+## Addendum — Sinkronisasi pilihan minuman pada percakapan (2026-12-10)
+
+Perubahan lanjutan setelah isi checkpoint utama:
+- Commit data: `dbff6c6e67b18bc70d4de981810faff62185857a`.
+- File: `data/communication/conversations.json`, skenario `c_order_drink`.
+- Menambahkan `我想喝豆浆。` (susu kedelai), `我想喝蜂蜜水。` (air madu), dan `我想喝奶茶。` (teh susu), lengkap dengan pinyin, arti, respons penjual, dan variasi bentuk.
+
+Verifikasi:
+- Delapan istilah dalam kategori `drink_ready_to_consume` sekarang seluruhnya tersedia pada dialog.
+- Semua delapan jawaban dialog cocok dengan kategori semantik.
+- Referensi silang chunks, patterns, drills, dan kurikulum: 0 rusak.
+- Validator: minuman valid = correct; `蜂蜜` = incorrect; `汤` = needs_review; `可乐` yang belum terdaftar = needs_review; pola salah = incorrect.
+- Pengujian adalah uji logika/data, bukan uji browser end-to-end.
+
+Langkah berikutnya tetap: audit jawaban seluruh percakapan, audit linguistik dialog belanja, lalu buat tes regresi permanen.
