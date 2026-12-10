@@ -122,7 +122,8 @@
       ],
       "chunk_ids": [
         "want_water",
-        "want_ask"
+        "want_ask",
+        "want_food"
       ],
       "drill_ids": [
         "d_want_1",
