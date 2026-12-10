@@ -207,7 +207,9 @@
       "chunk_ids": [
         "ask_price"
       ],
-      "drill_ids": [],
+      "drill_ids": [
+        "d_price_1"
+      ],
       "difficulty": 1,
       "prerequisites": []
     },
@@ -254,7 +256,9 @@
       "chunk_ids": [
         "buy_quantity"
       ],
-      "drill_ids": [],
+      "drill_ids": [
+        "d_quantity_1"
+      ],
       "difficulty": 1,
       "prerequisites": []
     },
@@ -292,7 +296,9 @@
       "chunk_ids": [
         "bargain_price"
       ],
-      "drill_ids": [],
+      "drill_ids": [
+        "d_bargain_1"
+      ],
       "difficulty": 1,
       "prerequisites": [
         "p_price"
