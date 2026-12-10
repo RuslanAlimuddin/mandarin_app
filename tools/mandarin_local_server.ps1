@@ -1,10 +1,9 @@
-# Mandarin Interaktif - server lokal + Windows SAPI
-# Hanya listen pada loopback 127.0.0.1; tidak dibuka ke jaringan lokal.
+# Mandarin Interaktif - server TCP loopback + Windows SAPI
+# TCPListener dipakai agar tidak memerlukan URL ACL/akses Administrator.
+# Hanya menerima koneksi pada 127.0.0.1; tidak terbuka ke jaringan lokal.
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
-$prefix = 'http://127.0.0.1:8765/'
-$listener = New-Object System.Net.HttpListener
-$listener.Prefixes.Add($prefix)
+$listener = [Net.Sockets.TcpListener]::new([Net.IPAddress]::Parse('127.0.0.1'), 8765)
 
 $sapi = $null
 $mandarinVoice = $null
@@ -22,33 +21,50 @@ try {
     Write-Host ('Peringatan: Windows SAPI tidak tersedia: ' + $_.Exception.Message) -ForegroundColor Yellow
 }
 
-function Send-Json($response, $status, $value) {
-    $response.StatusCode = $status
-    $response.ContentType = 'application/json; charset=utf-8'
-    $bytes = [Text.Encoding]::UTF8.GetBytes(($value | ConvertTo-Json -Compress))
-    $response.ContentLength64 = $bytes.Length
-    $response.OutputStream.Write($bytes, 0, $bytes.Length)
-    $response.Close()
+function Send-Response($stream, [int]$status, [string]$contentType, [byte[]]$bytes) {
+    $reason = switch ($status) {
+        200 { 'OK' }
+        400 { 'Bad Request' }
+        403 { 'Forbidden' }
+        404 { 'Not Found' }
+        405 { 'Method Not Allowed' }
+        413 { 'Payload Too Large' }
+        500 { 'Internal Server Error' }
+        503 { 'Service Unavailable' }
+        default { 'Response' }
+    }
+    $header = "HTTP/1.1 $status $reason`r`nContent-Type: $contentType`r`nContent-Length: $($bytes.Length)`r`nConnection: close`r
+X-Content-Type-Options: nosniff`r
+Cache-Control: no-store`r`n`r`n"
+    $headerBytes = [Text.Encoding]::ASCII.GetBytes($header)
+    $stream.Write($headerBytes, 0, $headerBytes.Length)
+    if ($bytes.Length -gt 0) { $stream.Write($bytes, 0, $bytes.Length) }
+    $stream.Flush()
 }
 
-function Get-ContentType($path) {
+function Send-Json($stream, [int]$status, $value) {
+    $bytes = [Text.Encoding]::UTF8.GetBytes(($value | ConvertTo-Json -Compress))
+    Send-Response $stream $status 'application/json; charset=utf-8' $bytes
+}
+
+function Get-ContentType([string]$path) {
     switch ([IO.Path]::GetExtension($path).ToLowerInvariant()) {
-        '.html' { 'text/html; charset=utf-8' }
-        '.css'  { 'text/css; charset=utf-8' }
-        '.js'   { 'text/javascript; charset=utf-8' }
-        '.json' { 'application/json; charset=utf-8' }
-        '.svg'  { 'image/svg+xml' }
-        '.png'  { 'image/png' }
-        '.jpg'  { 'image/jpeg' }
-        '.jpeg' { 'image/jpeg' }
-        '.webp' { 'image/webp' }
-        '.woff2'{ 'font/woff2' }
-        '.woff' { 'font/woff' }
-        '.ttf'  { 'font/ttf' }
-        '.mp3'  { 'audio/mpeg' }
-        '.wav'  { 'audio/wav' }
-        '.ico'  { 'image/x-icon' }
-        default { 'application/octet-stream' }
+        '.html'  { 'text/html; charset=utf-8' }
+        '.css'   { 'text/css; charset=utf-8' }
+        '.js'    { 'text/javascript; charset=utf-8' }
+        '.json'  { 'application/json; charset=utf-8' }
+        '.svg'   { 'image/svg+xml' }
+        '.png'   { 'image/png' }
+        '.jpg'   { 'image/jpeg' }
+        '.jpeg'  { 'image/jpeg' }
+        '.webp'  { 'image/webp' }
+        '.woff2' { 'font/woff2' }
+        '.woff'  { 'font/woff' }
+        '.ttf'   { 'font/ttf' }
+        '.mp3'   { 'audio/mpeg' }
+        '.wav'   { 'audio/wav' }
+        '.ico'   { 'image/x-icon' }
+        default  { 'application/octet-stream' }
     }
 }
 
@@ -60,20 +76,61 @@ if ($mandarinVoice) {
 } else {
     Write-Host 'PERINGATAN: Microsoft Huihui tidak ditemukan oleh SAPI.' -ForegroundColor Yellow
 }
+
 try {
     $listener.Start()
-    Write-Host ('Aplikasi: ' + $prefix + 'index.html') -ForegroundColor Green
+    Write-Host 'Server aktif pada http://127.0.0.1:8765/' -ForegroundColor Green
     Write-Host 'Biarkan jendela ini tetap terbuka selama aplikasi digunakan.'
     Write-Host 'Untuk menghentikan server, tekan Ctrl+C atau tutup jendela ini.'
-    while ($listener.IsListening) {
-        $context = $listener.GetContext()
-        $request = $context.Request
-        $response = $context.Response
-        try {
-            $path = [Uri]::UnescapeDataString($request.Url.AbsolutePath)
 
-            if ($request.HttpMethod -eq 'GET' -and $path -eq '/__tts/status') {
-                Send-Json $response 200 @{
+    while ($true) {
+        $client = $listener.AcceptTcpClient()
+        $stream = $client.GetStream()
+        try {
+            # Baca header HTTP sampai CRLF CRLF, maksimum 16 KB.
+            $headerBuffer = New-Object 'System.Collections.Generic.List[byte]'
+            while ($true) {
+                $nextByte = $stream.ReadByte()
+                if ($nextByte -lt 0) { throw 'Koneksi ditutup sebelum header lengkap.' }
+                $headerBuffer.Add([byte]$nextByte)
+                $count = $headerBuffer.Count
+                if ($count -ge 4 -and
+                    $headerBuffer[$count - 4] -eq 13 -and
+                    $headerBuffer[$count - 3] -eq 10 -and
+                    $headerBuffer[$count - 2] -eq 13 -and
+                    $headerBuffer[$count - 1] -eq 10) { break }
+                if ($count -gt 16384) { throw 'Header terlalu besar.' }
+            }
+
+            $headerText = [Text.Encoding]::ASCII.GetString($headerBuffer.ToArray())
+            $lines = $headerText -split "`r`n"
+            $requestParts = $lines[0] -split ' '
+            if ($requestParts.Count -lt 2) { throw 'Baris permintaan tidak valid.' }
+            $method = $requestParts[0].ToUpperInvariant()
+            $requestPath = [Uri]::UnescapeDataString(([Uri]('http://127.0.0.1' + $requestParts[1])).AbsolutePath)
+
+            $contentLength = 0
+            foreach ($line in $lines) {
+                if ($line -match '^Content-Length:\s*(\d+)') {
+                    $contentLength = [int]$Matches[1]
+                }
+            }
+            if ($contentLength -gt 16384) {
+                $message = [Text.Encoding]::UTF8.GetBytes('{"ok":false,"error":"Permintaan terlalu besar."}')
+                Send-Response $stream 413 'application/json; charset=utf-8' $message
+                continue
+            }
+
+            $bodyBytes = New-Object byte[] $contentLength
+            $offset = 0
+            while ($offset -lt $contentLength) {
+                $read = $stream.Read($bodyBytes, $offset, $contentLength - $offset)
+                if ($read -le 0) { throw 'Body permintaan tidak lengkap.' }
+                $offset += $read
+            }
+
+            if ($method -eq 'GET' -and $requestPath -eq '/__tts/status') {
+                Send-Json $stream 200 @{
                     ok = $true
                     voiceAvailable = [bool]$mandarinVoice
                     voice = if ($mandarinVoice) { $mandarinVoice.GetDescription() } else { $null }
@@ -81,18 +138,16 @@ try {
                 continue
             }
 
-            if ($request.HttpMethod -eq 'POST' -and $path -eq '/__tts/speak') {
+            if ($method -eq 'POST' -and $requestPath -eq '/__tts/speak') {
                 if (-not $mandarinVoice) {
-                    Send-Json $response 503 @{ ok = $false; error = 'Microsoft Huihui tidak ditemukan.' }
+                    Send-Json $stream 503 @{ ok = $false; error = 'Microsoft Huihui tidak ditemukan.' }
                     continue
                 }
-                $reader = New-Object IO.StreamReader($request.InputStream, $request.ContentEncoding)
-                $body = $reader.ReadToEnd()
-                $reader.Close()
-                $payload = $body | ConvertFrom-Json
+                $bodyText = [Text.Encoding]::UTF8.GetString($bodyBytes)
+                $payload = $bodyText | ConvertFrom-Json
                 $text = [string]$payload.text
                 if ([string]::IsNullOrWhiteSpace($text) -or $text.Length -gt 2000) {
-                    Send-Json $response 400 @{ ok = $false; error = 'Teks kosong atau lebih dari 2000 karakter.' }
+                    Send-Json $stream 400 @{ ok = $false; error = 'Teks kosong atau lebih dari 2000 karakter.' }
                     continue
                 }
                 $rate = 0
@@ -100,42 +155,44 @@ try {
                 $sapi.Voice = $mandarinVoice
                 $sapi.Rate = $rate
                 [void]$sapi.Speak($text, 0)
-                Send-Json $response 200 @{ ok = $true; voice = $mandarinVoice.GetDescription() }
+                Send-Json $stream 200 @{ ok = $true; voice = $mandarinVoice.GetDescription() }
                 continue
             }
 
-            if ($request.HttpMethod -ne 'GET' -and $request.HttpMethod -ne 'HEAD') {
-                Send-Json $response 405 @{ ok = $false; error = 'Metode tidak diizinkan.' }
+            if ($method -ne 'GET' -and $method -ne 'HEAD') {
+                Send-Json $stream 405 @{ ok = $false; error = 'Metode tidak diizinkan.' }
                 continue
             }
 
-            if ($path -eq '/') { $path = '/index.html' }
-            $relative = $path.TrimStart('/').Replace('/', [IO.Path]::DirectorySeparatorChar)
+            if ($requestPath -eq '/') { $requestPath = '/index.html' }
+            $relative = $requestPath.TrimStart('/').Replace('/', [IO.Path]::DirectorySeparatorChar)
             $candidatePath = [IO.Path]::GetFullPath((Join-Path $root $relative))
             $rootPrefix = $root.TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
             if (-not $candidatePath.StartsWith($rootPrefix, [StringComparison]::OrdinalIgnoreCase)) {
-                Send-Json $response 403 @{ ok = $false; error = 'Akses ditolak.' }
+                Send-Json $stream 403 @{ ok = $false; error = 'Akses ditolak.' }
                 continue
             }
             if (Test-Path -LiteralPath $candidatePath -PathType Container) {
                 $candidatePath = Join-Path $candidatePath 'index.html'
             }
             if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
-                Send-Json $response 404 @{ ok = $false; error = 'File tidak ditemukan.' }
+                Send-Json $stream 404 @{ ok = $false; error = 'File tidak ditemukan.' }
                 continue
             }
+
             $bytes = [IO.File]::ReadAllBytes($candidatePath)
-            $response.StatusCode = 200
-            $response.ContentType = Get-ContentType $candidatePath
-            $response.ContentLength64 = $bytes.Length
-            if ($request.HttpMethod -eq 'GET') { $response.OutputStream.Write($bytes, 0, $bytes.Length) }
-            $response.Close()
+            if ($method -eq 'HEAD') { $bytes = [byte[]]@() }
+            Send-Response $stream 200 (Get-ContentType $candidatePath) $bytes
         } catch {
-            try { Send-Json $response 500 @{ ok = $false; error = 'Kesalahan server lokal.' } } catch {}
+            try {
+                Send-Json $stream 500 @{ ok = $false; error = 'Kesalahan server lokal.' }
+            } catch {}
+        } finally {
+            $stream.Dispose()
+            $client.Close()
         }
     }
 } finally {
-    if ($listener.IsListening) { $listener.Stop() }
-    $listener.Close()
+    $listener.Stop()
     if ($sapi) { [void][Runtime.InteropServices.Marshal]::ReleaseComObject($sapi) }
 }
