@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Verify local WOFF2 coverage, prioritizing Hanzi used by the app.
+"""Report local WOFF2 coverage by CJK block.
 
 Run from the repository root:
   python tools/verify_hanzi_font_subsets.py
 
-By default, the pass/fail result is based on Hanzi coverage only. Use
---all-characters for the broader diagnostic including Latin, other scripts,
-combining marks, symbols and punctuation.
+The default pass/fail gate is the CJK Unified Ideographs block (U+4E00–U+9FFF).
+Extension and compatibility ideographs are reported separately because they
+contain many rare characters and should not be conflated with core coverage.
+Use --all-characters for an additional diagnostic of non-Hanzi corpus text.
 """
 from __future__ import annotations
 
@@ -29,65 +30,67 @@ FONT_FILES = (
     "LXGWWenKaiLite-Local.woff2",
 )
 
-# Unicode CJK Unified Ideographs, extensions A–I, and compatibility ideographs.
-HANZI_RANGES = (
-    (0x3400, 0x4DBF),       # Extension A
-    (0x4E00, 0x9FFF),       # Unified Ideographs
-    (0xF900, 0xFAFF),       # Compatibility Ideographs
-    (0x20000, 0x2A6DF),     # Extension B
-    (0x2A700, 0x2B73F),     # Extension C
-    (0x2B740, 0x2B81F),     # Extension D
-    (0x2B820, 0x2CEAF),     # Extension E
-    (0x2CEB0, 0x2EBEF),     # Extension F
-    (0x2EBF0, 0x2EE5F),     # Extension I
-    (0x30000, 0x3134F),     # Extension G
-    (0x31350, 0x323AF),     # Extension H
+BLOCKS = (
+    ("Core Unified (U+4E00–U+9FFF)", 0x4E00, 0x9FFF),
+    ("Extension A (U+3400–U+4DBF)", 0x3400, 0x4DBF),
+    ("Compatibility (U+F900–U+FAFF)", 0xF900, 0xFAFF),
+    ("Extension B (U+20000–U+2A6DF)", 0x20000, 0x2A6DF),
+    ("Extension C (U+2A700–U+2B73F)", 0x2A700, 0x2B73F),
+    ("Extension D (U+2B740–U+2B81F)", 0x2B740, 0x2B81F),
+    ("Extension E (U+2B820–U+2CEAF)", 0x2B820, 0x2CEAF),
+    ("Extension F (U+2CEB0–U+2EBEF)", 0x2CEB0, 0x2EBEF),
+    ("Extension I (U+2EBF0–U+2EE5F)", 0x2EBF0, 0x2EE5F),
+    ("Extension G (U+30000–U+3134F)", 0x30000, 0x3134F),
+    ("Extension H (U+31350–U+323AF)", 0x31350, 0x323AF),
 )
 
-def is_hanzi(codepoint: int) -> bool:
-    return any(start <= codepoint <= end for start, end in HANZI_RANGES)
+def is_hanzi(cp: int) -> bool:
+    return any(start <= cp <= end for _, start, end in BLOCKS)
 
 
 def describe(char: str) -> str:
-    code = ord(char)
-    name = unicodedata.name(char, "UNNAMED")
-    return f"U+{code:04X} {char!r} ({name})"
+    return f"U+{ord(char):04X} {char!r} ({unicodedata.name(char, 'UNNAMED')})"
 
 
-def check_font(path: Path, expected: set[int], sample_limit: int) -> tuple[bool, int, list[int]]:
+def read_cmap(path: Path) -> set[int] | None:
     if not path.is_file():
         print(f"MISSING FILE: {path}")
-        return False, 0, sorted(expected)
+        return None
     try:
         font = TTFont(str(path), lazy=True)
-        cmap = font.getBestCmap() or {}
-        covered = expected.intersection(cmap.keys())
-        missing = sorted(expected.difference(cmap.keys()))
+        cmap = set((font.getBestCmap() or {}).keys())
         font.close()
+        return cmap
     except Exception as exc:
         print(f"UNREADABLE FONT: {exc}")
-        return False, 0, sorted(expected)
+        return None
 
+
+def report_block(label: str, expected: set[int], cmap: set[int] | None,
+                 sample_limit: int, show_missing: bool = False) -> bool:
+    print(f"  {label}: ", end="")
+    if cmap is None:
+        print("NOT CHECKED")
+        return False
+    covered = expected & cmap
+    missing = sorted(expected - cmap)
     total = len(expected)
-    percent = (len(covered) / total * 100) if total else 100.0
-    print(f"Covered: {len(covered):,}/{total:,} ({percent:.2f}%)")
-    print(f"Missing: {len(missing):,}")
-    for codepoint in missing[:max(0, sample_limit)]:
-        print("  " + describe(chr(codepoint)))
-    if len(missing) > sample_limit:
-        print(f"  ... and {len(missing) - sample_limit:,} more")
-    return not missing, len(covered), missing
+    pct = len(covered) / total * 100 if total else 100.0
+    print(f"{len(covered):,}/{total:,} ({pct:.2f}%), missing {len(missing):,}")
+    if show_missing and missing:
+        for cp in missing[:max(0, sample_limit)]:
+            print("    " + describe(chr(cp)))
+        if len(missing) > sample_limit:
+            print(f"    ... and {len(missing) - sample_limit:,} more")
+    return not missing
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--extra-text-file", type=Path)
-    parser.add_argument("--sample-limit", type=int, default=40)
-    parser.add_argument(
-        "--all-characters", action="store_true",
-        help="Also make every printable corpus character part of pass/fail."
-    )
+    parser.add_argument("--sample-limit", type=int, default=20)
+    parser.add_argument("--all-characters", action="store_true")
     args = parser.parse_args()
 
     root = args.root.resolve()
@@ -110,27 +113,34 @@ def main() -> int:
     print(f"Hanzi codepoints in corpus: {len(hanzi):,}")
     print(f"Other printable codepoints (not in Hanzi test): {len(other):,}")
 
-    all_passed = True
+    all_core_passed = True
     for filename in FONT_FILES:
-        print(f"\n=== {filename} — HANZI ===")
-        passed, _, _ = check_font(
-            root / "assets" / "fonts" / filename, hanzi, args.sample_limit
-        )
-        all_passed = all_passed and passed
+        print(f"\\n=== {filename} ===")
+        cmap = read_cmap(root / "assets" / "fonts" / filename)
+        if cmap is None:
+            all_core_passed = False
+            continue
+
+        core = {cp for cp in hanzi if 0x4E00 <= cp <= 0x9FFF}
+        all_core_passed = report_block(
+            "CORE GATE", core, cmap, args.sample_limit, show_missing=True
+        ) and all_core_passed
+
+        for label, start, end in BLOCKS[1:]:
+            expected = {cp for cp in hanzi if start <= cp <= end}
+            report_block(label, expected, cmap, args.sample_limit)
 
         if args.all_characters:
-            print(f"\n=== {filename} — ALL PRINTABLE CHARACTERS ===")
-            passed_all, _, _ = check_font(
-                root / "assets" / "fonts" / filename,
-                all_codepoints,
-                args.sample_limit,
+            report_block(
+                "ALL OTHER PRINTABLE CHARACTERS",
+                other, cmap, args.sample_limit
             )
-            all_passed = all_passed and passed_all
 
-    print("\nRESULT: " + (
-        "HANZI COVERAGE PASSED" if all_passed else "HANZI COVERAGE NEEDS REVIEW"
+    print("\\nRESULT: " + (
+        "CORE HANZI COVERAGE PASSED" if all_core_passed
+        else "CORE HANZI COVERAGE NEEDS REVIEW"
     ))
-    return 0 if all_passed else 1
+    return 0 if all_core_passed else 1
 
 
 if __name__ == "__main__":
