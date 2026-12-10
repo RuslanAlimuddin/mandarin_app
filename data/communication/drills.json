@@ -11,6 +11,11 @@
           "text": "你好",
           "normalized": "你好",
           "note": "Balas dengan sapaan yang sama."
+        },
+        {
+          "text": "您好",
+          "normalized": "您好",
+          "note": "Balasan lebih sopan yang juga wajar untuk sapaan."
         }
       ],
       "hint": "Gunakan sapaan yang sama.",
