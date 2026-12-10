@@ -44,14 +44,15 @@ function build(data) {
 }
 
 function longestPhrases(text) {
-  const chars = Array.from(normalize(text));
+  const wholeKey = normalize(text);
+  const chars = Array.from(wholeKey);
   const found = [];
   for (let i = 0; i < chars.length;) {
     let node = trie, best = null, bestEnd = i, j = i;
     while (j < chars.length && node.next[chars[j]]) {
       node = node.next[chars[j]];
       j++;
-      if (node.entries.length) { best = node.entries; bestEnd = j; }
+      if (node.entries.length && chars.slice(i, j).join('') !== wholeKey) { best = node.entries; bestEnd = j; }
     }
     if (best) {
       const hanzi = chars.slice(i, bestEnd).join('');
