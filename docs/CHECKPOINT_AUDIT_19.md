@@ -111,3 +111,12 @@ Langkah berikutnya tetap: audit jawaban seluruh percakapan, audit linguistik dia
 
 ### Commit
 - Petunjuk percakapan diperjelas: `4b4dc1a736d9ec9c94108a6e02706d930d01dcd2`.
+
+
+Catatan koreksi verifikasi:
+- Pemeriksaan ulang setelah commit pertama menemukan contoh jumlah pada petunjuk dialog masih menampilkan dua 斤 saja. Petunjuk tersebut kemudian diperbaiki agar mencantumkan satu, dua, dan tiga 斤.
+- Commit koreksi petunjuk contoh: `d8c28c959b5ff43693b4fe18ca382e426191b432`.
+
+Temuan teknis penting untuk tahap berikutnya:
+- `findAcceptedAnswer()` pada `communication/engine.js` mencocokkan jawaban percakapan secara persis setelah normalisasi tanda baca/spasi, terhadap Hanzi utama dan `accepted_forms`.
+- Artinya, kalimat alternatif yang secara tata bahasa benar tetapi belum tercantum dalam daftar akan ditolak. Ini bukan sekadar masalah konten dialog; perlu keputusan desain validator (misalnya klasifikasi slot semantik atau fallback `needs_review`) sebelum memperluas penerimaan jawaban bebas.
