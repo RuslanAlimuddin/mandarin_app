@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const source=fs.readFileSync(require.resolve('../engine.js'),'utf8');
 const start=source.indexOf('const resolveFruitSettlement=');
-const end=source.indexOf(';',start);
+const end=source.indexOf(';\nconst el=',start);
 assert.ok(start>=0&&end>start,'production settlement resolver must exist');
 const expression=source.slice(start+'const resolveFruitSettlement='.length,end);
 const resolve=new Function(`return (${expression});`)();
