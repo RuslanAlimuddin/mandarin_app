@@ -10,7 +10,7 @@ echo Menjalankan server lokal dan Microsoft Huihui...
 echo Jangan tutup jendela server selama belajar.
 echo.
 
-start "Mandarin Offline - Server" powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\mandarin_local_server.ps1"
+start "Mandarin Offline - Server" powershell.exe -NoExit -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\mandarin_local_server.ps1"
 
 set "READY="
 for /L %%i in (1,1,25) do (
