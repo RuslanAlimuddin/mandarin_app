@@ -454,7 +454,54 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Bagus. Kamu sudah menyebutkan cara pembayaran.",
-      "feedback_incorrect": "Contoh: 我用手机支付。 atau 我付现金。"
+      "feedback_incorrect": "Contoh: 我用手机支付。 atau 我付现金。",
+      "accepted_answers": [
+        {
+          "text": "我扫码支付。",
+          "normalized": "我扫码支付",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我用手机付款。",
+          "normalized": "我用手机付款",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我用微信支付。",
+          "normalized": "我用微信支付",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我用支付宝支付。",
+          "normalized": "我用支付宝支付",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我用现金支付。",
+          "normalized": "我用现金支付",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我付现金吧。",
+          "normalized": "我付现金吧",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我用现金付。",
+          "normalized": "我用现金付",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "现金支付。",
+          "normalized": "现金支付",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我用现金。",
+          "normalized": "我用现金",
+          "note": "Variasi yang juga diterima pada dialog pembayaran."
+        }
+      ]
     }
   ]
 }
