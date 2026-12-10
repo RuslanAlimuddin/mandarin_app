@@ -115,7 +115,7 @@ def main() -> int:
 
     all_core_passed = True
     for filename in FONT_FILES:
-        print(f"\\n=== {filename} ===")
+        print(f"\n=== {filename} ===")
         cmap = read_cmap(root / "assets" / "fonts" / filename)
         if cmap is None:
             all_core_passed = False
@@ -136,7 +136,7 @@ def main() -> int:
                 other, cmap, args.sample_limit
             )
 
-    print("\\nRESULT: " + (
+    print("\nRESULT: " + (
         "CORE HANZI COVERAGE PASSED" if all_core_passed
         else "CORE HANZI COVERAGE NEEDS REVIEW"
     ))
