@@ -65,3 +65,27 @@ Verifikasi:
 - Pengujian adalah uji logika/data, bukan uji browser end-to-end.
 
 Langkah berikutnya tetap: audit jawaban seluruh percakapan, audit linguistik dialog belanja, lalu buat tes regresi permanen.
+
+
+## Addendum 2 — Audit kesesuaian drill dan percakapan belanja (2026-12-10)
+
+### Temuan dan perubahan
+1. Drill `d_bargain_1` sebelumnya memakai prompt `你想便宜一点吗？` yang tidak selaras dengan jawaban yang diharapkan dari pembeli. Prompt diganti menjadi `你想跟老板讲价，怎么说？` (Kamu ingin menawar kepada penjual. Bagaimana mengatakannya?), dengan pinyin dan arti yang diperbarui.
+2. Drill `d_quantity_1` menerima satu, dua, dan tiga 斤, sedangkan dialog `c_shop_fruit` hanya menerima satu dan dua 斤. Dialog sekarang juga menerima `我要三斤。`, `给我三斤。`, dan `我买三斤。`, dengan respons penjual `好的，三斤一共三十块。` (total 30 yuan pada harga awal 10 yuan per 斤).
+
+### Commit
+- Drill: `4dfec1339285ce6a724a9f06f2fc6e091633dd11`.
+- Percakapan: `ae93de0eee60d8d7a77a1e74bad7c765ce404b56`.
+
+### Verifikasi
+- Semua JSON terkait berhasil dibaca dan diparse.
+- Tiga jawaban kuantitas pada drill sekarang semuanya tersedia dalam dialog.
+- Referensi silang chunks, patterns, drills, dan kurikulum: 0 rusak.
+- Prompt tawar-menawar telah diperbarui.
+- Pemeriksaan ini merupakan validasi data terarah; belum merupakan pengujian browser end-to-end.
+
+### Catatan linguistik harga
+- Harga awal 10 yuan per 斤; 1 斤 = 500 gram di Tiongkok daratan.
+- Jawaban menawar menghasilkan tawaran 9 yuan per 斤.
+- Jawaban menerima harga awal tetap 10 yuan per 斤.
+- Respons total pada pilihan jumlah terjadi sebelum negosiasi dan secara eksplisit menyebut harga awal; jangan menganggap total itu sebagai total akhir setelah negosiasi.
