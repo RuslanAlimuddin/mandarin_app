@@ -167,3 +167,28 @@ Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `acce
 ### Langkah berikutnya
 - Audit setiap slot pada `c_shop_fruit` dan rancang kategori/aturan khusus untuk barang, kuantitas, negosiasi harga, konfirmasi, serta pembayaran.
 - Jangan memakai satu validator semantik generik untuk seluruh dialog; setiap slot harus dibatasi pada struktur, nilai, dan respons lanjutan yang memang dikurasi.
+
+
+## Addendum 6 — Audit alur harga percakapan buah (2026-12-10)
+
+### Temuan
+- Pada giliran jumlah di `c_shop_fruit`, cabang satu/dua/tiga 斤 langsung memberi total berdasarkan harga awal 10 yuan per 斤: 10/20/30 yuan.
+- Giliran berikutnya masih memberi kesempatan menawar menjadi 9 yuan per 斤.
+- Dengan demikian, total yang disebut penjual sebelum negosiasi bukan total akhir jika pembeli berhasil menawar. Data dialog saat ini tidak menghitung ulang total berdasarkan kombinasi jumlah dan harga yang disepakati.
+- Cabang menerima harga tetap 10 yuan per 斤; cabang menawar memberi harga 9 yuan per 斤. Dua cabang ini sudah dibedakan, tetapi belum terhubung ke kalkulasi total akhir.
+
+### Temuan validator
+- Kelima giliran input pada dialog buah saat ini menggunakan daftar `accepted_answers` dan `accepted_forms` dengan pencocokan persis setelah normalisasi.
+- Ini aman terhadap respons penjual yang tidak sesuai, tetapi variasi Mandarin yang belum terdaftar akan ditolak. Belum ada validator slot khusus buah.
+- Tidak tepat menerapkan validator minuman ke dialog buah: slot buah mencakup frasa barang + pertanyaan harga, kuantitas, tawar-menawar, konfirmasi, dan pembayaran; masing-masing memerlukan aturan tersendiri.
+
+### Keputusan desain sebelum implementasi
+1. Jangan menyebut total pada tahap pemilihan jumlah sebelum negosiasi selesai; tahap itu cukup mengonfirmasi kuantitas.
+2. Simpan kuantitas terpilih (1/2/3 斤) dan harga satuan final (9 atau 10 yuan) sebagai data cabang percakapan.
+3. Setelah konfirmasi harga, hitung total akhir dari kuantitas × harga satuan dan tampilkan total yang konsisten.
+4. Pertahankan exact-match untuk jawaban yang memiliki respons terkurasi. Tambahkan variasi alternatif yang telah diperiksa, dan gunakan `needs_review` untuk bentuk yang belum dapat dipetakan dengan aman.
+5. Tambahkan tes regresi untuk seluruh kombinasi jumlah (1/2/3 斤) × cabang harga (9/10 yuan), serta tes bahwa respons ambigu/tidak dikenal tidak memajukan giliran.
+
+### Batas pemeriksaan
+- Temuan berasal dari pembacaan struktur data dan alur engine; belum ada pengujian browser end-to-end.
+- Tidak ada perubahan pada dialog buah dalam addendum ini. Perubahan runtime ditunda sampai alur penyimpanan pilihan dan kalkulasi total dirancang sebagai satu kesatuan, agar tidak memperbaiki satu giliran sambil meninggalkan total akhir yang salah.
