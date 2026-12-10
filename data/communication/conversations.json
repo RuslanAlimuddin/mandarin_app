@@ -377,7 +377,7 @@
           "audio_text": "你要几斤",
           "response_input": {
             "instruction": "Tentukan jumlah apel yang ingin kamu beli.",
-            "placeholder": "Contoh: 我要两斤。",
+            "placeholder": "Contoh: 我要一斤、我要两斤 atau 我要三斤。 (1, 2, atau 3 斤).",
             "hints": [
               "Gunakan 我要 + jumlah + 斤。",
               "两斤 berarti dua 斤. Satu 斤 sama dengan 500 gram di Tiongkok daratan.",
@@ -443,7 +443,7 @@
             "hints": [
               "Untuk menawar, gunakan 可以便宜一点吗？ (Bisakah lebih murah sedikit?)",
               "Untuk menerima, gunakan 好，就按这个价格买。 (Baik, saya beli dengan harga ini.)",
-              "Perhatikan jumlah yang kamu pilih: satu 斤 atau dua 斤."
+              "Perhatikan jumlah yang kamu pilih: satu, dua, atau tiga 斤."
             ],
             "feedback_incorrect": "Gunakan ungkapan menerima harga atau meminta potongan harga dengan sopan.",
             "accepted_answers": [
