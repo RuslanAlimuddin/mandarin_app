@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Kategori semantik produktif terkurasi untuk validasi slot percakapan. Bukan pengganti kamus umum.",
+  "categories": [
+    {
+      "id": "drink_ready_to_consume",
+      "label": "Minuman siap diminum",
+      "status": "curated",
+      "terms": [
+        {
+          "hanzi": "水",
+          "meaning_id": "air",
+          "aliases": []
+        },
+        {
+          "hanzi": "茶",
+          "meaning_id": "teh",
+          "aliases": []
+        },
+        {
+          "hanzi": "咖啡",
+          "meaning_id": "kopi",
+          "aliases": []
+        },
+        {
+          "hanzi": "牛奶",
+          "meaning_id": "susu",
+          "aliases": []
+        },
+        {
+          "hanzi": "果汁",
+          "meaning_id": "jus",
+          "aliases": []
+        },
+        {
+          "hanzi": "豆浆",
+          "meaning_id": "susu kedelai",
+          "aliases": []
+        },
+        {
+          "hanzi": "蜂蜜水",
+          "meaning_id": "air madu",
+          "aliases": []
+        },
+        {
+          "hanzi": "奶茶",
+          "meaning_id": "teh susu",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "drink_base_or_ingredient",
+      "label": "Bahan atau dasar minuman",
+      "status": "curated",
+      "terms": [
+        {
+          "hanzi": "蜂蜜",
+          "meaning_id": "madu",
+          "aliases": []
+        },
+        {
+          "hanzi": "糖",
+          "meaning_id": "gula",
+          "aliases": []
+        },
+        {
+          "hanzi": "茶叶",
+          "meaning_id": "daun teh",
+          "aliases": []
+        },
+        {
+          "hanzi": "咖啡粉",
+          "meaning_id": "bubuk kopi",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "food_not_drink",
+      "label": "Makanan yang bukan minuman",
+      "status": "curated",
+      "terms": [
+        {
+          "hanzi": "米饭",
+          "meaning_id": "nasi",
+          "aliases": []
+        },
+        {
+          "hanzi": "面包",
+          "meaning_id": "roti",
+          "aliases": []
+        },
+        {
+          "hanzi": "苹果",
+          "meaning_id": "apel",
+          "aliases": []
+        },
+        {
+          "hanzi": "包子",
+          "meaning_id": "baozi",
+          "aliases": []
+        },
+        {
+          "hanzi": "肉",
+          "meaning_id": "daging",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "ambiguous_food_drink",
+      "label": "Makanan/minuman bergantung konteks",
+      "status": "review_required",
+      "terms": [
+        {
+          "hanzi": "汤",
+          "meaning_id": "sup",
+          "aliases": []
+        },
+        {
+          "hanzi": "粥",
+          "meaning_id": "bubur",
+          "aliases": []
+        }
+      ]
+    }
+  ],
+  "validation_policy": {
+    "exact_curated_match": "correct",
+    "known_other_category": "incorrect",
+    "unknown_term": "needs_review",
+    "pos_is_only_a_coarse_filter": true,
+    "raw_theme_is_not_a_semantic_truth_source": true
+  }
+}
