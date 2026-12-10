@@ -16,7 +16,8 @@
       ],
       "pattern_ids": [
         "p_basic_greeting",
-        "p_name"
+        "p_name",
+        "p_identity"
       ],
       "drill_ids": [
         "d_greet_1",
