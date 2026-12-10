@@ -46,6 +46,46 @@
           "hanzi": "奶茶",
           "meaning_id": "teh susu",
           "aliases": []
+        },
+        {
+          "hanzi": "矿泉水",
+          "meaning_id": "air mineral",
+          "aliases": []
+        },
+        {
+          "hanzi": "汽水",
+          "meaning_id": "minuman soda",
+          "aliases": []
+        },
+        {
+          "hanzi": "橙汁",
+          "meaning_id": "jus jeruk",
+          "aliases": []
+        },
+        {
+          "hanzi": "绿茶",
+          "meaning_id": "teh hijau",
+          "aliases": []
+        },
+        {
+          "hanzi": "红茶",
+          "meaning_id": "teh hitam",
+          "aliases": []
+        },
+        {
+          "hanzi": "开水",
+          "meaning_id": "air matang/mendidih",
+          "aliases": []
+        },
+        {
+          "hanzi": "酸奶",
+          "meaning_id": "yogurt",
+          "aliases": []
+        },
+        {
+          "hanzi": "饮料",
+          "meaning_id": "minuman",
+          "aliases": []
         }
       ]
     },
