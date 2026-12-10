@@ -1,53 +1,71 @@
 /* ═══════════════════════════════════════════════════════════════
-   shared/audio.js — Mandarin Interaktif (Tier 1)
-   Wrapper browser SpeechSynthesis API — 100% lokal/offline, tidak
-   butuh file rekaman, bisa menjangkau kalimat generatif Word Builder.
+   shared/audio.js — Mandarin Interaktif
+   Prioritas offline: Windows SAPI melalui server lokal yang dijalankan
+   oleh Buka_Mandarin_Offline.bat. Jika halaman dibuka langsung dari
+   file://, gunakan SpeechSynthesis browser (jika tersedia).
 
-   WAJIB dimuat SETELAH shared/core.js (butuh showToast) dan setelah
-   shared/pinyin.js, contoh urutan file yang dimuat:
+   Urutan script:
      1) shared/core.js
      2) shared/pinyin.js
      3) shared/audio.js
-
-   Tombol speaker SELALU tampil di UI, apapun kondisi voice-nya.
-   Toast error hanya muncul saat tombol diklik dan memang gagal —
-   bukan disembunyikan dari awal.
-
-   Kecepatan default LAMBAT (0.8x) dan RESET ke lambat setiap halaman
-   dibuka (sesuai keputusan: tidak disimpan ke localStorage).
 ═══════════════════════════════════════════════════════════════ */
 
 const AudioTTS = {
-  RATE_SLOW:   0.8,
+  RATE_SLOW: 0.8,
   RATE_NORMAL: 1.0,
-  rate:  0.8,   // selalu mulai dari lambat tiap page load
+  rate: 0.8,
   voice: null,
+  mode: 'auto',
 };
 
-/* ── CARI VOICE MANDARIN TERBAIK YANG TERSEDIA ─────────────── */
+function isMandarinLocalServer() {
+  return location.protocol === 'http:' &&
+    (location.hostname === '127.0.0.1' || location.hostname === 'localhost');
+}
+
 function pickMandarinVoice() {
   if (!('speechSynthesis' in window)) return null;
   const voices = window.speechSynthesis.getVoices() || [];
-  return voices.find(v => v.lang === 'zh-CN')
-      || voices.find(v => v.lang && v.lang.toLowerCase().startsWith('zh'))
-      || null;
+  return voices.find(v => v.lang === 'zh-CN') ||
+    voices.find(v => v.lang && v.lang.toLowerCase().startsWith('zh')) || null;
 }
 
-/* ── INIT: coba cari voice saat load, dan saat daftar voice siap ──
-   (di banyak browser, getVoices() kosong di awal lalu terisi async
-   lewat event 'voiceschanged') */
 function initAudioVoices() {
   if (!('speechSynthesis' in window)) return;
   AudioTTS.voice = pickMandarinVoice();
-  window.speechSynthesis.onvoiceschanged = () => {
-    AudioTTS.voice = pickMandarinVoice();
-  };
+  window.speechSynthesis.addEventListener
+    ? window.speechSynthesis.addEventListener('voiceschanged', () => {
+        AudioTTS.voice = pickMandarinVoice();
+      })
+    : window.speechSynthesis.addEventListener;
 }
 
-/* ── UCAPKAN TEKS (fungsi utama) ────────────────────────────── */
-function speak(text, opts = {}) {
+async function speak(text, opts = {}) {
   if (!text) return;
 
+  // Saat dibuka melalui peluncur, gunakan Microsoft Huihui via Windows SAPI.
+  // Ini menghindari ketergantungan pada voice Google Chrome yang online.
+  if (isMandarinLocalServer()) {
+    try {
+      const response = await fetch('/__tts/speak', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text: String(text),
+          rate: opts.rate || AudioTTS.rate
+        })
+      });
+      const result = await response.json();
+      if (!response.ok || !result.ok) {
+        showToast('⚠ Suara offline gagal: ' + (result.error || 'kesalahan layanan.'), 'error');
+      }
+    } catch (error) {
+      showToast('⚠ Layanan suara offline tidak aktif. Tutup halaman dan jalankan Buka_Mandarin_Offline.bat.', 'error');
+    }
+    return;
+  }
+
+  // Mode pembukaan HTML langsung: gunakan voice browser jika tersedia.
   if (!('speechSynthesis' in window)) {
     showToast('⚠ Browser tidak mendukung Text-to-Speech.', 'error');
     return;
@@ -55,32 +73,23 @@ function speak(text, opts = {}) {
 
   const voice = AudioTTS.voice || pickMandarinVoice();
   if (!voice) {
-    // Tetap lanjut coba bicara pakai voice default browser (mungkin
-    // aksennya kurang pas), tapi beri tahu penggunanya.
-    showToast('⚠ Voice Mandarin tidak ditemukan di perangkat ini.', 'error');
+    showToast('⚠ Voice Mandarin browser tidak tersedia. Buka aplikasi melalui Buka_Mandarin_Offline.bat untuk memakai Microsoft Huihui.', 'error');
+    return;
   }
 
-  // Hentikan ucapan sebelumnya supaya tidak menumpuk kalau diklik cepat
   window.speechSynthesis.cancel();
-
-  const utter = new SpeechSynthesisUtterance(text);
+  const utter = new SpeechSynthesisUtterance(String(text));
   utter.lang = 'zh-CN';
   utter.rate = opts.rate || AudioTTS.rate;
-  if (voice) utter.voice = voice;
-
-  utter.onerror = (e) => {
-    // 'interrupted' terjadi karena cancel() kita sendiri di atas — bukan error asli
-    if (e.error !== 'interrupted') {
-      showToast('⚠ Gagal memutar suara.', 'error');
-    }
+  utter.voice = voice;
+  utter.onerror = event => {
+    if (event.error !== 'interrupted') showToast('⚠ Gagal memutar suara.', 'error');
   };
-
   window.speechSynthesis.speak(utter);
 }
 
-/* ── TOGGLE KECEPATAN LAMBAT ↔ NORMAL ───────────────────────── */
 function toggleAudioRate() {
-  AudioTTS.rate = (AudioTTS.rate === AudioTTS.RATE_SLOW)
+  AudioTTS.rate = AudioTTS.rate === AudioTTS.RATE_SLOW
     ? AudioTTS.RATE_NORMAL
     : AudioTTS.RATE_SLOW;
 
