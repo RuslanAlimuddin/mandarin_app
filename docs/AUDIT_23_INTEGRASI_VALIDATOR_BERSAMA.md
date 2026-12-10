@@ -6,7 +6,8 @@ Branch acuan `main`: tidak diubah.
 
 ## Perubahan implementasi
 
-Commit: `72becf76706e24230aeb44ac32662e0c5cf5154a`
+Commit implementasi: `72becf76706e24230aeb44ac32662e0c5cf5154a`  
+Commit perbaikan sintaks: `b6189d5b99eb1ac2f9bacdb4fb51c35ee4357d52`
 
 File yang diubah: `communication/engine.js`.
 
@@ -42,10 +43,12 @@ Validasi bahwa sebuah jawaban cocok dengan slot semantik tidak otomatis memberi 
 
 ## Status pengujian
 
-- Perubahan kode dan diff commit telah diperiksa.
+- Sintaks seluruh `communication/engine.js` berhasil dikompilasi dalam JavaScript isolate setelah perbaikan penutupan fungsi.
+- Helper semantik bersama lulus 6 kasus fixture dalam JavaScript isolate: kategori benar, kategori bahan, makanan, ambigu, istilah belum dikenal, dan jawaban kosong.
+- Diff commit telah diperiksa.
 - **Belum** diklaim lulus Node.js atau browser.
 - **Belum** diklaim teruji pada perangkat offline.
-- Fixture untuk membuktikan fallback semantik baru masih perlu dibuat.
+- Uji fixture helper tidak menjalankan UI percakapan end-to-end; cabang fallback netral dan perpindahan giliran masih perlu diuji melalui UI.
 - Perlu uji regresi agar follow-up eksplisit dan alur percakapan yang tidak memakai semantic slot tidak berubah.
 
 ## Langkah berikutnya — Audit 24
