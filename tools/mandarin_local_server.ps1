@@ -130,10 +130,12 @@ try {
             }
 
             if ($method -eq 'GET' -and $requestPath -eq '/__tts/status') {
+                $voiceName = $null
+                if ($mandarinVoice) { $voiceName = $mandarinVoice.GetDescription() }
                 Send-Json $stream 200 @{
                     ok = $true
                     voiceAvailable = [bool]$mandarinVoice
-                    voice = if ($mandarinVoice) { $mandarinVoice.GetDescription() } else { $null }
+                    voice = $voiceName
                 }
                 continue
             }
