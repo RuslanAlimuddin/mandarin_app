@@ -20,7 +20,7 @@ body{background:var(--bg-dark);color:var(--text-main)}
 /* Hanzi dibuat normal (tidak bold) dan font dapat dipilih secara lokal. */
 .hanzi-font-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:11px 13px;border:1px solid var(--border-gold);border-radius:12px;background:var(--bg-card)}
 .hanzi-font-toolbar label{font-weight:600;color:var(--text-main)}
-.hanzi-font-toolbar select{max-width:100%;padding:9px 11px;border:1px solid var(--border-gold);border-radius:9px;background:var(--bg-input);color:var(--text-main);font:inherit}
+.hanzi-font-toolbar select{max-width:100%;padding:9px 11px;border:1px solid var(--border-gold);border-radius:9px;background:var(--bg-input);color:var(--text-main);font:inherit}.hanzi-size-controls{display:flex;align-items:center;gap:6px}.hanzi-size-controls button{min-width:38px;min-height:38px;border:1px solid var(--border-gold);border-radius:9px;background:var(--bg-card2);color:var(--gold);font-size:1.15rem;font-weight:700;cursor:pointer}.hanzi-size-controls button:focus-visible,.hanzi-font-toolbar select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.hanzi-size-controls output{min-width:54px;text-align:center;color:var(--text-main);font-variant-numeric:tabular-nums}#practice-content .hanzi{font-size:var(--hanzi-display-size,2rem);line-height:1.65;overflow-wrap:anywhere}.limited-translation-source{font-size:var(--hanzi-popup-size,1.6rem)}
 .hanzi-font-preview{font-size:1.45rem;color:var(--gold);margin-left:auto}
 #practice-content .hanzi,.limited-translation-source,.limited-translation-phrase strong{font-weight:400!important}
 body[data-hanzi-font="sans"] #practice-content .hanzi,body[data-hanzi-font="sans"] .limited-translation-source,body[data-hanzi-font="sans"] .limited-translation-phrase strong,body[data-hanzi-font="sans"] .hanzi-font-preview{font-family:"Microsoft YaHei","微软雅黑","Noto Sans CJK SC","Source Han Sans SC",sans-serif}
@@ -42,12 +42,18 @@ body[data-hanzi-font="brush"] #practice-content .hanzi,body[data-hanzi-font="bru
 .limited-translation-phrase{padding:9px 0;border-top:1px solid var(--border);display:grid;gap:3px}
 .limited-translation-footer{border-top:1px solid var(--border);padding-top:12px}
 @media(max-width:520px){.limited-translation-dialog{width:calc(100vw - 28px);padding:14px;max-height:82vh}}
-</style></head><body><div id="toast-wrap" class="toast-wrap" aria-live="polite" aria-atomic="false"></div><div class="practice-wrap"><header class="practice-top"><a class="practice-brand" href="index.html">← Mandarin Interaktif</a><span id="save-status" class="muted">Progres disimpan lokal</span></header><div id="loading" class="content-card">Memuat materi latihan…</div><div id="app-shell" hidden><nav class="practice-nav" aria-label="Navigasi latihan"><button data-mode="home" class="active">Mulai Berlatih</button><button data-mode="chunks">Ungkapan</button><button data-mode="patterns">Pola Kalimat</button><button data-mode="drills">Tanya-Jawab</button><button data-mode="listening">Listening</button><button data-mode="conversations">Percakapan</button></nav><div class="hanzi-font-toolbar"><label for="hanzi-font-select">Jenis huruf Hanzi</label><select id="hanzi-font-select" aria-label="Pilih jenis huruf Hanzi"><option value="sans">1. Sans modern — tegas & sederhana</option><option value="serif">2. Serif — bentuk klasik</option><option value="kai">3. Kai — gaya tulisan tegak</option><option value="brush">4. Brush — gaya kaligrafi</option></select><span class="hanzi-font-preview" aria-hidden="true">永和中</span></div><main id="practice-content" aria-live="polite"></main></div></div><script src="shared/core.js"></script><script src="shared/pinyin.js"></script><script src="shared/audio.js"></script><script src="communication/validator.js"></script><script src="communication/fruit-pricing.js"></script><script src="communication/limited-translation.js"></script><script src="communication/engine.js"></script><script>
+</style></head><body><div id="toast-wrap" class="toast-wrap" aria-live="polite" aria-atomic="false"></div><div class="practice-wrap"><header class="practice-top"><a class="practice-brand" href="index.html">← Mandarin Interaktif</a><span id="save-status" class="muted">Progres disimpan lokal</span></header><div id="loading" class="content-card">Memuat materi latihan…</div><div id="app-shell" hidden><nav class="practice-nav" aria-label="Navigasi latihan"><button data-mode="home" class="active">Mulai Berlatih</button><button data-mode="chunks">Ungkapan</button><button data-mode="patterns">Pola Kalimat</button><button data-mode="drills">Tanya-Jawab</button><button data-mode="listening">Listening</button><button data-mode="conversations">Percakapan</button></nav><div class="hanzi-font-toolbar"><label for="hanzi-font-select">Jenis huruf Hanzi</label><select id="hanzi-font-select" aria-label="Pilih jenis huruf Hanzi"><option value="sans">1. Sans modern — tegas & sederhana</option><option value="serif">2. Serif — bentuk klasik</option><option value="kai">3. Kai — gaya tulisan tegak</option><option value="brush">4. Brush — gaya kaligrafi</option></select><span class="hanzi-font-preview" aria-hidden="true">永和中</span><div class="hanzi-size-controls" role="group" aria-label="Ukuran Hanzi"><button type="button" id="hanzi-size-down" aria-label="Perkecil Hanzi">−</button><output id="hanzi-size-value" for="hanzi-size-down hanzi-size-up">32 px</output><button type="button" id="hanzi-size-up" aria-label="Perbesar Hanzi">+</button><select id="hanzi-size-select" aria-label="Pilih ukuran Hanzi"><option value="24">24 px</option><option value="28">28 px</option><option value="32" selected>32 px</option><option value="36">36 px</option><option value="42">42 px</option><option value="48">48 px</option><option value="56">56 px</option><option value="64">64 px</option></select></div></div><main id="practice-content" aria-live="polite"></main></div></div><script src="shared/core.js"></script><script src="shared/pinyin.js"></script><script src="shared/audio.js"></script><script src="communication/validator.js"></script><script src="communication/fruit-pricing.js"></script><script src="communication/limited-translation.js"></script><script src="communication/engine.js"></script><script>
 (() => {
 'use strict';
 const select = document.getElementById('hanzi-font-select');
 if (!select) return;
 const key = 'mandarin_hanzi_font_v1';
+const sizeKey = 'mandarin_hanzi_size_v1';
+const sizeSelect = document.getElementById('hanzi-size-select');
+const sizeValue = document.getElementById('hanzi-size-value');
+const sizeDown = document.getElementById('hanzi-size-down');
+const sizeUp = document.getElementById('hanzi-size-up');
+const sizes = [24,28,32,36,42,48,56,64];
 const allowed = new Set(['sans','serif','kai','brush']);
 let saved = 'sans';
 try { const value = localStorage.getItem(key); if (allowed.has(value)) saved = value; } catch (_) {}
@@ -59,6 +65,23 @@ function apply(value) {
 }
 apply(saved);
 select.addEventListener('change', () => apply(select.value));
+function applySize(raw) {
+  const requested = Number(raw);
+  const size = sizes.includes(requested) ? requested : 32;
+  document.documentElement.style.setProperty('--hanzi-display-size', size + 'px');
+  document.documentElement.style.setProperty('--hanzi-popup-size', Math.max(26, size) + 'px');
+  if (sizeSelect) sizeSelect.value = String(size);
+  if (sizeValue) sizeValue.textContent = size + ' px';
+  if (sizeDown) sizeDown.disabled = size === sizes[0];
+  if (sizeUp) sizeUp.disabled = size === sizes[sizes.length - 1];
+  try { localStorage.setItem(sizeKey, String(size)); } catch (_) {}
+}
+let savedSize = 32;
+try { const stored = Number(localStorage.getItem(sizeKey)); if (sizes.includes(stored)) savedSize = stored; } catch (_) {}
+applySize(savedSize);
+if (sizeSelect) sizeSelect.addEventListener('change', () => applySize(sizeSelect.value));
+if (sizeDown) sizeDown.addEventListener('click', () => applySize(sizes[Math.max(0, sizes.indexOf(Number(sizeSelect.value)) - 1)]));
+if (sizeUp) sizeUp.addEventListener('click', () => applySize(sizes[Math.min(sizes.length - 1, sizes.indexOf(Number(sizeSelect.value)) + 1)]));
 })();
 </script>
 </body></html>
