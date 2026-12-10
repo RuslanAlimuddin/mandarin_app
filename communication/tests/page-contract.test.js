@@ -1,0 +1,42 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const read=p=>fs.readFileSync(require.resolve(p),'utf8');
+const html=read('../../latihan.html');
+const engine=read('../engine.js');
+const conversations=JSON.parse(read('../../data/communication/conversations.json'));
+const drills=JSON.parse(read('../../data/communication/drills.json'));
+const semantic=JSON.parse(read('../../data/communication/semantic_categories.json'));
+
+assert.match(html,/<div id="toast-wrap" class="toast-wrap"/,'latihan.html must provide toast container used by shared/core.js');
+const scripts=[...html.matchAll(/<script src="([^"]+)"/g)].map(x=>x[1]);
+assert.ok(scripts.indexOf('communication/validator.js')>=0,'validator script must be loaded');
+assert.ok(scripts.indexOf('communication/validator.js')<scripts.indexOf('communication/engine.js'),'validator must load before engine');
+for(const file of ['shared/core.js','shared/pinyin.js','shared/audio.js','communication/fruit-pricing.js','communication/engine.js'])assert.ok(scripts.includes(file),'missing local script '+file);
+for(const name of ['chunks','patterns','drills','conversations','curriculum','semantic_categories'])assert.ok(engine.includes("'"+name+"'"),'engine data dependency missing '+name);
+
+const drillIds=new Set(drills.items.map(x=>x.id));
+const categoryIds=new Set(semantic.categories.map(x=>x.id));
+for(const c of conversations.items){
+ assert.ok(Array.isArray(c.turns)&&c.turns.length>0,c.id+': conversation must have turns');
+ for(const [i,t] of c.turns.entries()){
+  for(const id of t.expected_user_response_ids||[])assert.ok(drillIds.has(id),c.id+' turn '+i+': missing drill '+id);
+  const cfg=t.response_input;
+  if(!cfg)continue;
+  assert.ok(Array.isArray(cfg.accepted_answers)&&cfg.accepted_answers.length,c.id+' turn '+i+': response input needs accepted answers');
+  if(cfg.validation?.type==='semantic_slot'){
+   assert.ok(categoryIds.has(cfg.validation.category_id),c.id+' turn '+i+': missing semantic category');
+   const category=semantic.categories.find(x=>x.id===cfg.validation.category_id);
+   for(const a of cfg.accepted_answers){
+    const normalized=String(a.hanzi||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'');
+    const prefix=cfg.validation.prefix;
+    assert.ok(normalized.startsWith(prefix),c.id+' turn '+i+': explicit answer violates semantic prefix: '+a.hanzi);
+    const suffix=normalized.slice(prefix.length);
+    assert.ok(category.terms.some(x=>x.hanzi===suffix||(x.aliases||[]).includes(suffix)),c.id+' turn '+i+': explicit answer not in curated category: '+a.hanzi);
+    assert.ok(a.followup&&a.followup.hanzi,c.id+' turn '+i+': explicit answer lacks follow-up: '+a.hanzi);
+   }
+  }
+ }
+}
+assert.match(engine,/const neutralFollowup=cfg\.semantic_fallback_followup\|\|\{hanzi:'好的。'/,'semantic fallback must remain neutral and configurable');
+console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, and explicit semantic answers.');
