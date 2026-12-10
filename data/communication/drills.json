@@ -201,7 +201,9 @@
         }
       ],
       "hint": "Mulai dengan 我是…人。",
-      "pattern_ids": [],
+      "pattern_ids": [
+        "p_identity"
+      ],
       "chunk_ids": [
         "intro_country"
       ],
