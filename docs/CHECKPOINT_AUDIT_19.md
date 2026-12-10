@@ -143,3 +143,27 @@ Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `acce
 - Delapan jawaban minuman yang telah dikurasi tetap tersedia.
 - Handler engine memanggil validator saat pencocokan persis gagal dan membedakan tampilan `needs_review`.
 - Belum menjalankan browser end-to-end. Uji otomatis validator murni yang sudah ada sebelumnya tidak menguji seluruh interaksi DOM dialog.
+
+
+## Addendum 5 — Pemeriksaan integrasi validator dan umpan balik (2026-12-10)
+
+### Pemeriksaan integrasi
+- Halaman aktif latihan adalah `latihan.html`; pohon repo tidak menunjukkan halaman komunikasi terpisah.
+- Urutan script pada `latihan.html` sudah benar: `communication/validator.js` dimuat sebelum `communication/engine.js`.
+- `engine.js` memuat enam berkas data melalui `Promise.all`, termasuk `semantic_categories.json`; sehingga `S.data.semantic_categories` tersedia setelah proses pemuatan berhasil dan sebelum UI latihan dirender.
+- Validasi percakapan dijalankan hanya setelah pencocokan jawaban kurasi gagal; jawaban semantik yang belum memiliki respons lanjutan tetap tidak memajukan dialog.
+
+### Temuan dan perbaikan
+- Ditemukan kekurangan tampilan: handler sudah memberi class `needs-review`, tetapi stylesheet `latihan.html` belum mendefinisikan class tersebut.
+- Ditambahkan gaya visual khusus untuk status perlu ditinjau agar tidak terlihat sama dengan jawaban salah.
+- File: `latihan.html`.
+- Commit: `980a72a4f820ba7b5a829a777cc9e6cc24e2fb12`.
+
+### Batas kompatibilitas dan pengujian
+- Kode memakai fitur JavaScript modern, termasuk optional chaining dan Unicode property escapes. Browser lama yang belum mendukung sintaks tersebut dapat gagal menjalankan validator; belum dilakukan uji pada browser/perangkat pengguna.
+- Pemeriksaan ini membaca sumber dan urutan pemuatan. Belum ada klaim bahwa browser end-to-end, audio, atau mode offline telah diuji.
+- Tes `communication/tests/validator.test.js` mencakup 10 skenario validator murni yang sudah didefinisikan, tetapi tidak menguji integrasi DOM dan pemuatan halaman.
+
+### Langkah berikutnya
+- Audit setiap slot pada `c_shop_fruit` dan rancang kategori/aturan khusus untuk barang, kuantitas, negosiasi harga, konfirmasi, serta pembayaran.
+- Jangan memakai satu validator semantik generik untuk seluruh dialog; setiap slot harus dibatasi pada struktur, nilai, dan respons lanjutan yang memang dikurasi.
