@@ -18,10 +18,6 @@ body{background:var(--bg-dark);color:var(--text-main)}
 .needs-review{background:#382f1a;color:#e8ca7a;border-color:#725b26}
 .page-subtitle,.muted,.speaker{color:var(--text-dim)}
 /* Hanzi dibuat normal (tidak bold) dan font dapat dipilih secara lokal. */
-@font-face{font-family:"NotoSansSCLocal";src:url("assets/fonts/NotoSansSC-Local.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
-@font-face{font-family:"NotoSerifSCLocal";src:url("assets/fonts/NotoSerifSC-Local.woff2") format("woff2");font-style:normal;font-weight:200 900;font-display:swap}
-@font-face{font-family:"LXGWWenKaiLiteLocal";src:url("assets/fonts/LXGWWenKaiLite-Local.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:"MaShanZhengLocal";src:url("assets/fonts/MaShanZheng-Simplified-Chinese.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 .hanzi-font-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:11px 13px;border:1px solid var(--border-gold);border-radius:12px;background:var(--bg-card)}
 .hanzi-font-toolbar label{font-weight:600;color:var(--text-main)}
 .hanzi-font-toolbar select{max-width:100%;padding:9px 11px;border:1px solid var(--border-gold);border-radius:9px;background:var(--bg-input);color:var(--text-main);font:inherit}.hanzi-size-controls{display:flex;align-items:center;gap:6px}.hanzi-size-controls button{min-width:38px;min-height:38px;border:1px solid var(--border-gold);border-radius:9px;background:var(--bg-card2);color:var(--gold);font-size:1.15rem;font-weight:700;cursor:pointer}.hanzi-size-controls button:focus-visible,.hanzi-font-toolbar select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.hanzi-size-controls output{min-width:54px;text-align:center;color:var(--text-main);font-variant-numeric:tabular-nums}#practice-content .hanzi{font-size:var(--hanzi-display-size,2rem);line-height:1.65;overflow-wrap:anywhere}.limited-translation-source{font-size:var(--hanzi-popup-size,1.6rem)}
@@ -63,6 +59,7 @@ let saved = 'sans';
 try { const value = localStorage.getItem(key); if (allowed.has(value)) saved = value; } catch (_) {}
 function apply(value) {
   const font = allowed.has(value) ? value : 'sans';
+  document.documentElement.dataset.hanziFont = font;
   document.body.dataset.hanziFont = font;
   select.value = font;
   try { localStorage.setItem(key, font); } catch (_) {}
