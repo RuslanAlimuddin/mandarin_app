@@ -59,6 +59,7 @@ Jangan menambah istilah hanya demi memaksa fallback. Saat perlu, buat fixture di
 
 - Sintaks `communication/engine.js`: PASS dalam JavaScript isolate.
 - Kontrak halaman dan data: PASS dalam JavaScript isolate.
+- Mesin settlement buah: 6 kombinasi jumlah 1/2/3 斤 × harga 9/10 yuan per 斤 menghasilkan total dan kalimat Mandarin yang sesuai.
 - Test evaluator Audit 24: 7 kasus evaluator + pemeriksaan kontrak fallback sebelumnya lulus dalam JavaScript isolate.
 - Test validator lama: 10 kasus sebelumnya lulus dalam JavaScript isolate.
 - Bukan klaim Node.js CLI, GitHub Actions, atau browser end-to-end.
@@ -66,6 +67,6 @@ Jangan menambah istilah hanya demi memaksa fallback. Saat perlu, buat fixture di
 ## Langkah berikutnya — Audit 26
 
 1. Buat fixture dialog khusus untuk menguji jawaban kategori baru yang tidak ada di accepted_answers.
-2. Uji kedua cabang tawar-menawar harga dan hasil settlement buah (1/2/3 斤; 9/10 yuan per 斤).
+2. Uji alur integrasi percakapan buah dari pilihan jumlah dan keputusan tawar-menawar hingga settlement; perhitungan settlement terisolasi sudah lulus 6 kombinasi.
 3. Periksa pemuatan halaman dari localhost tanpa internet dan jalur saat SpeechSynthesis tidak tersedia.
 4. Setelah tersedia perangkat/browser nyata, lakukan satu uji manual terarah; hindari mengulang semua tes yang sudah lulus.
