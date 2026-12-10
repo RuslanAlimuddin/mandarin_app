@@ -138,13 +138,34 @@ function show(text) {
 function init(root) {
   if (!root || root.dataset.translationBound === 'true') return;
   root.dataset.translationBound = 'true';
+  const selector = '.hanzi:not(.user-entered), .formula, .hint, .example-answer';
+  const prepare = node => {
+    if (!node || node.nodeType !== 1) return;
+    if (node.matches(selector) && !node.closest('.user-entered')) {
+      node.tabIndex = 0;
+      node.setAttribute('role', 'button');
+      node.setAttribute('aria-label', 'Lihat terjemahan: ' + node.textContent.trim());
+    }
+    node.querySelectorAll(selector).forEach(item => {
+      if (!item.closest('.user-entered')) {
+        item.tabIndex = 0;
+        item.setAttribute('role', 'button');
+        item.setAttribute('aria-label', 'Lihat terjemahan: ' + item.textContent.trim());
+      }
+    });
+  };
+  prepare(root);
+  if (typeof MutationObserver === 'function') {
+    const observer = new MutationObserver(records => records.forEach(record => record.addedNodes.forEach(prepare)));
+    observer.observe(root, { childList: true, subtree: true });
+  }
   root.addEventListener('click', event => {
-    const target = event.target.closest('.hanzi:not(.user-entered)');
-    if (target && root.contains(target)) show(target.textContent);
+    const target = event.target.closest(selector);
+    if (target && root.contains(target) && !target.closest('.user-entered')) show(target.textContent);
   });
   root.addEventListener('keydown', event => {
-    const target = event.target.closest('.hanzi:not(.user-entered)');
-    if (target && root.contains(target) && (event.key === 'Enter' || event.key === ' ')) {
+    const target = event.target.closest(selector);
+    if (target && root.contains(target) && !target.closest('.user-entered') && (event.key === 'Enter' || event.key === ' ')) {
       event.preventDefault();
       show(target.textContent);
     }
