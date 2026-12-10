@@ -381,7 +381,7 @@
             "hints": [
               "Gunakan 我要 + jumlah + 斤。",
               "两斤 berarti dua 斤. Satu 斤 sama dengan 500 gram di Tiongkok daratan.",
-              "Contoh: 我要两斤。"
+              "Contoh: 我要一斤、我要两斤 atau 我要三斤。"
             ],
             "feedback_incorrect": "Jawaban belum cocok. Perhatikan pola kalimat dan coba lagi.",
             "accepted_answers": [
