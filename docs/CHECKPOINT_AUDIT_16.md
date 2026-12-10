@@ -58,7 +58,7 @@ Hitungan data saat audit:
 
 UI saat ini menampilkan empat mode: Ungkapan, Pola Kalimat, Tanya-Jawab, Percakapan. Kosakata Produktif belum menjadi mode tersendiri; dialog contoh dan percakapan dua arah belum dipisah secara konseptual di UI.
 
-Temuan referensi: chunk `intro_country` merujuk `p_identity`, tetapi ID pola itu tidak ditemukan. Ini perlu diperbaiki setelah maksud konten diverifikasi.
+Temuan referensi yang ditemukan saat audit awal: chunk `intro_country` merujuk `p_identity`, tetapi ID pola itu tidak ditemukan. **Sudah diperbaiki** dengan menambahkan pola `p_identity` (Subjek + 是 + negara + 人), menghubungkannya ke drill `d_country_1`, dan memasukkannya ke kurikulum `starter_01`.
 
 ### Uji kasus minuman
 - Drill `d_want_1` menerima susu (牛奶), tetapi tidak madu (蜂蜜).
