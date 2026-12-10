@@ -144,17 +144,17 @@
     },
     {
       "id": "d_want_2",
-      "prompt_hanzi": "Bagaimana mengatakan “Saya ingin makan nasi”?",
-      "prompt_pinyin": "Wǒ xiǎng chī mǐfàn.",
-      "prompt_meaning": "Terjemahkan ke Mandarin.",
+      "prompt_hanzi": "你想吃什么？",
+      "prompt_pinyin": "Nǐ xiǎng chī shénme?",
+      "prompt_meaning": "Kamu ingin makan apa?",
       "expected_answers": [
         {
           "text": "我想吃米饭",
           "normalized": "我想吃米饭",
-          "note": "Susunan: 我 + 想 + 吃 + 米饭."
+          "note": "Contoh jawaban; pengguna dapat mengganti objek dengan makanan lain yang terdaftar."
         }
       ],
-      "hint": "Gunakan 想 sebelum kata kerja 吃.",
+      "hint": "Gunakan 我想吃 + nama makanan. Contoh: 我想吃米饭、我想吃面包。",
       "pattern_ids": [
         "p_want"
       ],
@@ -163,8 +163,15 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Tepat.",
-      "feedback_incorrect": "Susun: 我 + 想 + 吃 + 米饭。"
+      "feedback_correct": "Benar. Pola 我想吃 dapat digunakan dengan berbagai makanan yang sesuai.",
+      "feedback_incorrect": "Gunakan pola 我想吃 + makanan yang sesuai.",
+      "validation": {
+        "type": "semantic_slot",
+        "prefix": "我想吃",
+        "category_id": "food_not_drink",
+        "unknown_policy": "needs_review",
+        "max_suffix_chars": 8
+      }
     },
     {
       "id": "d_where_1",
