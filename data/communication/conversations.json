@@ -185,6 +185,48 @@
                   "我想喝一杯果汁。",
                   "我要一杯果汁。"
                 ]
+              },
+              {
+                "hanzi": "我想喝豆浆。",
+                "pinyin": "Wǒ xiǎng hē dòujiāng.",
+                "meaning": "Saya ingin minum susu kedelai.",
+                "followup": {
+                  "hanzi": "好的，一杯豆浆。",
+                  "pinyin": "Hǎo de, yì bēi dòujiāng.",
+                  "meaning": "Baik, satu gelas susu kedelai."
+                },
+                "accepted_forms": [
+                  "我想喝一杯豆浆。",
+                  "我要一杯豆浆。"
+                ]
+              },
+              {
+                "hanzi": "我想喝蜂蜜水。",
+                "pinyin": "Wǒ xiǎng hē fēngmìshuǐ.",
+                "meaning": "Saya ingin minum air madu.",
+                "followup": {
+                  "hanzi": "好的，一杯蜂蜜水。",
+                  "pinyin": "Hǎo de, yì bēi fēngmìshuǐ.",
+                  "meaning": "Baik, satu gelas air madu."
+                },
+                "accepted_forms": [
+                  "我想喝一杯蜂蜜水。",
+                  "我要一杯蜂蜜水。"
+                ]
+              },
+              {
+                "hanzi": "我想喝奶茶。",
+                "pinyin": "Wǒ xiǎng hē nǎichá.",
+                "meaning": "Saya ingin minum teh susu.",
+                "followup": {
+                  "hanzi": "好的，一杯奶茶。",
+                  "pinyin": "Hǎo de, yì bēi nǎichá.",
+                  "meaning": "Baik, satu gelas teh susu."
+                },
+                "accepted_forms": [
+                  "我想喝一杯奶茶。",
+                  "我要一杯奶茶。"
+                ]
               }
             ]
           }
