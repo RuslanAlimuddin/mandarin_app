@@ -1,0 +1,50 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+require('../validator.js');
+const source=fs.readFileSync(require.resolve('../engine.js'),'utf8');
+const start=source.indexOf('const normalizeAnswer=');
+const end=source.indexOf(';const evaluateAnswer=',start);
+assert.ok(start>=0&&end>start,'production answer helpers must exist');
+const helpers=source.slice(start,end);
+const S={data:{semantic_categories:{categories:[
+{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶'},{hanzi:'水'},{hanzi:'柠檬水'}]},
+{id:'drink_base_or_ingredient',status:'curated',terms:[{hanzi:'蜂蜜'}]},
+{id:'ambiguous_food_drink',status:'review_required',terms:[{hanzi:'汤'}]}
+]}}};
+const api=new Function('window','S',`const normalizeAnswer=undefined; return (function(){${helpers}; return {normalizeAnswer,findAcceptedAnswer,evaluateSemanticResponse};})();`)(
+ {MandarinSemanticValidator:globalThis.MandarinSemanticValidator},S);
+const cfg={
+ accepted_answers:[
+ {hanzi:'我想喝茶。',followup:{hanzi:'好的，一杯茶。'}},
+ {hanzi:'我想喝水。',followup:{hanzi:'好的，一杯水。'}}
+ ],
+ validation:{type:'semantic_slot',prefix:'我想喝',category_id:'drink_ready_to_consume',max_suffix_chars:8}
+};
+const neutral={hanzi:'好的。',pinyin:'Hǎo de.',meaning:'Baik.'};
+function submit(value){
+ const chosen=api.findAcceptedAnswer(cfg,value);
+ if(chosen)return {advanced:true,followup:chosen.followup,source:'explicit'};
+ const result=api.evaluateSemanticResponse(cfg,value);
+ if(result.status==='correct')return {advanced:true,followup:neutral,source:'semantic'};
+ return {advanced:false,status:result.status,reason:result.reason};
+}
+const explicit=submit('我想喝茶。');
+assert.equal(explicit.advanced,true);
+assert.equal(explicit.source,'explicit');
+assert.equal(explicit.followup.hanzi,'好的，一杯茶。','curated follow-up must be preserved');
+const semantic=submit('我想喝柠檬水。');
+assert.equal(semantic.advanced,true,'new but curated category term should advance');
+assert.equal(semantic.source,'semantic');
+assert.equal(semantic.followup.hanzi,'好的。','new semantic answer must use neutral fallback');
+assert.equal(submit('我想喝蜂蜜').advanced,false,'ingredient is not a ready-to-drink beverage');
+const unknown=submit('我想喝可乐');
+assert.equal(unknown.advanced,false);
+assert.equal(unknown.status,'needs_review');
+assert.equal(unknown.reason,'unknown_term');
+const ambiguous=submit('我想喝汤');
+assert.equal(ambiguous.advanced,false);
+assert.equal(ambiguous.status,'needs_review');
+assert.equal(ambiguous.reason,'ambiguous_category');
+assert.equal(submit('我想喝米饭').advanced,false);
+console.log('PASS: explicit follow-up, new curated semantic term + neutral follow-up, wrong category, unknown, ambiguous; only valid answers advance.');
