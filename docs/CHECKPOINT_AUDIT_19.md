@@ -223,3 +223,29 @@ Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `acce
 ### Langkah berikutnya
 - Uji integrasi browser untuk kedua cabang harga × tiga kuantitas, lalu periksa apakah tampilan riwayat dialog menunjukkan total akhir tepat satu kali.
 - Setelah alur harga stabil, lanjutkan audit bahasa dan validasi variasi jawaban per-slot untuk buah, tanpa menerima kalimat yang tidak memiliki respons lanjutan terkurasi.
+
+
+## Addendum 8 — Variasi jawaban alami dan validasi dialog buah (2026-12-10)
+
+### Perubahan
+- Memperluas variasi jawaban terkurasi pada lima giliran input skenario `c_shop_fruit`: membeli apel/bertanya harga, memilih kuantitas, menawar atau menerima harga, mengonfirmasi kesepakatan, dan membayar.
+- Variasi mencakup bentuk seperti `我想买苹果，多少钱一斤？`, `我想要两斤。`, `能不能便宜一点？`, `没问题。`, `我用微信支付。`, dan `我用现金付。`.
+- Setiap bentuk yang diterima tetap diarahkan ke jawaban penjual yang sudah dikurasi. Tidak ada fuzzy matching atau penerimaan bebas yang bisa membuat dialog maju tanpa respons yang sesuai.
+- Engine kini menampilkan kembali teks yang benar-benar diketik pengguna. Pinyin hanya ditampilkan bila input sama dengan bentuk kanonis, agar pinyin kanonis tidak salah ditempel pada variasi lain.
+- Jumlah varian yang terdaftar dan diperiksa: 53 bentuk termasuk bentuk kanonis, tersebar pada lima giliran input.
+
+### Pemeriksaan
+- JSON percakapan berhasil diparse.
+- Pemeriksaan setiap bentuk: tidak kosong, tidak duplikat setelah normalisasi, dan setiap jawaban memiliki follow-up penjual terkurasi.
+- Pemeriksaan enam contoh variasi utama berhasil.
+- Pemeriksaan bahwa giliran kuantitas tidak menyebut total sebelum negosiasi berhasil.
+- Ditambahkan `communication/tests/conversation-validation.test.js` untuk pemeriksaan regresi variasi dan cakupan follow-up.
+- Pemeriksaan logika dilakukan terhadap isi berkas yang diambil dari branch. Skrip Node belum dijalankan di browser/perangkat pengguna; belum ada uji end-to-end.
+
+### Catatan kualitas
+- Variasi yang diterima sengaja dibatasi pada ungkapan yang wajar dan memiliki respons penjual yang telah ditentukan.
+- Jawaban yang secara linguistik mungkin benar tetapi belum terdaftar masih ditolak pada skenario buah. Ini lebih aman daripada menganggap semua kalimat yang mirip pasti cocok dengan cabang dialog.
+
+### Langkah berikutnya
+- Audit percakapan lain dengan metode yang sama: cakupan variasi yang wajar, follow-up yang cocok, dan tidak ada respons yang memajukan alur secara keliru.
+- Setelah itu audit kesesuaian antara dialog, pola kalimat, drills, dan kurikulum.
