@@ -269,7 +269,11 @@
                 "accepted_forms": [
                   "不要",
                   "不要加糖。",
-                  "不要加糖"
+                  "不要加糖",
+                  "不用了。",
+                  "不用了",
+                  "不加糖。",
+                  "不加糖"
                 ],
                 "pinyin": "Bú yào.",
                 "meaning": "Tidak, tidak perlu gula.",
@@ -577,7 +581,8 @@
                   "我用现金支付。",
                   "我付现金吧。",
                   "我用现金付。",
-                  "现金支付。"
+                  "现金支付。",
+                  "我用现金。"
                 ],
                 "pinyin": "Wǒ fù xiànjīn.",
                 "meaning": "Saya membayar tunai.",
