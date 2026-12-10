@@ -107,7 +107,7 @@ function localizeWeightUnits(meaning) {
 
   text = text.replace(
     /Satuan berat Tiongkok daratan;\s*1\s*斤\s*=\s*500\s*gram\.?/gi,
-    'Satuan berat Tiongkok daratan; 1 斤 setara dengan 500 gram.'
+    'Satuan berat Tiongkok daratan; satuan ini setara dengan 500 gram.'
   );
 
   const toMetric = (value) => {
@@ -127,6 +127,7 @@ function localizeWeightUnits(meaning) {
   text = text.replace(/\b[Dd]ua\s+斤/g, '1 kilogram');
   text = text.replace(/斤\s*\(\s*500 gram\s*\)/g, '500 gram');
   text = text.replace(/斤\s*\(\s*1 kilogram\s*\)/g, '1 kilogram');
+  text = text.replace(/\s*\(\s*500 gram\s*\)/g, '');
   return text.replace(/斤/g, '500 gram');
 }
 
