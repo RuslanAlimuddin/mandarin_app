@@ -33,11 +33,14 @@ function pickMandarinVoice() {
 function initAudioVoices() {
   if (!('speechSynthesis' in window)) return;
   AudioTTS.voice = pickMandarinVoice();
-  window.speechSynthesis.addEventListener
-    ? window.speechSynthesis.addEventListener('voiceschanged', () => {
-        AudioTTS.voice = pickMandarinVoice();
-      })
-    : window.speechSynthesis.addEventListener;
+  const refreshVoice = () => {
+    AudioTTS.voice = pickMandarinVoice();
+  };
+  if (typeof window.speechSynthesis.addEventListener === 'function') {
+    window.speechSynthesis.addEventListener('voiceschanged', refreshVoice);
+  } else {
+    window.speechSynthesis.onvoiceschanged = refreshVoice;
+  }
 }
 
 async function speak(text, opts = {}) {
