@@ -140,7 +140,89 @@
         "category_id": "drink_ready_to_consume",
         "unknown_policy": "needs_review",
         "max_suffix_chars": 8
-      }
+      },
+      "accepted_answers": [
+        {
+          "text": "我想喝一杯水",
+          "normalized": "我想喝一杯水",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯水",
+          "normalized": "我要一杯水",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯茶",
+          "normalized": "我想喝一杯茶",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯茶",
+          "normalized": "我要一杯茶",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯咖啡",
+          "normalized": "我想喝一杯咖啡",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯咖啡",
+          "normalized": "我要一杯咖啡",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯牛奶",
+          "normalized": "我想喝一杯牛奶",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯牛奶",
+          "normalized": "我要一杯牛奶",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯果汁",
+          "normalized": "我想喝一杯果汁",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯果汁",
+          "normalized": "我要一杯果汁",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯豆浆",
+          "normalized": "我想喝一杯豆浆",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯豆浆",
+          "normalized": "我要一杯豆浆",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯蜂蜜水",
+          "normalized": "我想喝一杯蜂蜜水",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯蜂蜜水",
+          "normalized": "我要一杯蜂蜜水",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我想喝一杯奶茶",
+          "normalized": "我想喝一杯奶茶",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        },
+        {
+          "text": "我要一杯奶茶",
+          "normalized": "我要一杯奶茶",
+          "note": "Variasi jawaban yang juga diterima pada dialog memesan minuman."
+        }
+      ]
     },
     {
       "id": "d_want_2",
