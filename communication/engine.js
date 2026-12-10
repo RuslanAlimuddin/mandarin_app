@@ -1,7 +1,7 @@
 (() => {
 'use strict';
 const names=['chunks','patterns','drills','conversations','curriculum','semantic_categories'], S={data:{},mode:'home',drill:0,conv:0,turn:0,search:'',responses:{}}, $=id=>document.getElementById(id), root=$('practice-content'), key='mandarin_communication_progress_v1';
-let progress={}; try{progress=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+const parseProgress=raw=>{try{const value=JSON.parse(raw||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{}}catch(e){return {}}};let progress={}; try{progress=parseProgress(localStorage.getItem(key))}catch(e){}
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(progress));$('save-status').textContent='Progres tersimpan di perangkat ini'}catch(e){$('save-status').textContent='Progres tidak tersimpan; latihan tetap berjalan.'}};
 const normalizeAnswer=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase();
 const findAcceptedAnswer=(cfg,value)=>{const v=normalizeAnswer(value);if(!v)return null;return (cfg.accepted_answers||[]).find(a=>[a.hanzi,...(a.accepted_forms||[])].some(form=>normalizeAnswer(form)===v))||null};
