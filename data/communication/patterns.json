@@ -353,6 +353,47 @@
       ],
       "difficulty": 1,
       "prerequisites": []
+    },
+    {
+      "id": "p_payment",
+      "title": "Menyatakan cara pembayaran",
+      "function": "Menjelaskan cara membayar",
+      "formula": "我 + 用 + cara pembayaran + 支付 / 我 + 付 + 现金",
+      "slots": [
+        {
+          "name": "cara pembayaran",
+          "type": "metode pembayaran",
+          "examples": [
+            "手机",
+            "现金",
+            "微信",
+            "支付宝"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我用手机支付。",
+          "pinyin": "Wǒ yòng shǒujī zhīfù.",
+          "meaning": "Saya membayar dengan ponsel."
+        },
+        {
+          "hanzi": "我付现金。",
+          "pinyin": "Wǒ fù xiànjīn.",
+          "meaning": "Saya membayar tunai."
+        }
+      ],
+      "common_mistakes": [
+        "用 memperkenalkan alat atau cara yang digunakan; 现金 dapat langsung menjadi objek kata kerja 付."
+      ],
+      "chunk_ids": [
+        "payment_method"
+      ],
+      "drill_ids": [
+        "d_payment_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
     }
   ]
 }
