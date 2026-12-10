@@ -385,7 +385,7 @@
           "speaker": "A",
           "hanzi": "你要几斤？",
           "pinyin": "Nǐ yào jǐ jīn?",
-          "meaning": "Kamu mau berapa 斤?",
+          "meaning": "Kamu mau berapa jin (斤, satuan berat Tiongkok; umumnya 500 gram per jin)?",
           "audio_text": "你要几斤",
           "response_input": {
             "instruction": "Tentukan jumlah apel yang ingin kamu beli.",
