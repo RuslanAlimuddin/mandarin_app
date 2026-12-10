@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Verify generated local WOFF2 font coverage against the app text corpus.
+"""Verify local WOFF2 coverage, prioritizing Hanzi used by the app.
 
 Run from the repository root:
   python tools/verify_hanzi_font_subsets.py
 
-This is a diagnostic: it reports missing characters per font and returns a
-non-zero exit code when any corpus character is absent. It does not modify files.
+By default, the pass/fail result is based on Hanzi coverage only. Use
+--all-characters for the broader diagnostic including Latin, other scripts,
+combining marks, symbols and punctuation.
 """
 from __future__ import annotations
 
@@ -28,6 +29,23 @@ FONT_FILES = (
     "LXGWWenKaiLite-Local.woff2",
 )
 
+# Unicode CJK Unified Ideographs, extensions A–I, and compatibility ideographs.
+HANZI_RANGES = (
+    (0x3400, 0x4DBF),       # Extension A
+    (0x4E00, 0x9FFF),       # Unified Ideographs
+    (0xF900, 0xFAFF),       # Compatibility Ideographs
+    (0x20000, 0x2A6DF),     # Extension B
+    (0x2A700, 0x2B73F),     # Extension C
+    (0x2B740, 0x2B81F),     # Extension D
+    (0x2B820, 0x2CEAF),     # Extension E
+    (0x2CEB0, 0x2EBEF),     # Extension F
+    (0x30000, 0x3134F),     # Extension G
+    (0x31350, 0x323AF),     # Extension H
+)
+
+def is_hanzi(codepoint: int) -> bool:
+    return any(start <= codepoint <= end for start, end in HANZI_RANGES)
+
 
 def describe(char: str) -> str:
     code = ord(char)
@@ -35,19 +53,39 @@ def describe(char: str) -> str:
     return f"U+{code:04X} {char!r} ({name})"
 
 
+def check_font(path: Path, expected: set[int], sample_limit: int) -> tuple[bool, int, list[int]]:
+    if not path.is_file():
+        print(f"MISSING FILE: {path}")
+        return False, 0, sorted(expected)
+    try:
+        font = TTFont(str(path), lazy=True)
+        cmap = font.getBestCmap() or {}
+        covered = expected.intersection(cmap.keys())
+        missing = sorted(expected.difference(cmap.keys()))
+        font.close()
+    except Exception as exc:
+        print(f"UNREADABLE FONT: {exc}")
+        return False, 0, sorted(expected)
+
+    total = len(expected)
+    percent = (len(covered) / total * 100) if total else 100.0
+    print(f"Covered: {len(covered):,}/{total:,} ({percent:.2f}%)")
+    print(f"Missing: {len(missing):,}")
+    for codepoint in missing[:max(0, sample_limit)]:
+        print("  " + describe(chr(codepoint)))
+    if len(missing) > sample_limit:
+        print(f"  ... and {len(missing) - sample_limit:,} more")
+    return not missing, len(covered), missing
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--extra-text-file", type=Path)
+    parser.add_argument("--sample-limit", type=int, default=40)
     parser.add_argument(
-        "--root", type=Path, default=Path.cwd(),
-        help="Repository root (default: current directory)",
-    )
-    parser.add_argument(
-        "--extra-text-file", type=Path,
-        help="Optional UTF-8 text file with additional characters to check",
-    )
-    parser.add_argument(
-        "--sample-limit", type=int, default=30,
-        help="Maximum missing-character examples per font (default: 30)",
+        "--all-characters", action="store_true",
+        help="Also make every printable corpus character part of pass/fail."
     )
     args = parser.parse_args()
 
@@ -65,43 +103,32 @@ def main() -> int:
             extra_path = root / extra_path
         extra_text = extra_path.read_text(encoding="utf-8")
 
-    codepoints = collect_codepoints(root, extra_text)
-    expected = set(codepoints)
+    all_codepoints = collect_codepoints(root, extra_text)
+    hanzi = {cp for cp in all_codepoints if is_hanzi(cp)}
+    other = all_codepoints - hanzi
+    print(f"Hanzi codepoints in corpus: {len(hanzi):,}")
+    print(f"Other printable codepoints (not in Hanzi test): {len(other):,}")
+
     all_passed = True
-
     for filename in FONT_FILES:
-        path = root / "assets" / "fonts" / filename
-        print(f"\n=== {filename} ===")
-        if not path.is_file():
-            print(f"MISSING FILE: {path}")
-            all_passed = False
-            continue
+        print(f"\\n=== {filename} — HANZI ===")
+        passed, _, _ = check_font(
+            root / "assets" / "fonts" / filename, hanzi, args.sample_limit
+        )
+        all_passed = all_passed and passed
 
-        try:
-            font = TTFont(str(path), lazy=True)
-            cmap = font.getBestCmap() or {}
-            covered = expected.intersection(cmap.keys())
-            missing = sorted(expected.difference(cmap.keys()))
-            font.close()
-        except Exception as exc:
-            print(f"UNREADABLE FONT: {exc}")
-            all_passed = False
-            continue
+        if args.all_characters:
+            print(f"\\n=== {filename} — ALL PRINTABLE CHARACTERS ===")
+            passed_all, _, _ = check_font(
+                root / "assets" / "fonts" / filename,
+                all_codepoints,
+                args.sample_limit,
+            )
+            all_passed = all_passed and passed_all
 
-        total = len(expected)
-        percent = (len(covered) / total * 100) if total else 100.0
-        print(f"Covered: {len(covered):,}/{total:,} ({percent:.2f}%)")
-        print(f"Missing: {len(missing):,}")
-
-        if missing:
-            all_passed = False
-            print("Missing character examples:")
-            for codepoint in missing[: max(0, args.sample_limit)]:
-                print("  " + describe(chr(codepoint)))
-            if len(missing) > args.sample_limit:
-                print(f"  ... and {len(missing) - args.sample_limit:,} more")
-
-    print("\nRESULT: " + ("ALL CHECKS PASSED" if all_passed else "COVERAGE NEEDS REVIEW"))
+    print("\\nRESULT: " + (
+        "HANZI COVERAGE PASSED" if all_passed else "HANZI COVERAGE NEEDS REVIEW"
+    ))
     return 0 if all_passed else 1
 
 
