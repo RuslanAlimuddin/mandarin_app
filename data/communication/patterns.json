@@ -297,6 +297,55 @@
       "prerequisites": [
         "p_price"
       ]
+    },
+    {
+      "id": "p_identity",
+      "title": "Menyatakan identitas dan kebangsaan",
+      "function": "Menyebutkan identitas diri atau kebangsaan dengan 是 dan 人.",
+      "formula": "Subjek + 是 + nama negara + 人",
+      "slots": [
+        {
+          "name": "subjek",
+          "type": "kata ganti",
+          "examples": [
+            "我",
+            "你",
+            "他"
+          ]
+        },
+        {
+          "name": "negara",
+          "type": "nama negara",
+          "examples": [
+            "印度尼西亚",
+            "中国",
+            "美国"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我是印度尼西亚人。",
+          "pinyin": "Wǒ shì Yìndùníxīyà rén.",
+          "meaning": "Saya orang Indonesia."
+        },
+        {
+          "hanzi": "你是中国人吗？",
+          "pinyin": "Nǐ shì Zhōngguó rén ma?",
+          "meaning": "Apakah kamu orang Tiongkok?"
+        }
+      ],
+      "common_mistakes": [
+        "Letakkan 人 setelah nama negara untuk menyatakan orang dari negara tersebut."
+      ],
+      "chunk_ids": [
+        "intro_country"
+      ],
+      "drill_ids": [
+        "d_country_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
     }
   ]
 }
