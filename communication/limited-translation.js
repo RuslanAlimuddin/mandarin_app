@@ -103,13 +103,33 @@ function ensureDialog() {
 }
 
 function localizeWeightUnits(meaning) {
-  return String(meaning || '')
-    .replace(/Satuan berat Tiongkok daratan;\s*1 斤 = 500 gram\./g, 'Satuan berat Tiongkok daratan; satuan ini setara dengan 500 gram.')
-    .replace(/Satu 斤\s*\(500 gram di Tiongkok daratan\)\.?/g, '500 gram.')
-    .replace(/Dua 斤\s*\(1 kilogram di Tiongkok daratan\)\.?/g, '1 kilogram.')
-    .replace(/斤\s*\(\s*500 gram\s*\)/g, '500 gram')
-    .replace(/斤\s*\(\s*1 kilogram\s*\)/g, '1 kilogram')
-    .replace(/斤/g, '500 gram');
+  let text = String(meaning || '');
+
+  // 斤 adalah satuan berat: 1 斤 = 500 gram. Tangani jumlah sebelum
+  // mengganti 斤 yang berdiri sendiri agar 2 斤 tidak menjadi "2 500 gram".
+  text = text.replace(
+    /Satuan berat Tiongkok daratan;\\s*1\\s*斤\\s*=\\s*500\\s*gram\\.?/gi,
+    'Satuan berat Tiongkok daratan; 1 斤 setara dengan 500 gram.'
+  );
+
+  const toMetric = (value) => {
+    const grams = Number(String(value).replace(',', '.')) * 500;
+    if (!Number.isFinite(grams)) return value + ' 斤';
+    if (grams >= 1000) {
+      const kg = grams / 1000;
+      const formatted = Number.isInteger(kg) ? String(kg) : String(Number(kg.toFixed(3))).replace('.', ',');
+      return formatted + ' kilogram';
+    }
+    return String(Number(grams.toFixed(3))).replace('.', ',') + ' gram';
+  };
+
+  text = text.replace(/(\\d+(?:[.,]\\d+)?)\\s*(?:斤|jin)\\b?/gi, (_, amount) => toMetric(amount));
+  text = text.replace(/\\bper\\s+斤\\b/gi, 'per 500 gram');
+  text = text.replace(/\\b[Ss]atu\\s+斤\\b/g, '500 gram');
+  text = text.replace(/\\b[Dd]ua\\s+斤\\b/g, '1 kilogram');
+  text = text.replace(/斤\\s*\\(\\s*500 gram\\s*\\)/g, '500 gram');
+  text = text.replace(/斤\\s*\\(\\s*1 kilogram\\s*\\)/g, '1 kilogram');
+  return text.replace(/斤/g, '500 gram');
 }
 
 function show(text) {
