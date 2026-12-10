@@ -249,3 +249,30 @@ Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `acce
 ### Langkah berikutnya
 - Audit percakapan lain dengan metode yang sama: cakupan variasi yang wajar, follow-up yang cocok, dan tidak ada respons yang memajukan alur secara keliru.
 - Setelah itu audit kesesuaian antara dialog, pola kalimat, drills, dan kurikulum.
+
+
+## Addendum 9 — Audit konsistensi perkenalan, minuman, dan kurikulum (2026-12-10)
+
+### Hasil pemeriksaan
+- Skenario perkenalan aktual bernama `c_first_meeting`; giliran sapaan dan pertanyaan nama masing-masing terhubung ke `d_greet_1` dan `d_name_1`. Giliran terakhir menyediakan dua pilihan respons: `我也很高兴。` dan `谢谢！`.
+- Drill `d_name_1` memakai validasi prefix `我叫` atau `我的名字叫`, sehingga nama tidak dibatasi hanya pada contoh 安娜. Drill `d_name_2` tetap menjadi latihan struktur `叫`.
+- Skenario `c_order_drink` memuat delapan pilihan minuman. Delapan istilah tersebut sama persis dengan seluruh istilah dalam kategori `drink_ready_to_consume`; tidak ditemukan istilah yang hanya ada di salah satu sisi.
+- Seluruh referensi antar 14 chunks, 8 pola, 11 drills, 3 percakapan, dan 3 tahap kurikulum yang diperiksa valid: 0 referensi rusak.
+
+### Perbaikan kecil
+- Drill `d_greet_1` memiliki dua jawaban yang berbeda secara tanda baca tetapi identik setelah normalisasi (`你好`). Satu entri duplikat dihapus agar data jawaban bersih.
+- Commit: `54a270a4fdcc2a9ba813ab6d6b0e1cbfee912c8f`.
+
+### Catatan desain yang dipertahankan
+- Dialog perkenalan menggunakan input berbasis drill untuk sapaan dan nama; respons penutup masih berupa pilihan. Tidak diubah karena tidak ditemukan kesalahan linguistik atau ketidaksesuaian referensi yang mengharuskan perubahan.
+- Delapan pilihan minuman dan validasi semantik tetap sinkron. Istilah di luar kategori tidak otomatis diterima; kosakata tak dikenal atau ambigu mengikuti status `needs_review`.
+- Cakupan kategori minuman masih berupa daftar kurasi khusus, bukan bukti bahwa seluruh kamus telah memiliki POS/kategori yang dapat dipakai secara otomatis. Audit POS kamus merupakan pekerjaan terpisah.
+
+### Batas pengujian
+- Pemeriksaan dilakukan dengan mengambil dan mem-parsing file dari branch, kemudian memeriksa referensi, cakupan kategori, dan duplikasi setelah normalisasi.
+- Belum dilakukan uji Node untuk skrip tes, uji browser end-to-end, audio, maupun uji offline pada perangkat pengguna.
+
+### Langkah berikutnya
+1. Audit kosakata/POS kamus dan tentukan apakah kategori percakapan dapat diturunkan dari metadata yang benar-benar tersedia.
+2. Audit kualitas variasi jawaban pada seluruh dialog dan pastikan setiap jawaban yang diterima memiliki respons lanjutan yang tepat.
+3. Setelah audit data selesai, lakukan satu putaran pengujian runtime terarah pada latihan perkenalan, minuman, dan belanja.
