@@ -161,6 +161,26 @@
       ]
     },
     {
+      "id": "want_food",
+      "situation_id": "food",
+      "function": "menyatakan makanan yang diinginkan",
+      "hanzi": "我想吃米饭。",
+      "pinyin": "Wǒ xiǎng chī mǐfàn.",
+      "meaning": "Saya ingin makan nasi.",
+      "context": "Gunakan saat menyampaikan makanan yang ingin dimakan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_want"
+      ],
+      "audio_text": "我想吃米饭",
+      "level_estimate": 1,
+      "tags": [
+        "makanan",
+        "keinginan"
+      ]
+    },
+    {
       "id": "want_ask",
       "situation_id": "needs",
       "function": "menanyakan keinginan",
