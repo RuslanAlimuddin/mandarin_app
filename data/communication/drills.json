@@ -304,7 +304,7 @@
           "note": "Saya mau tiga 斤."
         }
       ],
-      "hint": "Gunakan 我要 + angka + 斤。两斤 berarti dua 斤.",
+      "hint": "Gunakan 我要 + angka + 斤。Dalam percakapan, variasi seperti 给我两斤、我买两斤、我想要两斤、我要两斤苹果、来两斤 juga dapat digunakan.",
       "pattern_ids": [
         "p_quantity"
       ],
@@ -314,7 +314,84 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Benar. 两 digunakan untuk menyebut dua satuan.",
-      "feedback_incorrect": "Contoh: 我要两斤。"
+      "feedback_incorrect": "Contoh: 我要两斤。",
+      "accepted_answers": [
+        {
+          "text": "给我一斤",
+          "normalized": "给我一斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我买一斤",
+          "normalized": "我买一斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我想要一斤",
+          "normalized": "我想要一斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我要一斤苹果",
+          "normalized": "我要一斤苹果",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "来一斤",
+          "normalized": "来一斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "给我两斤",
+          "normalized": "给我两斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我买两斤",
+          "normalized": "我买两斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我想要两斤",
+          "normalized": "我想要两斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我要两斤苹果",
+          "normalized": "我要两斤苹果",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "来两斤",
+          "normalized": "来两斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "给我三斤",
+          "normalized": "给我三斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我买三斤",
+          "normalized": "我买三斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我想要三斤",
+          "normalized": "我想要三斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "我要三斤苹果",
+          "normalized": "我要三斤苹果",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        },
+        {
+          "text": "来三斤",
+          "normalized": "来三斤",
+          "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
+        }
+      ]
     },
     {
       "id": "d_bargain_1",
