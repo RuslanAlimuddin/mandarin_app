@@ -120,3 +120,26 @@ Catatan koreksi verifikasi:
 Temuan teknis penting untuk tahap berikutnya:
 - `findAcceptedAnswer()` pada `communication/engine.js` mencocokkan jawaban percakapan secara persis setelah normalisasi tanda baca/spasi, terhadap Hanzi utama dan `accepted_forms`.
 - Artinya, kalimat alternatif yang secara tata bahasa benar tetapi belum tercantum dalam daftar akan ditolak. Ini bukan sekadar masalah konten dialog; perlu keputusan desain validator (misalnya klasifikasi slot semantik atau fallback `needs_review`) sebelum memperluas penerimaan jawaban bebas.
+
+
+## Addendum 4 — Status tinjauan untuk jawaban minuman di dialog (2026-12-10)
+
+### Masalah
+Dialog `c_order_drink` sebelumnya hanya memakai pencocokan persis terhadap `accepted_answers` dan `accepted_forms`. Jawaban dengan pola yang benar tetapi kosakata belum terkurasi akan ditolak sebagai jawaban salah, padahal status yang tepat adalah perlu ditinjau.
+
+### Perubahan
+- `data/communication/conversations.json`: giliran memilih minuman kini memiliki konfigurasi `validation` semantik dengan prefix `我想喝`, kategori `drink_ready_to_consume`, dan batas slot 8 karakter.
+- `communication/engine.js`: jika jawaban tidak cocok dengan daftar jawaban eksplisit, engine menjalankan validator semantik. Status `needs_review` sekarang menampilkan pesan tinjauan yang berbeda dari jawaban salah.
+- Jawaban terkurasi yang sudah ada tetap memakai respons penjual yang dikurasi; fallback semantik tidak otomatis melanjutkan dialog atau mengarang respons penjual.
+- Kosakata yang dikenal sebagai kategori salah tetap ditandai salah; kosakata belum dikenal atau ambigu diberi pesan perlu ditinjau.
+
+### Commit
+- Engine: `60db5b630dec81c3f0ff8b3cb00bca732e19bfd0`.
+- Konfigurasi dialog: `050d50594d753476604f3b8d36010e31cd9fa002`.
+
+### Verifikasi
+- JSON percakapan berhasil diparse ulang.
+- Konfigurasi validasi terpasang pada giliran memilih minuman dan menunjuk kategori yang benar.
+- Delapan jawaban minuman yang telah dikurasi tetap tersedia.
+- Handler engine memanggil validator saat pencocokan persis gagal dan membedakan tampilan `needs_review`.
+- Belum menjalankan browser end-to-end. Uji otomatis validator murni yang sudah ada sebelumnya tidak menguji seluruh interaksi DOM dialog.
