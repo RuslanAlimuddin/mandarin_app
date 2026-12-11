@@ -569,6 +569,12 @@
     <option value="kai">Kai — tulisan tegak</option>
     <option value="brush">Brush — kuas</option>
    </select>
+   <label for="global-hanzi-size">Ukuran tampilan Hanzi</label>
+   <select id="global-hanzi-size">
+    <option value="small">Kecil</option>
+    <option value="normal">Normal</option>
+    <option value="large">Besar</option>
+   </select>
    <label for="global-audio-rate">Kecepatan audio Mandarin</label>
    <select id="global-audio-rate">
     <option value="0.8">Lambat</option>
@@ -1170,17 +1176,22 @@ document.addEventListener('DOMContentLoaded', () => {
 (() => {
   const fontSelect = document.getElementById('global-hanzi-font');
   const rateSelect = document.getElementById('global-audio-rate');
+  const sizeSelect = document.getElementById('global-hanzi-size');
   const menu = document.getElementById('global-settings');
-  if (!fontSelect || !rateSelect || !menu) return;
+  if (!fontSelect || !rateSelect || !sizeSelect || !menu) return;
   const fontKey = 'mandarin_hanzi_font_v1';
   const rateKey = 'mandarin_audio_rate_v1';
+  const sizeKey = 'mandarin_hanzi_scale_v1';
+  const sizes = ['small', 'normal', 'large'];
   const fonts = ['sans', 'serif', 'kai', 'brush'];
-  let font = 'sans', rate = '0.8';
+  let font = 'sans', rate = '0.8', size = 'normal';
   try {
     const savedFont = localStorage.getItem(fontKey);
     if (fonts.includes(savedFont)) font = savedFont;
     const savedRate = localStorage.getItem(rateKey);
     if (savedRate === '0.8' || savedRate === '1') rate = savedRate;
+    const savedSize = localStorage.getItem(sizeKey);
+    if (sizes.includes(savedSize)) size = savedSize;
   } catch (_) {}
   const applyFont = value => {
     if (!fonts.includes(value)) return;
@@ -1189,10 +1200,17 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   fontSelect.value = font;
   rateSelect.value = rate;
+  sizeSelect.value = size;
   applyFont(font);
+  document.documentElement.dataset.hanziSize = size;
   fontSelect.addEventListener('change', () => applyFont(fontSelect.value));
   rateSelect.addEventListener('change', () => {
     try { localStorage.setItem(rateKey, rateSelect.value); } catch (_) {}
+  });
+  sizeSelect.addEventListener('change', () => {
+    if (!sizes.includes(sizeSelect.value)) return;
+    document.documentElement.dataset.hanziSize = sizeSelect.value;
+    try { localStorage.setItem(sizeKey, sizeSelect.value); } catch (_) {}
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menu.open) {
