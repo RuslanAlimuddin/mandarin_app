@@ -2,7 +2,7 @@
 
 Tanggal: 11 Desember 2026  
 Branch: `audit-pengembangan`  
-Status: AUDIT SELESAI — IMPLEMENTASI DITAHAN SAMPAI CAKUPAN DISETUJUI
+Status: PILOT IMPLEMENTASI SELESAI — MENUNGGU UJI MANUAL PENGGUNA
 
 ## Tujuan
 
@@ -50,14 +50,29 @@ Rancangan yang lebih aman:
 | Penyimpanan setelah reload | LULUS berdasarkan uji manual pengguna |
 | Pengaturan ukuran global | BELUM DIIMPLEMENTASIKAN |
 | Risiko ukuran eksplisit lintas halaman | TERKONFIRMASI dari source CSS/HTML |
-| Perubahan kode aplikasi pada audit ini | TIDAK ADA |
+| Perubahan kode aplikasi | PILOT pada Pengaturan, core, CSS bersama, Mulai Berlatih, dan Bacaan |
+
+## Implementasi pilot
+
+Skala global disediakan pada Pengaturan Beranda dengan tiga pilihan:
+- Kecil: faktor 0,9
+- Normal: faktor 1,0 (default, mempertahankan ukuran sebelumnya)
+- Besar: faktor 1,1
+
+Preferensi disimpan pada `mandarin_hanzi_scale_v1` dan diterapkan melalui `data-hanzi-size` serta variabel `--hanzi-size-scale`.
+
+Cakupan pilot:
+- Mulai Berlatih: mengalikan ukuran Hanzi utama dan teks Hanzi pada popup terjemahan; kontrol ukuran lokal 24–64 px tetap tersedia dan tidak dihapus.
+- Bacaan: mengalikan ukuran teks paragraf dan dialog percakapan; line-height yang telah ada tetap dipertahankan.
+
+Kamus, Flashcard, Ujian HSK, Tata Bahasa, Word Builder, Tone, Peta Bahasa, Terjemah Bebas, dan elemen dekoratif/brand belum diubah.
 
 ## Tahap berikutnya
 
-1. Tentukan skala global yang sederhana dan mudah dipahami.
-2. Audit selector Hanzi pada Bacaan, Kamus, Flashcard, dan Ujian HSK untuk daftar penerapan yang aman.
-3. Implementasikan hanya pada branch `audit-pengembangan`, dengan default yang tidak mengubah tampilan saat ini.
-4. Jalankan pemeriksaan statis lalu minta pengguna menguji halaman yang terkena dampak sebelum memperluas cakupan.
+1. Pengguna menyinkronkan branch `audit-pengembangan`.
+2. Uji pilihan Kecil/Normal/Besar di Beranda, Mulai Berlatih, Bacaan biasa, dan Bacaan mode Percakapan.
+3. Periksa pinyin aktif, layar sempit, teks panjang, serta popup terjemahan.
+4. Jika pilot lulus, audit komponen Kamus dan Flashcard secara terpisah sebelum memperluas cakupan.
 
 ## Batas audit
 
