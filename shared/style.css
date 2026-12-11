@@ -125,8 +125,6 @@ html[data-hanzi-font="brush"] {
 .tb-pattern-contoh,
 .tb-ref-form,
 .tb-ref-contoh,
-.tb-kesalahan-salah,
-.tb-kesalahan-benar,
 .tb-detail-title,
 .pelajaran-content .hz,
 .tb-passage-text,
@@ -675,7 +673,7 @@ ul, ol {
 }
 
 .detail-hanzi-main {
-  font-size: 72px;
+  font-size: calc(72px * var(--hanzi-size-scale, 1));
   color: var(--text-main);
   text-align: center;
   line-height: 1;
@@ -777,7 +775,7 @@ ul, ol {
 }
 
 .comp-char {
-  font-size: 1.6rem;
+  font-size: calc(1.6rem * var(--hanzi-size-scale, 1));
   color: var(--text-main);
   font-weight: 300;
   cursor: pointer;
@@ -796,7 +794,7 @@ ul, ol {
 }
 
 .comp-result {
-  font-size: 1.6rem;
+  font-size: calc(1.6rem * var(--hanzi-size-scale, 1));
   color: var(--gold);
   font-weight: 300;
 }
