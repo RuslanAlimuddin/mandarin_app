@@ -228,7 +228,7 @@
     display: flex; align-items: center; gap: 10px;
   }
   .tb-pattern-contoh {
-    font-size: 1.15rem; color: var(--text-main); font-weight: 300;
+    font-size: calc(1.15rem * var(--hanzi-size-scale, 1)); color: var(--text-main); font-weight: 300;
   }
   .tb-pattern-speak-btn {
     flex-shrink: 0;
@@ -258,9 +258,9 @@
     gap: 4px;
   }
   .tb-ref-form {
-    font-size: 1.05rem; color: var(--text-main); font-weight: 400;
+    font-size: calc(1.05rem * var(--hanzi-size-scale, 1)); color: var(--text-main); font-weight: 400;
   }
-  .tb-ref-contoh { font-size: 0.9rem; color: var(--gold); }
+  .tb-ref-contoh { font-size: calc(0.9rem * var(--hanzi-size-scale, 1)); color: var(--gold); }
   .tb-ref-arti { font-size: 0.82rem; color: var(--text-dim); }
 
   /* ── Kesalahan Umum ─────────────────────────────────── */
@@ -280,6 +280,7 @@
     display: flex; flex-direction: column; gap: 4px;
   }
   .tb-kesalahan-salah { color: #d97070; font-size: 0.95rem; }
+  .tb-inline-hanzi { font-family: var(--hanzi-font-family); font-size: calc(0.95rem * var(--hanzi-size-scale, 1)); font-weight: 400; }
   .tb-kesalahan-salah::before { content: "❌ "; }
   .tb-kesalahan-benar { color: #7ac47a; font-size: 0.95rem; }
   .tb-kesalahan-benar::before { content: "✅ "; }
@@ -689,6 +690,13 @@ function renderPatternCard(r) {
   `;
 }
 
+/* Bungkus karakter Hanzi saja; teks Latin pada penjelasan tetap normal. */
+function tbHanziMarkup(value) {
+  return escHtml(String(value ?? '')).replace(/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+/g, match =>
+    '<span class="tb-inline-hanzi">' + match + '</span>'
+  );
+}
+
 /* ── SCREEN 5: KESALAHAN UMUM ───────────────────────────────── */
 function goToKesalahanScreen() {
   TB_STATE.screen = 'kesalahan';
@@ -706,8 +714,8 @@ function goToKesalahanScreen() {
         <div class="tb-kesalahan-card">
           ${k.kategori ? `<div class="tb-kesalahan-kategori">${escHtml(k.kategori)}</div>` : ''}
           <div class="tb-kesalahan-pair">
-            <div class="tb-kesalahan-salah">${escHtml(k.salah)}</div>
-            ${k.benar && k.benar !== '—' ? `<div class="tb-kesalahan-benar">${escHtml(k.benar)}</div>` : ''}
+            <div class="tb-kesalahan-salah">${tbHanziMarkup(k.salah)}</div>
+            ${k.benar && k.benar !== '—' ? `<div class="tb-kesalahan-benar">${tbHanziMarkup(k.benar)}</div>` : ''}
           </div>
           ${k.penjelasan && k.penjelasan !== '—' ? `<div class="tb-kesalahan-penjelasan">${escHtml(k.penjelasan)}</div>` : ''}
         </div>
