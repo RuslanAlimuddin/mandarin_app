@@ -19,6 +19,7 @@ body{background:var(--bg-dark);color:var(--text-main)}
 .page-subtitle,.muted,.speaker{color:var(--text-dim)}
 /* Jenis font Hanzi mengikuti satu-satunya sumber pengaturan global di Beranda. */
 #practice-content .hanzi,.limited-translation-source,.limited-translation-phrase strong{font-family:var(--hanzi-font-family);font-weight:400!important}
+#practice-content .hanzi{font-size:calc(1.5rem * var(--hanzi-size-scale,1))}
 /* Popup terjemahan lokal: hanya memakai data latihan yang sudah dimuat */
 #practice-content .hanzi:not(.user-entered),#practice-content .formula,#practice-content .hint,#practice-content .example-answer{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:var(--gold);text-underline-offset:4px}
 .limited-translation-dialog{position:fixed;z-index:1000;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,520px);max-height:78vh;overflow:auto;background:var(--bg-card);color:var(--text-main);border:1px solid var(--border-gold);border-radius:18px;box-shadow:0 18px 60px #000b;padding:18px}
