@@ -18,6 +18,12 @@ const AudioTTS = {
   mode: 'auto',
 };
 
+// Kecepatan audio dipakai bersama oleh halaman yang memuat audio.js.
+try {
+  const savedRate = localStorage.getItem('mandarin_audio_rate_v1');
+  if (savedRate === '0.8' || savedRate === '1') AudioTTS.rate = Number(savedRate);
+} catch (_) {}
+
 function isMandarinLocalServer() {
   return location.protocol === 'http:' &&
     (location.hostname === '127.0.0.1' || location.hostname === 'localhost');
@@ -95,6 +101,7 @@ function toggleAudioRate() {
   AudioTTS.rate = AudioTTS.rate === AudioTTS.RATE_SLOW
     ? AudioTTS.RATE_NORMAL
     : AudioTTS.RATE_SLOW;
+  try { localStorage.setItem('mandarin_audio_rate_v1', String(AudioTTS.rate)); } catch (_) {}
 
   document.querySelectorAll('.audio-speed-btn').forEach(btn => {
     const isSlow = AudioTTS.rate === AudioTTS.RATE_SLOW;
