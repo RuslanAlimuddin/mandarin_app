@@ -511,6 +511,18 @@
       text-decoration: none;
     }
 
+    /* ── PENGATURAN GLOBAL ─────────────────────────────── */
+    .settings-menu{position:relative;flex-shrink:0}
+    .settings-trigger{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--border);border-radius:var(--radius);color:var(--text-dim);font-size:1.2rem;cursor:pointer;list-style:none}
+    .settings-trigger::-webkit-details-marker{display:none}
+    .settings-trigger:hover,.settings-menu[open] .settings-trigger{color:var(--gold);border-color:var(--border-gold);background:var(--gold-bg)}
+    .settings-trigger:focus-visible,.settings-panel select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .settings-panel{position:absolute;right:0;top:calc(100% + 9px);z-index:300;width:min(290px,calc(100vw - 24px));padding:16px;background:var(--bg-card);border:1px solid var(--border-gold);border-radius:var(--radius-lg);box-shadow:0 12px 36px #0009;display:grid;gap:9px}
+    .settings-panel h2{font-size:1rem;color:var(--text-main);margin-bottom:3px}
+    .settings-panel label{font-size:.78rem;color:var(--text-dim);margin-top:4px}
+    .settings-panel select{width:100%;padding:9px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-input);color:var(--text-main);font:inherit}
+    .settings-note{font-size:.72rem;color:var(--text-muted);line-height:1.5;margin-top:3px}
+
     /* ── RESPONSIVE ────────────────────────────────────── */
     @media (max-width: 600px) {
       .hero { padding: 40px 16px 32px; }
@@ -545,7 +557,26 @@
  <a href="terjemah-bebas.html" class="nav-link">Terjemah Bebas</a>
  <a href="peta-bahasa.html" class="nav-link">Peta Bahasa</a>
  </div></details>
- </div></nav>
+ </div>
+ <details class="settings-menu" id="global-settings">
+  <summary class="settings-trigger" aria-label="Buka Pengaturan" title="Pengaturan"><span aria-hidden="true">⚙</span></summary>
+  <div class="settings-panel" aria-label="Pengaturan global">
+   <h2>Pengaturan</h2>
+   <label for="global-hanzi-font">Jenis huruf Hanzi</label>
+   <select id="global-hanzi-font">
+    <option value="sans">Sans modern</option>
+    <option value="serif">Serif klasik</option>
+    <option value="kai">Kai — tulisan tegak</option>
+    <option value="brush">Brush — kuas</option>
+   </select>
+   <label for="global-audio-rate">Kecepatan audio Mandarin</label>
+   <select id="global-audio-rate">
+    <option value="0.8">Lambat</option>
+    <option value="1">Normal</option>
+   </select>
+   <p class="settings-note">Pengaturan tersimpan di perangkat ini.</p>
+  </div>
+ </details></nav>
 
 <!-- ══════════════════════════════════════════════════
      LAYOUT
@@ -1133,6 +1164,46 @@ document.addEventListener('DOMContentLoaded', () => {
   loadToneStats();
   renderLevelBreakdown();
 });
+</script>
+<script>
+/* Preferensi global yang tersedia di seluruh halaman offline. */
+(() => {
+  const fontSelect = document.getElementById('global-hanzi-font');
+  const rateSelect = document.getElementById('global-audio-rate');
+  const menu = document.getElementById('global-settings');
+  if (!fontSelect || !rateSelect || !menu) return;
+  const fontKey = 'mandarin_hanzi_font_v1';
+  const rateKey = 'mandarin_audio_rate_v1';
+  const fonts = ['sans', 'serif', 'kai', 'brush'];
+  let font = 'sans', rate = '0.8';
+  try {
+    const savedFont = localStorage.getItem(fontKey);
+    if (fonts.includes(savedFont)) font = savedFont;
+    const savedRate = localStorage.getItem(rateKey);
+    if (savedRate === '0.8' || savedRate === '1') rate = savedRate;
+  } catch (_) {}
+  const applyFont = value => {
+    if (!fonts.includes(value)) return;
+    document.documentElement.dataset.hanziFont = value;
+    try { localStorage.setItem(fontKey, value); } catch (_) {}
+  };
+  fontSelect.value = font;
+  rateSelect.value = rate;
+  applyFont(font);
+  fontSelect.addEventListener('change', () => applyFont(fontSelect.value));
+  rateSelect.addEventListener('change', () => {
+    try { localStorage.setItem(rateKey, rateSelect.value); } catch (_) {}
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+})();
 </script>
 </body>
 </html>
