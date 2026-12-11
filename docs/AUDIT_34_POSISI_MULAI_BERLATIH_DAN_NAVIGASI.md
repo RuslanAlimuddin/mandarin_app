@@ -1,0 +1,79 @@
+# Audit 34 — Posisi Mulai Berlatih dan konsistensi navigasi
+
+Tanggal: 2026-12-11  
+Branch kerja: `audit-pengembangan`  
+Branch acuan `main`: tidak diubah.
+
+## Tujuan
+Memastikan halaman **Mulai Berlatih** menjadi jalur utama yang mudah ditemukan, sekaligus mempertahankan akses ke Kamus, permainan, dan materi referensi yang sudah ada.
+
+## Pemeriksaan aktual pada branch
+
+### 1. Beranda
+- `index.html` sudah memiliki tautan **Mulai Berlatih** pada navbar (menu pertama).
+- Tombol utama pada hero juga menuju `latihan.html`.
+- Kartu fitur di Beranda menampilkan fitur lama secara terpisah.
+- Jadi, menu Mulai Berlatih tidak hilang dari Beranda; masalahnya adalah konsistensi akses dari halaman lain.
+
+### 2. Navigasi halaman lain
+- Delapan halaman utama selain `index.html` dan `latihan.html` memakai navbar dengan sembilan tautan: Kamus, Flashcard, Word Builder, Tone, Bacaan, Ujian HSK, Tata Bahasa, Terjemah Bebas, dan Peta Bahasa.
+- Navbar tersebut **tidak menyertakan Mulai Berlatih**.
+- Akibatnya, pengguna yang sedang berada di Kamus/Flashcard/Bacaan dan halaman lain tidak mempunyai tautan langsung yang konsisten untuk kembali ke pusat latihan; harus kembali ke Beranda terlebih dahulu.
+- Markup navbar diulang pada tiap halaman. Ini menimbulkan risiko perubahan navigasi tidak seragam.
+
+### 3. Halaman latihan
+- `latihan.html` sudah merupakan pusat latihan komunikasi, bukan sekadar halaman kosong.
+- Mode yang tersedia: Beranda latihan, Ungkapan, Pola Kalimat, Tanya-Jawab, Listening, dan Percakapan.
+- Beranda latihan menampilkan rekomendasi tahap berikutnya, sesi percakapan tersimpan, serta pintasan ke mode latihan.
+- `communication/engine.js` mengelola tahapan, prasyarat, filter materi per tahap, progres, dan mode bebas.
+- Karena fungsi inti sudah ada, pekerjaan berikutnya sebaiknya memperbaiki penemuan menu dan navigasi global, bukan membangun ulang pusat latihan.
+
+### 4. Batas klaim
+Pemeriksaan ini dilakukan pada isi kode di branch GitHub. Tidak dilakukan uji browser/perangkat pada sesi audit ini. Tidak ada perubahan kode UI dalam audit ini.
+
+## Matriks temuan
+
+| Area | Kondisi aktual | Dampak | Rekomendasi |
+|---|---|---|---|
+| Beranda | Mulai Berlatih sudah ada | Akses awal tersedia | Pertahankan sebagai CTA utama |
+| Navbar halaman lain | Mulai Berlatih tidak ada | Sulit kembali ke jalur komunikasi | Tambahkan sebagai tautan utama global |
+| Jumlah tautan navbar | Sembilan item tampil datar | Terasa padat dan semua fitur seolah setara | Kelompokkan fitur sekunder |
+| Halaman latihan | Enam mode dan sistem tahap sudah ada | Fondasi pusat latihan sudah tersedia | Pertahankan mesin dan data |
+| Navigasi internal latihan | Memiliki navigasi mode sendiri | Tidak sama dengan navbar halaman lain | Satukan kerangka header tanpa menghilangkan tab mode |
+| Pengaturan | Belum menjadi bagian navbar yang konsisten | Preferensi sulit ditemukan | Ikon roda gigi ringkas di Beranda sesuai keputusan desain sebelumnya |
+
+## Rancangan hierarki navigasi yang direkomendasikan
+
+1. **Beranda** — logo/nama aplikasi menuju `index.html`.
+2. **Mulai Berlatih** — tautan utama yang selalu terlihat dan menuju `latihan.html`.
+3. **Kamus** — akses langsung, tidak disembunyikan di dropdown.
+4. **Games** — dropdown berisi Flashcard, Word Builder, Tone, dan Ujian HSK.
+5. **Pelajaran** — dropdown berisi Bacaan, Tata Bahasa, Terjemah Bebas, dan Peta Bahasa.
+6. **Pengaturan** — ikon roda gigi ringkas di Beranda yang membuka popup/dropdown; bukan halaman pengaturan terpisah pada tahap awal.
+
+Pada `latihan.html`, tab Ungkapan, Pola Kalimat, Tanya-Jawab, Listening, dan Percakapan tetap menjadi navigasi internal pusat latihan. Tautan global **Mulai Berlatih** tidak perlu menduplikasi seluruh tab tersebut.
+
+Perpustakaan Budaya hanya ditambahkan ke kelompok Pelajaran setelah integrasi dan kesiapan kontennya benar-benar selesai. Jangan menampilkan tautan menuju fitur yang belum tersedia.
+
+## Keputusan implementasi yang disarankan
+- Prioritas pertama: pastikan **Mulai Berlatih** muncul di semua navbar global.
+- Prioritas kedua: kurangi kepadatan navbar dengan kelompok Games dan Pelajaran.
+- Prioritas ketiga: kurangi duplikasi markup navigasi melalui komponen/partial bersama yang tetap kompatibel dengan aplikasi offline tanpa framework.
+- Pertahankan seluruh halaman dan fitur lama; pengelompokan navigasi bukan penghapusan fitur.
+- Jangan mengubah mesin kurikulum, data latihan, atau kriteria progres sebagai bagian dari pekerjaan navigasi.
+- Ikon Pengaturan tetap menjadi akses popup di Beranda sesuai keputusan desain; cakupan lintas halaman dapat dipertimbangkan setelah pola header final ditetapkan.
+
+## Matriks status
+
+| Pemeriksaan | Hasil |
+|---|---|
+| Mulai Berlatih di Beranda | LULUS |
+| CTA hero menuju `latihan.html` | LULUS |
+| Mulai Berlatih tersedia di seluruh navbar | BELUM |
+| Pusat latihan komunikasi telah tersedia | LULUS |
+| Navigasi global sudah dikelompokkan | BELUM |
+| Markup navbar sudah terpusat | BELUM |
+| Uji browser lintas halaman | BELUM DILAKUKAN |
+
+## Kesimpulan
+Menu **Mulai Berlatih** sebenarnya sudah diimplementasikan dan menjadi pintu masuk pusat latihan. Kekurangan yang nyata adalah tautan itu tidak dibawa ke navbar halaman-halaman lain, sementara menu global masih menampilkan sembilan fitur sekunder secara datar. Perbaikan yang paling aman adalah menjadikan Mulai Berlatih sebagai tautan utama global, mengelompokkan fitur sekunder, lalu memusatkan markup navbar tanpa menyentuh mesin latihan atau menghapus halaman lama.
