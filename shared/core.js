@@ -29,10 +29,14 @@
 
 /* ── SKALA UKURAN HANZI GLOBAL ─────────────────────────────── */
 (() => {
-  const allowed = new Set(['small', 'normal', 'large']);
+  const allowed = new Set(['normal', 'large', 'larger']);
   try {
-    const saved = localStorage.getItem('mandarin_hanzi_scale_v1');
-    if (allowed.has(saved)) document.documentElement.dataset.hanziSize = saved;
+    const key = 'mandarin_hanzi_scale_v1';
+    const saved = localStorage.getItem(key);
+    if (saved === 'small') {
+      localStorage.setItem(key, 'normal');
+      document.documentElement.dataset.hanziSize = 'normal';
+    } else if (allowed.has(saved)) document.documentElement.dataset.hanziSize = saved;
   } catch (_) {
     // Skala normal tetap dipakai jika penyimpanan tidak tersedia.
   }
