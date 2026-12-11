@@ -1230,3 +1230,23 @@ mark {
 .gap-6       { gap: 6px; }
 .gap-8       { gap: 8px; }
 .gap-12      { gap: 12px; }
+
+
+/* ── FOKUS KEYBOARD / AKSESIBILITAS NAVIGASI ───────────────────
+   Jangan menghilangkan indikator fokus. Berlaku untuk navigasi global
+   dan kontrol form/tombol bersama; kontrol lokal boleh menyesuaikan
+   warna, tetapi tetap harus mempertahankan indikator yang terlihat.
+*/
+:where(a, button, summary, input, select, textarea):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.nav-menu-trigger:focus-visible,
+.nav-menu-panel .nav-link:focus-visible,
+.app-nav .nav-link:focus-visible,
+.app-nav .nav-brand:focus-visible {
+  position: relative;
+  z-index: 121;
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
