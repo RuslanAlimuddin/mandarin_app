@@ -77,3 +77,44 @@ Pengaturan awal sebaiknya dibatasi pada opsi yang telah memiliki implementasi ny
 ## Kesimpulan
 
 Pengujian keyboard yang dilakukan pengguna lulus. Temuan karakter literal pada Beranda telah diperbaiki dalam kode. Ikon gear memang belum dikerjakan; tahap selanjutnya adalah menyatukan preferensi global terlebih dahulu agar panel Pengaturan benar-benar berfungsi dan tetap kompatibel dengan aplikasi offline. Tidak ada perubahan pada branch `main`.
+
+## 6. Implementasi awal Pengaturan global
+
+Ikon gear dan popup ringkas kini sudah ditambahkan pada navbar Beranda di branch `audit-pengembangan`.
+
+### Kontrol yang benar-benar aktif
+
+| Kontrol | Perilaku | Penyimpanan |
+|---|---|---|
+| Jenis huruf Hanzi | Mengubah preferensi keluarga font global yang juga dibaca oleh halaman Latihan | `mandarin_hanzi_font_v1` |
+| Kecepatan audio Mandarin | Memilih Lambat (0.8) atau Normal (1.0); dibaca saat `shared/audio.js` dimuat | `mandarin_audio_rate_v1` |
+
+Kecepatan yang dipilih di Beranda juga menjadi nilai awal audio pada halaman lain yang memuat `shared/audio.js`. Tombol kecepatan audio yang sudah ada tetap dapat mengubah pilihan dan kini menyimpan nilai terbarunya.
+
+Popup menggunakan elemen `details/summary` sehingga dapat dibuka dengan keyboard. Tombol Escape menutup popup dan mengembalikan fokus ke tombol gear. Klik di luar popup juga menutupnya.
+
+### Yang belum termasuk
+
+- Pengaturan ukuran Hanzi global belum ditambahkan. Kontrol ukuran pada halaman Latihan masih berlaku lokal untuk tampilan latihan.
+- Volume SAPI belum ditampilkan karena belum ada kontrol volume server yang telah diverifikasi.
+- Tema terang/gelap belum ditampilkan karena belum ada sistem tema lintas halaman yang siap.
+
+### Commit implementasi
+
+- `index.html`: `38290e34b76b6caf945f756005968fbe034249e1`
+- `shared/audio.js`: `132a5b0ba64a8cb64a3f4405c172f4013f894fd2`
+
+Pemeriksaan saat ini adalah pemeriksaan struktur sumber dan alur penyimpanan. Pengujian visual/keyboard lintas browser tetap perlu dilakukan pengguna.
+
+## 7. Matriks status terbaru
+
+| Area | Status |
+|---|---|
+| Navigasi keyboard Games/Pelajaran/Latihan | LULUS dari pengujian pengguna |
+| Karakter literal `\\n` Beranda | DIPERBAIKI DI KODE; tunggu konfirmasi pengguna |
+| Ikon gear dan popup Beranda | DIIMPLEMENTASIKAN; tunggu uji pengguna |
+| Font Hanzi global | DIIMPLEMENTASIKAN untuk keluarga font |
+| Kecepatan audio global | DIIMPLEMENTASIKAN; perlu uji lintas halaman |
+| Ukuran Hanzi global | BELUM |
+| Volume SAPI | BELUM |
+| Tema terang/gelap | BELUM |
