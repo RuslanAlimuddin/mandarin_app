@@ -103,3 +103,21 @@ Pemeriksaan kode pada branch menunjukkan:
 ### Batas pengujian
 
 Ini adalah validasi struktur sumber HTML/CSS di GitHub. Browser belum dijalankan dalam sesi ini. Karena itu, tampilan visual, perilaku klik dropdown, keyboard, ukuran layar kecil, serta fungsi Export/Import dan Koleksi masih perlu diuji manual setelah sinkronisasi.
+
+
+## Hasil pengujian manual pengguna — 2026-12-11
+
+Pengguna telah menyinkronkan perubahan, membuka aplikasi, dan melaporkan hasil berikut:
+
+| No. | Pengujian | Hasil pengguna |
+|---:|---|---|
+| 1 | Mulai Berlatih dapat dibuka dari Beranda, Kamus, dan halaman lain | LULUS |
+| 2 | Dropdown Games dapat dibuka dan seluruh tautannya benar | LULUS |
+| 3 | Dropdown Pelajaran dapat dibuka dan seluruh tautannya benar | LULUS |
+| 4 | Penanda halaman aktif sesuai halaman yang sedang dibuka | LULUS |
+| 5 | Export/Import dan Koleksi tetap berfungsi | LULUS |
+| 6 | Tampilan pada jendela browser lebih kecil | LULUS |
+
+**Kesimpulan pengujian:** seluruh enam skenario manual dilaporkan berhasil oleh pengguna. Dengan hasil ini, batas pengujian yang sebelumnya tertulis sebagai belum dilakukan telah ditutup untuk skenario di atas. Pengujian keyboard/aksesibilitas dan uji lintas browser/perangkat lain tidak diklaim telah dilakukan.
+
+**Status Audit 34:** implementasi navigasi global dan pengujian manual utama — **LULUS**. Markup navbar belum dipusatkan menjadi satu komponen bersama; hal tersebut tetap menjadi pekerjaan pemeliharaan terpisah, bukan penghalang kelulusan navigasi saat ini.
