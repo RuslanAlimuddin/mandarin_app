@@ -27,6 +27,17 @@
   }
 })();
 
+/* ── SKALA UKURAN HANZI GLOBAL ─────────────────────────────── */
+(() => {
+  const allowed = new Set(['small', 'normal', 'large']);
+  try {
+    const saved = localStorage.getItem('mandarin_hanzi_scale_v1');
+    if (allowed.has(saved)) document.documentElement.dataset.hanziSize = saved;
+  } catch (_) {
+    // Skala normal tetap dipakai jika penyimpanan tidak tersedia.
+  }
+})();
+
 /* ── SELECTOR ──────────────────────────────────────────────── */
 function $(id) {
   return document.getElementById(id);
