@@ -2,7 +2,7 @@
 
 Tanggal: 11 Desember 2026  
 Branch: `audit-pengembangan`  
-Status: PILOT IMPLEMENTASI SELESAI — MENUNGGU UJI MANUAL PENGGUNA
+Status: PILOT TERUJI PENGGUNA — PENYEMPURNAAN AUDIT 37
 
 ## Tujuan
 
@@ -48,9 +48,9 @@ Rancangan yang lebih aman:
 | Pengaturan font global | LULUS berdasarkan uji manual pengguna |
 | Pengaturan kecepatan audio global | LULUS berdasarkan uji manual pengguna |
 | Penyimpanan setelah reload | LULUS berdasarkan uji manual pengguna |
-| Pengaturan ukuran global | BELUM DIIMPLEMENTASIKAN |
+| Pengaturan ukuran global | LULUS berdasarkan uji manual pengguna |
 | Risiko ukuran eksplisit lintas halaman | TERKONFIRMASI dari source CSS/HTML |
-| Perubahan kode aplikasi | PILOT pada Pengaturan, core, CSS bersama, Mulai Berlatih, dan Bacaan |
+| Perubahan kode aplikasi | PILOT pada Pengaturan, core, CSS bersama, Mulai Berlatih, dan Bacaan; penyempurnaan Audit 37 |
 
 ## Implementasi pilot
 
@@ -62,7 +62,7 @@ Skala global disediakan pada Pengaturan Beranda dengan tiga pilihan:
 Preferensi disimpan pada `mandarin_hanzi_scale_v1` dan diterapkan melalui `data-hanzi-size` serta variabel `--hanzi-size-scale`.
 
 Cakupan pilot:
-- Mulai Berlatih: mengalikan ukuran Hanzi utama dan teks Hanzi pada popup terjemahan; kontrol ukuran lokal 24–64 px tetap tersedia dan tidak dihapus.
+- Mulai Berlatih: mengalikan ukuran Hanzi utama dan teks Hanzi pada popup terjemahan; kontrol ukuran lokal 24–64 px kemudian dihapus agar tidak ada dua pengaturan ukuran yang saling tumpang tindih. Pilihan font Hanzi lokal tetap tersedia.
 - Bacaan: mengalikan ukuran teks paragraf dan dialog percakapan; line-height yang telah ada tetap dipertahankan.
 
 Kamus, Flashcard, Ujian HSK, Tata Bahasa, Word Builder, Tone, Peta Bahasa, Terjemah Bebas, dan elemen dekoratif/brand belum diubah.
@@ -71,8 +71,9 @@ Kamus, Flashcard, Ujian HSK, Tata Bahasa, Word Builder, Tone, Peta Bahasa, Terje
 
 1. Pengguna menyinkronkan branch `audit-pengembangan`.
 2. Uji pilihan Kecil/Normal/Besar di Beranda, Mulai Berlatih, Bacaan biasa, dan Bacaan mode Percakapan.
-3. Periksa pinyin aktif, layar sempit, teks panjang, serta popup terjemahan.
-4. Jika pilot lulus, audit komponen Kamus dan Flashcard secara terpisah sebelum memperluas cakupan.
+3. Uji pengguna menyatakan Kecil/Normal/Besar bekerja pada Mulai Berlatih, Bacaan biasa, dan Percakapan; Pinyin tidak bertabrakan; preferensi tersimpan setelah reload.
+4. Audit 37 memisahkan font Pinyin dari font Hanzi, menambahkan penutupan popup arti lewat klik luar/Esc, dan menghapus kontrol ukuran lokal latihan.
+5. Audit komponen Kamus dan Flashcard secara terpisah sebelum memperluas cakupan.
 
 ## Batas audit
 
