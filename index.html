@@ -524,24 +524,28 @@
 <!-- ══════════════════════════════════════════════════
      NAVBAR
 ══════════════════════════════════════════════════ -->
-<nav class="app-nav">
-  <a href="index.html" class="nav-brand">
-    <span class="hanzi-logo">漢</span>
-    <span>Mandarin Interaktif</span>
-  </a>
-  <div class="nav-links">
-    <a href="latihan.html" class="nav-link">Mulai Berlatih</a>
-    <a href="kamus.html"       class="nav-link">Kamus</a>
-    <a href="flashcard.html"   class="nav-link">Flashcard</a>
-    <a href="wordbuilder.html" class="nav-link">Word Builder</a>
-    <a href="tone.html"        class="nav-link">Tone</a>
-    <a href="graded-reader.html" class="nav-link">Bacaan</a>
-    <a href="hsk-exam.html"    class="nav-link">Ujian HSK</a>
-    <a href="tatabahasa.html"    class="nav-link">Tata Bahasa</a>
-    <a href="terjemah-bebas.html" class="nav-link">Terjemah Bebas</a>
-    <a href="peta-bahasa.html"   class="nav-link">Peta Bahasa</a>
-  </div>
-</nav>
+<nav class="app-nav" aria-label="Navigasi utama">
+ <a href="index.html" class="nav-brand"><span class="hanzi-logo">漢</span><span>Mandarin Interaktif</span></a>
+ <div class="nav-links">
+ <a href="latihan.html" class="nav-link">Mulai Berlatih</a>
+ <a href="kamus.html" class="nav-link">Kamus</a>
+ <details class="nav-menu">
+ <summary class="nav-menu-trigger" aria-label="Buka menu Games">Games</summary>
+ <div class="nav-menu-panel">
+ <a href="flashcard.html" class="nav-link">Flashcard</a>
+ <a href="wordbuilder.html" class="nav-link">Word Builder</a>
+ <a href="tone.html" class="nav-link">Tone</a>
+ <a href="hsk-exam.html" class="nav-link">Ujian HSK</a>
+ </div></details>
+ <details class="nav-menu">
+ <summary class="nav-menu-trigger" aria-label="Buka menu Pelajaran">Pelajaran</summary>
+ <div class="nav-menu-panel">
+ <a href="graded-reader.html" class="nav-link">Bacaan</a>
+ <a href="tatabahasa.html" class="nav-link">Tata Bahasa</a>
+ <a href="terjemah-bebas.html" class="nav-link">Terjemah Bebas</a>
+ <a href="peta-bahasa.html" class="nav-link">Peta Bahasa</a>
+ </div></details>
+ </div></nav>
 
 <!-- ══════════════════════════════════════════════════
      LAYOUT
