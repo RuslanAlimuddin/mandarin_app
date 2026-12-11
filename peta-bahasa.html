@@ -194,6 +194,7 @@
   .pelajaran-content li { margin-bottom: 5px; }
 
   .pelajaran-content .hz { color: var(--text-main); font-weight: 500; font-size: calc(0.82rem * var(--hanzi-size-scale, 1)); }
+  .pelajaran-content .table-hanzi { color: var(--text-main); font-weight: 500; font-size: calc(0.78rem * var(--hanzi-size-scale, 1)); }
   .pelajaran-content .py { color: var(--gold-dim); font-style: italic; }
 
   .pelajaran-content table {
@@ -576,6 +577,16 @@ async function loadPelajaran(pilarNum, contentEl) {
   }
 }
 
+/* Ukuran Hanzi pada sel tabel: teks Latin dalam sel tetap pada ukuran tabel. */
+function wrapTableHanzi(value) {
+  return String(value ?? '').split(/(<[^>]*>)/g).map(part => {
+    if (part.startsWith('<')) return part;
+    return part.replace(/[\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF]+/g,
+      match => '<span class="table-hanzi">' + match + '</span>'
+    );
+  }).join('');
+}
+
 function renderPelajaranBlock(block) {
   switch (block.tipe) {
     case 'paragraf':
@@ -583,8 +594,8 @@ function renderPelajaranBlock(block) {
     case 'poin':
       return `<ul>${(block.daftar || []).map(t => `<li>${t}</li>`).join('')}</ul>`;
     case 'tabel': {
-      const head = `<tr>${(block.kolom || []).map(k => `<th>${escHtml(k)}</th>`).join('')}</tr>`;
-      const rows = (block.baris || []).map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
+      const head = `<tr>${(block.kolom || []).map(k => `<th>${wrapTableHanzi(escHtml(k))}</th>`).join('')}</tr>`;
+      const rows = (block.baris || []).map(r => `<tr>${r.map(c => `<td>${wrapTableHanzi(c)}</td>`).join('')}</tr>`).join('');
       return `<table>${head}${rows}</table>`;
     }
     case 'contoh':
