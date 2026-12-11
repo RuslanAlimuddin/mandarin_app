@@ -77,3 +77,29 @@ Perpustakaan Budaya hanya ditambahkan ke kelompok Pelajaran setelah integrasi da
 
 ## Kesimpulan
 Menu **Mulai Berlatih** sebenarnya sudah diimplementasikan dan menjadi pintu masuk pusat latihan. Kekurangan yang nyata adalah tautan itu tidak dibawa ke navbar halaman-halaman lain, sementara menu global masih menampilkan sembilan fitur sekunder secara datar. Perbaikan yang paling aman adalah menjadikan Mulai Berlatih sebagai tautan utama global, mengelompokkan fitur sekunder, lalu memusatkan markup navbar tanpa menyentuh mesin latihan atau menghapus halaman lama.
+
+
+## Pelaksanaan tahap navigasi — 2026-12-11
+
+Setelah audit awal, perubahan navigasi tahap pertama telah diterapkan pada branch `audit-pengembangan`:
+
+- Navbar global pada Beranda dan delapan halaman fitur kini menampilkan **Mulai Berlatih** dan **Kamus** secara langsung.
+- Empat fitur permainan dikelompokkan ke dropdown **Games**: Flashcard, Word Builder, Tone, dan Ujian HSK.
+- Empat materi pendukung dikelompokkan ke dropdown **Pelajaran**: Bacaan, Tata Bahasa, Terjemah Bebas, dan Peta Bahasa.
+- Halaman aktif tetap diberi penanda pada tautan atau kelompoknya.
+- Dropdown tidak terbuka otomatis; pengguna membukanya saat diperlukan.
+- Tombol Export/Import di Kamus dan Flashcard serta tombol Koleksi/Export/Import di Word Builder dipertahankan.
+- Gaya dropdown ditambahkan ke `shared/style.css`, yang dimuat oleh semua halaman tersebut.
+- `latihan.html` tetap memakai navigasi internal khusus untuk enam mode latihan dan tautan kembali ke Beranda; mesin latihan tidak diubah.
+
+### Validasi struktur setelah perubahan
+
+Pemeriksaan kode pada branch menunjukkan:
+- 10 halaman dengan navbar global (Beranda dan sembilan halaman fitur) memuat tautan Mulai Berlatih, Games, dan Pelajaran.
+- Tidak ada dropdown yang dipaksa terbuka saat halaman dimuat.
+- Satu halaman, `latihan.html`, tetap memakai navigasi internal khusus.
+- Kontrol khusus backup dan koleksi tetap ada pada halaman asalnya.
+
+### Batas pengujian
+
+Ini adalah validasi struktur sumber HTML/CSS di GitHub. Browser belum dijalankan dalam sesi ini. Karena itu, tampilan visual, perilaku klik dropdown, keyboard, ukuran layar kecil, serta fungsi Export/Import dan Koleksi masih perlu diuji manual setelah sinkronisasi.
