@@ -89,8 +89,8 @@
 }
 
 html { --hanzi-size-scale: 1; --hanzi-font-family: "NotoSansSCLocal", "Microsoft YaHei", "微软雅黑", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
-html[data-hanzi-size="small"] { --hanzi-size-scale: .9; }
-html[data-hanzi-size="large"] { --hanzi-size-scale: 1.1; }
+html[data-hanzi-size="small"] { --hanzi-size-scale: .8; }
+html[data-hanzi-size="large"] { --hanzi-size-scale: 1.25; }
 html[data-hanzi-font="serif"] {
   --hanzi-font-family: "NotoSerifSCLocal", "SimSun", "宋体", "Noto Serif CJK SC", "Source Han Serif SC", serif;
 }
