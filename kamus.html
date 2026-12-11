@@ -89,12 +89,12 @@
 
     /* Kartu hasil — override ukuran hanzi khusus kamus */
     #results-list .result-hanzi {
-      font-size: 30px;
+      font-size: calc(30px * var(--hanzi-size-scale, 1));
     }
 
     /* Kartu hasil — mode cidict (kata panjang) */
     .result-card.cidict .result-hanzi {
-      font-size: 22px;
+      font-size: calc(22px * var(--hanzi-size-scale, 1));
     }
 
     /* ── Fix A2: Kartu hasil 1 baris (Hanzi — Pinyin — Arti) ──────────
@@ -127,7 +127,7 @@
     .result-card.result-row .result-hanzi {
       flex: 0 0 auto;
       width: var(--hanzi-col-w);
-      font-size: 22px;
+      font-size: calc(22px * var(--hanzi-size-scale, 1));
       color: var(--text-main);
       font-weight: 300;
       white-space: nowrap;
@@ -136,7 +136,7 @@
     }
 
     .result-card.result-row.cidict .result-hanzi {
-      font-size: 18px;
+      font-size: calc(18px * var(--hanzi-size-scale, 1));
       width: var(--hanzi-col-w);
     }
 
@@ -369,7 +369,7 @@
     }
 
     .nuance-hanzi {
-      font-size: 1.15rem;
+      font-size: calc(1.15rem * var(--hanzi-size-scale, 1));
       font-weight: 600;
       color: var(--gold);
       cursor: pointer;
@@ -543,7 +543,7 @@
     }
 
     .component-chip .comp-hanzi {
-      font-size: 1.3rem;
+      font-size: calc(1.3rem * var(--hanzi-size-scale, 1));
       color: var(--text-main);
       font-weight: 300;
     }
@@ -821,7 +821,7 @@
     }
 
     .results-table .table-hanzi {
-      font-size: 1.1rem;
+      font-size: calc(1.1rem * var(--hanzi-size-scale, 1));
       color: var(--text-main);
     }
 
