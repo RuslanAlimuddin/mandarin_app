@@ -571,9 +571,9 @@
    </select>
    <label for="global-hanzi-size">Ukuran tampilan Hanzi</label>
    <select id="global-hanzi-size">
-    <option value="small">Kecil</option>
     <option value="normal">Normal</option>
     <option value="large">Besar</option>
+    <option value="larger">Lebih besar</option>
    </select>
    <label for="global-audio-rate">Kecepatan audio Mandarin</label>
    <select id="global-audio-rate">
@@ -1182,7 +1182,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const fontKey = 'mandarin_hanzi_font_v1';
   const rateKey = 'mandarin_audio_rate_v1';
   const sizeKey = 'mandarin_hanzi_scale_v1';
-  const sizes = ['small', 'normal', 'large'];
+  const sizes = ['normal', 'large', 'larger'];
   const fonts = ['sans', 'serif', 'kai', 'brush'];
   let font = 'sans', rate = '0.8', size = 'normal';
   try {
@@ -1191,7 +1191,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const savedRate = localStorage.getItem(rateKey);
     if (savedRate === '0.8' || savedRate === '1') rate = savedRate;
     const savedSize = localStorage.getItem(sizeKey);
-    if (sizes.includes(savedSize)) size = savedSize;
+    if (savedSize === 'small') {
+      size = 'normal';
+      localStorage.setItem(sizeKey, size);
+    } else if (sizes.includes(savedSize)) size = savedSize;
   } catch (_) {}
   const applyFont = value => {
     if (!fonts.includes(value)) return;
