@@ -131,12 +131,33 @@ function localizeWeightUnits(meaning) {
   return text.replace(/斤/g, '500 gram');
 }
 
-function show(text) {
+let lastTrigger = null;
+
+function closeDialog(restoreFocus = false) {
+  const dialog = document.getElementById('limited-translation-dialog');
+  if (!dialog || dialog.hidden) return;
+  dialog.hidden = true;
+  if (restoreFocus && lastTrigger && lastTrigger.isConnected) lastTrigger.focus();
+}
+
+// Klik di luar popup menutupnya; klik pada pemicu baru tetap dapat membuka popup berikutnya.
+document.addEventListener('pointerdown', event => {
+  const dialog = document.getElementById('limited-translation-dialog');
+  if (!dialog || dialog.hidden || dialog.contains(event.target)) return;
+  closeDialog(false);
+});
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeDialog(true);
+});
+
+function show(text, trigger = null) {
   if (!ready || !String(text || '').trim()) return;
   const key = normalize(text);
   const exact = entries.get(key) || [];
   const phrases = longestPhrases(text).filter(x => normalize(x.hanzi) !== key);
   const dialog = ensureDialog();
+  lastTrigger = trigger;
   const body = document.getElementById('limited-translation-body');
   body.replaceChildren();
 
@@ -198,13 +219,13 @@ function init(root) {
   }
   root.addEventListener('click', event => {
     const target = event.target.closest(selector);
-    if (target && root.contains(target) && !target.closest('.user-entered')) show(target.textContent);
+    if (target && root.contains(target) && !target.closest('.user-entered')) show(target.textContent, target);
   });
   root.addEventListener('keydown', event => {
     const target = event.target.closest(selector);
     if (target && root.contains(target) && !target.closest('.user-entered') && (event.key === 'Enter' || event.key === ' ')) {
       event.preventDefault();
-      show(target.textContent);
+      show(target.textContent, target);
     }
   });
 }
