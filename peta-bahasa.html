@@ -581,7 +581,7 @@ async function loadPelajaran(pilarNum, contentEl) {
 function wrapTableHanzi(value) {
   return String(value ?? '').split(/(<[^>]*>)/g).map(part => {
     if (part.startsWith('<')) return part;
-    return part.replace(/[\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF]+/g,
+    return part.replace(/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+/g,
       match => '<span class="table-hanzi">' + match + '</span>'
     );
   }).join('');
