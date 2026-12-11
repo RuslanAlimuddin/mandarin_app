@@ -17,16 +17,8 @@ body{background:var(--bg-dark);color:var(--text-main)}
 .correct{background:#173526;color:#9cddb5}.incorrect{background:#3b211e;color:#f0aaa2}
 .needs-review{background:#382f1a;color:#e8ca7a;border-color:#725b26}
 .page-subtitle,.muted,.speaker{color:var(--text-dim)}
-/* Hanzi dibuat normal (tidak bold) dan font dapat dipilih secara lokal. */
-.hanzi-font-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:11px 13px;border:1px solid var(--border-gold);border-radius:12px;background:var(--bg-card)}
-.hanzi-font-toolbar label{font-weight:600;color:var(--text-main)}
-.hanzi-font-toolbar select{max-width:100%;padding:9px 11px;border:1px solid var(--border-gold);border-radius:9px;background:var(--bg-input);color:var(--text-main);font:inherit}.hanzi-font-toolbar select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}#practice-content .hanzi{font-size:calc(32px * var(--hanzi-size-scale,1));line-height:1.65;overflow-wrap:anywhere}.limited-translation-source{font-size:calc(32px * var(--hanzi-size-scale,1))}
-.hanzi-font-preview{font-size:1.45rem;color:var(--gold);margin-left:auto}
-#practice-content .hanzi,.limited-translation-source,.limited-translation-phrase strong{font-weight:400!important}
-body[data-hanzi-font="sans"] #practice-content .hanzi,body[data-hanzi-font="sans"] .limited-translation-source,body[data-hanzi-font="sans"] .limited-translation-phrase strong,body[data-hanzi-font="sans"] .hanzi-font-preview{font-family:"NotoSansSCLocal","Microsoft YaHei","微软雅黑","Noto Sans CJK SC","Source Han Sans SC",sans-serif}
-body[data-hanzi-font="serif"] #practice-content .hanzi,body[data-hanzi-font="serif"] .limited-translation-source,body[data-hanzi-font="serif"] .limited-translation-phrase strong,body[data-hanzi-font="serif"] .hanzi-font-preview{font-family:"NotoSerifSCLocal","SimSun","宋体","Noto Serif CJK SC","Source Han Serif SC",serif}
-body[data-hanzi-font="kai"] #practice-content .hanzi,body[data-hanzi-font="kai"] .limited-translation-source,body[data-hanzi-font="kai"] .limited-translation-phrase strong,body[data-hanzi-font="kai"] .hanzi-font-preview{font-family:"LXGWWenKaiLiteLocal","NotoSerifSCLocal","KaiTi","楷体","STKaiti","Kaiti SC",serif}
-body[data-hanzi-font="brush"] #practice-content .hanzi,body[data-hanzi-font="brush"] .limited-translation-source,body[data-hanzi-font="brush"] .limited-translation-phrase strong,body[data-hanzi-font="brush"] .hanzi-font-preview{font-family:"MaShanZhengLocal","YShiWritten-Regular","方正字迹-朱涛毛笔正楷简体","STXingkai","华文行楷","FZKai-Z03","KaiTi",cursive}
+/* Jenis font Hanzi mengikuti satu-satunya sumber pengaturan global di Beranda. */
+#practice-content .hanzi,.limited-translation-source,.limited-translation-phrase strong{font-family:var(--hanzi-font-family);font-weight:400!important}
 /* Popup terjemahan lokal: hanya memakai data latihan yang sudah dimuat */
 #practice-content .hanzi:not(.user-entered),#practice-content .formula,#practice-content .hint,#practice-content .example-answer{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:var(--gold);text-underline-offset:4px}
 .limited-translation-dialog{position:fixed;z-index:1000;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,520px);max-height:78vh;overflow:auto;background:var(--bg-card);color:var(--text-main);border:1px solid var(--border-gold);border-radius:18px;box-shadow:0 18px 60px #000b;padding:18px}
@@ -42,26 +34,6 @@ body[data-hanzi-font="brush"] #practice-content .hanzi,body[data-hanzi-font="bru
 .limited-translation-phrase{padding:9px 0;border-top:1px solid var(--border);display:grid;gap:3px}
 .limited-translation-footer{border-top:1px solid var(--border);padding-top:12px}
 @media(max-width:520px){.limited-translation-dialog{width:calc(100vw - 28px);padding:14px;max-height:82vh}}
-</style></head><body><div id="toast-wrap" class="toast-wrap" aria-live="polite" aria-atomic="false"></div><div class="practice-wrap"><header class="practice-top"><a class="practice-brand" href="index.html">← Mandarin Interaktif</a><span id="save-status" class="muted">Progres disimpan lokal</span></header><div id="loading" class="content-card">Memuat materi latihan…</div><div id="app-shell" hidden><nav class="practice-nav" aria-label="Navigasi latihan"><button data-mode="home" class="active">Mulai Berlatih</button><button data-mode="chunks">Ungkapan</button><button data-mode="patterns">Pola Kalimat</button><button data-mode="drills">Tanya-Jawab</button><button data-mode="listening">Listening</button><button data-mode="conversations">Percakapan</button></nav><div class="hanzi-font-toolbar"><label for="hanzi-font-select">Jenis huruf Hanzi</label><select id="hanzi-font-select" aria-label="Pilih jenis huruf Hanzi"><option value="sans">1. Sans modern — tegas & sederhana</option><option value="serif">2. Serif — bentuk klasik</option><option value="kai">3. Kai — gaya tulisan tegak</option><option value="brush">4. Brush — Ma Shan Zheng (font lokal/offline)</option></select><span class="hanzi-font-preview" aria-hidden="true">永和中</span></div><main id="practice-content" aria-live="polite"></main></div></div><script src="shared/core.js"></script><script src="shared/pinyin.js"></script><script src="shared/audio.js"></script><script src="communication/validator.js"></script><script src="communication/fruit-pricing.js"></script><script src="communication/limited-translation.js"></script><script src="communication/engine.js"></script><script>
-(() => {
-'use strict';
-const select = document.getElementById('hanzi-font-select');
-if (!select) return;
-const key = 'mandarin_hanzi_font_v1';
-const allowed = new Set(['sans','serif','kai','brush']);
-let saved = 'sans';
-try { const value = localStorage.getItem(key); if (allowed.has(value)) saved = value; } catch (_) {}
-function apply(value) {
-  const font = allowed.has(value) ? value : 'sans';
-  document.documentElement.dataset.hanziFont = font;
-  document.body.dataset.hanziFont = font;
-  select.value = font;
-  try { localStorage.setItem(key, font); } catch (_) {}
-}
-apply(saved);
-select.addEventListener('change', () => apply(select.value));
-})();
-
-</script>
+</style></head><body><div id="toast-wrap" class="toast-wrap" aria-live="polite" aria-atomic="false"></div><div class="practice-wrap"><header class="practice-top"><a class="practice-brand" href="index.html">← Mandarin Interaktif</a><span id="save-status" class="muted">Progres disimpan lokal</span></header><div id="loading" class="content-card">Memuat materi latihan…</div><div id="app-shell" hidden><nav class="practice-nav" aria-label="Navigasi latihan"><button data-mode="home" class="active">Mulai Berlatih</button><button data-mode="chunks">Ungkapan</button><button data-mode="patterns">Pola Kalimat</button><button data-mode="drills">Tanya-Jawab</button><button data-mode="listening">Listening</button><button data-mode="conversations">Percakapan</button></nav><main id="practice-content" aria-live="polite"></main></div></div><script src="shared/core.js"></script><script src="shared/pinyin.js"></script><script src="shared/audio.js"></script><script src="communication/validator.js"></script><script src="communication/fruit-pricing.js"></script><script src="communication/limited-translation.js"></script><script src="communication/engine.js"></script>
 </body></html>
 <style>.limited-translation-dialog .limited-translation-source{font-size:calc(32px * var(--hanzi-size-scale,1))}</style>
