@@ -394,6 +394,68 @@
       ],
       "difficulty": 1,
       "prerequisites": []
+    },
+    {
+      "id": "p_help",
+      "title": "Meminta dan menawarkan bantuan",
+      "function": "Meminta bantuan dan merespons permintaan dengan menerima atau menolak secara sopan.",
+      "formula": "Permintaan: 你 + 可以 + 帮 + orang + 吗？ / Respons: 可以 / 当然可以 / 没问题; penolakan sopan: 对不起 + alasan.",
+      "slots": [
+        {
+          "name": "kata kerja bantuan",
+          "type": "kata kerja",
+          "examples": [
+            "帮"
+          ]
+        },
+        {
+          "name": "respons",
+          "type": "ungkapan respons",
+          "examples": [
+            "可以",
+            "当然可以",
+            "没问题",
+            "对不起"
+          ]
+        },
+        {
+          "name": "alasan",
+          "type": "keterangan",
+          "examples": [
+            "我现在没空",
+            "我现在不能"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你可以帮我吗？",
+          "pinyin": "Nǐ kěyǐ bāng wǒ ma?",
+          "meaning": "Bisakah kamu membantu saya?"
+        },
+        {
+          "hanzi": "可以，我帮你。",
+          "pinyin": "Kěyǐ, wǒ bāng nǐ.",
+          "meaning": "Bisa, saya bantu kamu."
+        },
+        {
+          "hanzi": "对不起，我现在没空。",
+          "pinyin": "Duìbuqǐ, wǒ xiànzài méi kòng.",
+          "meaning": "Maaf, sekarang saya tidak ada waktu."
+        }
+      ],
+      "common_mistakes": [
+        "可以 adalah jawaban afirmatif; jangan menganggapnya sebagai kalimat lengkap untuk semua konteks.",
+        "Saat menolak, gunakan ungkapan maaf dan alasan singkat agar terdengar sopan."
+      ],
+      "chunk_ids": [
+        "polite_help"
+      ],
+      "drill_ids": [
+        "d_help_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": []
     }
   ]
 }
