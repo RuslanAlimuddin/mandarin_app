@@ -113,7 +113,7 @@
           "response_input": {
             "instruction": "Penjual menanyakan pilihanmu. Ketik jawaban sendiri dalam bahasa Mandarin.",
             "placeholder": "Contoh pola: 我想喝……",
-            "hint": "Gunakan pola 我想喝 + nama minuman. Contoh: 我想喝茶。",
+            "hint": "Gunakan 我想喝 + nama minuman atau 我要 + jumlah + minuman. Minuman di luar contoh tetap boleh digunakan jika termasuk kosakata terkurasi.",
             "feedback_incorrect": "Belum cocok dengan jawaban yang diterima pada latihan ini. Coba gunakan pola 我想喝 + minuman.",
             "accepted_answers": [
               {
@@ -231,9 +231,19 @@
             ],
             "validation": {
               "type": "semantic_slot",
-              "prefix": "我想喝",
+              "prefixes": [
+                "我想喝",
+                "我要"
+              ],
               "category_id": "drink_ready_to_consume",
-              "max_suffix_chars": 8
+              "max_suffix_chars": 8,
+              "unknown_policy": "needs_review",
+              "require_curated_classifiers": true
+            },
+            "semantic_fallback_followup": {
+              "hanzi": "好的，我给你准备。",
+              "pinyin": "Hǎo de, wǒ gěi nǐ zhǔnbèi.",
+              "meaning": "Baik, saya siapkan."
             }
           }
         },
