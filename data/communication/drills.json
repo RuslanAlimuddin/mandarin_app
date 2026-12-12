@@ -174,7 +174,8 @@
         "prefix": "我想吃",
         "category_id": "food_not_drink",
         "unknown_policy": "needs_review",
-        "max_suffix_chars": 8
+        "max_suffix_chars": 8,
+        "require_curated_classifiers": true
       }
     },
     {
