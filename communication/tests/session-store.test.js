@@ -54,6 +54,7 @@ const sample = (turn = 2) => ({
   assert.equal(store.complete().ok, true);
   assert.equal(create(storage).load(), null);
   assert.equal(JSON.parse(storage.getItem(store.key)).status, 'completed');
+  assert.equal(store.hasRecord(), true, 'terminal marker must block stale legacy-session migration');
 }
 
 // 4. Storage failures are reported and do not silently erase the last valid session.
