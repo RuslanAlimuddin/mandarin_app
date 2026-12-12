@@ -43,6 +43,7 @@ assert.ok(thanks.chunk_ids.includes('thanks_response'));
 const firstMeeting = maps.conversations.get('c_first_meeting');
 assert.ok(firstMeeting.turns.some(turn => turn.expected_user_response_ids?.includes('d_thanks_1')),
   'first meeting must practice responding to thanks');
+assert.equal(firstMeeting.completion_revision, 2, 'updated first-meeting dialogue must require fresh completion');
 
 const needs = stage('starter_02');
 for (const id of ['c_order_drink', 'c_ask_help', 'c_find_location']) {
