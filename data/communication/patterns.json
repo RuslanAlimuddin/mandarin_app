@@ -639,6 +639,118 @@
       "prerequisites": [
         "p_name"
       ]
+    },
+    {
+      "id": "p_thanks",
+      "title": "Mengucapkan dan merespons terima kasih",
+      "function": "Mengucapkan terima kasih dan membalasnya dengan sopan.",
+      "formula": "Ucapan: 谢谢 / 谢谢你; respons: 不客气 / 不用谢",
+      "slots": [
+        {
+          "name": "ucapan terima kasih",
+          "type": "ungkapan",
+          "examples": [
+            "谢谢",
+            "谢谢你"
+          ]
+        },
+        {
+          "name": "respons",
+          "type": "ungkapan",
+          "examples": [
+            "不客气",
+            "不用谢"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaning": "Terima kasih!"
+        },
+        {
+          "hanzi": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "meaning": "Sama-sama!"
+        },
+        {
+          "hanzi": "不用谢！",
+          "pinyin": "Bú yòng xiè!",
+          "meaning": "Tidak perlu berterima kasih."
+        }
+      ],
+      "common_mistakes": [
+        "不客气 adalah respons terhadap ucapan terima kasih, bukan pengganti 谢谢."
+      ],
+      "chunk_ids": [
+        "greet_thanks",
+        "thanks_response"
+      ],
+      "drill_ids": [
+        "d_thanks_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_basic_greeting"
+      ]
+    },
+    {
+      "id": "p_buy_item",
+      "title": "Menyatakan barang yang ingin dibeli",
+      "function": "Menyebutkan barang yang ingin dibeli dengan 想买 atau 要买.",
+      "formula": "Subjek + 想买 / 要买 + nama barang",
+      "slots": [
+        {
+          "name": "subjek",
+          "type": "kata ganti",
+          "examples": [
+            "我"
+          ]
+        },
+        {
+          "name": "ungkapan keinginan",
+          "type": "kata kerja bantu",
+          "examples": [
+            "想买",
+            "要买"
+          ]
+        },
+        {
+          "name": "barang",
+          "type": "nama benda",
+          "examples": [
+            "苹果",
+            "面包",
+            "水"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我想买苹果。",
+          "pinyin": "Wǒ xiǎng mǎi píngguǒ.",
+          "meaning": "Saya ingin membeli apel."
+        },
+        {
+          "hanzi": "我要买苹果。",
+          "pinyin": "Wǒ yào mǎi píngguǒ.",
+          "meaning": "Saya mau membeli apel."
+        }
+      ],
+      "common_mistakes": [
+        "想买 dan 要买 langsung diikuti barang; jangan menyisipkan 是 di antaranya."
+      ],
+      "chunk_ids": [
+        "buy_apple"
+      ],
+      "drill_ids": [
+        "d_buy_item_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_want"
+      ]
     }
   ]
 }
