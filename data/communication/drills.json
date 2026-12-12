@@ -761,6 +761,21 @@
           "text": "我住在雅加达",
           "normalized": "我住在雅加达",
           "note": "Contoh; ganti kota sesuai tempat tinggal."
+        },
+        {
+          "text": "我住在泗水",
+          "normalized": "我住在泗水",
+          "note": "Saya tinggal di Surabaya."
+        },
+        {
+          "text": "我住在万隆",
+          "normalized": "我住在万隆",
+          "note": "Saya tinggal di Bandung."
+        },
+        {
+          "text": "我住在日惹",
+          "normalized": "我住在日惹",
+          "note": "Saya tinggal di Yogyakarta."
         }
       ],
       "hint": "Gunakan 我住在 + nama kota. Contoh: 我住在雅加达、我住在泗水。",
@@ -802,6 +817,26 @@
           "text": "我会说印尼语和一点儿中文",
           "normalized": "我会说印尼语和一点儿中文",
           "note": "Saya bisa berbahasa Indonesia dan sedikit Mandarin."
+        },
+        {
+          "text": "我会说英语",
+          "normalized": "我会说英语",
+          "note": "Saya bisa berbahasa Inggris."
+        },
+        {
+          "text": "我会说中文",
+          "normalized": "我会说中文",
+          "note": "Saya bisa berbahasa Mandarin."
+        },
+        {
+          "text": "我会说印尼语和英语",
+          "normalized": "我会说印尼语和英语",
+          "note": "Saya bisa berbahasa Indonesia dan Inggris."
+        },
+        {
+          "text": "我会说印尼语和一点儿英语",
+          "normalized": "我会说印尼语和一点儿英语",
+          "note": "Saya bisa berbahasa Indonesia dan sedikit Inggris."
         }
       ],
       "hint": "Gunakan 我会说 + nama bahasa. Untuk mengatakan sedikit Mandarin, gunakan 我会说一点儿中文。",
@@ -854,6 +889,69 @@
       "difficulty": 1,
       "feedback_correct": "Tepat. Perhatikan perbedaan tulisan 他 (laki-laki) dan 她 (perempuan); keduanya dibaca tā.",
       "feedback_incorrect": "Contoh: 这是我的朋友。她叫安娜。 atau 这是我的朋友。他叫大卫。"
+    },
+    {
+      "id": "d_thanks_1",
+      "prompt_hanzi": "别人说“谢谢你！”，你怎么回答？",
+      "prompt_pinyin": "Biérén shuō “xièxie nǐ!”, nǐ zěnme huídá?",
+      "prompt_meaning": "Orang lain berkata “Terima kasih!”, bagaimana kamu menjawab?",
+      "expected_answers": [
+        {
+          "text": "不客气",
+          "normalized": "不客气",
+          "note": "Sama-sama."
+        }
+      ],
+      "accepted_answers": [
+        {
+          "text": "不用谢",
+          "normalized": "不用谢",
+          "note": "Tidak perlu berterima kasih."
+        }
+      ],
+      "hint": "Balas dengan 不客气 (bú kèqi) atau 不用谢 (bú yòng xiè).",
+      "pattern_ids": [
+        "p_thanks"
+      ],
+      "chunk_ids": [
+        "greet_thanks",
+        "thanks_response"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Benar. 不客气 dan 不用谢 sama-sama dapat digunakan untuk merespons ucapan terima kasih.",
+      "feedback_incorrect": "Gunakan 不客气 atau 不用谢 untuk menjawab 谢谢."
+    },
+    {
+      "id": "d_buy_item_1",
+      "prompt_hanzi": "你想买什么？",
+      "prompt_pinyin": "Nǐ xiǎng mǎi shénme?",
+      "prompt_meaning": "Kamu ingin membeli apa?",
+      "expected_answers": [
+        {
+          "text": "我想买苹果",
+          "normalized": "我想买苹果",
+          "note": "Saya ingin membeli apel."
+        }
+      ],
+      "accepted_answers": [
+        {
+          "text": "我要买苹果",
+          "normalized": "我要买苹果",
+          "note": "Saya mau membeli apel."
+        }
+      ],
+      "hint": "Gunakan 我想买 + nama barang atau 我要买 + nama barang. Contoh: 我想买苹果。",
+      "pattern_ids": [
+        "p_buy_item"
+      ],
+      "chunk_ids": [
+        "buy_apple"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Benar. Kamu sudah menyatakan barang yang ingin dibeli.",
+      "feedback_incorrect": "Gunakan 我想买 atau 我要买, diikuti nama barang."
     }
   ]
 }
