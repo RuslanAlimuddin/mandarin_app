@@ -22,6 +22,7 @@ function validateSemanticSlot(input){
 }
 
 function parseChineseInteger(value){
+ if(!/^(?:[一二两三四五六七八九]百)?(?:零?[一二三四五六七八九]?十)?(?:零?[一二三四五六七八九])?$/u.test(value)||!/[一二两三四五六七八九十百]/u.test(value))return NaN;
  const digits={零:0,一:1,二:2,两:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9};
  let section=0,number=0;
  for(const ch of value){
