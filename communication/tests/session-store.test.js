@@ -158,7 +158,7 @@ const sample = (turn = 2) => ({
   const before = storage.getItem(store.key);
   const reloaded = create(storage);
   assert.equal(reloaded.load().turn, 4);
-  const guarded = reloaded.save(sample(2));
+  const guarded = reloaded.save(sample(5));
   assert.equal(guarded.ok, true, 'a loaded valid record may continue to autosave');
   assert.notEqual(storage.getItem(store.key), before);
 }
@@ -171,7 +171,7 @@ const sample = (turn = 2) => ({
   storage.setItem(store.key, raw);
   assert.equal(store.load(), null);
   assert.equal(store.getRawRecord(), raw);
-  assert.equal(store.save(sample(3)).blocked, true);
+  assert.equal(store.save(sample(4)).blocked, true);
   assert.equal(store.getRawRecord(), raw);
 }
 
@@ -189,7 +189,7 @@ assert.match(engineSource, /Pilih semua untuk disalin/);
 assert.match(engineSource, /function sessionRecoveryCard\(\)/);
 assert.match(engineSource, /function home\(\)[\s\S]*?sessionRecoveryCard\(\)/);
 assert.match(engineSource, /function conversations\(\)[\s\S]*?sessionRecoveryCard\(\)/);
-assert.match(engineSource, /if\(sessionRecoveryRequired\)\{alert\(/);
+assert.match(engineSource, /if\(sessionRecoveryRequired\|\|sessionStore\.hasReadFailure/);
 assert.match(engineSource, /if\(sessionReplacementAuthorized\)return null/);
 assert.match(engineSource, /sessionStore\.hasReadFailure\?\.\(\)/);
 assert.match(engineSource, /if\(!readFailed\)box\.append\(btn\('Saya sudah menyimpan salinan/);
@@ -224,7 +224,7 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
   const store = create(storage);
   assert.equal(store.load(), null);
   assert.equal(store.hasReadFailure(), false);
-  assert.equal(store.save(sample(2)).ok, true);
+  assert.equal(store.save(sample(4)).ok, true);
 }
 
  
