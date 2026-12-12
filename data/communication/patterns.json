@@ -397,11 +397,11 @@
           "name": "cara pembayaran",
           "type": "metode pembayaran",
           "examples": [
-            "手机",
-            "现金",
-            "微信",
-            "支付宝",
-            "银行卡"
+            "手机支付（pembayaran lewat ponsel）",
+            "微信支付（pembayaran lewat WeChat）",
+            "支付宝支付（pembayaran lewat Alipay）",
+            "银行卡付款（pembayaran dengan kartu bank）",
+            "付现金（membayar tunai）"
           ]
         }
       ],
@@ -428,7 +428,8 @@
         }
       ],
       "common_mistakes": [
-        "用 memperkenalkan alat atau cara yang digunakan; 现金 dapat langsung menjadi objek kata kerja 付."
+        "用 memperkenalkan alat atau cara yang digunakan; 现金 dapat langsung menjadi objek kata kerja 付.",
+        "Jangan menjawab hanya dengan nama alat atau aplikasi seperti 微信、支付宝、银行卡 atau 现金; bentuk jawaban perlu menyatakan cara membayar, misalnya 我用微信支付、我用支付宝支付、我用银行卡付款 atau 我付现金。"
       ],
       "chunk_ids": [
         "payment_method"
