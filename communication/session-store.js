@@ -51,7 +51,8 @@ function create(storage) {
       return { ok: false, message: warning };
     }
   };
-  const hasRecord = () => { try { return storage.getItem(KEY) !== null; } catch (error) { warning = 'Penyimpanan sesi tidak dapat diperiksa; data lama dipertahankan.'; return true; } };\n  return { load: read, save, complete, hasRecord, getWarning: () => warning, key: KEY };
+  const hasRecord = () => { try { return storage.getItem(KEY) !== null; } catch (error) { warning = 'Penyimpanan sesi tidak dapat diperiksa; data lama dipertahankan.'; return true; } };
+  return { load: read, save, complete, hasRecord, getWarning: () => warning, key: KEY };
 }
 window.MandarinConversationSessionStore = { create, isSession };
 })();
