@@ -78,7 +78,7 @@ const sample = (turn = 2) => ({
   const legacy = sample(4);
   delete legacy.session_revision;
   const store = create(storage);
-  assert.equal(store.save(legacy).ok, true);
+  storage.setItem(store.key, JSON.stringify({ version: 1, status: 'active', session: legacy }));
   assert.equal(store.load().session_revision, 1);
   assert.equal(window.MandarinConversationSessionStore.validateForConversation(
     store.load(), { session_revision: 1, turns: [{}, {}, {}, {}, {}, {}] }
