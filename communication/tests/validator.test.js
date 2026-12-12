@@ -149,3 +149,32 @@ for(const [answer,status,reason] of locationCases){
  assert.equal(result.reason,reason,answer);
 }
 console.log('PASS: location slot ('+locationCases.length+' cases).');
+
+const quantityDrill={validation:{type:'quantity_slot',prefixes:['我想要','我要','给我','我买','来'],min_quantity:1,max_quantity:99,unit:'斤',optional_item:'苹果'}};
+const quantityCases=[
+ ['我要一斤','correct','accepted_quantity',1],
+ ['我要两斤','correct','accepted_quantity',2],
+ ['我要三斤苹果','correct','accepted_quantity',3],
+ ['给我四斤','correct','accepted_quantity',4],
+ ['我买五斤苹果','correct','accepted_quantity',5],
+ ['我想要十斤','correct','accepted_quantity',10],
+ ['来二十斤苹果','correct','accepted_quantity',20],
+ ['我要99斤','correct','accepted_quantity',99],
+ ['我要100斤','incorrect','quantity_range'],
+ ['我要零斤','incorrect','quantity_format'],
+ ['我要零十斤','incorrect','quantity_format'],
+ ['我要二百斤','incorrect','quantity_range'],
+ ['我要两公斤','incorrect','quantity_format'],
+ ['两斤','incorrect','prefix'],
+ ['我要斤','incorrect','quantity_format'],
+ ['我要两斤苹果香蕉','incorrect','quantity_format'],
+ ['我要两斤😊','incorrect','quantity_format'],
+ ['我要零斤','incorrect','quantity_format']
+];
+for(const [answer,status,reason,amount] of quantityCases){
+ const result=globalThis.MandarinSemanticValidator.validateQuantityResponse({drill:quantityDrill,answer});
+ assert.equal(result.status,status,answer);
+ assert.equal(result.reason,reason,answer);
+ if(amount!==undefined)assert.equal(result.amount,amount,answer);
+}
+console.log('PASS: quantity slot ('+quantityCases.length+' cases).');
