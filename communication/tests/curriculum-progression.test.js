@@ -54,6 +54,15 @@ for (const id of ['d_want_1', 'd_want_2', 'd_help_1', 'd_where_1']) {
 }
 assert.ok(maps.conversations.get('c_ask_help').turns.some(turn => turn.expected_user_response_ids?.includes('d_help_1')));
 assert.ok(maps.conversations.get('c_find_location').turns.some(turn => turn.expected_user_response_ids?.includes('d_where_1')));
+assert.ok(maps.conversations.get('c_ask_help').turns.length >= 2, 'help practice must be a short dialogue, not a lone isolated prompt');
+assert.ok(maps.conversations.get('c_find_location').turns.length >= 3, 'location practice must include greeting, location answer, and thanks');
+for (const conversation of conversations) {
+  for (const id of conversation.pattern_ids || []) assert.ok(maps.patterns.has(id), conversation.id + ' references missing pattern ' + id);
+  for (const id of conversation.chunk_ids || []) assert.ok(maps.chunks.has(id), conversation.id + ' references missing chunk ' + id);
+  for (const turn of conversation.turns) {
+    for (const id of turn.expected_user_response_ids || []) assert.ok(maps.drills.has(id), conversation.id + ' references missing drill ' + id);
+  }
+}
 
 const shopping = stage('starter_03');
 assert.ok(shopping.pattern_ids.includes('p_buy_item'));
