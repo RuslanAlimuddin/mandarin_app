@@ -35,6 +35,16 @@ for(const [answer,status] of productionCases){
  assert.equal(check({drill:selectedDrill,answer,categories:productionCategories}).status,status,answer);
 }
 
+// Every curated food term must work in the basic 我想吃 + food pattern.
+const productionFoodTerms=productionCategories.categories.find(c=>c.id==='food_not_drink').terms;
+for(const term of productionFoodTerms){
+ assert.equal(check({drill:foodDrill,answer:'我想吃'+term.hanzi,categories:productionCategories}).status,'correct','我想吃'+term.hanzi);
+}
+// Check classifier examples whose usage is natural for the selected food.
+for(const answer of ['我想吃一个苹果','我想吃一碗米饭','我想吃一个包子','我想吃一份饺子','我想吃一根香蕉','我想吃一条鱼']){
+ assert.equal(check({drill:foodDrill,answer,categories:productionCategories}).status,'correct',answer);
+}
+
 const productionDrinkTerms=productionCategories.categories.find(c=>c.id==='drink_ready_to_consume').terms;
 for(const term of productionDrinkTerms){
  for(const answer of ['我想喝'+term.hanzi,'我要一杯'+term.hanzi]){
