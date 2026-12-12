@@ -10,107 +10,193 @@
         {
           "hanzi": "水",
           "meaning_id": "air",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "茶",
           "meaning_id": "teh",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "壶"
+          ]
         },
         {
           "hanzi": "咖啡",
           "meaning_id": "kopi",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯"
+          ]
         },
         {
           "hanzi": "牛奶",
           "meaning_id": "susu",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶",
+            "盒"
+          ]
         },
         {
           "hanzi": "果汁",
           "meaning_id": "jus",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "豆浆",
           "meaning_id": "susu kedelai",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "蜂蜜水",
           "meaning_id": "air madu",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "奶茶",
           "meaning_id": "teh susu",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯"
+          ]
         },
         {
           "hanzi": "矿泉水",
           "meaning_id": "air mineral",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "汽水",
           "meaning_id": "minuman soda",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶",
+            "罐"
+          ]
         },
         {
           "hanzi": "橙汁",
           "meaning_id": "jus jeruk",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "绿茶",
           "meaning_id": "teh hijau",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "壶"
+          ]
         },
         {
           "hanzi": "红茶",
           "meaning_id": "teh hitam",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "壶"
+          ]
         },
         {
           "hanzi": "开水",
           "meaning_id": "air matang/mendidih",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "壶"
+          ]
         },
         {
           "hanzi": "酸奶",
           "meaning_id": "yogurt",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶",
+            "盒"
+          ]
         },
         {
           "hanzi": "饮料",
           "meaning_id": "minuman",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶",
+            "罐"
+          ]
         },
         {
           "hanzi": "可乐",
           "meaning_id": "cola",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶",
+            "罐"
+          ]
         },
         {
           "hanzi": "柠檬水",
           "meaning_id": "air lemon",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "果茶",
           "meaning_id": "teh buah",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "瓶"
+          ]
         },
         {
           "hanzi": "冰水",
           "meaning_id": "air dingin",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯"
+          ]
         },
         {
           "hanzi": "菊花茶",
           "meaning_id": "teh krisan",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "杯",
+            "壶"
+          ]
         }
       ]
     },
