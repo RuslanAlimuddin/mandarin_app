@@ -38,6 +38,7 @@ for(const [q,qText,total] of [[1,'一斤',10],[2,'两斤',20],[3,'三斤',30]]){
  assert.equal(result.hanzi,`好的，十块钱一斤。${qText}一共${totalText}块。`,'accepted initial price must confirm price and show the calculated total');
  assert.match(result.pinyin,/shí kuài qián yì jīn/u,'accepted-price settlement must include the unit-price pinyin');
  assert.match(result.meaning,/10 yuan per 斤/u,'accepted-price settlement must explain the agreed unit price');
+ assert.doesNotMatch(result.meaning,/Baik, total/u,'accepted-price settlement explanation must not repeat the opening acknowledgement');
 }
 const unchanged={hanzi:'好的，谢谢！'};
 assert.equal(resolve('c_shop_fruit',4,{2:{hanzi:'我要两斤。'}},unchanged,pricing),unchanged,'missing price must preserve existing follow-up');
