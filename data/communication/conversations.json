@@ -1131,14 +1131,28 @@
             "accepted_answers": [
               {
                 "hanzi": "我想吃米饭。",
-                "accepted_forms": [
-                  "我想吃面包。",
-                  "我想吃苹果。",
-                  "我想吃面条。",
-                  "我想吃饺子。"
-                ],
                 "pinyin": "Wǒ xiǎng chī mǐfàn.",
                 "meaning": "Saya ingin makan nasi."
+              },
+              {
+                "hanzi": "我想吃面包。",
+                "pinyin": "Wǒ xiǎng chī miànbāo.",
+                "meaning": "Saya ingin makan roti."
+              },
+              {
+                "hanzi": "我想吃苹果。",
+                "pinyin": "Wǒ xiǎng chī píngguǒ.",
+                "meaning": "Saya ingin makan apel."
+              },
+              {
+                "hanzi": "我想吃面条。",
+                "pinyin": "Wǒ xiǎng chī miàntiáo.",
+                "meaning": "Saya ingin makan mi."
+              },
+              {
+                "hanzi": "我想吃饺子。",
+                "pinyin": "Wǒ xiǎng chī jiǎozi.",
+                "meaning": "Saya ingin makan pangsit."
               }
             ],
             "validation": {
