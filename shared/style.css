@@ -102,6 +102,10 @@ html[data-hanzi-font="brush"] {
 }
 
 /* Target Hanzi only. No font-size, line-height, weight, or layout overrides. */
+.hint-hanzi,
+.detail-traditional,
+.empty-char,
+.tb-textarea,
 .result-hanzi,
 .table-hanzi,
 #d-hanzi,
@@ -116,6 +120,7 @@ html[data-hanzi-font="brush"] {
 .fc-back-comp-char,
 .tg-option-hanzi,
 .gr-word,
+.gr-passage-text,
 .ex-question-hanzi,
 .ex-passage-context,
 .wb-output-chinese,
