@@ -76,6 +76,20 @@ function parsePriceNumber(integer,fraction){
  }
  return n;
 }
+function validateQuantityResponse(input){
+ const cfg=(input.drill&&input.drill.validation)||{},value=normalize(input.answer);
+ if(!value)return {status:'incorrect',reason:'empty'};
+ const prefixes=(cfg.prefixes||[]).filter(Boolean).map(normalize).sort((a,b)=>b.length-a.length);
+ const prefix=prefixes.find(p=>value.startsWith(p));
+ if(!prefix)return {status:'incorrect',reason:'prefix'};
+ const suffix=value.slice(prefix.length),match=suffix.match(/^([一二两三四五六七八九十百]+|\\d+)斤(苹果)?$/u);
+ if(!match)return {status:'incorrect',reason:'quantity_format'};
+ const amount=/^\\d+$/.test(match[1])?Number(match[1]):parseChineseInteger(match[1]);
+ const min=cfg.min_quantity??1,max=cfg.max_quantity??99;
+ if(!Number.isInteger(amount)||amount<min||amount>max)return {status:'incorrect',reason:'quantity_range',amount};
+ return {status:'correct',reason:'accepted_quantity',amount,unit:'斤',item:match[2]||null};
+}
+
 function validatePricePerUnit(input){
  const value=normalize(input.answer);
  if(!value)return {status:'incorrect',reason:'empty'};
@@ -86,5 +100,5 @@ function validatePricePerUnit(input){
  return {status:'correct',reason:'valid_price',amount};
 }
 
-root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validateLocationResponse,validateNameResponse,validatePricePerUnit});
+root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validateLocationResponse,validateNameResponse,validatePricePerUnit,validateQuantityResponse});
 })(typeof globalThis!=='undefined'?globalThis:this);
