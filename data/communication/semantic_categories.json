@@ -149,57 +149,106 @@
         {
           "hanzi": "米饭",
           "meaning_id": "nasi",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "碗",
+            "份"
+          ]
         },
         {
           "hanzi": "面包",
           "meaning_id": "roti",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "片",
+            "个",
+            "份"
+          ]
         },
         {
           "hanzi": "苹果",
           "meaning_id": "apel",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "个",
+            "颗"
+          ]
         },
         {
           "hanzi": "包子",
           "meaning_id": "baozi",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "个"
+          ]
         },
         {
           "hanzi": "肉",
           "meaning_id": "daging",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "斤",
+            "两",
+            "块",
+            "份"
+          ]
         },
         {
           "hanzi": "鸡蛋",
           "meaning_id": "telur",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "个",
+            "只"
+          ]
         },
         {
           "hanzi": "面条",
           "meaning_id": "mi",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "碗",
+            "份"
+          ]
         },
         {
           "hanzi": "饺子",
           "meaning_id": "pangsit/dumpling",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "个",
+            "份",
+            "盘"
+          ]
         },
         {
           "hanzi": "香蕉",
           "meaning_id": "pisang",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "根",
+            "个"
+          ]
         },
         {
           "hanzi": "鸡肉",
           "meaning_id": "daging ayam",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "斤",
+            "块",
+            "份"
+          ]
         },
         {
           "hanzi": "鱼",
           "meaning_id": "ikan",
-          "aliases": []
+          "aliases": [],
+          "classifiers": [
+            "条",
+            "斤",
+            "份"
+          ]
         }
       ]
     },
@@ -273,6 +322,7 @@
     "known_other_category": "incorrect",
     "unknown_term": "needs_review",
     "pos_is_only_a_coarse_filter": true,
-    "raw_theme_is_not_a_semantic_truth_source": true
+    "raw_theme_is_not_a_semantic_truth_source": true,
+    "classifier_mismatch": "incorrect"
   }
 }
