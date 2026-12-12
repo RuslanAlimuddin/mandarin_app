@@ -47,7 +47,20 @@ assert.ok(thanks.chunk_ids.includes('thanks_response'));
 const firstMeeting = maps.conversations.get('c_first_meeting');
 assert.ok(firstMeeting.turns.some(turn => turn.expected_user_response_ids?.includes('d_thanks_1')),
   'first meeting must practice responding to thanks');
-assert.equal(firstMeeting.completion_revision, 2, 'updated first-meeting dialogue must require fresh completion');
+assert.equal(firstMeeting.completion_revision, 3, 'revised first-meeting dialogue must require fresh completion');
+assert.equal(firstMeeting.turns.find(turn => turn.expected_user_response_ids?.includes('d_thanks_1')).hanzi, '谢谢你告诉我！',
+  'gratitude response must follow a clear reason for saying thanks');
+assert.ok(firstMeeting.turns.findIndex(turn => turn.expected_user_response_ids?.includes('d_thanks_1')) <
+  firstMeeting.turns.findIndex(turn => turn.hanzi === '很高兴认识你！'),
+  'gratitude exchange must precede the mutual pleased-to-meet-you exchange');
+assert.ok(maps.chunks.get('polite_help').pattern_ids.includes('p_help'),
+  'polite-help chunk must link to its teaching pattern');
+assert.equal(maps.chunks.get('polite_help').variants[0].hanzi, '不好意思，可以帮我一下吗？');
+assert.equal(maps.drills.get('d_buy_item_1').prompt_hanzi, '你想买什么？',
+  'buy-item drill prompt must remain a natural conversational question');
+assert.equal(maps.conversations.get('c_extended_introduction').turns[3].hanzi, '谢谢你介绍你的朋友！');
+assert.ok(maps.conversations.get('c_extended_introduction').turns[3].response_options.some(option => option.hanzi === '不客气！'),
+  'response to thanks for introducing a friend must be natural');
 
 const needs = stage('starter_02');
 for (const id of ['c_order_drink', 'c_ask_help', 'c_find_location']) {
