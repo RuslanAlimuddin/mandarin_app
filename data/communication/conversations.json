@@ -796,10 +796,10 @@
         },
         {
           "speaker": "A",
-          "hanzi": "你会说什么语言？",
-          "pinyin": "Nǐ huì shuō shénme yǔyán?",
-          "meaning": "Bahasa apa yang bisa kamu gunakan?",
-          "audio_text": "你会说什么语言",
+          "hanzi": "你会说哪些语言？",
+          "pinyin": "Nǐ huì shuō nǎxiē yǔyán?",
+          "meaning": "Bahasa apa saja yang bisa kamu gunakan?",
+          "audio_text": "你会说哪些语言",
           "expected_user_response_ids": [
             "d_language_1"
           ]
@@ -889,9 +889,93 @@
           "pinyin": "Nǐ kěyǐ bāng wǒ ma?",
           "meaning": "Bisakah kamu membantu saya?",
           "audio_text": "你可以帮我吗",
-          "expected_user_response_ids": [
-            "d_help_1"
-          ]
+          "response_input": {
+            "instruction": "Jawab apakah kamu bersedia membantu. Kamu boleh menerima atau menolak dengan sopan.",
+            "placeholder": "Contoh: 当然可以。 / 对不起，我现在没空。",
+            "hint": "Menerima: 可以、当然可以、没问题. Menolak dengan sopan: 对不起，我现在没空 atau 不好意思，我现在不能帮你.",
+            "feedback_incorrect": "Gunakan salah satu ungkapan menerima atau menolak dengan sopan.",
+            "accepted_answers": [
+              {
+                "hanzi": "可以",
+                "accepted_forms": [
+                  "可以，我帮你",
+                  "可以我帮你"
+                ],
+                "pinyin": "Kěyǐ.",
+                "meaning": "Bisa.",
+                "followup": {
+                  "hanzi": "太好了，谢谢你！",
+                  "pinyin": "Tài hǎo le, xièxie nǐ!",
+                  "meaning": "Bagus sekali, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "当然可以",
+                "accepted_forms": [
+                  "当然可以。"
+                ],
+                "pinyin": "Dāngrán kěyǐ.",
+                "meaning": "Tentu saja bisa.",
+                "followup": {
+                  "hanzi": "太好了，谢谢你！",
+                  "pinyin": "Tài hǎo le, xièxie nǐ!",
+                  "meaning": "Bagus sekali, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "没问题",
+                "accepted_forms": [
+                  "没问题。"
+                ],
+                "pinyin": "Méi wèntí.",
+                "meaning": "Tidak masalah.",
+                "followup": {
+                  "hanzi": "太好了，谢谢你！",
+                  "pinyin": "Tài hǎo le, xièxie nǐ!",
+                  "meaning": "Bagus sekali, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "好的，我来帮你",
+                "accepted_forms": [
+                  "好的，我来帮你。"
+                ],
+                "pinyin": "Hǎo de, wǒ lái bāng nǐ.",
+                "meaning": "Baik, saya akan membantu kamu.",
+                "followup": {
+                  "hanzi": "太好了，谢谢你！",
+                  "pinyin": "Tài hǎo le, xièxie nǐ!",
+                  "meaning": "Bagus sekali, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "对不起，我现在没空",
+                "accepted_forms": [
+                  "对不起，我现在没空。"
+                ],
+                "pinyin": "Duìbuqǐ, wǒ xiànzài méi kòng.",
+                "meaning": "Maaf, sekarang saya tidak ada waktu.",
+                "followup": {
+                  "hanzi": "没关系，那我问问别人。",
+                  "pinyin": "Méi guānxi, nà wǒ wènwen biérén.",
+                  "meaning": "Tidak apa-apa, kalau begitu saya tanya orang lain."
+                }
+              },
+              {
+                "hanzi": "不好意思，我现在不能帮你",
+                "accepted_forms": [
+                  "不好意思，我现在不能帮你。"
+                ],
+                "pinyin": "Bù hǎoyìsi, wǒ xiànzài bù néng bāng nǐ.",
+                "meaning": "Maaf, sekarang saya tidak bisa membantu kamu.",
+                "followup": {
+                  "hanzi": "没关系，那我问问别人。",
+                  "pinyin": "Méi guānxi, nà wǒ wènwen biérén.",
+                  "meaning": "Tidak apa-apa, kalau begitu saya tanya orang lain."
+                }
+              }
+            ]
+          }
         }
       ],
       "support_level": 1,
@@ -903,7 +987,8 @@
         "greet_hello",
         "polite_help"
       ],
-      "estimated_duration": 3
+      "estimated_duration": 3,
+      "completion_revision": 1
     },
     {
       "id": "c_find_location",
