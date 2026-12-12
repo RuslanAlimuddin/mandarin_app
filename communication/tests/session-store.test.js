@@ -171,4 +171,15 @@ const sample = (turn = 2) => ({
   assert.equal(store.getRawRecord(), raw);
 }
 
+
+const engineSource = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
+// 12. The UI must expose recovery on both entry points and require explicit replacement.
+assert.match(engineSource, /function sessionRecoveryCard\(\)/);
+assert.match(engineSource, /function home\(\)[\s\S]*?sessionRecoveryCard\(\)/);
+assert.match(engineSource, /function conversations\(\)[\s\S]*?sessionRecoveryCard\(\)/);
+assert.match(engineSource, /if\(sessionRecoveryRequired\)\{alert\(/);
+assert.match(engineSource, /if\(sessionReplacementAuthorized\)return null/);
+assert.match(engineSource, /replaceExisting:allowReplace\|\|!!activeSession/);
+assert.match(engineSource, /area\.value=raw===null/);
+
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
