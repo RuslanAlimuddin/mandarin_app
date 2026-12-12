@@ -8,9 +8,10 @@ vm.runInNewContext(source, { window, Date });
 const create = window.MandarinConversationSessionStore.create;
 
 class FakeStorage {
-  constructor() { this.data = new Map(); this.failSet = false; }
-  getItem(key) { return this.data.has(key) ? this.data.get(key) : null; }
+  constructor() { this.data = new Map(); this.failSet = false; this.failGet = false; this.setCalls = 0; }
+  getItem(key) { if (this.failGet) throw new Error('storage unavailable'); return this.data.has(key) ? this.data.get(key) : null; }
   setItem(key, value) {
+    this.setCalls++;
     if (this.failSet) throw new Error('quota exceeded');
     this.data.set(key, String(value));
   }
@@ -173,14 +174,46 @@ const sample = (turn = 2) => ({
 
 
 const engineSource = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
-// 12. The UI must expose recovery on both entry points and require explicit replacement.
+// 14. The UI must expose recovery on both entry points and require explicit replacement.
 assert.match(engineSource, /function sessionRecoveryCard\(\)/);
 assert.match(engineSource, /function home\(\)[\s\S]*?sessionRecoveryCard\(\)/);
 assert.match(engineSource, /function conversations\(\)[\s\S]*?sessionRecoveryCard\(\)/);
 assert.match(engineSource, /if\(sessionRecoveryRequired\)\{alert\(/);
 assert.match(engineSource, /if\(sessionReplacementAuthorized\)return null/);
+assert.match(engineSource, /sessionStore\.hasReadFailure\?\.\(\)/);
+assert.match(engineSource, /if\(!readFailed\)box\.append\(btn\('Saya sudah menyimpan salinan/);
 assert.match(engineSource, /replaceExisting:allowReplace\|\|!!activeSession/);
 assert.match(engineSource, /area\.value=raw===null/);
 assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
+
+
+// 12. A storage read failure is distinct from an empty store and blocks every replacement attempt.
+{
+  const storage = new FakeStorage();
+  const damaged = '{"version":1,"status":"active","session":{"conversation_id":"keep-me"}}';
+  storage.data.set(create(storage).key, damaged);
+  storage.failGet = true;
+  const store = create(storage);
+  assert.equal(store.load(), null);
+  assert.equal(store.hasReadFailure(), true);
+  assert.equal(store.getRawRecord(), null);
+  const beforeCalls = storage.setCalls;
+  const blocked = store.save(sample(4), { replaceExisting: true });
+  assert.equal(blocked.ok, false);
+  assert.equal(blocked.blocked, true);
+  assert.equal(blocked.readFailed, true);
+  assert.equal(storage.setCalls, beforeCalls, 'must not write when old storage cannot be read');
+  storage.failGet = false;
+  assert.equal(storage.getItem(store.key), damaged, 'unreadable old data remains untouched');
+}
+
+// 13. A genuinely empty store remains writable for the first session.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  assert.equal(store.load(), null);
+  assert.equal(store.hasReadFailure(), false);
+  assert.equal(store.save(sample(2)).ok, true);
+}
 
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
