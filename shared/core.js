@@ -211,3 +211,44 @@ function touchStreak() {
 
 touchStreak();
 
+
+
+/* ── NAVBAR DROPDOWN BEHAVIOR ───────────────────────────────── */
+(() => {
+  document.addEventListener('DOMContentLoaded', () => {
+    const menus = Array.from(document.querySelectorAll('.app-nav details.nav-menu'));
+    if (!menus.length) return;
+
+    // Keep the two top-level navigation dropdowns mutually exclusive.
+    document.addEventListener('click', event => {
+      const trigger = event.target.closest('.app-nav details.nav-menu > summary.nav-menu-trigger');
+
+      if (trigger) {
+        const currentMenu = trigger.parentElement;
+        if (!currentMenu.open) {
+          menus.forEach(menu => {
+            if (menu !== currentMenu) menu.open = false;
+          });
+        }
+        return;
+      }
+
+      // A click outside every navigation dropdown closes any open menu.
+      menus.forEach(menu => {
+        if (menu.open && !menu.contains(event.target)) menu.open = false;
+      });
+    });
+
+    // Escape closes the open dropdown and restores focus to its trigger.
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+
+      const openMenu = menus.find(menu => menu.open);
+      if (!openMenu) return;
+
+      openMenu.open = false;
+      const trigger = openMenu.querySelector(':scope > summary.nav-menu-trigger');
+      if (trigger) trigger.focus();
+    });
+  });
+})();
