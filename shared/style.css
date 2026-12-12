@@ -1257,3 +1257,38 @@ mark {
   outline: 2px solid var(--gold);
   outline-offset: 3px;
 }
+
+
+/* ── PENGATURAN GLOBAL BERSAMA ─────────────────────────────── */
+.settings-menu { position: relative; flex: 0 0 auto; margin-left: auto; }
+.settings-trigger {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  color: var(--text-dim); font-size: 1.2rem; cursor: pointer; list-style: none;
+}
+.settings-trigger::-webkit-details-marker { display: none; }
+.settings-trigger:hover, .settings-menu[open] .settings-trigger {
+  color: var(--gold); border-color: var(--border-gold); background: var(--gold-bg);
+}
+.settings-trigger:focus-visible, .settings-panel select:focus-visible {
+  outline: 2px solid var(--gold); outline-offset: 3px;
+}
+.settings-panel {
+  position: absolute; right: 0; top: calc(100% + 9px); z-index: 300;
+  width: min(290px, calc(100vw - 24px)); padding: 16px;
+  background: var(--bg-card); border: 1px solid var(--border-gold);
+  border-radius: var(--radius-lg); box-shadow: 0 12px 36px #0009;
+  display: grid; gap: 9px;
+}
+.settings-panel h2 { font-size: 1rem; color: var(--text-main); margin-bottom: 3px; }
+.settings-panel label { font-size: .78rem; color: var(--text-dim); margin-top: 4px; }
+.settings-panel select {
+  width: 100%; padding: 9px 10px; border: 1px solid var(--border);
+  border-radius: var(--radius); background: var(--bg-input);
+  color: var(--text-main); font: inherit;
+}
+.settings-note { font-size: .72rem; color: var(--text-muted); line-height: 1.5; margin-top: 3px; }
+.settings-menu-practice { margin-left: auto; align-self: flex-start; }
+@media (max-width: 600px) {
+  .settings-trigger { width: 34px; height: 34px; }
+}
