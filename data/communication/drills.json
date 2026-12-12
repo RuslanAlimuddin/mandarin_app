@@ -444,7 +444,7 @@
           "note": "Saya mau tiga 斤."
         }
       ],
-      "hint": "Gunakan 我要 + angka + 斤。Dalam percakapan, variasi seperti 给我两斤、我买两斤、我想要两斤、我要两斤苹果、来两斤 juga dapat digunakan.",
+      "hint": "Gunakan salah satu pola: 我要 + jumlah + 斤、给我 + jumlah + 斤、我买 + jumlah + 斤、我想要 + jumlah + 斤 atau 来 + jumlah + 斤. Contoh: 我要一斤、给我两斤苹果、我买十斤。 Dua 斤 diucapkan 两斤, bukan 二斤 dalam konteks jumlah satuan.",
       "pattern_ids": [
         "p_quantity"
       ],
@@ -453,8 +453,8 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Benar. 两 digunakan untuk menyebut dua satuan.",
-      "feedback_incorrect": "Contoh: 我要两斤。",
+      "feedback_correct": "Benar. Jawaban menyebut jumlah dan satuan 斤 dengan susunan yang sesuai. Jumlah dapat bervariasi, tidak hanya satu sampai tiga.",
+      "feedback_incorrect": "Gunakan pola seperti 我要两斤、给我三斤苹果 atau 来十斤. Sebutkan angka yang valid dan satuan 斤.",
       "accepted_answers": [
         {
           "text": "给我一斤",
@@ -531,7 +531,21 @@
           "normalized": "来三斤",
           "note": "Variasi jawaban yang juga diterima dalam dialog membeli buah."
         }
-      ]
+      ],
+      "validation": {
+        "type": "quantity_slot",
+        "prefixes": [
+          "我想要",
+          "我要",
+          "给我",
+          "我买",
+          "来"
+        ],
+        "min_quantity": 1,
+        "max_quantity": 99,
+        "unit": "斤",
+        "optional_item": "苹果"
+      }
     },
     {
       "id": "d_bargain_1",
