@@ -21,6 +21,19 @@ function validateSemanticSlot(input){
  return {status:'incorrect',reason:'wrong_category',candidate};
 }
 
+
+function validateNameResponse(input){
+ const d=input.drill||{},cfg=d.validation||{},value=normalize(input.answer);
+ if(!value)return {status:'incorrect',reason:'empty'};
+ const prefixes=(cfg.prefixes||[cfg.prefix]).filter(Boolean).map(normalize);
+ const prefix=prefixes.find(p=>value.startsWith(p));
+ if(!prefix)return {status:'incorrect',reason:'prefix'};
+ const suffix=value.slice(prefix.length),length=Array.from(suffix).length;
+ const max=cfg.max_suffix_chars||24;
+ if(!suffix||length>max||!/^[\p{Script=Han}\p{L}]+(?:[·'’.-][\p{Script=Han}\p{L}]+)*$/u.test(suffix))return {status:'incorrect',reason:'name_format'};
+ return {status:'correct',reason:'valid_name_shape',candidate:suffix};
+}
+
 function parseChineseInteger(value){
  if(!/^(?:[一二两三四五六七八九]百)?(?:零?[一二三四五六七八九]?十)?(?:零?[一二三四五六七八九])?$/u.test(value)||!/[一二两三四五六七八九十百]/u.test(value))return NaN;
  const digits={零:0,一:1,二:2,两:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9};
@@ -53,5 +66,5 @@ function validatePricePerUnit(input){
  return {status:'correct',reason:'valid_price',amount};
 }
 
-root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validatePricePerUnit});
+root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validateNameResponse,validatePricePerUnit});
 })(typeof globalThis!=='undefined'?globalThis:this);
