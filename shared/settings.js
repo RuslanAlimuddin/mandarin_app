@@ -65,11 +65,7 @@
     const sizeSelect = menu.querySelector('#global-hanzi-size');
     const rateSelect = menu.querySelector('#global-audio-rate');
     const font = readPreference(FONT_KEY, FONTS, 'sans');
-    let size = readPreference(SIZE_KEY, SIZES, 'normal');
-    if (size === 'small') {
-      size = 'normal';
-      try { localStorage.setItem(SIZE_KEY, size); } catch (_) {}
-    }
+    const size = readPreference(SIZE_KEY, SIZES, 'normal');
     const rate = readPreference(RATE_KEY, RATES, '0.8');
 
     fontSelect.value = font;
