@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const drills=require('../../data/communication/drills.json');
 const drill=drills.items.find(x=>x.id==='d_where_1');
 assert.ok(drill,'location drill must exist');
-const normalize=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'').toLowerCase();
+const normalize=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase();
 const accepted=new Set([...(drill.expected_answers||[]),...(drill.accepted_answers||[])].map(x=>normalize(x.normalized||x.text)));
 const cases=['在那儿','在这里','在前面','在后面','在左边','在右边','在楼上','在楼下','在里面','在外面','在旁边','在那边','在这边','洗手间在前面','洗手间在左边','洗手间在右边'];
 for(const answer of cases) assert.ok(accepted.has(normalize(answer)),answer);
