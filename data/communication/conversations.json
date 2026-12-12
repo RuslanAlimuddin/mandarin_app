@@ -739,6 +739,105 @@
         "bargain_price"
       ],
       "estimated_duration": 5
+    },
+    {
+      "id": "c_extended_introduction",
+      "situation_id": "introduction",
+      "title": "Perkenalan lebih lanjut",
+      "objective": "Menanyakan tempat tinggal dan bahasa yang dikuasai, lalu memperkenalkan seorang teman beserta namanya.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Kenalan baru"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你住在哪儿？",
+          "pinyin": "Nǐ zhù zài nǎr?",
+          "meaning": "Kamu tinggal di mana?",
+          "audio_text": "你住在哪儿",
+          "expected_user_response_ids": [
+            "d_residence_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你会说什么语言？",
+          "pinyin": "Nǐ huì shuō shénme yǔyán?",
+          "meaning": "Bahasa apa yang bisa kamu gunakan?",
+          "audio_text": "你会说什么语言",
+          "expected_user_response_ids": [
+            "d_language_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这是谁？",
+          "pinyin": "Zhè shì shéi?",
+          "meaning": "Ini siapa?",
+          "audio_text": "这是谁",
+          "expected_user_response_ids": [
+            "d_introduce_person_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "她叫什么名字？",
+          "pinyin": "Tā jiào shénme míngzi?",
+          "meaning": "Siapa namanya? (perempuan)",
+          "audio_text": "她叫什么名字",
+          "response_options": [
+            {
+              "hanzi": "她叫安娜。",
+              "pinyin": "Tā jiào Ānnà.",
+              "meaning": "Namanya Anna."
+            },
+            {
+              "hanzi": "她叫丽丽。",
+              "pinyin": "Tā jiào Lìli.",
+              "meaning": "Namanya Lili."
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "认识她很高兴！",
+          "pinyin": "Rènshi tā hěn gāoxìng!",
+          "meaning": "Senang berkenalan dengannya!",
+          "audio_text": "认识她很高兴",
+          "response_options": [
+            {
+              "hanzi": "我也很高兴。",
+              "pinyin": "Wǒ yě hěn gāoxìng.",
+              "meaning": "Saya juga senang."
+            },
+            {
+              "hanzi": "我也很高兴认识她。",
+              "pinyin": "Wǒ yě hěn gāoxìng rènshi tā.",
+              "meaning": "Saya juga senang berkenalan dengannya."
+            }
+          ]
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_residence",
+        "p_language",
+        "p_introduce_person",
+        "p_name"
+      ],
+      "chunk_ids": [
+        "intro_residence",
+        "intro_language",
+        "intro_friend"
+      ],
+      "estimated_duration": 4
     }
   ]
 }
