@@ -179,6 +179,9 @@ const sample = (turn = 2) => ({
 const engineSource = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
 assert.match(engineSource, /persistConversationSession\(\);const completion=finalSnapshotSaved\?sessionStore\.complete\(\{title:c\.title\}\)/);
 assert.match(engineSource, /function viewArchivedConversation\(entry\)/);
+assert.match(engineSource, /function archivePendingConversation\(saved\)/);
+assert.match(engineSource, /completedPending/);
+assert.match(engineSource, /Simpan ke arsip/);
 assert.match(engineSource, /sessionStore\.listCompleted\?\.\(\)/);
 assert.match(engineSource, /Pilih semua untuk disalin/);
 
