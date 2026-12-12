@@ -282,8 +282,8 @@
     {
       "id": "p_bargain",
       "title": "Menawar harga dengan sopan",
-      "function": "Meminta penjual menurunkan harga",
-      "formula": "可以 + tindakan/keadaan + 一点 + 吗？",
+      "function": "Meminta potongan harga, menanyakan harga terendah, dan merespons tawaran balik penjual.",
+      "formula": "Menawar: 可以/能 + 便宜一点 + 吗？ / Menanyakan batas: 最低 + 多少钱？ / Respons: 好的，那我买…… / 那我再看看 / 太贵了，我不买了。",
       "slots": [
         {
           "name": "tindakan/keadaan",
@@ -304,6 +304,16 @@
           "hanzi": "可以少一点吗？",
           "pinyin": "Kěyǐ shǎo yìdiǎn ma?",
           "meaning": "Bisakah harganya dikurangi sedikit?"
+        },
+        {
+          "hanzi": "最低多少钱？",
+          "pinyin": "Zuìdī duōshao qián?",
+          "meaning": "Harga paling rendah berapa?"
+        },
+        {
+          "hanzi": "那我再看看。",
+          "pinyin": "Nà wǒ zài kànkan.",
+          "meaning": "Kalau begitu saya lihat-lihat dulu."
         }
       ],
       "common_mistakes": [
@@ -314,7 +324,8 @@
         "bargain_price"
       ],
       "drill_ids": [
-        "d_bargain_1"
+        "d_bargain_1",
+        "d_bargain_2"
       ],
       "difficulty": 1,
       "prerequisites": [
