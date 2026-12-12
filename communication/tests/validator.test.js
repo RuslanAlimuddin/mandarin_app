@@ -163,6 +163,7 @@ const quantityCases=[
  ['我要100斤','incorrect','quantity_range'],
  ['我要零斤','incorrect','quantity_format'],
  ['我要零十斤','incorrect','quantity_format'],
+ ['我要零一斤','incorrect','quantity_format'],
  ['我要二百斤','incorrect','quantity_range'],
  ['我要两公斤','incorrect','quantity_format'],
  ['两斤','incorrect','prefix'],
