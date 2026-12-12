@@ -5,7 +5,7 @@
       "id": "c_first_meeting",
       "situation_id": "introduction",
       "title": "Berkenalan pertama kali",
-      "objective": "Menyapa, menanyakan nama, dan memperkenalkan diri.",
+      "objective": "Menyapa, menanyakan dan menyebut nama serta kebangsaan, merespons perkenalan, lalu berpamitan.",
       "roles": [
         {
           "id": "A",
@@ -39,20 +39,49 @@
         },
         {
           "speaker": "A",
+          "hanzi": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "meaning": "Kamu orang negara mana?",
+          "audio_text": "你是哪国人",
+          "expected_user_response_ids": [
+            "d_country_1"
+          ]
+        },
+        {
+          "speaker": "A",
           "hanzi": "很高兴认识你！",
           "pinyin": "Hěn gāoxìng rènshi nǐ!",
           "meaning": "Senang berkenalan denganmu!",
           "audio_text": "很高兴认识你",
           "response_options": [
             {
+              "hanzi": "我也很高兴认识你。",
+              "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ.",
+              "meaning": "Saya juga senang berkenalan denganmu."
+            },
+            {
               "hanzi": "我也很高兴。",
               "pinyin": "Wǒ yě hěn gāoxìng.",
               "meaning": "Saya juga senang."
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaning": "Sampai jumpa!",
+          "audio_text": "再见",
+          "response_options": [
+            {
+              "hanzi": "再见！",
+              "pinyin": "Zàijiàn!",
+              "meaning": "Sampai jumpa!"
             },
             {
-              "hanzi": "谢谢！",
-              "pinyin": "Xièxie!",
-              "meaning": "Terima kasih!"
+              "hanzi": "回头见！",
+              "pinyin": "Huítóu jiàn!",
+              "meaning": "Sampai nanti / sampai jumpa lagi!"
             }
           ]
         }
