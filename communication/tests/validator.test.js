@@ -57,7 +57,7 @@ const priceCases=[
  ['十五元每斤','correct'],['十块五毛一斤','correct'],['十块五一斤','correct'],
  ['10元一斤','correct'],['10.5元一斤','correct'],['零元一斤','incorrect'],
  ['十块钱','incorrect'],['十块钱一公斤','incorrect'],['十块钱一斤苹果一共','incorrect'],
- ['十块钱一斤半','incorrect'],['苹果很好吃','incorrect'],['十块钱每个','incorrect']
+ ['十块钱一斤半','incorrect'],['十十块钱一斤','incorrect'],['一二三元一斤','incorrect'],['苹果很好吃','incorrect'],['十块钱每个','incorrect']
 ];
 for(const [answer,status] of priceCases){
  assert.equal(globalThis.MandarinSemanticValidator.validatePricePerUnit({answer}).status,status,answer);
