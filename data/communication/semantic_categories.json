@@ -323,6 +323,6 @@
     "unknown_term": "needs_review",
     "pos_is_only_a_coarse_filter": true,
     "raw_theme_is_not_a_semantic_truth_source": true,
-    "classifier_mismatch": "incorrect"
+    "classifier_mismatch": "needs_review"
   }
 }
