@@ -103,6 +103,37 @@
         "minimum_drills_completed": 3,
         "conversation_completed": true
       }
+    },
+    {
+      "stage_id": "starter_04",
+      "title": "Perkenalan lebih lanjut",
+      "objective": "Menanyakan dan menyebut tempat tinggal serta bahasa yang dikuasai, lalu memperkenalkan teman.",
+      "order": 4,
+      "chunk_ids": [
+        "intro_residence",
+        "intro_language",
+        "intro_friend"
+      ],
+      "pattern_ids": [
+        "p_residence",
+        "p_language",
+        "p_introduce_person"
+      ],
+      "drill_ids": [
+        "d_residence_1",
+        "d_language_1",
+        "d_introduce_person_1"
+      ],
+      "conversation_ids": [
+        "c_extended_introduction"
+      ],
+      "prerequisites": [
+        "starter_03"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 3,
+        "conversation_completed": true
+      }
     }
   ]
 }
