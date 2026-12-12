@@ -367,7 +367,8 @@
             "手机",
             "现金",
             "微信",
-            "支付宝"
+            "支付宝",
+            "银行卡"
           ]
         }
       ],
@@ -381,6 +382,16 @@
           "hanzi": "我付现金。",
           "pinyin": "Wǒ fù xiànjīn.",
           "meaning": "Saya membayar tunai."
+        },
+        {
+          "hanzi": "我用银行卡付款。",
+          "pinyin": "Wǒ yòng yínhángkǎ fùkuǎn.",
+          "meaning": "Saya membayar menggunakan kartu bank."
+        },
+        {
+          "hanzi": "我刷卡。",
+          "pinyin": "Wǒ shuākǎ.",
+          "meaning": "Saya membayar dengan kartu."
         }
       ],
       "common_mistakes": [
