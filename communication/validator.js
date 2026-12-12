@@ -2,6 +2,24 @@
 function normalize(x){return String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase()}
 const measurePrefix=/^((?:一|两|二|三|四|五|六|七|八|九|十|几))(杯|瓶|碗|个|份|盒|罐|听|壶|盘|块|根|片|只|颗|袋|包)/u;
 function stripMeasurePrefix(value){const match=value.match(measurePrefix);return {candidate:match?value.slice(match[0].length):value,classifier:match?match[2]:null}}
+function validateMultiLanguageSlot(suffix,categories,cfg){
+ const parts=suffix.split('和');
+ if(!parts.length||parts.length>4||parts.some(part=>!part))return {status:'incorrect',reason:'slot_format'};
+ if(!(categories||[]).some(c=>c.id==='spoken_language'))return {status:'needs_review',reason:'category_unavailable'};
+ const accepted=[];
+ for(const rawPart of parts){
+  const candidate=rawPart.startsWith('一点儿')?rawPart.slice(3):rawPart;
+  if(!candidate||!/^\\p{Script=Han}+$/u.test(candidate))return {status:'incorrect',reason:'slot_format'};
+  const matches=(categories||[]).filter(c=>(c.terms||[]).some(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate)));
+  if(!matches.length)return {status:'needs_review',reason:'unknown_term',candidate};
+  if(matches.length>1)return {status:'needs_review',reason:'category_conflict',candidate};
+  if(matches[0].id!=='spoken_language')return {status:'incorrect',reason:'wrong_category',candidate};
+  if(matches[0].status==='review_required')return {status:'needs_review',reason:'ambiguous_category',candidate};
+  accepted.push(candidate);
+ }
+ if(new Set(accepted).size!==accepted.length)return {status:'incorrect',reason:'duplicate_language'};
+ return {status:'correct',reason:'accepted_category',candidates:accepted};
+}
 function validateSemanticSlot(input){
  const d=input.drill||{},v=normalize(input.answer),cfg=d.validation||{};
  if(!v)return {status:'incorrect',reason:'empty'};
@@ -9,10 +27,11 @@ function validateSemanticSlot(input){
  const prefix=prefixes.find(p=>v.startsWith(p));
  if(!prefix)return {status:'incorrect',reason:'prefix'};
  const suffix=v.slice(prefix.length),max=cfg.max_suffix_chars||8;
- if(!suffix||Array.from(suffix).length>max||!/^[\p{Script=Han}]+$/u.test(suffix))return {status:'incorrect',reason:'slot_format'};
- const parsed=stripMeasurePrefix(suffix),candidate=parsed.candidate;
- if(!candidate)return {status:'incorrect',reason:'slot_format'};
+ if(!suffix||Array.from(suffix).length>max)return {status:'incorrect',reason:'slot_format'};
  const cats=(input.categories&&input.categories.categories)||[];
+ if(cfg.category_id==='spoken_language')return validateMultiLanguageSlot(suffix,cats,cfg);
+ if(!/^\\p{Script=Han}+$/u.test(suffix))return {status:'incorrect',reason:'slot_format'};
+ const parsed=stripMeasurePrefix(suffix),candidate=parsed.candidate;
  const matches=cats.filter(c=>(c.terms||[]).some(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate)));
  if(!matches.length)return {status:'needs_review',reason:'unknown_term',candidate};
  if(matches.length>1)return {status:'needs_review',reason:'category_conflict',candidate};
