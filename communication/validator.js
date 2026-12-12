@@ -19,7 +19,8 @@ function validateSemanticSlot(input){
  const m=matches[0];
  if(m.id===cfg.category_id&&m.status!=='review_required'){
   const allowed=m.terms.find(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate));
-  if(parsed.classifier&&cfg.require_curated_classifiers&&!Array.isArray(allowed.classifiers))return {status:'needs_review',reason:'classifier_not_curated',candidate,classifier:parsed.classifier};\n  if(parsed.classifier&&Array.isArray(allowed.classifiers)&&!allowed.classifiers.includes(parsed.classifier))return {status:'needs_review',reason:'classifier_needs_review',candidate,classifier:parsed.classifier};
+  if(parsed.classifier&&cfg.require_curated_classifiers&&!Array.isArray(allowed.classifiers))return {status:'needs_review',reason:'classifier_not_curated',candidate,classifier:parsed.classifier};
+  if(parsed.classifier&&Array.isArray(allowed.classifiers)&&!allowed.classifiers.includes(parsed.classifier))return {status:'needs_review',reason:'classifier_needs_review',candidate,classifier:parsed.classifier};
   return {status:'correct',reason:'accepted_category',candidate,classifier:parsed.classifier||null};
  }
  if(m.status==='review_required')return {status:'needs_review',reason:'ambiguous_category',candidate};
