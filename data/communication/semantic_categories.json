@@ -401,6 +401,80 @@
           "aliases": []
         }
       ]
+    },
+    {
+      "id": "residence_place",
+      "label": "Kota/tempat tinggal",
+      "status": "curated",
+      "terms": [
+        {
+          "hanzi": "雅加达",
+          "meaning_id": "Jakarta",
+          "aliases": []
+        },
+        {
+          "hanzi": "泗水",
+          "meaning_id": "Surabaya",
+          "aliases": []
+        },
+        {
+          "hanzi": "万隆",
+          "meaning_id": "Bandung",
+          "aliases": []
+        },
+        {
+          "hanzi": "棉兰",
+          "meaning_id": "Medan",
+          "aliases": []
+        },
+        {
+          "hanzi": "日惹",
+          "meaning_id": "Yogyakarta",
+          "aliases": []
+        },
+        {
+          "hanzi": "登巴萨",
+          "meaning_id": "Denpasar",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "spoken_language",
+      "label": "Bahasa yang dikuasai",
+      "status": "curated",
+      "terms": [
+        {
+          "hanzi": "印尼语",
+          "meaning_id": "bahasa Indonesia",
+          "aliases": []
+        },
+        {
+          "hanzi": "中文",
+          "meaning_id": "bahasa Mandarin/Tionghoa",
+          "aliases": []
+        },
+        {
+          "hanzi": "英语",
+          "meaning_id": "bahasa Inggris",
+          "aliases": []
+        },
+        {
+          "hanzi": "马来语",
+          "meaning_id": "bahasa Melayu",
+          "aliases": []
+        },
+        {
+          "hanzi": "日语",
+          "meaning_id": "bahasa Jepang",
+          "aliases": []
+        },
+        {
+          "hanzi": "韩语",
+          "meaning_id": "bahasa Korea",
+          "aliases": []
+        }
+      ]
     }
   ],
   "validation_policy": {
