@@ -788,29 +788,10 @@
         },
         {
           "speaker": "A",
-          "hanzi": "她叫什么名字？",
-          "pinyin": "Tā jiào shénme míngzi?",
-          "meaning": "Siapa namanya? (perempuan)",
-          "audio_text": "她叫什么名字",
-          "response_options": [
-            {
-              "hanzi": "她叫安娜。",
-              "pinyin": "Tā jiào Ānnà.",
-              "meaning": "Namanya Anna."
-            },
-            {
-              "hanzi": "她叫丽丽。",
-              "pinyin": "Tā jiào Lìli.",
-              "meaning": "Namanya Lili."
-            }
-          ]
-        },
-        {
-          "speaker": "A",
-          "hanzi": "认识她很高兴！",
-          "pinyin": "Rènshi tā hěn gāoxìng!",
-          "meaning": "Senang berkenalan dengannya!",
-          "audio_text": "认识她很高兴",
+          "hanzi": "很高兴认识你的朋友！",
+          "pinyin": "Hěn gāoxìng rènshi nǐ de péngyou!",
+          "meaning": "Senang berkenalan dengan temanmu!",
+          "audio_text": "很高兴认识你的朋友",
           "response_options": [
             {
               "hanzi": "我也很高兴。",
@@ -818,9 +799,9 @@
               "meaning": "Saya juga senang."
             },
             {
-              "hanzi": "我也很高兴认识她。",
-              "pinyin": "Wǒ yě hěn gāoxìng rènshi tā.",
-              "meaning": "Saya juga senang berkenalan dengannya."
+              "hanzi": "谢谢，我也很高兴。",
+              "pinyin": "Xièxie, wǒ yě hěn gāoxìng.",
+              "meaning": "Terima kasih, saya juga senang."
             }
           ]
         }
