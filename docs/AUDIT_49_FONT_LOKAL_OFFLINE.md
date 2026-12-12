@@ -3,61 +3,30 @@
 Tanggal: 2026-12-11  
 Branch kerja: `audit-pengembangan`
 
-## 1. Kondisi aktual
+## Status dokumen
 
-- `latihan.html` telah mendefinisikan `@font-face` lokal untuk Ma Shan Zheng.
-- Pengguna melaporkan pengujian Brush pada `永、和、中、鬱、赢`, perbandingan dengan Sans, dan pengulangan tanpa internet berjalan baik.
-- Pilihan Sans, Serif, dan Kai masih memakai nama font sistem melalui fallback CSS. Belum ada font lokal yang menjamin hasil seragam pada komputer berbeda.
-- Font Brush yang tersedia adalah subset Simplified Chinese; karakter di luar subset masih dapat jatuh ke fallback perangkat.
+Dokumen ini mencatat keputusan awal strategi subset font dan builder. Sebagian status implementasi pada versi awal dokumen sudah tidak berlaku setelah aset WOFF2 ditambahkan pada branch.
 
-## 2. Hasil pemeriksaan kandidat upstream
+**Kondisi terbaru:** empat font WOFF2 lokal (Sans, Serif, Kai, Brush) kini tersedia di repository dan dipakai melalui deklarasi `@font-face` pada `shared/style.css`. Rincian aset, ukuran, dan lisensi terbaru dicatat pada [Audit 50](AUDIT_50_AUDIT_FONT_LOKAL_DAN_LISENSI.md).
 
-| Peran | Kandidat | Ukuran sumber TTF | Lisensi | Keputusan |
-|---|---|---:|---|---|
-| Sans | Noto Sans SC variable | 17,772,300 byte | SIL OFL 1.1 | Layak disubset |
-| Serif | Noto Serif SC variable | 25,125,512 byte | SIL OFL 1.1 | Layak disubset |
-| Kai | LXGW WenKai Lite Regular | 13,949,472 byte | SIL OFL 1.1 + izin tambahan webfont | Layak disubset dengan syarat lisensi |
+## Keputusan strategi yang tetap berlaku
 
-Total ketiga TTF sumber sekitar 54.2 MiB. Memasukkan ketiganya secara penuh ke aplikasi tidak disarankan. Sumber font harus tetap menjadi berkas kerja lokal, bukan bagian dari commit aplikasi.
+- TTF sumber berukuran penuh tidak dimasukkan ke repository.
+- Builder `tools/build_hanzi_font_subsets.py` mengumpulkan karakter dari corpus teks repository dan dapat menerima tambahan melalui `--extra-text-file`.
+- Hasil subset tidak menjamin seluruh Unicode CJK.
+- Karakter di luar subset dapat memakai fallback sistem.
+- Font LXGW WenKai Lite hanya boleh dipakai sebagai webfont subset/konversi sesuai izin tambahan upstream; jangan didistribusikan sebagai font desktop yang dapat diinstal.
 
-LXGW WenKai Lite dipilih daripada keluarga LXGW WenKai penuh karena varian Lite secara upstream ditujukan untuk mengurangi karakter yang kurang umum agar lebih ringan untuk penyematan perangkat lunak. Lisensinya memberi izin tambahan untuk subset/konversi WOFF/WOFF2 khusus webfont, dengan syarat reserved name tetap dipatuhi dan berkas lisensi disertakan.
+## Tiga kandidat subset
 
-## 3. Pekerjaan yang sudah ditambahkan
+| Peran | Kandidat |
+|---|---|
+| Sans | Noto Sans SC |
+| Serif | Noto Serif SC |
+| Kai | LXGW WenKai Lite |
 
-- `tools/build_hanzi_font_subsets.py`: utilitas untuk mengumpulkan karakter printable dari berkas teks repository dan membangun WOFF2 subset dari tiga TTF sumber.
-- `assets/fonts/source/README.md`: sumber unduhan resmi, nama berkas yang diharapkan, ukuran sumber, lisensi yang wajib disertakan, dan instruksi menjalankan builder.
+Ma Shan Zheng tetap dipertahankan sebagai Brush.
 
-Script tidak mengunduh font, tidak mengubah berkas sumber, dan tidak menulis hasil sebelum sumber tersedia. Hasil targetnya:
+## Catatan
 
-- `assets/fonts/NotoSansSC-Local.woff2`
-- `assets/fonts/NotoSerifSC-Local.woff2`
-- `assets/fonts/LXGWWenKaiLite-Local.woff2`
-
-## 4. Batasan dan pemeriksaan yang belum selesai
-
-- Builder belum dijalankan terhadap font TTF karena berkas sumber biner belum tersedia di workspace repository.
-- Ukuran hasil WOFF2 belum diketahui; jangan membuat klaim penghematan ukuran sebelum file dihasilkan.
-- Belum ada verifikasi otomatis bahwa setiap Hanzi di corpus mempunyai glyph pada masing-masing font.
-- Belum ada perubahan CSS atau label UI untuk Sans/Serif/Kai. Hal ini disengaja agar UI tidak menunjuk ke file yang belum ada dan tidak memberi kesan font lokal sudah aktif.
-- Berkas data tambahan yang hanya ada di komputer pengguna harus ikut diperiksa atau disediakan sebagai extra text saat proses build. Corpus yang dipindai hanya menjamin karakter yang ditemukan di dalamnya, bukan seluruh Unicode CJK.
-
-## 5. Tahap berikutnya
-
-1. Pengguna/mesin pengembangan mengunduh TTF sumber resmi dan tiga berkas lisensi sesuai `assets/fonts/source/README.md`.
-2. Jalankan builder dari root repository setelah memasang `fonttools[woff]`.
-3. Catat ukuran keluaran dan lakukan pemeriksaan glyph coverage, khususnya semua karakter yang muncul di materi pelajaran dan kamus.
-4. Jika hasil WOFF2 masih terlalu besar, evaluasi subset lebih terarah berdasarkan data aktif dan data kamus yang benar-benar digunakan.
-5. Baru setelah tiga file WOFF2 tersedia dan valid, tambahkan `@font-face` dan arahkan opsi Sans/Serif/Kai ke nama font lokal.
-6. Uji empat gaya pada perangkat Windows tanpa font CJK tambahan, lalu ulangi dengan internet dimatikan. Pastikan font fallback tetap aman untuk karakter yang tidak tercakup.
-
-## 6. Kriteria penerimaan
-
-- Tidak ada URL CDN pada CSS font.
-- Tiga font tambahan benar-benar dimuat dari file lokal.
-- Lisensi lengkap ikut didistribusikan.
-- Tidak ada karakter kotak kosong pada corpus pengujian.
-- Font offline konsisten tanpa mengandalkan font yang terpasang di Windows.
-- Brush yang telah lulus tidak rusak atau berubah perilaku.
-- Ukuran total tambahan dilaporkan secara nyata sebelum integrasi dianggap selesai.
-
-Status: **audit dan builder disiapkan; integrasi font belum selesai.**
+Status ukuran hasil, lisensi, serta ketersediaan file tidak lagi boleh disimpulkan dari rencana awal dokumen ini. Gunakan daftar aset terbaru di `assets/fonts/README.md` dan hasil audit berikutnya.
