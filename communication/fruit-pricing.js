@@ -19,8 +19,21 @@
       meaning: 'Baik, total ' + quantityJin + ' 斤 adalah ' + total + ' yuan.'
     };
   }
+  function resolveConversationFollowup(turn, quantityJin, currentFollowup, previousFollowup) {
+    var priceText = turn === 3
+      ? (currentFollowup && currentFollowup.hanzi || '')
+      : (previousFollowup && previousFollowup.hanzi || '');
+    var unitPrice = priceText.indexOf('九块钱一斤') >= 0 ? 9
+      : priceText.indexOf('十块钱一斤') >= 0 ? 10 : 0;
+    if (!unitPrice) return currentFollowup;
+    // The seller must first state the counteroffer; settle only after the buyer accepts it.
+    if (turn === 3 && unitPrice === 9) return currentFollowup;
+    if (turn !== 3 && turn !== 4) return currentFollowup;
+    return createSettlement(quantityJin, unitPrice);
+  }
   global.MandarinFruitPricing = {
     calculateTotal: calculateTotal,
-    createSettlement: createSettlement
+    createSettlement: createSettlement,
+    resolveConversationFollowup: resolveConversationFollowup
   };
 }(typeof window !== 'undefined' ? window : globalThis));
