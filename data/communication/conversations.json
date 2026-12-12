@@ -111,7 +111,8 @@
         "greet_thanks",
         "thanks_response"
       ],
-      "estimated_duration": 3
+      "estimated_duration": 3,
+      "completion_revision": 2
     },
     {
       "id": "c_order_drink",
