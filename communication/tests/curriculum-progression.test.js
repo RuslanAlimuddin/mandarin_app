@@ -33,8 +33,12 @@ for (const item of curriculum.stages) {
     assert.ok(maps.conversations.has(id), item.stage_id + ' requires a missing conversation: ' + id);
   }
 }
-assert.ok(engine.includes('requiredConversationIds.every(id=>progress[\'conversation:\'+id])'),
+assert.ok(engine.includes('requiredConversationIds.every(id=>{const conversation='),
   'engine must enforce every required conversation before stage completion');
+assert.ok(engine.includes("progress['conversation_revision:'+id]===conversation.completion_revision"),
+  'revised conversations must invalidate old completion records');
+assert.ok(engine.includes("else delete progress['stage:'+stage.stage_id]"),
+  'stage completion flags must be recalculated after criteria change');
 
 const thanks = stage('starter_01');
 assert.ok(thanks.pattern_ids.includes('p_thanks'));
