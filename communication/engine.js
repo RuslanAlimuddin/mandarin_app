@@ -8,7 +8,7 @@ const save=()=>{if(!progressWritable){$('save-status').textContent=progressWarni
 activeSession=sessionStore.load();
 if(!activeSession&&sessionStore.getWarning())progressWarning=sessionStore.getWarning();
 if(activeSession&&Object.prototype.hasOwnProperty.call(progress,'_active_conversation')){delete progress._active_conversation;save()}
-if(!activeSession&&sessionStore.isSession?.(progress._active_conversation)){
+if(!activeSession&&!sessionStore.hasRecord?.()&&sessionStore.isSession?.(progress._active_conversation)){
 const migration=sessionStore.save(progress._active_conversation);
 if(migration.ok){activeSession=progress._active_conversation;delete progress._active_conversation;save()}
 }
