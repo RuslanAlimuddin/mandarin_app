@@ -36,22 +36,25 @@
     },
     {
       "stage_id": "starter_02",
-      "title": "Menyatakan keinginan",
-      "objective": "Menyatakan minuman/makanan yang diinginkan dan menjawab pertanyaan sederhana.",
+      "title": "Menyatakan kebutuhan dan meminta bantuan",
+      "objective": "Menyatakan minuman atau makanan yang diinginkan, meminta bantuan, dan menanyakan lokasi sederhana.",
       "order": 2,
       "chunk_ids": [
         "want_water",
         "want_ask",
         "polite_help",
-        "want_food"
+        "want_food",
+        "ask_where"
       ],
       "pattern_ids": [
-        "p_want"
+        "p_want",
+        "p_location"
       ],
       "drill_ids": [
         "d_want_1",
         "d_want_2",
-        "d_help_1"
+        "d_help_1",
+        "d_where_1"
       ],
       "conversation_ids": [
         "c_order_drink"
