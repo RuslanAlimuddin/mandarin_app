@@ -1,54 +1,44 @@
 # Font Hanzi lokal
 
-## Ma Shan Zheng (Brush)
+Aplikasi membundel empat keluarga font Hanzi dalam format WOFF2 lokal. Semua file dimuat dari folder `assets/fonts/`, bukan dari CDN.
 
-- Asset: `MaShanZheng-Simplified-Chinese.woff2`
-- Format: WOFF2, subset Chinese Simplified.
-- Ukuran sumber: sekitar 2.71 MB.
-- Lisensi: SIL Open Font License 1.1; salinan lisensi ada di `OFL-MaShanZheng.txt`.
-- Sumber font: Google Fonts / MaShanZheng Project Authors.
-- Digunakan pada pilihan **Brush** di `latihan.html`.
-- Dimuat secara lokal dari folder `assets/fonts`; tidak memerlukan internet atau instalasi font di Windows.
+## Daftar aset
 
-Subset ini memuat karakter Hanzi Simplified yang umum, bukan seluruh Unicode CJK. Jika sebuah karakter tidak tersedia di subset, browser akan memakai font fallback yang tersedia di perangkat. Karena itu karakter langka tetap mungkin tampil dengan bentuk font berbeda.
+| Pilihan Pengaturan | File | Ukuran di repository | Status |
+|---|---|---:|---|
+| Sans modern | `NotoSansSC-Local.woff2` | 4,156,384 byte (3.96 MiB) | Dibundel |
+| Serif klasik | `NotoSerifSC-Local.woff2` | 5,824,920 byte (5.55 MiB) | Dibundel |
+| Kai — tulisan tegak | `LXGWWenKaiLite-Local.woff2` | 3,495,912 byte (3.33 MiB) | Dibundel |
+| Brush — kuas | `MaShanZheng-Simplified-Chinese.woff2` | 2,708,796 byte (2.58 MiB) | Dibundel |
 
-Font baru diunduh browser saat gaya Brush dipilih dan karakter yang sesuai perlu dirender. Gaya Sans, Serif, dan Kai masih menggunakan fallback sistem pada tahap ini; belum semuanya dibundel sebagai font lokal.
+Ukuran di atas adalah ukuran blob yang tercatat pada branch `audit-pengembangan`; bukan ukuran TTF sumber. Total empat file WOFF2 adalah 16,185,? byte (sekitar 15.43 MiB). Periksa ukuran aktual saat clone bila diperlukan.
 
-## Status pengujian dan rencana font lokal
+## Lisensi dan atribusi
 
-### Brush — Ma Shan Zheng
+Pemberitahuan hak cipta, SIL Open Font License 1.1, dan izin tambahan LXGW WenKai Lite disertakan dalam:
 
-Pengujian manual pada `latihan.html` telah dilaporkan lulus oleh pengguna:
+- `THIRD_PARTY_FONT_LICENSES.md`
 
-- Memilih opsi `4. Brush — Ma Shan Zheng`.
-- Memeriksa karakter `永、和、中、鬱、赢`.
-- Membandingkan tampilan dengan Sans.
-- Mengulangi pengujian setelah internet dimatikan.
+Ma Shan Zheng juga mempertahankan salinan lisensi tersendiri di `OFL-MaShanZheng.txt`.
 
-Catatan: hasil visual yang baik pada sampel tersebut belum membuktikan bahwa seluruh karakter Unicode CJK tersedia di subset font. Karakter di luar subset masih dapat memakai fallback sistem.
+**Batasan LXGW WenKai Lite:** izin tambahan mengizinkan Reserved Font Names tetap dipakai pada versi yang disubset atau dikonversi ke WOFF/WOFF2 semata-mata untuk pengiriman webfont, dengan syarat file tersebut tidak disediakan sebagai font desktop yang dapat diinstal. File LXGW dalam aplikasi harus tetap diperlakukan sebagai aset webfont aplikasi, bukan paket instalasi font.
 
-### Kandidat untuk pilihan lain
+## Cakupan karakter
 
-| Pilihan UI | Kandidat | Status |
-|---|---|---|
-| Sans | Noto Sans SC | Kandidat; belum dibundel atau diuji offline |
-| Serif | Noto Serif SC | Kandidat; belum dibundel atau diuji offline |
-| Kai | LXGW WenKai | Kandidat; perlu pemeriksaan akhir untuk penggunaan webfont dan cakupan karakter |
+File-file WOFF2 adalah subset, bukan font lengkap untuk seluruh Unicode CJK. Jika karakter tidak tersedia di file font yang dipilih, browser dapat memakai fallback sistem. Karakter langka atau karakter yang tidak termasuk corpus saat subset dibuat mungkin memiliki bentuk visual berbeda.
 
-Noto Sans SC dan Noto Serif SC tercatat menggunakan SIL Open Font License 1.1 pada katalog Google Fonts. LXGW WenKai juga menggunakan SIL Open Font License 1.1; sebelum distribusi sebagai webfont, ikuti ketentuan upstream dan sertakan berkas lisensi lengkap.
+Builder `tools/build_hanzi_font_subsets.py` mengumpulkan karakter dari file teks yang ada di repository, ditambah tanda baca CJK dan full-width. Builder tidak menjamin seluruh Unicode CJK dan tidak otomatis membaca data lokal yang tidak ada di repository. Untuk memasukkan karakter tambahan dari komputer pengguna, gunakan file teks UTF-8 dan opsi `--extra-text-file`.
 
-### Kriteria sebelum integrasi
+## Pengujian
 
-1. Gunakan berkas font lokal, bukan URL CDN.
-2. Sertakan lisensi dan atribusi setiap font.
-3. Periksa ukuran berkas dan cakupan glyph sebelum memilih varian.
-4. Jangan mengubah atau mengklaim cakupan penuh bila font hanya subset.
-5. Uji empat pilihan pada perangkat tanpa font CJK tambahan, lalu ulangi saat internet mati.
-6. Pastikan karakter di luar cakupan font mendapat fallback yang wajar dan tidak menyebabkan kotak kosong.
+- Pengguna telah melaporkan pengujian Brush pada karakter `永、和、中、鬱、赢`, perbandingan dengan Sans, dan pengulangan tanpa internet berjalan baik.
+- Keberadaan tiga file WOFF2 Sans/Serif/Kai pada branch telah diverifikasi melalui daftar Git tree.
+- Pengujian manual lintas perangkat dan verifikasi glyph untuk seluruh data lokal belum dapat disimpulkan dari pemeriksaan repository saja.
 
-Sumber upstream:
+## Sumber upstream
+
 - Noto Sans SC: https://github.com/google/fonts/tree/main/ofl/notosanssc
 - Noto Serif SC: https://github.com/google/fonts/tree/main/ofl/notoserifsc
-- LXGW WenKai: https://github.com/lxgw/LxgwWenKai
+- LXGW WenKai Lite: https://github.com/lxgw/LxgwWenKai-Lite
+- Ma Shan Zheng: https://fonts.google.com/specimen/Ma+Shan+Zheng
 
-Status saat ini: hanya Ma Shan Zheng yang sudah dibundel dan lulus pengujian manual pengguna. Tiga kandidat lainnya belum diintegrasikan.
