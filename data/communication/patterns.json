@@ -441,7 +441,7 @@
     },
     {
       "id": "p_help",
-      "title": "Meminta dan menawarkan bantuan",
+      "title": "Meminta bantuan dan merespons permintaan",
       "function": "Meminta bantuan dan merespons permintaan dengan menerima atau menolak secara sopan.",
       "formula": "Permintaan: 你 + 可以 + 帮 + orang + 吗？ / Respons: 可以 / 当然可以 / 没问题; penolakan sopan: 对不起 + alasan.",
       "slots": [
