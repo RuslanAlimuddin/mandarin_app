@@ -2,7 +2,7 @@
 
 Tanggal: 11 Desember 2026  
 Branch: `audit-pengembangan`  
-Status: implementasi dan pemeriksaan statis selesai; menunggu uji visual pengguna.
+Status: LULUS — implementasi, pemeriksaan statis, dan uji visual pengguna selesai.
 
 ## Temuan
 
@@ -26,9 +26,11 @@ File `peta-bahasa.html` diperbarui:
 - Kelas Hanzi tabel memakai `--hanzi-size-scale`.
 - Aturan contoh pelajaran sebelumnya tetap ada.
 
-## Batas verifikasi
+## Hasil uji visual pengguna
 
-Pemeriksaan statis lulus. Belum ada klaim hasil visual browser. Pengujian pengguna diperlukan untuk memastikan kolom Istilah dan Contoh terlihat proporsional pada Normal, Besar, dan Lebih besar, tanpa merusak layout tabel.
+Pengguna telah menguji tabel Peta Bahasa pada kolom Istilah dan Contoh dan melaporkan hasil memuaskan. Dengan demikian, perubahan dinyatakan lulus untuk kebutuhan visual yang diuji.
+
+Catatan batas: hasil ini merupakan uji manual pengguna pada perangkatnya; belum berarti semua ukuran layar atau seluruh kombinasi konten telah diuji otomatis.
 
 ## File yang diubah
 
