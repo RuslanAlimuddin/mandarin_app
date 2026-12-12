@@ -36,9 +36,7 @@ function Send-Response($stream, [int]$status, [string]$contentType, [byte[]]$byt
         503 { 'Service Unavailable' }
         default { 'Response' }
     }
-    $header = "HTTP/1.1 $status $reason`r`nContent-Type: $contentType`r`nContent-Length: $($bytes.Length)`r`nConnection: close`r
-X-Content-Type-Options: nosniff`r
-Cache-Control: no-store`r`n`r`n"
+    $header = "HTTP/1.1 $status $reason`r`nContent-Type: $contentType`r`nContent-Length: $($bytes.Length)`r`nConnection: close`r`nX-Content-Type-Options: nosniff`r`nCache-Control: no-store`r`n`r`n"
     $headerBytes = [Text.Encoding]::ASCII.GetBytes($header)
     $stream.Write($headerBytes, 0, $headerBytes.Length)
     if ($bytes.Length -gt 0) { $stream.Write($bytes, 0, $bytes.Length) }
