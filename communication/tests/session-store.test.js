@@ -335,6 +335,7 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
   assert.equal(first.ok, false);
   assert.equal(first.archiveSaved, true);
   assert.equal(store.listCompleted().length, 1);
+  assert.equal(create(storage).load(), null, 'archived session must not resume if only marker write failed');
   storage.failActiveWrite = false;
   const second = store.complete();
   assert.equal(second.ok, true);
