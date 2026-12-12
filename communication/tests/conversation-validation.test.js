@@ -50,4 +50,4 @@ for (const phrase of ['能再便宜一点吗','这个有点贵，可以便宜一
   assert.ok(inDrill && inConversation, 'bargaining phrase is taught and usable in fruit conversation: '+phrase);
 }
 assert.ok(decisionTurn.some(item => [item.hanzi,...(item.accepted_forms || [])].some(value => normalizePhrase(value) === normalizePhrase('好，那我买。'))), 'purchase acceptance is available in fruit conversation');
-assert.ok(bargainDrill2.accepted_answers.some(item => normalizePhrase(item.hanzi) === normalizePhrase('好，那我买')), 'd_bargain_2 teaches a clear purchase acceptance');
+assert.ok(bargainDrill2.accepted_answers.some(item => normalizePhrase(item.text) === normalizePhrase('好，那我买')), 'd_bargain_2 teaches a clear purchase acceptance');
