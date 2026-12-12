@@ -71,6 +71,27 @@ function create(storage) {
         trustedRawRecord = null;
         return null;
       }
+      // If the archive write succeeded but the terminal-marker write failed,
+      // recognize the archived snapshot and never resume it as an active session.
+      try {
+        const archiveRaw = storage.getItem(ARCHIVE_KEY);
+        if (archiveRaw !== null) {
+          const archive = JSON.parse(archiveRaw);
+          const archiveId = record.session.conversation_id + ':' +
+            (record.session.updated_at || JSON.stringify(record.session.responses));
+          if (Array.isArray(archive) && archive.some(item =>
+            item && item.status === 'completed' && item.archive_id === archiveId)) {
+            trustedRecord = true;
+            trustedRawRecord = raw;
+            return null;
+          }
+        }
+      } catch (error) {
+        warning = 'Arsip percakapan tidak dapat diperiksa; sesi aktif tidak dipulihkan otomatis.';
+        trustedRecord = false;
+        trustedRawRecord = null;
+        return null;
+      }
       const session = { ...record.session,
         session_revision: record.session.session_revision === undefined ? 1 : record.session.session_revision };
       trustedRecord = true;
