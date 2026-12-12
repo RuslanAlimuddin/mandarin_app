@@ -606,7 +606,7 @@
           "note": "Saya membayar tunai."
         }
       ],
-      "hint": "Gunakan 我用 + cara pembayaran + 支付, atau 我付现金。",
+      "hint": "Gunakan 我用 + cara pembayaran + 支付/付款, 我付现金, atau 我刷卡. Contoh: 我用手机支付、我用银行卡付款、我付现金。",
       "pattern_ids": [
         "p_payment"
       ],
@@ -615,8 +615,8 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Bagus. Kamu sudah menyebutkan cara pembayaran.",
-      "feedback_incorrect": "Contoh: 我用手机支付。 atau 我付现金。",
+      "feedback_correct": "Bagus. Kamu sudah menyebutkan cara pembayaran; metode dapat berupa pembayaran ponsel, kartu bank, atau uang tunai.",
+      "feedback_incorrect": "Contoh: 我用手机支付、我用银行卡付款、我刷卡 atau 我付现金。",
       "accepted_answers": [
         {
           "text": "我扫码支付。",
@@ -662,6 +662,16 @@
           "text": "我用现金。",
           "normalized": "我用现金",
           "note": "Variasi yang juga diterima pada dialog pembayaran."
+        },
+        {
+          "text": "我刷卡",
+          "normalized": "我刷卡",
+          "note": "Variasi pembayaran yang wajar: Saya membayar dengan kartu."
+        },
+        {
+          "text": "我用银行卡付款",
+          "normalized": "我用银行卡付款",
+          "note": "Variasi pembayaran yang wajar: Saya membayar menggunakan kartu bank."
         }
       ]
     }
