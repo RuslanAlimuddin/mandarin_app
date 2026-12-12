@@ -5,7 +5,7 @@ const conversations = require('../../data/communication/conversations.json');
 const drill = drills.items.find(item => item.id === 'd_payment_1');
 const fruit = conversations.items.find(item => item.id === 'c_shop_fruit');
 assert.ok(drill && fruit, 'payment drill and fruit conversation exist');
-const normalize = value => value.normalize('NFKC').replace(/[。！？!?，,、；;：:]/g, '').replace(/\\s/g, '').toLowerCase();
+const normalize = value => value.normalize('NFKC').replace(/[。！？!?，,、；;：:]/g, '').replace(/\s/g, '').toLowerCase();
 const drillForms = new Set([...drill.expected_answers, ...drill.accepted_answers].map(item => normalize(item.text)));
 const payment = fruit.turns.find(turn => turn.hanzi === '你怎么付款？');
 assert.ok(payment && payment.response_input, 'fruit conversation payment turn exists');
