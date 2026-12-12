@@ -193,7 +193,7 @@
           "note": "Artinya ada di sini."
         }
       ],
-      "hint": "Jawab dengan 在 + keterangan tempat. Contoh: 在前面、在左边、在楼上。",
+      "hint": "Jawab dengan 在 + keterangan tempat, misalnya 在前面 atau 在左边. Kamu juga boleh menyebut subjeknya: 洗手间在前面. Gunakan lokasi yang benar-benar menjawab pertanyaan.",
       "pattern_ids": [
         "p_location"
       ],
@@ -202,8 +202,8 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Benar. Lokasi dapat dijelaskan dengan 在 + arah atau posisi.",
-      "feedback_incorrect": "Gunakan 在 + keterangan tempat, misalnya 在前面 atau 在左边。",
+      "feedback_correct": "Benar. Jawaban dapat berupa 在 + lokasi atau 洗手间在 + lokasi.",
+      "feedback_incorrect": "Gunakan 在 + lokasi, misalnya 在前面、在左边. Kamu juga boleh menjawab 洗手间在前面.",
       "accepted_answers": [
         {
           "text": "在前面",
@@ -275,7 +275,33 @@
           "normalized": "洗手间在右边",
           "note": "Contoh jawaban lokasi yang wajar: Toilet ada di sebelah kanan."
         }
-      ]
+      ],
+      "validation": {
+        "type": "location_slot",
+        "prefixes": [
+          "洗手间在",
+          "在"
+        ],
+        "locations": [
+          "前面",
+          "后面",
+          "左边",
+          "右边",
+          "楼上",
+          "楼下",
+          "里面",
+          "外面",
+          "旁边",
+          "那边",
+          "这边",
+          "这里",
+          "那里",
+          "这儿",
+          "那儿"
+        ],
+        "max_suffix_chars": 8,
+        "unknown_policy": "needs_review"
+      }
     },
     {
       "id": "d_country_1",
