@@ -71,4 +71,60 @@ const sample = (turn = 2) => ({
   assert.equal(failedCompletion.ok, false);
   assert.equal(create(storage).load().turn, 4);
 }
-console.log('PASS: restart recovery, isolated progress, completed-session marker, and storage-failure preservation.');
+
+// 5. Legacy sessions without a revision remain compatible with revision 1.
+{
+  const storage = new FakeStorage();
+  const legacy = sample(4);
+  delete legacy.session_revision;
+  const store = create(storage);
+  assert.equal(store.save(legacy).ok, true);
+  assert.equal(store.load().session_revision, 1);
+  assert.equal(window.MandarinConversationSessionStore.validateForConversation(
+    store.load(), { session_revision: 1, turns: [{}, {}, {}, {}, {}, {}] }
+  ).valid, true);
+}
+
+// 6. A content revision mismatch is rejected without deleting the saved session.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  assert.equal(store.save({ ...sample(4), session_revision: 1 }).ok, true);
+  const before = storage.getItem(store.key);
+  const validation = window.MandarinConversationSessionStore.validateForConversation(
+    store.load(), { session_revision: 2, turns: [{}, {}, {}, {}, {}, {}] }
+  );
+  assert.equal(validation.valid, false);
+  assert.match(validation.reason, /Versi materi/);
+  assert.equal(storage.getItem(store.key), before);
+}
+
+// 7. Malformed response records and response keys at or beyond the active turn are rejected.
+{
+  const valid = sample(4);
+  assert.equal(window.MandarinConversationSessionStore.isSession(valid), true);
+  assert.equal(window.MandarinConversationSessionStore.isSession({
+    ...valid, responses: { 2: { hanzi: '' } }
+  }), false);
+  assert.equal(window.MandarinConversationSessionStore.isSession({
+    ...valid, responses: { 4: { hanzi: '你好' } }
+  }), false);
+  assert.equal(window.MandarinConversationSessionStore.isSession({
+    ...valid, responses: { 2: { hanzi: '你好', followup: { pinyin: 'Nǐ hǎo' } } }
+  }), false);
+}
+
+// 8. Valid sessions recover only when their turn and response map fit the conversation.
+{
+  const valid = sample(4);
+  valid.session_revision = 3;
+  const validation = window.MandarinConversationSessionStore.validateForConversation(
+    valid, { session_revision: 3, turns: [{}, {}, {}, {}, {}, {}] }
+  );
+  assert.equal(validation.valid, true);
+  assert.equal(window.MandarinConversationSessionStore.validateForConversation(
+    valid, { session_revision: 3, turns: [{}, {}, {}] }
+  ).valid, false);
+}
+
+console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
