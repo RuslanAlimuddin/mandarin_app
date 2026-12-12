@@ -505,9 +505,7 @@
               },
               {
                 "hanzi": "能再便宜一点吗？",
-                "accepted_forms": [
-                  "能再便宜一点吗"
-                ],
+                "accepted_forms": [],
                 "pinyin": "Néng zài piányi yìdiǎn ma?",
                 "meaning": "Bisakah lebih murah sedikit lagi?",
                 "followup": {
@@ -518,9 +516,7 @@
               },
               {
                 "hanzi": "这个有点贵，可以便宜一点吗？",
-                "accepted_forms": [
-                  "这个有点贵可以便宜一点吗"
-                ],
+                "accepted_forms": [],
                 "pinyin": "Zhège yǒudiǎn guì, kěyǐ piányi yìdiǎn ma?",
                 "meaning": "Ini agak mahal, bisakah lebih murah sedikit?",
                 "followup": {
@@ -531,9 +527,7 @@
               },
               {
                 "hanzi": "最低多少钱？",
-                "accepted_forms": [
-                  "最低多少钱"
-                ],
+                "accepted_forms": [],
                 "pinyin": "Zuìdī duōshao qián?",
                 "meaning": "Harga paling rendah berapa?",
                 "followup": {
