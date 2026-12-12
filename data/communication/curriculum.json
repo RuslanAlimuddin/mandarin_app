@@ -48,7 +48,8 @@
       ],
       "pattern_ids": [
         "p_want",
-        "p_location"
+        "p_location",
+        "p_help"
       ],
       "drill_ids": [
         "d_want_1",
