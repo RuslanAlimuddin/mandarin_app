@@ -368,7 +368,7 @@
           "note": "Saya orang Indonesia."
         }
       ],
-      "hint": "Mulai dengan 我是…人。",
+      "hint": "Gunakan 我是 + nama kebangsaan. Contoh: 我是印度尼西亚人、我是中国人。",
       "pattern_ids": [
         "p_identity"
       ],
@@ -377,8 +377,15 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Bagus. 我是…人 menyatakan identitas kebangsaan.",
-      "feedback_incorrect": "Contoh: 我是印度尼西亚人。"
+      "feedback_correct": "Benar. Pola 我是…人 dapat digunakan untuk menyebut kebangsaan.",
+      "feedback_incorrect": "Gunakan 我是 + nama negara + 人。 Jika kebangsaan belum terdaftar, jawaban akan perlu ditinjau.",
+      "validation": {
+        "type": "semantic_slot",
+        "prefix": "我是",
+        "category_id": "nationality_person",
+        "unknown_policy": "needs_review",
+        "max_suffix_chars": 8
+      }
     },
     {
       "id": "d_help_1",
