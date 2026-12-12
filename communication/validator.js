@@ -83,7 +83,7 @@ function validateQuantityResponse(input){
  const prefix=prefixes.find(p=>value.startsWith(p));
  if(!prefix)return {status:'incorrect',reason:'prefix'};
  const suffix=value.slice(prefix.length),match=suffix.match(/^([一二两三四五六七八九十百]+|\d+)斤(苹果)?$/u);
- if(!match)return {status:'incorrect',reason:'quantity_format'};
+ if(!match||match[1].startsWith('零'))return {status:'incorrect',reason:'quantity_format'};
  const amount=/^\d+$/.test(match[1])?Number(match[1]):parseChineseInteger(match[1]);
  const min=cfg.min_quantity??1,max=cfg.max_quantity??99;
  if(!Number.isInteger(amount)||amount<min||amount>max)return {status:'incorrect',reason:'quantity_range',amount};
