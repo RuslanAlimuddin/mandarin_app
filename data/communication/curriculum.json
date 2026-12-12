@@ -36,7 +36,7 @@
       ],
       "prerequisites": [],
       "completion_criteria": {
-        "minimum_drills_completed": 5,
+        "minimum_drills_completed": 6,
         "conversation_completed": true,
         "required_conversation_ids": [
           "c_first_meeting"
@@ -81,7 +81,8 @@
         "required_conversation_ids": [
           "c_order_drink",
           "c_ask_help",
-          "c_find_location"
+          "c_find_location",
+          "c_order_food"
         ]
       }
     },
