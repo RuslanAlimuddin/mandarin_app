@@ -68,6 +68,16 @@
         },
         {
           "speaker": "A",
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaning": "Terima kasih!",
+          "audio_text": "谢谢你",
+          "expected_user_response_ids": [
+            "d_thanks_1"
+          ]
+        },
+        {
+          "speaker": "A",
           "hanzi": "再见！",
           "pinyin": "Zàijiàn!",
           "meaning": "Sampai jumpa!",
@@ -90,13 +100,16 @@
       "pattern_ids": [
         "p_basic_greeting",
         "p_name",
-        "p_identity"
+        "p_identity",
+        "p_thanks"
       ],
       "chunk_ids": [
         "greet_hello",
         "intro_name",
         "intro_ask_name",
-        "intro_country"
+        "intro_country",
+        "greet_thanks",
+        "thanks_response"
       ],
       "estimated_duration": 3
     },
@@ -420,7 +433,10 @@
                 }
               }
             ]
-          }
+          },
+          "expected_user_response_ids": [
+            "d_buy_item_1"
+          ]
         },
         {
           "speaker": "A",
@@ -730,7 +746,8 @@
         "p_want",
         "p_price",
         "p_quantity",
-        "p_bargain"
+        "p_bargain",
+        "p_buy_item"
       ],
       "chunk_ids": [
         "buy_apple",
@@ -819,6 +836,78 @@
         "intro_friend"
       ],
       "estimated_duration": 4
+    },
+    {
+      "id": "c_ask_help",
+      "situation_id": "help",
+      "title": "Meminta bantuan dengan sopan",
+      "objective": "Meminta bantuan dan merespons apakah dapat membantu atau belum dapat membantu.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Orang yang meminta bantuan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你可以帮我吗？",
+          "pinyin": "Nǐ kěyǐ bāng wǒ ma?",
+          "meaning": "Bisakah kamu membantu saya?",
+          "audio_text": "你可以帮我吗",
+          "expected_user_response_ids": [
+            "d_help_1"
+          ]
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_help"
+      ],
+      "chunk_ids": [
+        "polite_help"
+      ],
+      "estimated_duration": 2
+    },
+    {
+      "id": "c_find_location",
+      "situation_id": "location",
+      "title": "Menunjukkan lokasi toilet",
+      "objective": "Memahami pertanyaan lokasi dan menjawab dengan posisi tempat yang sesuai.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Orang yang mencari lokasi"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "洗手间在哪儿？",
+          "pinyin": "Xǐshǒujiān zài nǎr?",
+          "meaning": "Toilet ada di mana?",
+          "audio_text": "洗手间在哪儿",
+          "expected_user_response_ids": [
+            "d_where_1"
+          ]
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_location"
+      ],
+      "chunk_ids": [
+        "ask_where"
+      ],
+      "estimated_duration": 2
     }
   ]
 }
