@@ -743,9 +743,9 @@
           "note": "Terlalu mahal, saya tidak jadi membeli."
         },
         {
-          "text": "好，谢谢",
-          "normalized": "好谢谢",
-          "note": "Baik, terima kasih."
+          "text": "好，那我买",
+          "normalized": "好那我买",
+          "note": "Baik, kalau begitu saya beli. Respons penerimaan harga yang jelas."
         }
       ],
       "hint": "Jika setuju, katakan 好的，那我买两斤。 Jika belum cocok, kamu dapat berkata 那我再看看。 Jika batal, katakan 太贵了，我不买了。",
