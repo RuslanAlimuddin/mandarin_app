@@ -575,8 +575,8 @@ function playCurrentAudio() {
 
 /* ── JAWAB: mode Nada ───────────────────────────────────────── */
 function selectToneAnswer(tone) {
-  stopAudio();
   if (TONE_STATE.answered) return;
+  stopAudio();
   TONE_STATE.answered = true;
   const isCorrect = tone === TONE_STATE.current.correct.tone;
   markOptionButtons('tone', TONE_STATE.current.correct.tone, tone);
@@ -586,8 +586,8 @@ function selectToneAnswer(tone) {
 
 /* ── JAWAB: mode Hanzi ──────────────────────────────────────── */
 function selectHanziAnswer(cn) {
-  stopAudio();
   if (TONE_STATE.answered) return;
+  stopAudio();
   TONE_STATE.answered = true;
   const isCorrect = cn === TONE_STATE.current.correct.cn;
   markOptionButtons('cn', TONE_STATE.current.correct.cn, cn);
