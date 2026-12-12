@@ -752,6 +752,47 @@
       "prerequisites": [
         "p_want"
       ]
+    },
+    {
+      "id": "p_farewell",
+      "title": "Berpamitan",
+      "function": "Mengakhiri percakapan dan berpamitan dengan sopan.",
+      "formula": "Ungkapan perpisahan: 再见 / 回头见",
+      "slots": [
+        {
+          "name": "ungkapan perpisahan",
+          "type": "ungkapan",
+          "examples": [
+            "再见",
+            "回头见"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaning": "Sampai jumpa!"
+        },
+        {
+          "hanzi": "回头见！",
+          "pinyin": "Huítóu jiàn!",
+          "meaning": "Sampai nanti!"
+        }
+      ],
+      "common_mistakes": [
+        "再见 digunakan saat berpisah, bukan sebagai sapaan ketika baru bertemu."
+      ],
+      "chunk_ids": [
+        "farewell_goodbye"
+      ],
+      "drill_ids": [
+        "d_farewell_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_basic_greeting"
+      ]
     }
   ]
 }
