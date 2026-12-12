@@ -3,8 +3,8 @@
   "stages": [
     {
       "stage_id": "starter_01",
-      "title": "Salam dan perkenalan",
-      "objective": "Mampu menyapa dan memperkenalkan nama secara singkat.",
+      "title": "Salam dan perkenalan dasar",
+      "objective": "Mampu menyapa, menanyakan dan menyebut nama serta kebangsaan, merespons perkenalan, dan berpamitan.",
       "order": 1,
       "chunk_ids": [
         "greet_hello",
@@ -30,7 +30,7 @@
       ],
       "prerequisites": [],
       "completion_criteria": {
-        "minimum_drills_completed": 3,
+        "minimum_drills_completed": 4,
         "conversation_completed": true
       }
     },
