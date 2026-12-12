@@ -797,6 +797,11 @@
           "text": "我会说一点儿中文",
           "normalized": "我会说一点儿中文",
           "note": "Saya bisa sedikit berbahasa Mandarin."
+        },
+        {
+          "text": "我会说印尼语和一点儿中文",
+          "normalized": "我会说印尼语和一点儿中文",
+          "note": "Saya bisa berbahasa Indonesia dan sedikit Mandarin."
         }
       ],
       "hint": "Gunakan 我会说 + nama bahasa. Untuk mengatakan sedikit Mandarin, gunakan 我会说一点儿中文。",
