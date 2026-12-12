@@ -219,6 +219,53 @@
           "aliases": []
         }
       ]
+    },
+    {
+      "id": "nationality_person",
+      "label": "Kebangsaan/orang dari negara",
+      "status": "curated",
+      "terms": [
+        {
+          "hanzi": "印度尼西亚人",
+          "meaning_id": "orang Indonesia",
+          "aliases": []
+        },
+        {
+          "hanzi": "中国人",
+          "meaning_id": "orang Tiongkok",
+          "aliases": []
+        },
+        {
+          "hanzi": "美国人",
+          "meaning_id": "orang Amerika Serikat",
+          "aliases": []
+        },
+        {
+          "hanzi": "日本人",
+          "meaning_id": "orang Jepang",
+          "aliases": []
+        },
+        {
+          "hanzi": "新加坡人",
+          "meaning_id": "orang Singapura",
+          "aliases": []
+        },
+        {
+          "hanzi": "马来西亚人",
+          "meaning_id": "orang Malaysia",
+          "aliases": []
+        },
+        {
+          "hanzi": "英国人",
+          "meaning_id": "orang Britania",
+          "aliases": []
+        },
+        {
+          "hanzi": "澳大利亚人",
+          "meaning_id": "orang Australia",
+          "aliases": []
+        }
+      ]
     }
   ],
   "validation_policy": {
