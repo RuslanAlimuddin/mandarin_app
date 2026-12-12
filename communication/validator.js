@@ -27,6 +27,21 @@ function validateSemanticSlot(input){
 }
 
 
+
+function validateLocationResponse(input){
+ const cfg=(input.drill&&input.drill.validation)||{},value=normalize(input.answer);
+ if(!value)return {status:'incorrect',reason:'empty'};
+ const prefixes=(cfg.prefixes||[]).filter(Boolean).map(normalize).sort((a,b)=>b.length-a.length);
+ const prefix=prefixes.find(p=>value.startsWith(p));
+ if(!prefix)return {status:'incorrect',reason:'prefix'};
+ const candidate=value.slice(prefix.length),max=cfg.max_suffix_chars||8;
+ if(!candidate||Array.from(candidate).length>max||!/^[\\p{Script=Han}]+$/u.test(candidate))return {status:'incorrect',reason:'location_format'};
+ const locations=(cfg.locations||[]).map(normalize);
+ if(locations.includes(candidate))return {status:'correct',reason:'accepted_location',candidate};
+ return {status:cfg.unknown_policy==='needs_review'?'needs_review':'incorrect',reason:'unknown_location',candidate};
+}
+
+
 function validateNameResponse(input){
  const d=input.drill||{},cfg=d.validation||{},value=normalize(input.answer);
  if(!value)return {status:'incorrect',reason:'empty'};
@@ -71,5 +86,5 @@ function validatePricePerUnit(input){
  return {status:'correct',reason:'valid_price',amount};
 }
 
-root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validateNameResponse,validatePricePerUnit});
+root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validateLocationResponse,validateNameResponse,validatePricePerUnit});
 })(typeof globalThis!=='undefined'?globalThis:this);
