@@ -47,7 +47,7 @@
           "note": "Alternatif alami untuk memperkenalkan nama."
         }
       ],
-      "hint": "Mulai dengan 我叫…",
+      "hint": "Gunakan 我叫 + nama atau 我的名字叫 + nama. Nama boleh ditulis dengan Hanzi atau huruf Latin; nama lengkap juga boleh.",
       "pattern_ids": [
         "p_name"
       ],
@@ -56,15 +56,15 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Bagus. Pola 我叫… dipakai untuk menyebut nama.",
-      "feedback_incorrect": "Gunakan pola 我叫 + nama.",
+      "feedback_correct": "Bagus. Pola 我叫… atau 我的名字叫… dipakai untuk menyebut nama. Nama bisa nama asli atau nama panggilan; pemeriksa hanya menilai bentuk jawaban, bukan memastikan identitas nama.",
+      "feedback_incorrect": "Gunakan 我叫 + nama atau 我的名字叫 + nama. Isi nama dengan huruf atau Hanzi; jangan gunakan angka atau emoji.",
       "validation": {
-        "type": "prefix",
+        "type": "name_slot",
         "prefixes": [
           "我叫",
           "我的名字叫"
         ],
-        "suffix_pattern": "name"
+        "max_suffix_chars": 24
       }
     },
     {
