@@ -11,7 +11,7 @@ Aplikasi membundel empat keluarga font Hanzi dalam format WOFF2 lokal. Semua fil
 | Kai — tulisan tegak | `LXGWWenKaiLite-Local.woff2` | 3,495,912 byte (3.33 MiB) | Dibundel |
 | Brush — kuas | `MaShanZheng-Simplified-Chinese.woff2` | 2,708,796 byte (2.58 MiB) | Dibundel |
 
-Ukuran di atas adalah ukuran blob yang tercatat pada branch `audit-pengembangan`; bukan ukuran TTF sumber. Total empat file WOFF2 adalah 16,185,? byte (sekitar 15.43 MiB). Periksa ukuran aktual saat clone bila diperlukan.
+Ukuran di atas adalah ukuran blob yang tercatat pada branch `audit-pengembangan`; bukan ukuran TTF sumber. Total empat file WOFF2 adalah 16,186,012 byte (sekitar 15.44 MiB). Periksa ukuran aktual saat clone bila diperlukan.
 
 ## Lisensi dan atribusi
 
