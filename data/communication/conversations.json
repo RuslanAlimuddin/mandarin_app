@@ -481,9 +481,9 @@
                 "pinyin": "Kěyǐ piányi yìdiǎn ma?",
                 "meaning": "Bisakah lebih murah sedikit?",
                 "followup": {
-                  "hanzi": "好吧，九块钱一斤。",
-                  "pinyin": "Hǎo ba, jiǔ kuài qián yì jīn.",
-                  "meaning": "Baiklah, 9 yuan per 斤. Harga turun dari 10 menjadi 9 yuan per 斤."
+                  "hanzi": "九块钱一斤，不能再便宜了。",
+                  "pinyin": "Jiǔ kuài qián yì jīn, bù néng zài piányi le.",
+                  "meaning": "9 yuan per 斤, tidak bisa lebih murah lagi."
                 }
               },
               {
@@ -508,10 +508,10 @@
         },
         {
           "speaker": "A",
-          "hanzi": "那就按刚才说的价格，可以吗？",
-          "pinyin": "Nà jiù àn gāngcái shuō de jiàgé, kěyǐ ma?",
-          "meaning": "Kalau begitu, kita gunakan harga yang tadi disepakati, ya?",
-          "audio_text": "那就按刚才说的价格可以吗？",
+          "hanzi": "那你还买吗？",
+          "pinyin": "Nà nǐ hái mǎi ma?",
+          "meaning": "Kalau begitu, jadi membeli?",
+          "audio_text": "那你还买吗",
           "audit15_marker": "confirm_negotiated_price",
           "response_input": {
             "instruction": "Konfirmasikan bahwa kamu setuju dengan harga yang sudah disepakati.",
@@ -535,9 +535,37 @@
                 "pinyin": "Hǎo de.",
                 "meaning": "Baik, saya setuju.",
                 "followup": {
-                  "hanzi": "好的，谢谢！",
-                  "pinyin": "Hǎo de, xièxie!",
-                  "meaning": "Baik, terima kasih!"
+                  "hanzi": "好的，我给你称。",
+                  "pinyin": "Hǎo de, wǒ gěi nǐ chēng.",
+                  "meaning": "Baik, saya timbangkan."
+                }
+              },
+              {
+                "hanzi": "那我再看看。",
+                "accepted_forms": [
+                  "我再看看。",
+                  "那我先看看。"
+                ],
+                "pinyin": "Nà wǒ zài kànkan.",
+                "meaning": "Kalau begitu, saya lihat-lihat dulu.",
+                "followup": {
+                  "hanzi": "好的，欢迎再来看看。",
+                  "pinyin": "Hǎo de, huānyíng zài lái kànkan.",
+                  "meaning": "Baik, silakan datang dan melihat-lihat lagi."
+                }
+              },
+              {
+                "hanzi": "太贵了，我不买了。",
+                "accepted_forms": [
+                  "太贵了，不买了。",
+                  "这个太贵了，我不买了。"
+                ],
+                "pinyin": "Tài guì le, wǒ bú mǎi le.",
+                "meaning": "Terlalu mahal, saya tidak jadi membeli.",
+                "followup": {
+                  "hanzi": "好的，没关系。",
+                  "pinyin": "Hǎo de, méi guānxi.",
+                  "meaning": "Baik, tidak apa-apa."
                 }
               }
             ]
