@@ -500,6 +500,32 @@
         "salam",
         "respons"
       ]
+    },
+    {
+      "id": "farewell_goodbye",
+      "situation_id": "greetings",
+      "function": "berpamitan",
+      "hanzi": "再见！",
+      "pinyin": "Zàijiàn!",
+      "meaning": "Sampai jumpa!",
+      "context": "Ungkapan umum untuk mengakhiri pertemuan atau percakapan.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "回头见！",
+          "pinyin": "Huítóu jiàn!",
+          "meaning": "Sampai nanti / sampai jumpa lagi."
+        }
+      ],
+      "pattern_ids": [
+        "p_farewell"
+      ],
+      "audio_text": "再见",
+      "level_estimate": 1,
+      "tags": [
+        "perpisahan",
+        "salam"
+      ]
     }
   ]
 }
