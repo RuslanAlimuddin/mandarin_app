@@ -101,7 +101,8 @@
         "p_basic_greeting",
         "p_name",
         "p_identity",
-        "p_thanks"
+        "p_thanks",
+        "p_farewell"
       ],
       "chunk_ids": [
         "greet_hello",
@@ -109,7 +110,8 @@
         "intro_ask_name",
         "intro_country",
         "greet_thanks",
-        "thanks_response"
+        "thanks_response",
+        "farewell_goodbye"
       ],
       "estimated_duration": 3,
       "completion_revision": 3,
@@ -760,13 +762,15 @@
         "p_price",
         "p_quantity",
         "p_bargain",
-        "p_buy_item"
+        "p_buy_item",
+        "p_payment"
       ],
       "chunk_ids": [
         "buy_apple",
         "ask_price",
         "buy_quantity",
-        "bargain_price"
+        "bargain_price",
+        "payment_method"
       ],
       "estimated_duration": 5,
       "session_revision": 1
@@ -1073,6 +1077,106 @@
         "thanks_response"
       ],
       "estimated_duration": 3,
+      "session_revision": 1
+    },
+    {
+      "id": "c_order_food",
+      "situation_id": "food",
+      "title": "Memesan makanan sederhana",
+      "objective": "Menyatakan makanan yang ingin dimakan dan merespons penjual dalam percakapan singkat.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Penjual"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Halo!",
+          "audio_text": "你好",
+          "response_options": [
+            {
+              "hanzi": "你好！",
+              "pinyin": "Nǐ hǎo!",
+              "meaning": "Halo!"
+            },
+            {
+              "hanzi": "您好！",
+              "pinyin": "Nín hǎo!",
+              "meaning": "Halo! (lebih sopan)"
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "meaning": "Kamu ingin makan apa?",
+          "audio_text": "你想吃什么",
+          "response_input": {
+            "instruction": "Katakan makanan yang ingin kamu makan dalam bahasa Mandarin.",
+            "placeholder": "Contoh: 我想吃米饭。",
+            "hints": [
+              "Gunakan 我想吃 + nama makanan.",
+              "Kamu dapat menggunakan makanan lain yang termasuk kategori makanan terkurasi."
+            ],
+            "feedback_incorrect": "Gunakan pola 我想吃 + makanan yang sesuai.",
+            "accepted_answers": [
+              {
+                "hanzi": "我想吃米饭。",
+                "accepted_forms": [
+                  "我想吃面包。",
+                  "我想吃苹果。",
+                  "我想吃面条。",
+                  "我想吃饺子。"
+                ],
+                "pinyin": "Wǒ xiǎng chī mǐfàn.",
+                "meaning": "Saya ingin makan nasi."
+              }
+            ],
+            "validation": {
+              "type": "semantic_slot",
+              "prefix": "我想吃",
+              "category_id": "food_not_drink",
+              "unknown_policy": "needs_review",
+              "max_suffix_chars": 8
+            }
+          },
+          "expected_user_response_ids": [
+            "d_want_2"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，请慢用！",
+          "pinyin": "Hǎo de, qǐng màn yòng!",
+          "meaning": "Baik, silakan dinikmati!",
+          "audio_text": "好的，请慢用",
+          "response_options": [
+            {
+              "hanzi": "谢谢！",
+              "pinyin": "Xièxie!",
+              "meaning": "Terima kasih!"
+            }
+          ]
+        }
+      ],
+      "support_level": 1,
+      "pattern_ids": [
+        "p_want"
+      ],
+      "chunk_ids": [
+        "want_food"
+      ],
+      "estimated_duration": 2,
+      "completion_revision": 1,
       "session_revision": 1
     }
   ]
