@@ -354,6 +354,20 @@
               "meaning": "Terima kasih!"
             }
           ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "meaning": "Sama-sama!",
+          "audio_text": "不客气",
+          "response_options": [
+            {
+              "hanzi": "再见！",
+              "pinyin": "Zàijiàn!",
+              "meaning": "Sampai jumpa!"
+            }
+          ]
         }
       ],
       "support_level": 1,
@@ -364,7 +378,8 @@
         "want_water",
         "want_ask"
       ],
-      "estimated_duration": 3
+      "estimated_duration": 3,
+      "completion_revision": 1
     },
     {
       "id": "c_shop_fruit",
@@ -393,11 +408,6 @@
               "hanzi": "你好！",
               "pinyin": "Nǐ hǎo!",
               "meaning": "Halo!"
-            },
-            {
-              "hanzi": "您好！",
-              "pinyin": "Nín hǎo!",
-              "meaning": "Halo! (lebih sopan)"
             }
           ]
         },
