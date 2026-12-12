@@ -40,3 +40,28 @@ Belum dijalankan ulang tes Node untuk patch terbaru ini, belum dilakukan penguji
 Semua perubahan dibuat pada `audit-pengembangan`. Branch `main` tidak diubah.
 
 8. **Perlindungan saat menyelesaikan sesi:** `complete()` kini memeriksa kegagalan pembacaan, keberadaan catatan, status/struktur catatan, dan kecocokan dengan catatan tepercaya terakhir sebelum menulis penanda selesai. Jika pembacaan gagal, catatan hilang, atau catatan berubah di luar alur tepercaya, penulisan diblokir. Penanda selesai yang sudah ada diperlakukan secara idempoten tanpa ditulis ulang.
+
+## Koreksi lanjutan — arsip percakapan selesai
+
+Temuan pemeriksaan siklus sesi: jawaban terakhir sebelumnya hanya masuk ke memori aplikasi sebelum `complete()` mengganti catatan aktif dengan penanda selesai. Akibatnya, catatan sesi yang tersimpan tidak menjamin jawaban terakhir dan riwayat jawaban tetap dapat ditinjau.
+
+Perbaikan pada branch `audit-pengembangan`:
+
+1. Saat giliran terakhir dijawab, aplikasi terlebih dahulu menyimpan snapshot sesi final, termasuk seluruh respons dan jawaban terakhir.
+2. `complete()` menulis snapshot tersebut ke penyimpanan arsip terpisah (`mandarin_communication_completed_sessions_v1`) sebelum mengganti catatan aktif.
+3. Jika arsip tidak dapat dibaca atau ditulis, penanda selesai tidak ditulis dan catatan aktif tetap dipertahankan.
+4. Jika arsip berhasil disimpan tetapi penanda selesai gagal, pemuatan berikutnya mengenali snapshot yang sudah diarsipkan dan tidak memulihkannya sebagai sesi aktif. Pengulangan penyelesaian tidak membuat arsip ganda.
+5. Halaman Percakapan menampilkan daftar arsip. Pengguna dapat membuka, meninjau, dan menyalin transkrip beserta Hanzi, pinyin, arti, serta balasan lawan bicara.
+
+### Tes regresi yang ditambahkan
+
+- Arsip berisi seluruh respons termasuk respons pada giliran terakhir.
+- Sesi yang sudah masuk arsip tidak dipulihkan sebagai sesi aktif.
+- Kegagalan penulisan arsip tidak mengubah catatan sesi aktif.
+- Kegagalan penulisan penanda selesai setelah arsip berhasil tidak menggandakan arsip dan tidak menyebabkan sesi diaktifkan kembali.
+- Kontrak UI memastikan daftar arsip, tampilan transkrip, dan fungsi salin tersedia.
+
+### Status verifikasi koreksi arsip
+
+Tes sumber telah diperbarui, tetapi **belum dieksekusi** dalam lingkungan Node pada sesi ini. Belum ada hasil uji browser/manual dan belum ada hasil CI yang dapat diklaim. Pemeriksaan berikutnya perlu menjalankan `node communication/tests/session-store.test.js`, rangkaian tes proyek, dan pemeriksaan browser pada alur menyelesaikan percakapan serta membuka/menyalin arsip.
+
