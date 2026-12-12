@@ -13,20 +13,23 @@
         "intro_name",
         "intro_ask_name",
         "intro_country",
-        "thanks_response"
+        "thanks_response",
+        "farewell_goodbye"
       ],
       "pattern_ids": [
         "p_basic_greeting",
         "p_name",
         "p_identity",
-        "p_thanks"
+        "p_thanks",
+        "p_farewell"
       ],
       "drill_ids": [
         "d_greet_1",
         "d_name_1",
         "d_name_2",
         "d_country_1",
-        "d_thanks_1"
+        "d_thanks_1",
+        "d_farewell_1"
       ],
       "conversation_ids": [
         "c_first_meeting"
@@ -66,7 +69,8 @@
       "conversation_ids": [
         "c_order_drink",
         "c_ask_help",
-        "c_find_location"
+        "c_find_location",
+        "c_order_food"
       ],
       "prerequisites": [
         "starter_01"
