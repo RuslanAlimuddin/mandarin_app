@@ -967,6 +967,35 @@
       "difficulty": 1,
       "feedback_correct": "Benar. Kamu sudah menyatakan barang yang ingin dibeli sekaligus menanyakan harganya.",
       "feedback_incorrect": "Sebutkan barang yang ingin dibeli, lalu tanyakan harganya per 斤."
+    },
+    {
+      "id": "d_farewell_1",
+      "prompt_hanzi": "别人说“我们明天见！”，你怎么回答？",
+      "prompt_pinyin": "Biérén shuō “Wǒmen míngtiān jiàn!”, nǐ zěnme huídá?",
+      "prompt_meaning": "Orang lain berkata “Sampai bertemu besok!”, bagaimana kamu menjawab?",
+      "expected_answers": [
+        {
+          "text": "再见",
+          "normalized": "再见",
+          "note": "Ungkapan perpisahan umum."
+        },
+        {
+          "text": "回头见",
+          "normalized": "回头见",
+          "note": "Ungkapan alami untuk mengatakan sampai nanti."
+        }
+      ],
+      "hint": "Gunakan 再见 (zàijiàn) atau 回头见 (huítóu jiàn) untuk berpamitan.",
+      "pattern_ids": [
+        "p_farewell"
+      ],
+      "chunk_ids": [
+        "farewell_goodbye"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Tepat. 再见 dan 回头见 dapat digunakan untuk berpamitan.",
+      "feedback_incorrect": "Coba gunakan 再见 atau 回头见 untuk mengakhiri percakapan."
     }
   ]
 }
