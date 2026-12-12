@@ -86,6 +86,31 @@
           "hanzi": "饮料",
           "meaning_id": "minuman",
           "aliases": []
+        },
+        {
+          "hanzi": "可乐",
+          "meaning_id": "cola",
+          "aliases": []
+        },
+        {
+          "hanzi": "柠檬水",
+          "meaning_id": "air lemon",
+          "aliases": []
+        },
+        {
+          "hanzi": "果茶",
+          "meaning_id": "teh buah",
+          "aliases": []
+        },
+        {
+          "hanzi": "冰水",
+          "meaning_id": "air dingin",
+          "aliases": []
+        },
+        {
+          "hanzi": "菊花茶",
+          "meaning_id": "teh krisan",
+          "aliases": []
         }
       ]
     },
@@ -144,6 +169,36 @@
         {
           "hanzi": "肉",
           "meaning_id": "daging",
+          "aliases": []
+        },
+        {
+          "hanzi": "鸡蛋",
+          "meaning_id": "telur",
+          "aliases": []
+        },
+        {
+          "hanzi": "面条",
+          "meaning_id": "mi",
+          "aliases": []
+        },
+        {
+          "hanzi": "饺子",
+          "meaning_id": "pangsit/dumpling",
+          "aliases": []
+        },
+        {
+          "hanzi": "香蕉",
+          "meaning_id": "pisang",
+          "aliases": []
+        },
+        {
+          "hanzi": "鸡肉",
+          "meaning_id": "daging ayam",
+          "aliases": []
+        },
+        {
+          "hanzi": "鱼",
+          "meaning_id": "ikan",
           "aliases": []
         }
       ]
