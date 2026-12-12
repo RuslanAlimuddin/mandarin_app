@@ -76,10 +76,10 @@
         {
           "text": "叫",
           "normalized": "叫",
-          "note": "叫 berarti bernama dalam pola ini."
+          "note": "叫 (jiào) membentuk pola 我叫 + nama: Nama saya Anna."
         }
       ],
-      "hint": "Kata kerja untuk menyebut nama.",
+      "hint": "Untuk pola menyebut nama, gunakan 叫 (jiào): 我叫安娜 = Nama saya Anna. 是 (shì) berarti “adalah” dan membentuk pola kalimat yang berbeda.",
       "pattern_ids": [
         "p_name"
       ],
@@ -88,8 +88,8 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Benar.",
-      "feedback_incorrect": "Kata yang tepat adalah 叫."
+      "feedback_correct": "Benar. 叫 (jiào) berarti bernama/dipanggil dalam pola 我叫 + nama.",
+      "feedback_incorrect": "Untuk pola menyebut nama yang sedang dilatih, isi dengan 叫 (jiào): 我叫安娜。"
     },
     {
       "id": "d_want_1",
