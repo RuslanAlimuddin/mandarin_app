@@ -19,6 +19,10 @@ for (const index of expectedTurns) {
     assert.ok(answer.followup && answer.followup.hanzi, 'each accepted answer has a curated seller followup');
   }
 }
+for (const answer of quantity) {
+  assert.match(answer.followup.hanzi, /苹果十块钱一斤/u, 'seller must state the unit price before asking whether the price is acceptable');
+  assert.match(answer.followup.pinyin, /Píngguǒ shí kuài qián yì jīn/u, 'seller price follow-up must include matching pinyin');
+}
 const all = expectedTurns.flatMap(i => fruit.turns[i].response_input.accepted_answers.flatMap(a => [a.hanzi,...(a.accepted_forms||[])]));
 for (const phrase of ['我想买苹果，多少钱一斤？','我想要两斤。','能不能便宜一点？','没问题。','我用微信支付。','我用现金付。']) {
   assert.ok(all.includes(phrase), 'expected natural variant: '+phrase);
