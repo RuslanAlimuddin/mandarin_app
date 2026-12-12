@@ -89,12 +89,14 @@
       "support_level": 1,
       "pattern_ids": [
         "p_basic_greeting",
-        "p_name"
+        "p_name",
+        "p_identity"
       ],
       "chunk_ids": [
         "greet_hello",
         "intro_name",
-        "intro_ask_name"
+        "intro_ask_name",
+        "intro_country"
       ],
       "estimated_duration": 3
     },
