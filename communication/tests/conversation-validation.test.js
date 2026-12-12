@@ -22,11 +22,19 @@ for (const index of expectedTurns) {
 const openingPriceReply = fruit.turns[1].response_input.accepted_answers[0].followup;
 assert.match(openingPriceReply.hanzi, /苹果十块钱一斤/u, 'seller must quote the unit price after the buyer asks');
 assert.match(openingPriceReply.pinyin, /Píngguǒ shí kuài qián yì jīn/u, 'opening price reply must include matching pinyin');
-assert.match(fruit.turns[3].hanzi, /这个价格可以吗/u, 'price acceptance question follows the quoted price and quantity');
+assert.match(fruit.turns[3].response_input.accepted_answers[0].followup.hanzi, /九块钱一斤，不能再便宜了/u, 'seller states the counteroffer boundary after bargaining');
+assert.match(fruit.turns[4].hanzi, /那你还买吗/u, 'buyer decision follows the seller counteroffer');
 const quantity = fruit.turns[2].response_input.accepted_answers;
 for (const answer of quantity) assert.ok(!answer.followup.hanzi.includes('一共'), 'no premature total');
 const all = expectedTurns.flatMap(i => fruit.turns[i].response_input.accepted_answers.flatMap(a => [a.hanzi,...(a.accepted_forms||[])]));
-for (const phrase of ['我想买苹果，多少钱一斤？','我想要两斤。','能不能便宜一点？','没问题。','我用微信支付。','我用现金付。']) {
+for (const phrase of ['我想买苹果，多少钱一斤？','我想要两斤。','能不能便宜一点？','没问题。','那我再看看。','太贵了，我不买了。','我用微信支付。','我用现金付。']) {
   assert.ok(all.includes(phrase), 'expected natural variant: '+phrase);
 }
 console.log('PASS: curated fruit dialogue variants, no duplicates, all mapped to seller replies.');
+
+const decisionAnswers = fruit.turns[4].response_input.accepted_answers;
+for (const phrase of ['那我再看看。','太贵了，我不买了。']) {
+  const answer = decisionAnswers.find(item => item.hanzi === phrase);
+  assert.ok(answer && answer.followup, 'non-purchase decision has a seller response: '+phrase);
+}
+assert.match(decisionAnswers.find(item => item.hanzi === '好的。').followup.hanzi, /我给你称/u, 'purchase path proceeds to weighing');
