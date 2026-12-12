@@ -8,7 +8,7 @@ const end=source.indexOf('\nconst evaluateAnswer=',start);
 assert.ok(start>=0&&end>start,'production answer helpers must exist');
 const helpers=source.slice(start,end);
 const S={data:{semantic_categories:{categories:[
-{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶'},{hanzi:'水'},{hanzi:'柠檬水'}]},
+{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶',meaning_id:'teh'},{hanzi:'水',meaning_id:'air'},{hanzi:'柠檬水',meaning_id:'air lemon'}]},
 {id:'drink_base_or_ingredient',status:'curated',terms:[{hanzi:'蜂蜜'}]},
 {id:'ambiguous_food_drink',status:'review_required',terms:[{hanzi:'汤'}]}
 ]}}};
@@ -19,6 +19,7 @@ const cfg={
  {hanzi:'我想喝茶。',followup:{hanzi:'好的，一杯茶。'}},
  {hanzi:'我想喝水。',followup:{hanzi:'好的，一杯水。'}}
  ],
+ semantic_meaning_template:'Saya ingin minum {meaning}.',
  validation:{type:'semantic_slot',prefix:'我想喝',category_id:'drink_ready_to_consume',max_suffix_chars:8}
 };
 const neutral={hanzi:'好的。',pinyin:'Hǎo de.',meaning:'Baik.'};
@@ -41,6 +42,8 @@ const semantic=submit('我想喝柠檬水。');
 assert.equal(semantic.advanced,true,'new but curated category term should advance');
 assert.equal(semantic.source,'semantic');
 assert.equal(semantic.followup.hanzi,'好的。','new semantic answer must use neutral fallback');
+assert.equal(api.evaluateSemanticResponse(cfg,'我想喝柠檬水').meaning,'Saya ingin minum air lemon.','semantic answer meaning must use the matched curated term');
+assert.equal(api.evaluateSemanticResponse(cfg,'我想喝可乐').meaning,'','unknown terms must not receive an invented meaning');
 assert.equal(submit('我想喝蜂蜜').advanced,false,'ingredient is not a ready-to-drink beverage');
 const unknown=submit('我想喝可乐');
 assert.equal(unknown.advanced,false);
