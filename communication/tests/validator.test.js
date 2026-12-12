@@ -16,4 +16,22 @@ assert.equal(check({drill:foodDrill,answer:'我想吃一个苹果',categories}).
 assert.equal(check({drill:foodDrill,answer:'我想吃一碗米饭',categories}).status,'correct');
 assert.equal(check({drill:foodDrill,answer:'我想吃一杯水',categories}).reason,'wrong_category');
 assert.equal(check({drill:foodDrill,answer:'我想吃一个可乐',categories}).reason,'unknown_term');
-console.log('PASS: 19 kasus validator semantik termasuk kata satuan.');
+const productionCategories=require('../../data/communication/semantic_categories.json');
+const productionCases=[
+ ['我想喝可乐','correct'],
+ ['我想喝一杯柠檬水','correct'],
+ ['我想喝果茶','correct'],
+ ['我想喝菊花茶','correct'],
+ ['我想喝蜂蜜','incorrect'],
+ ['我想吃鸡蛋','correct'],
+ ['我想吃面条','correct'],
+ ['我想吃饺子','correct'],
+ ['我想吃香蕉','correct'],
+ ['我想吃鸡肉','correct'],
+ ['我想吃鱼','correct']
+];
+for(const [answer,status] of productionCases){
+ const selectedDrill=answer.startsWith('我想喝')?drill:foodDrill;
+ assert.equal(check({drill:selectedDrill,answer,categories:productionCategories}).status,status,answer);
+}
+console.log('PASS: 19 kasus fixture + 11 kasus kategori produksi.');
