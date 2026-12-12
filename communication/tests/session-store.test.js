@@ -56,6 +56,9 @@ const sample = (turn = 2) => ({
   assert.equal(create(storage).load(), null);
   assert.equal(JSON.parse(storage.getItem(store.key)).status, 'completed');
   assert.equal(store.hasRecord(), true, 'terminal marker must block stale legacy-session migration');
+  const archived = store.listCompleted();
+  assert.equal(archived.length, 1);
+  assert.equal(archived[0].session.responses[3].followup.hanzi, '九块钱一斤，不能再便宜了。');
 }
 
 // 4. Storage failures are reported and do not silently erase the last valid session.
@@ -174,6 +177,11 @@ const sample = (turn = 2) => ({
 
 
 const engineSource = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
+assert.match(engineSource, /persistConversationSession\(\);const completion=finalSnapshotSaved\?sessionStore\.complete\(\{title:c\.title\}\)/);
+assert.match(engineSource, /function viewArchivedConversation\(entry\)/);
+assert.match(engineSource, /sessionStore\.listCompleted\?\.\(\)/);
+assert.match(engineSource, /Pilih semua untuk disalin/);
+
 // 14. The UI must expose recovery on both entry points and require explicit replacement.
 assert.match(engineSource, /function sessionRecoveryCard\(\)/);
 assert.match(engineSource, /function home\(\)[\s\S]*?sessionRecoveryCard\(\)/);
@@ -269,4 +277,68 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
   assert.equal(storage.getItem(store.key), before);
 }
 
-console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
+
+ // 18. Completion archives the final response before replacing the active marker.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  const completedSession = {
+    conversation_id: 'c_shop_fruit', turn: 6,
+    responses: {
+      2: { hanzi: '两斤' },
+      3: { hanzi: '可以便宜一点吗？', followup: { hanzi: '九块钱一斤。' } },
+      5: { hanzi: '那我买两斤。', meaning: 'Saya beli dua jin.' }
+    },
+    updated_at: '2026-12-13T00:00:00.000Z'
+  };
+  assert.equal(store.save(completedSession).ok, true);
+  assert.equal(store.complete({ title: 'Membeli buah' }).ok, true);
+  const archive = store.listCompleted();
+  assert.equal(archive.length, 1);
+  assert.equal(archive[0].title, 'Membeli buah');
+  assert.equal(archive[0].session.responses[5].hanzi, '那我买两斤。');
+  assert.equal(create(storage).load(), null, 'archived session must not be restored as active');
+}
+ 
+// 19. If archive storage fails, the active session and its answers remain unchanged.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  const completedSession = { ...sample(5), updated_at: 'archive-failure-case' };
+  assert.equal(store.save(completedSession).ok, true);
+  const activeBefore = storage.getItem(store.key);
+  storage.failSet = true;
+  const result = store.complete({ title: 'Percakapan' });
+  assert.equal(result.ok, false);
+  assert.equal(result.archiveFailed, true);
+  assert.equal(storage.getItem(store.key), activeBefore);
+  storage.failSet = false;
+  assert.equal(create(storage).load().turn, 5);
+  assert.equal(store.listCompleted().length, 0);
+}
+
+// 20. Retrying completion after archive succeeds but terminal marker fails does not duplicate archive.
+{
+  class SelectiveStorage extends FakeStorage {
+    setItem(key, value) {
+      this.setCalls++;
+      if (key === this.key && this.failActiveWrite) throw new Error('active marker write failed');
+      this.data.set(key, String(value));
+    }
+  }
+  const storage = new SelectiveStorage();
+  const store = create(storage);
+  storage.key = store.key;
+  assert.equal(store.save({ ...sample(5), updated_at: 'retry-case' }).ok, true);
+  storage.failActiveWrite = true;
+  const first = store.complete();
+  assert.equal(first.ok, false);
+  assert.equal(first.archiveSaved, true);
+  assert.equal(store.listCompleted().length, 1);
+  storage.failActiveWrite = false;
+  const second = store.complete();
+  assert.equal(second.ok, true);
+  assert.equal(store.listCompleted().length, 1);
+}
+
+console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation, fail-closed completion, and completed-session archival.');
