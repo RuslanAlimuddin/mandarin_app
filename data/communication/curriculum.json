@@ -71,7 +71,7 @@
     {
       "stage_id": "starter_03",
       "title": "Belanja dan tawar-menawar sederhana",
-      "objective": "Menyebut barang dan jumlah, menanyakan harga, menawar dengan sopan, lalu menyelesaikan pembayaran.",
+      "objective": "Menyebut barang dan jumlah, menanyakan harga, menawar dengan sopan, merespons tawaran balik penjual, lalu menyelesaikan pembayaran.",
       "order": 3,
       "chunk_ids": [
         "buy_apple",
@@ -90,7 +90,8 @@
         "d_price_1",
         "d_quantity_1",
         "d_bargain_1",
-        "d_payment_1"
+        "d_payment_1",
+        "d_bargain_2"
       ],
       "conversation_ids": [
         "c_shop_fruit"
