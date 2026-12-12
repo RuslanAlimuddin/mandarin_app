@@ -216,4 +216,57 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
   assert.equal(store.save(sample(2)).ok, true);
 }
 
+ 
+// 15. Completion fails closed if the saved active session cannot be read.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  assert.equal(store.save(sample(4)).ok, true);
+  const before = storage.getItem(store.key);
+  storage.failGet = true;
+  const beforeCalls = storage.setCalls;
+  const result = store.complete();
+  assert.equal(result.ok, false);
+  assert.equal(result.blocked, true);
+  assert.equal(result.readFailed, true);
+  assert.equal(storage.setCalls, beforeCalls, 'completion must not write after a read failure');
+  storage.failGet = false;
+  assert.equal(storage.getItem(store.key), before, 'the last active answers remain intact');
+  assert.equal(create(storage).load().turn, 4);
+}
+
+// 16. Completion is blocked if the previously trusted active record disappeared or changed.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  assert.equal(store.save(sample(4)).ok, true);
+  storage.data.delete(store.key);
+  const beforeCalls = storage.setCalls;
+  const missing = store.complete();
+  assert.equal(missing.ok, false);
+  assert.equal(missing.blocked, true);
+  assert.equal(storage.setCalls, beforeCalls, 'missing record must not be replaced by a terminal marker');
+
+  assert.equal(store.save(sample(4)).ok, true);
+  storage.data.set(store.key, JSON.stringify({ version: 1, status: 'active', session: sample(2) }));
+  const changedCalls = storage.setCalls;
+  const changed = store.complete();
+  assert.equal(changed.ok, false);
+  assert.equal(changed.blocked, true);
+  assert.equal(storage.setCalls, changedCalls, 'unexpected replacement must not be marked completed');
+}
+
+// 17. A completed marker is idempotent and is not rewritten.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  assert.equal(store.save(sample(4)).ok, true);
+  assert.equal(store.complete().ok, true);
+  const before = storage.getItem(store.key);
+  const calls = storage.setCalls;
+  assert.equal(store.complete().ok, true);
+  assert.equal(storage.setCalls, calls);
+  assert.equal(storage.getItem(store.key), before);
+}
+
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
