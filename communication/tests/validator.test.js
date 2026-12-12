@@ -34,4 +34,20 @@ for(const [answer,status] of productionCases){
  const selectedDrill=answer.startsWith('我想喝')?drill:foodDrill;
  assert.equal(check({drill:selectedDrill,answer,categories:productionCategories}).status,status,answer);
 }
-console.log('PASS: 19 kasus fixture + 11 kasus kategori produksi.');
+const nationalityDrill={validation:{prefix:'我是',category_id:'nationality_person',max_suffix_chars:8}};
+const nationalityCases=[
+ ['我是印度尼西亚人','correct'],
+ ['我是中国人','correct'],
+ ['我是美国人','correct'],
+ ['我是日本人','correct'],
+ ['我是新加坡人','correct'],
+ ['我是马来西亚人','correct'],
+ ['我是英国人','correct'],
+ ['我是澳大利亚人','correct'],
+ ['我是火星人','needs_review'],
+ ['我是米饭','incorrect']
+];
+for(const [answer,status] of nationalityCases){
+ assert.equal(check({drill:nationalityDrill,answer,categories:productionCategories}).status,status,answer);
+}
+console.log('PASS: 19 kasus fixture + 11 kategori produksi + 10 kebangsaan.');
