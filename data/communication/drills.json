@@ -157,7 +157,7 @@
           "note": "Contoh jawaban; pengguna dapat mengganti objek dengan makanan lain yang terdaftar."
         }
       ],
-      "hint": "Gunakan 我想吃 + nama makanan. Contoh: 我想吃米饭、我想吃面包。",
+      "hint": "Gunakan 我想吃 + nama makanan. Contoh: 我想吃米饭、我想吃一个苹果、我想吃一碗米饭、我想吃一份饺子. Pilih kata penggolong yang sesuai dengan makanannya; jangan menambahkan 一个 pada semua makanan.",
       "pattern_ids": [
         "p_want"
       ],
@@ -166,8 +166,8 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Benar. Pola 我想吃 dapat digunakan dengan berbagai makanan yang sesuai.",
-      "feedback_incorrect": "Gunakan pola 我想吃 + makanan yang sesuai.",
+      "feedback_correct": "Benar. Pola 我想吃… digunakan untuk menyatakan makanan yang ingin dimakan. Kata penggolong dapat ditambahkan sesuai jenis makanan.",
+      "feedback_incorrect": "Gunakan 我想吃 + makanan yang sesuai. Contoh: 我想吃米饭 atau 我想吃一个苹果.",
       "validation": {
         "type": "semantic_slot",
         "prefix": "我想吃",
