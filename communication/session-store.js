@@ -41,6 +41,7 @@ const validateForConversation = (session, conversation) => {
 function create(storage) {
   let warning = '';
   let trustedRecord = false;
+  let trustedRawRecord = null;
   let readFailed = false;
   const getRawRecord = () => {
     try { const raw = storage.getItem(KEY); readFailed = false; return raw; }
@@ -53,15 +54,16 @@ function create(storage) {
   const read = () => {
     try {
       const raw = getRawRecord();
-      if (!raw) { trustedRecord = false; return null; }
+      if (!raw) { trustedRecord = false; trustedRawRecord = null; return null; }
       const record = JSON.parse(raw);
       if (!record || record.version !== 1 ||
           (record.status !== 'active' && record.status !== 'completed')) {
         warning = 'Format sesi tersimpan tidak dikenali; data asli dipertahankan.';
         trustedRecord = false;
+        trustedRawRecord = null;
         return null;
       }
-      if (record.status === 'completed') { trustedRecord = true; return null; }
+      if (record.status === 'completed') { trustedRecord = true; trustedRawRecord = raw; return null; }
       if (!isSession(record.session)) {
         warning = 'Isi sesi tersimpan tidak valid; data asli dipertahankan.';
         trustedRecord = false;
@@ -70,10 +72,12 @@ function create(storage) {
       const session = { ...record.session,
         session_revision: record.session.session_revision === undefined ? 1 : record.session.session_revision };
       trustedRecord = true;
+      trustedRawRecord = raw;
       return session;
     } catch (error) {
       warning = 'Sesi tidak dapat dibaca; data asli dipertahankan.';
       trustedRecord = false;
+      trustedRawRecord = null;
       return null;
     }
   };
@@ -93,6 +97,7 @@ function create(storage) {
     try {
       storage.setItem(KEY, JSON.stringify({ version: 1, status: 'active', session: normalized }));
       trustedRecord = true;
+      trustedRawRecord = JSON.stringify({ version: 1, status: 'active', session: normalized });
       warning = '';
       return { ok: true };
     } catch (error) {
@@ -101,11 +106,33 @@ function create(storage) {
     }
   };
   const complete = () => {
+    const raw = getRawRecord();
+    if (readFailed) {
+      warning = 'Penyimpanan sesi gagal dibaca. Status selesai tidak ditulis agar jawaban lama tetap aman.';
+      return { ok: false, message: warning, blocked: true, readFailed: true };
+    }
+    if (raw === null || !trustedRecord || raw !== trustedRawRecord) {
+      warning = 'Catatan sesi tidak lagi cocok dengan data tepercaya. Status selesai tidak ditulis agar data lama tidak tertimpa.';
+      return { ok: false, message: warning, blocked: true };
+    }
+    let record;
+    try { record = JSON.parse(raw); } catch (error) { record = null; }
+    if (!record || record.version !== 1 ||
+        (record.status !== 'active' && record.status !== 'completed') ||
+        (record.status === 'active' && !isSession(record.session))) {
+      warning = 'Catatan sesi tidak valid. Status selesai tidak ditulis dan data asli dipertahankan.';
+      trustedRecord = false;
+      trustedRawRecord = null;
+      return { ok: false, message: warning, blocked: true };
+    }
+    if (record.status === 'completed') return { ok: true, alreadyCompleted: true };
     try {
-      storage.setItem(KEY, JSON.stringify({
+      const completed = JSON.stringify({
         version: 1, status: 'completed', completed_at: new Date().toISOString()
-      }));
+      });
+      storage.setItem(KEY, completed);
       trustedRecord = true;
+      trustedRawRecord = completed;
       warning = '';
       return { ok: true };
     } catch (error) {
