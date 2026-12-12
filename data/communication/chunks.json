@@ -239,12 +239,14 @@
       "politeness": "sopan",
       "variants": [
         {
-          "hanzi": "可以帮我吗？",
-          "pinyin": "Kěyǐ bāng wǒ ma?",
-          "meaning": "Bisakah membantu saya?"
+          "hanzi": "不好意思，可以帮我一下吗？",
+          "pinyin": "Bù hǎoyìsi, kěyǐ bāng wǒ yíxià ma?",
+          "meaning": "Maaf mengganggu, bisakah membantu saya sebentar?"
         }
       ],
-      "pattern_ids": [],
+      "pattern_ids": [
+        "p_help"
+      ],
       "audio_text": "请帮帮我",
       "level_estimate": 1,
       "tags": [
