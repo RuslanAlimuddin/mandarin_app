@@ -116,3 +116,36 @@ for(const [answer,status] of nameCases){
  assert.equal(globalThis.MandarinSemanticValidator.validateNameResponse({drill:nameDrill,answer}).status,status,answer);
 }
 console.log('PASS: name slot format ('+nameCases.length+' cases).');
+
+const locationDrill={validation:{type:'location_slot',prefixes:['洗手间在','在'],locations:['前面','后面','左边','右边','楼上','楼下','里面','外面','旁边','那边','这边','这里','那里','这儿','那儿'],max_suffix_chars:8,unknown_policy:'needs_review'}};
+const locationCases=[
+ ['在前面','correct','accepted_location'],
+ ['在后面','correct','accepted_location'],
+ ['在左边','correct','accepted_location'],
+ ['在右边','correct','accepted_location'],
+ ['在楼上','correct','accepted_location'],
+ ['在楼下','correct','accepted_location'],
+ ['在里面','correct','accepted_location'],
+ ['在外面','correct','accepted_location'],
+ ['在旁边','correct','accepted_location'],
+ ['在那边','correct','accepted_location'],
+ ['在这边','correct','accepted_location'],
+ ['在这里','correct','accepted_location'],
+ ['在那里','correct','accepted_location'],
+ ['在这儿','correct','accepted_location'],
+ ['在那儿','correct','accepted_location'],
+ ['洗手间在前面','correct','accepted_location'],
+ ['洗手间在左边','correct','accepted_location'],
+ ['在学校','needs_review','unknown_location'],
+ ['洗手间在地铁站','needs_review','unknown_location'],
+ ['前面','incorrect','prefix'],
+ ['在','incorrect','location_format'],
+ ['在😊','incorrect','location_format'],
+ ['在前面学校','needs_review','unknown_location']
+];
+for(const [answer,status,reason] of locationCases){
+ const result=globalThis.MandarinSemanticValidator.validateLocationResponse({drill:locationDrill,answer});
+ assert.equal(result.status,status,answer);
+ assert.equal(result.reason,reason,answer);
+}
+console.log('PASS: location slot ('+locationCases.length+' cases).');
