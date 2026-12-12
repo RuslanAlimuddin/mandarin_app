@@ -38,3 +38,16 @@ for (const phrase of ['那我再看看。','太贵了，我不买了。']) {
   assert.ok(answer && answer.followup, 'non-purchase decision has a seller response: '+phrase);
 }
 assert.match(decisionAnswers.find(item => item.hanzi === '好的。').followup.hanzi, /我给你称/u, 'purchase path proceeds to weighing');
+
+const bargainDrill1 = drills.items.find(item => item.id === 'd_bargain_1');
+const bargainDrill2 = drills.items.find(item => item.id === 'd_bargain_2');
+const bargainTurn = fruit.turns[3].response_input.accepted_answers;
+const decisionTurn = fruit.turns[4].response_input.accepted_answers;
+const normalizePhrase = value => value.normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'');
+for (const phrase of ['能再便宜一点吗','这个有点贵，可以便宜一点吗','最低多少钱']) {
+  const inDrill = [...bargainDrill1.expected_answers, ...(bargainDrill1.accepted_answers || [])].some(item => [item.text,item.normalized].some(value => normalizePhrase(value) === normalizePhrase(phrase)));
+  const inConversation = bargainTurn.some(item => [item.hanzi,...(item.accepted_forms || [])].some(value => normalizePhrase(value) === normalizePhrase(phrase)));
+  assert.ok(inDrill && inConversation, 'bargaining phrase is taught and usable in fruit conversation: '+phrase);
+}
+assert.ok(decisionTurn.some(item => [item.hanzi,...(item.accepted_forms || [])].some(value => normalizePhrase(value) === normalizePhrase('好，那我买。'))), 'purchase acceptance is available in fruit conversation');
+assert.ok(bargainDrill2.accepted_answers.some(item => normalizePhrase(item.hanzi) === normalizePhrase('好，那我买')), 'd_bargain_2 teaches a clear purchase acceptance');
