@@ -40,35 +40,53 @@ const validateForConversation = (session, conversation) => {
 };
 function create(storage) {
   let warning = '';
+  let trustedRecord = false;
+  const getRawRecord = () => {
+    try { return storage.getItem(KEY); }
+    catch (error) {
+      warning = 'Penyimpanan sesi tidak dapat dibaca; data lama dipertahankan.';
+      return null;
+    }
+  };
   const read = () => {
     try {
-      const raw = storage.getItem(KEY);
-      if (!raw) return null;
+      const raw = getRawRecord();
+      if (!raw) { trustedRecord = false; return null; }
       const record = JSON.parse(raw);
       if (!record || record.version !== 1 ||
           (record.status !== 'active' && record.status !== 'completed')) {
         warning = 'Format sesi tersimpan tidak dikenali; data asli dipertahankan.';
+        trustedRecord = false;
         return null;
       }
-      if (record.status === 'completed') return null;
+      if (record.status === 'completed') { trustedRecord = true; return null; }
       if (!isSession(record.session)) {
         warning = 'Isi sesi tersimpan tidak valid; data asli dipertahankan.';
+        trustedRecord = false;
         return null;
       }
       const session = { ...record.session,
         session_revision: record.session.session_revision === undefined ? 1 : record.session.session_revision };
+      trustedRecord = true;
       return session;
     } catch (error) {
       warning = 'Sesi tidak dapat dibaca; data asli dipertahankan.';
+      trustedRecord = false;
       return null;
     }
   };
-  const save = session => {
+  const save = (session, options = {}) => {
     if (!isSession(session)) return { ok: false, message: 'Format sesi tidak valid.' };
+    const raw = getRawRecord();
+    if (raw !== null && !trustedRecord && options.replaceExisting !== true) {
+      warning = 'Sesi lama belum diamankan. Salin atau tinjau data lama dan pilih penggantian secara sadar terlebih dahulu.';
+      return { ok: false, message: warning, blocked: true };
+    }
     const normalized = { ...session,
       session_revision: session.session_revision === undefined ? 1 : session.session_revision };
     try {
       storage.setItem(KEY, JSON.stringify({ version: 1, status: 'active', session: normalized }));
+      trustedRecord = true;
       warning = '';
       return { ok: true };
     } catch (error) {
@@ -81,6 +99,7 @@ function create(storage) {
       storage.setItem(KEY, JSON.stringify({
         version: 1, status: 'completed', completed_at: new Date().toISOString()
       }));
+      trustedRecord = true;
       warning = '';
       return { ok: true };
     } catch (error) {
@@ -89,7 +108,7 @@ function create(storage) {
     }
   };
   const hasRecord = () => { try { return storage.getItem(KEY) !== null; } catch (error) { warning = 'Penyimpanan sesi tidak dapat diperiksa; data lama dipertahankan.'; return true; } };
-  return { load: read, save, complete, hasRecord, getWarning: () => warning, key: KEY };
+  return { load: read, save, complete, hasRecord, getRawRecord, getWarning: () => warning, key: KEY };
 }
 window.MandarinConversationSessionStore = { create, isSession, validateForConversation };
 })();
