@@ -48,7 +48,9 @@ const transcript=[];
 const turn=c&&c.turns[index],response=entry.session.responses[index];
 if(turn)transcript.push('Lawan bicara: '+turn.hanzi);
 transcript.push('Kamu: '+response.hanzi);
-if(response.followup)transcript.push('Lawan bicara: '+response.followup.hanzi);
+if(response.pinyin)transcript.push('Pinyin: '+response.pinyin);
+if(response.meaning)transcript.push('Arti: '+response.meaning);
+if(response.followup){transcript.push('Lawan bicara: '+response.followup.hanzi);if(response.followup.pinyin)transcript.push('Pinyin: '+response.followup.pinyin);if(response.followup.meaning)transcript.push('Arti: '+response.followup.meaning)}
 });
 const area=el('textarea','answer-input');area.readOnly=true;area.rows=12;area.value=transcript.join('\\n');
 root.append(area,btn('Pilih semua untuk disalin',()=>{area.focus();area.select();try{document.execCommand('copy')}catch(e){}},'btn btn-secondary'),btn('Kembali ke daftar percakapan',()=>nav('conversations',true),'btn btn-primary'));
