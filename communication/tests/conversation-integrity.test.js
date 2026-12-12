@@ -68,6 +68,17 @@ for (const answer of bargainingTurn.accepted_answers) {
     assert.ok(answer.followup.hanzi.includes('九块钱一斤'), 'bargaining leads to 9 yuan/jin counteroffer');
   }
 }
+// Runtime settlement routing: show the 9-yuan counteroffer first, then settle after acceptance.
+const counteroffer = bargainingTurn.accepted_answers.find(answer => answer.hanzi === '可以便宜一点吗？').followup;
+const preservedCounteroffer = pricing.resolveConversationFollowup(3, 2, counteroffer, null);
+assert.deepEqual(preservedCounteroffer, counteroffer, 'turn 3 must preserve the 9-yuan counteroffer');
+const afterAcceptance = pricing.resolveConversationFollowup(4, 2, {hanzi:'好的，我给你称。'}, counteroffer);
+assert.equal(afterAcceptance.hanzi, '好的，两斤一共十八块。');
+assert.equal(afterAcceptance.meaning, 'Baik, total 2 斤 adalah 18 yuan.');
+const initialPrice = bargainingTurn.accepted_answers.find(answer => answer.hanzi === '好，就按这个价格买。').followup;
+const directSettlement = pricing.resolveConversationFollowup(3, 2, initialPrice, null);
+assert.ok(directSettlement.hanzi.includes('十块钱一斤'));
+assert.ok(directSettlement.hanzi.includes('一共二十块'));
 const confirmationTurn = fruit.turns[4].response_input;
 assert.ok(confirmationTurn.accepted_answers.some(answer => formsOf(answer).includes(normalize('好，那我买'))));
 assert.ok(confirmationTurn.accepted_answers.some(answer => formsOf(answer).includes(normalize('那我再看看'))));
