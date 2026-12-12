@@ -553,9 +553,9 @@
             "instruction": "Pilih cara pembayaran.",
             "placeholder": "Ketik cara pembayaran yang kamu pilih.",
             "hints": [
-              "Gunakan 我用……支付 untuk menyatakan cara membayar.",
-              "手机支付 berarti pembayaran lewat ponsel; 现金 berarti uang tunai.",
-              "Contoh: 我用手机支付。"
+              "Gunakan 我用……支付 atau 我用……付款 untuk menyebut cara membayar.",
+              "手机支付 berarti pembayaran lewat ponsel; 银行卡 berarti kartu bank; 现金 berarti uang tunai.",
+              "Contoh: 我用手机支付、我用银行卡付款、我刷卡 atau 我付现金。"
             ],
             "feedback_incorrect": "Jawaban belum cocok. Perhatikan pola kalimat dan coba lagi.",
             "accepted_answers": [
@@ -586,6 +586,32 @@
                 ],
                 "pinyin": "Wǒ fù xiànjīn.",
                 "meaning": "Saya membayar tunai.",
+                "followup": {
+                  "hanzi": "好的，谢谢！",
+                  "pinyin": "Hǎo de, xièxie!",
+                  "meaning": "Baik, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "我刷卡",
+                "accepted_forms": [
+                  "刷卡。"
+                ],
+                "pinyin": "Wǒ shuākǎ.",
+                "meaning": "Saya membayar dengan kartu.",
+                "followup": {
+                  "hanzi": "好的，谢谢！",
+                  "pinyin": "Hǎo de, xièxie!",
+                  "meaning": "Baik, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "我用银行卡付款",
+                "accepted_forms": [
+                  "我用银行卡支付。"
+                ],
+                "pinyin": "Wǒ yòng yínhángkǎ fùkuǎn.",
+                "meaning": "Saya membayar menggunakan kartu bank.",
                 "followup": {
                   "hanzi": "好的，谢谢！",
                   "pinyin": "Hǎo de, xièxie!",
