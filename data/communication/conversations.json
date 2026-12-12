@@ -855,6 +855,25 @@
       "turns": [
         {
           "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Halo!",
+          "audio_text": "你好",
+          "response_options": [
+            {
+              "hanzi": "你好！",
+              "pinyin": "Nǐ hǎo!",
+              "meaning": "Halo!"
+            },
+            {
+              "hanzi": "您好！",
+              "pinyin": "Nín hǎo!",
+              "meaning": "Halo! (lebih sopan)"
+            }
+          ]
+        },
+        {
+          "speaker": "A",
           "hanzi": "你可以帮我吗？",
           "pinyin": "Nǐ kěyǐ bāng wǒ ma?",
           "meaning": "Bisakah kamu membantu saya?",
@@ -866,12 +885,14 @@
       ],
       "support_level": 1,
       "pattern_ids": [
+        "p_basic_greeting",
         "p_help"
       ],
       "chunk_ids": [
+        "greet_hello",
         "polite_help"
       ],
-      "estimated_duration": 2
+      "estimated_duration": 3
     },
     {
       "id": "c_find_location",
@@ -891,6 +912,25 @@
       "turns": [
         {
           "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Halo!",
+          "audio_text": "你好",
+          "response_options": [
+            {
+              "hanzi": "你好！",
+              "pinyin": "Nǐ hǎo!",
+              "meaning": "Halo!"
+            },
+            {
+              "hanzi": "您好！",
+              "pinyin": "Nín hǎo!",
+              "meaning": "Halo! (lebih sopan)"
+            }
+          ]
+        },
+        {
+          "speaker": "A",
           "hanzi": "洗手间在哪儿？",
           "pinyin": "Xǐshǒujiān zài nǎr?",
           "meaning": "Toilet ada di mana?",
@@ -898,16 +938,40 @@
           "expected_user_response_ids": [
             "d_where_1"
           ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "meaning": "Terima kasih!",
+          "audio_text": "谢谢",
+          "response_options": [
+            {
+              "hanzi": "不客气！",
+              "pinyin": "Bú kèqi!",
+              "meaning": "Sama-sama!"
+            },
+            {
+              "hanzi": "不用谢！",
+              "pinyin": "Bú yòng xiè!",
+              "meaning": "Tidak perlu berterima kasih."
+            }
+          ]
         }
       ],
       "support_level": 1,
       "pattern_ids": [
-        "p_location"
+        "p_basic_greeting",
+        "p_location",
+        "p_thanks"
       ],
       "chunk_ids": [
-        "ask_where"
+        "greet_hello",
+        "ask_where",
+        "greet_thanks",
+        "thanks_response"
       ],
-      "estimated_duration": 2
+      "estimated_duration": 3
     }
   ]
 }
