@@ -140,6 +140,11 @@ function create(storage) {
     }
     let record;
     try { record = JSON.parse(raw); } catch (error) { record = null; }
+    if (record && record.version === 1 && record.status === 'completed') {
+      trustedRecord = true;
+      trustedRawRecord = raw;
+      return { ok: true, alreadyCompleted: true, archived: !!record.archive_id };
+    }
     if (!record || record.version !== 1 || record.status !== 'active' || !isSession(record.session)) {
       warning = 'Catatan sesi tidak valid. Arsip tidak dibuat dan data asli dipertahankan.';
       trustedRecord = false;
