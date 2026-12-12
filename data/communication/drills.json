@@ -721,14 +721,9 @@
       "prompt_meaning": "Penjual berkata: “9 yuan per 斤, tidak bisa lebih murah lagi.” Bagaimana kamu menjawab?",
       "expected_answers": [
         {
-          "text": "好的，那我买两斤",
-          "normalized": "好的那我买两斤",
-          "note": "Baik, kalau begitu saya beli dua 斤."
-        },
-        {
-          "text": "好吧，我买一斤",
-          "normalized": "好吧我买一斤",
-          "note": "Baiklah, saya beli satu 斤."
+          "text": "好，那我买",
+          "normalized": "好那我买",
+          "note": "Baik, kalau begitu saya beli. Jumlah tetap mengikuti jumlah yang sudah disepakati sebelumnya."
         }
       ],
       "accepted_answers": [
@@ -741,14 +736,9 @@
           "text": "太贵了，我不买了",
           "normalized": "太贵了我不买了",
           "note": "Terlalu mahal, saya tidak jadi membeli."
-        },
-        {
-          "text": "好，那我买",
-          "normalized": "好那我买",
-          "note": "Baik, kalau begitu saya beli. Respons penerimaan harga yang jelas."
         }
       ],
-      "hint": "Jika setuju, katakan 好的，那我买两斤。 Jika belum cocok, kamu dapat berkata 那我再看看。 Jika batal, katakan 太贵了，我不买了。",
+      "hint": "Jika menerima harga, katakan 好，那我买。 Jumlah pembelian tetap mengikuti jumlah yang sudah kamu tentukan sebelumnya. Jika belum cocok, katakan 那我再看看。 Jika batal, katakan 太贵了，我不买了。",
       "pattern_ids": [
         "p_bargain"
       ],
@@ -757,8 +747,8 @@
       ],
       "response_type": "text",
       "difficulty": 2,
-      "feedback_correct": "Tepat. Kamu menanggapi batas harga penjual dengan menerima, menunda keputusan, atau membatalkan secara wajar.",
-      "feedback_incorrect": "Pilih respons yang sesuai: 好的，那我买两斤。 / 那我再看看。 / 太贵了，我不买了。"
+      "feedback_correct": "Tepat. Kamu dapat menerima harga tanpa mengubah jumlah, menunda keputusan, atau membatalkan pembelian.",
+      "feedback_incorrect": "Gunakan respons yang sesuai: 好，那我买。 / 那我再看看。 / 太贵了，我不买了。"
     }
   ]
 }
