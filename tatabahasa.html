@@ -497,6 +497,7 @@ function renderBreadcrumb() {
 
 /* ── SCREEN 1: PILIH LEVEL ──────────────────────────────────── */
 async function goToLevelScreen() {
+  stopAudio();
   TB_STATE.screen = 'level';
   TB_STATE.level = null; TB_STATE.catIndex = null; TB_STATE.pointId = null;
   saveTbLastState();
@@ -531,6 +532,7 @@ async function goToLevelScreen() {
 
 /* ── SCREEN 2: DAFTAR KATEGORI ──────────────────────────────── */
 async function goToCategoryScreen(level) {
+  stopAudio();
   TB_STATE.screen = 'category';
   TB_STATE.level = level; TB_STATE.catIndex = null; TB_STATE.pointId = null;
   saveTbLastState();
@@ -567,6 +569,7 @@ async function goToCategoryScreen(level) {
 
 /* ── SCREEN 3: DAFTAR POIN ──────────────────────────────────── */
 function goToPointsScreen(level, catIndex) {
+  stopAudio();
   TB_STATE.screen = 'points';
   TB_STATE.level = level; TB_STATE.catIndex = catIndex; TB_STATE.pointId = null;
   TB_STATE.filter = '';
@@ -605,6 +608,7 @@ function onTbPointSearch(val) {
 
 /* ── SCREEN 4: DETAIL POIN ──────────────────────────────────── */
 function goToDetailScreen(pointId) {
+  stopAudio();
   TB_STATE.screen = 'detail';
   TB_STATE.pointId = pointId;
   saveTbLastState();
@@ -699,6 +703,7 @@ function tbHanziMarkup(value) {
 
 /* ── SCREEN 5: KESALAHAN UMUM ───────────────────────────────── */
 function goToKesalahanScreen() {
+  stopAudio();
   TB_STATE.screen = 'kesalahan';
   saveTbLastState();
   renderBreadcrumb();
@@ -828,6 +833,7 @@ const CATEGORY_TOPIC_MAP = {
    level HSK asalnya dan lompat langsung ke poin itu saat diklik. ──── */
 
 async function goToTocScreen() {
+  stopAudio();
   TB_STATE.screen = 'toc';
   TB_STATE.level = null; TB_STATE.catIndex = null; TB_STATE.pointId = null;
   renderBreadcrumb();
@@ -965,6 +971,7 @@ function searchPointsAcrossLevels(query) {
 }
 
 async function renderGlobalSearchScreen(rawQuery) {
+  stopAudio();
   TB_STATE.screen = 'search';
   TB_STATE.searchQuery = rawQuery;
   TB_STATE.level = null; TB_STATE.catIndex = null; TB_STATE.pointId = null;

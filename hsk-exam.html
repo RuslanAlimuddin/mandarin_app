@@ -879,6 +879,7 @@ function renderExamQuestion() {
 }
 
 function answerExamQuestion(picked) {
+  stopAudio();
   const q = EX.questions[EX.idx];
   const isCorrect = picked === q.correctAnswer;
 
@@ -903,6 +904,7 @@ function answerExamQuestion(picked) {
 
 /* ── HASIL UJIAN ─────────────────────────────────────────────── */
 function finishExam() {
+  stopAudio();
   clearInterval(EX.timerHandle);
 
   // Soal yang belum terjawab (waktu habis) dianggap salah
