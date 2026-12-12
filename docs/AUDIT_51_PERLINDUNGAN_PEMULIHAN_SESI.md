@@ -52,6 +52,7 @@ Perbaikan pada branch `audit-pengembangan`:
 3. Jika arsip tidak dapat dibaca atau ditulis, penanda selesai tidak ditulis dan catatan aktif tetap dipertahankan.
 4. Jika arsip berhasil disimpan tetapi penanda selesai gagal, pemuatan berikutnya mengenali snapshot yang sudah diarsipkan dan tidak memulihkannya sebagai sesi aktif. Pengulangan penyelesaian tidak membuat arsip ganda.
 5. Halaman Percakapan menampilkan daftar arsip. Pengguna dapat membuka, meninjau, dan menyalin transkrip beserta Hanzi, pinyin, arti, serta balasan lawan bicara.
+6. Jika arsip berhasil ditulis tetapi penanda selesai gagal, sesi final yang masih tertulis sebagai aktif dikenali sebagai penyelesaian tertunda. Tombol **Simpan ke arsip** memungkinkan pengguna mencoba lagi tanpa mengulang percakapan.
 
 ### Tes regresi yang ditambahkan
 
@@ -59,6 +60,7 @@ Perbaikan pada branch `audit-pengembangan`:
 - Sesi yang sudah masuk arsip tidak dipulihkan sebagai sesi aktif.
 - Kegagalan penulisan arsip tidak mengubah catatan sesi aktif.
 - Kegagalan penulisan penanda selesai setelah arsip berhasil tidak menggandakan arsip dan tidak menyebabkan sesi diaktifkan kembali.
+- Penyelesaian tertunda tetap dapat ditemukan dari halaman Mulai Berlatih/Percakapan dan proses arsip dapat dicoba ulang.
 - Kontrak UI memastikan daftar arsip, tampilan transkrip, dan fungsi salin tersedia.
 
 ### Status verifikasi koreksi arsip
