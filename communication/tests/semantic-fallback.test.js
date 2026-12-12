@@ -10,7 +10,8 @@ const helpers=source.slice(start,end);
 const S={data:{semantic_categories:{categories:[
 {id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶',meaning_id:'teh'},{hanzi:'水',meaning_id:'air'},{hanzi:'柠檬水',meaning_id:'air lemon'}]},
 {id:'drink_base_or_ingredient',status:'curated',terms:[{hanzi:'蜂蜜'}]},
-{id:'ambiguous_food_drink',status:'review_required',terms:[{hanzi:'汤'}]}
+{id:'ambiguous_food_drink',status:'review_required',terms:[{hanzi:'汤'}]},
+{id:'food_not_drink',status:'curated',terms:[{hanzi:'米饭',meaning_id:'nasi'},{hanzi:'香蕉',meaning_id:'pisang'},{hanzi:'苹果',meaning_id:'apel'}]}
 ]}}};
 const api=new Function('window','S',`const normalizeAnswer=undefined; return (function(){${helpers}; return {normalizeAnswer,findAcceptedAnswer,evaluateSemanticResponse};})();`)(
  {MandarinSemanticValidator:globalThis.MandarinSemanticValidator},S);
@@ -54,4 +55,12 @@ assert.equal(ambiguous.advanced,false);
 assert.equal(ambiguous.status,'needs_review');
 assert.equal(ambiguous.reason,'ambiguous_category');
 assert.equal(submit('我想喝米饭').advanced,false);
+const foodCfg={semantic_meaning_template:'Saya ingin makan {meaning}.',validation:{type:'semantic_slot',prefix:'我想吃',category_id:'food_not_drink',max_suffix_chars:8}};
+const banana=api.evaluateSemanticResponse(foodCfg,'我想吃香蕉');
+assert.equal(banana.status,'correct');
+assert.equal(banana.meaning,'Saya ingin makan pisang.');
+assert.equal(api.evaluateSemanticResponse(foodCfg,'我想吃苹果').meaning,'Saya ingin makan apel.');
+assert.equal(api.evaluateSemanticResponse(foodCfg,'我想吃可乐').meaning,'');
+assert.equal(api.evaluateSemanticResponse(foodCfg,'我想吃牛奶').status,'incorrect');
+
 console.log('PASS: explicit follow-up, new curated semantic term + neutral follow-up, wrong category, unknown, ambiguous; only valid answers advance.');
