@@ -12,25 +12,28 @@
         "greet_thanks",
         "intro_name",
         "intro_ask_name",
-        "intro_country"
+        "intro_country",
+        "thanks_response"
       ],
       "pattern_ids": [
         "p_basic_greeting",
         "p_name",
-        "p_identity"
+        "p_identity",
+        "p_thanks"
       ],
       "drill_ids": [
         "d_greet_1",
         "d_name_1",
         "d_name_2",
-        "d_country_1"
+        "d_country_1",
+        "d_thanks_1"
       ],
       "conversation_ids": [
         "c_first_meeting"
       ],
       "prerequisites": [],
       "completion_criteria": {
-        "minimum_drills_completed": 4,
+        "minimum_drills_completed": 5,
         "conversation_completed": true
       }
     },
@@ -58,14 +61,21 @@
         "d_where_1"
       ],
       "conversation_ids": [
-        "c_order_drink"
+        "c_order_drink",
+        "c_ask_help",
+        "c_find_location"
       ],
       "prerequisites": [
         "starter_01"
       ],
       "completion_criteria": {
-        "minimum_drills_completed": 2,
-        "conversation_completed": true
+        "minimum_drills_completed": 4,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_order_drink",
+          "c_ask_help",
+          "c_find_location"
+        ]
       }
     },
     {
@@ -84,14 +94,16 @@
         "p_price",
         "p_quantity",
         "p_bargain",
-        "p_payment"
+        "p_payment",
+        "p_buy_item"
       ],
       "drill_ids": [
         "d_price_1",
         "d_quantity_1",
         "d_bargain_1",
         "d_payment_1",
-        "d_bargain_2"
+        "d_bargain_2",
+        "d_buy_item_1"
       ],
       "conversation_ids": [
         "c_shop_fruit"
@@ -100,7 +112,7 @@
         "starter_02"
       ],
       "completion_criteria": {
-        "minimum_drills_completed": 3,
+        "minimum_drills_completed": 6,
         "conversation_completed": true
       }
     },
