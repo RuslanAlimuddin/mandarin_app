@@ -67,6 +67,7 @@ function create(storage) {
       if (!isSession(record.session)) {
         warning = 'Isi sesi tersimpan tidak valid; data asli dipertahankan.';
         trustedRecord = false;
+        trustedRawRecord = null;
         return null;
       }
       const session = { ...record.session,
