@@ -63,7 +63,9 @@
           "meaning": "Terima kasih banyak!"
         }
       ],
-      "pattern_ids": [],
+      "pattern_ids": [
+        "p_thanks"
+      ],
       "audio_text": "谢谢你",
       "level_estimate": 1,
       "tags": [
@@ -267,7 +269,7 @@
         }
       ],
       "pattern_ids": [
-        "p_want"
+        "p_buy_item"
       ],
       "audio_text": "我想买苹果",
       "level_estimate": 1,
@@ -469,6 +471,32 @@
         "perkenalan",
         "teman",
         "memperkenalkan orang"
+      ]
+    },
+    {
+      "id": "thanks_response",
+      "situation_id": "greetings",
+      "function": "merespons ucapan terima kasih",
+      "hanzi": "不客气！",
+      "pinyin": "Bú kèqi!",
+      "meaning": "Sama-sama.",
+      "context": "Respons umum ketika seseorang mengucapkan terima kasih.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "不用谢！",
+          "pinyin": "Bú yòng xiè!",
+          "meaning": "Tidak perlu berterima kasih."
+        }
+      ],
+      "pattern_ids": [
+        "p_thanks"
+      ],
+      "audio_text": "不客气",
+      "level_estimate": 1,
+      "tags": [
+        "salam",
+        "respons"
       ]
     }
   ]
