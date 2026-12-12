@@ -49,6 +49,16 @@
         },
         {
           "speaker": "A",
+          "hanzi": "谢谢你告诉我！",
+          "pinyin": "Xièxie nǐ gàosu wǒ!",
+          "meaning": "Terima kasih sudah memberitahuku!",
+          "audio_text": "谢谢你告诉我",
+          "expected_user_response_ids": [
+            "d_thanks_1"
+          ]
+        },
+        {
+          "speaker": "A",
           "hanzi": "很高兴认识你！",
           "pinyin": "Hěn gāoxìng rènshi nǐ!",
           "meaning": "Senang berkenalan denganmu!",
@@ -64,16 +74,6 @@
               "pinyin": "Wǒ yě hěn gāoxìng.",
               "meaning": "Saya juga senang."
             }
-          ]
-        },
-        {
-          "speaker": "A",
-          "hanzi": "谢谢你！",
-          "pinyin": "Xièxie nǐ!",
-          "meaning": "Terima kasih!",
-          "audio_text": "谢谢你",
-          "expected_user_response_ids": [
-            "d_thanks_1"
           ]
         },
         {
@@ -112,7 +112,7 @@
         "thanks_response"
       ],
       "estimated_duration": 3,
-      "completion_revision": 2
+      "completion_revision": 3
     },
     {
       "id": "c_order_drink",
@@ -806,20 +806,20 @@
         },
         {
           "speaker": "A",
-          "hanzi": "很高兴认识你的朋友！",
-          "pinyin": "Hěn gāoxìng rènshi nǐ de péngyou!",
-          "meaning": "Senang berkenalan dengan temanmu!",
-          "audio_text": "很高兴认识你的朋友",
+          "hanzi": "谢谢你介绍你的朋友！",
+          "pinyin": "Xièxie nǐ jièshào nǐ de péngyou!",
+          "meaning": "Terima kasih sudah memperkenalkan temanmu!",
+          "audio_text": "谢谢你介绍你的朋友",
           "response_options": [
             {
-              "hanzi": "我也很高兴。",
-              "pinyin": "Wǒ yě hěn gāoxìng.",
-              "meaning": "Saya juga senang."
+              "hanzi": "不客气！",
+              "pinyin": "Bú kèqi!",
+              "meaning": "Sama-sama!"
             },
             {
-              "hanzi": "谢谢，我也很高兴。",
-              "pinyin": "Xièxie, wǒ yě hěn gāoxìng.",
-              "meaning": "Terima kasih, saya juga senang."
+              "hanzi": "不用谢！",
+              "pinyin": "Bú yòng xiè!",
+              "meaning": "Tidak perlu berterima kasih."
             }
           ]
         }
