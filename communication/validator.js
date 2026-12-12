@@ -35,7 +35,7 @@ function validateLocationResponse(input){
  const prefix=prefixes.find(p=>value.startsWith(p));
  if(!prefix)return {status:'incorrect',reason:'prefix'};
  const candidate=value.slice(prefix.length),max=cfg.max_suffix_chars||8;
- if(!candidate||Array.from(candidate).length>max||!/^[\\p{Script=Han}]+$/u.test(candidate))return {status:'incorrect',reason:'location_format'};
+ if(!candidate||Array.from(candidate).length>max||!/^[\p{Script=Han}]+$/u.test(candidate))return {status:'incorrect',reason:'location_format'};
  const locations=(cfg.locations||[]).map(normalize);
  if(locations.includes(candidate))return {status:'correct',reason:'accepted_location',candidate};
  return {status:cfg.unknown_policy==='needs_review'?'needs_review':'incorrect',reason:'unknown_location',candidate};
