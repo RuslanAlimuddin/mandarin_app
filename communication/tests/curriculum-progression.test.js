@@ -1,0 +1,78 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.join(__dirname, '../..');
+const read = name => JSON.parse(fs.readFileSync(path.join(root, 'data/communication', name + '.json'), 'utf8'));
+const curriculum = read('curriculum');
+const chunks = read('chunks').items;
+const patterns = read('patterns').items;
+const drills = read('drills').items;
+const conversations = read('conversations').items;
+const engine = fs.readFileSync(path.join(root, 'communication/engine.js'), 'utf8');
+const byId = items => new Map(items.map(item => [item.id, item]));
+const maps = {
+  chunks: byId(chunks),
+  patterns: byId(patterns),
+  drills: byId(drills),
+  conversations: byId(conversations)
+};
+const stage = id => curriculum.stages.find(item => item.stage_id === id);
+const normalize = value => value.normalize('NFKC').replace(/[。！？!?，,、；;：:]/g, '').replace(/\s/g, '').toLowerCase();
+
+for (const item of curriculum.stages) {
+  for (const [field, map] of Object.entries(maps)) {
+    const key = ({ chunks: 'chunk_ids', patterns: 'pattern_ids', drills: 'drill_ids', conversations: 'conversation_ids' })[field];
+    for (const id of item[key] || []) assert.ok(map.has(id), item.stage_id + ' references missing ' + field + ': ' + id);
+  }
+  const criteria = item.completion_criteria || {};
+  assert.ok(criteria.minimum_drills_completed >= item.drill_ids.length,
+    item.stage_id + ' must require every listed core drill');
+  for (const id of criteria.required_conversation_ids || []) {
+    assert.ok((item.conversation_ids || []).includes(id), item.stage_id + ' requires a conversation not listed in the stage: ' + id);
+    assert.ok(maps.conversations.has(id), item.stage_id + ' requires a missing conversation: ' + id);
+  }
+}
+assert.ok(engine.includes('requiredConversationIds.every(id=>progress[\'conversation:\'+id])'),
+  'engine must enforce every required conversation before stage completion');
+
+const thanks = stage('starter_01');
+assert.ok(thanks.pattern_ids.includes('p_thanks'));
+assert.ok(thanks.drill_ids.includes('d_thanks_1'));
+assert.ok(thanks.chunk_ids.includes('thanks_response'));
+const firstMeeting = maps.conversations.get('c_first_meeting');
+assert.ok(firstMeeting.turns.some(turn => turn.expected_user_response_ids?.includes('d_thanks_1')),
+  'first meeting must practice responding to thanks');
+
+const needs = stage('starter_02');
+for (const id of ['c_order_drink', 'c_ask_help', 'c_find_location']) {
+  assert.ok(needs.completion_criteria.required_conversation_ids.includes(id),
+    'starter_02 must require ' + id);
+}
+for (const id of ['d_want_1', 'd_want_2', 'd_help_1', 'd_where_1']) {
+  assert.ok(needs.drill_ids.includes(id), 'starter_02 must retain core drill ' + id);
+}
+assert.ok(maps.conversations.get('c_ask_help').turns.some(turn => turn.expected_user_response_ids?.includes('d_help_1')));
+assert.ok(maps.conversations.get('c_find_location').turns.some(turn => turn.expected_user_response_ids?.includes('d_where_1')));
+
+const shopping = stage('starter_03');
+assert.ok(shopping.pattern_ids.includes('p_buy_item'));
+assert.ok(shopping.drill_ids.includes('d_buy_item_1'));
+assert.ok(maps.chunks.get('buy_apple').pattern_ids.includes('p_buy_item'));
+const buyDrill = maps.drills.get('d_buy_item_1');
+const buyTurn = maps.conversations.get('c_shop_fruit').turns.find(turn => turn.hanzi === '你想买什么？');
+assert.ok(buyTurn && buyTurn.expected_user_response_ids?.includes('d_buy_item_1'));
+const drillForms = new Set([...buyDrill.expected_answers, ...buyDrill.accepted_answers].map(item => normalize(item.text)));
+const conversationForms = buyTurn.response_input.accepted_answers
+  .flatMap(item => [item.hanzi, ...(item.accepted_forms || [])]).map(normalize);
+assert.deepEqual(new Set(conversationForms), drillForms,
+  'buy-item drill and fruit conversation must accept exactly the same curated answers');
+
+const extended = stage('starter_04');
+assert.ok(extended.completion_criteria.required_conversation_ids.includes('c_extended_introduction'));
+for (const answer of ['我住在泗水', '我住在万隆', '我会说英语', '我会说中文', '我会说印尼语和英语']) {
+  const present = drills.some(item => [...(item.expected_answers || []), ...(item.accepted_answers || [])]
+    .some(candidate => normalize(candidate.text) === normalize(answer)));
+  assert.ok(present, 'starter_04 must include curated variation: ' + answer);
+}
+console.log('PASS: curriculum links, mandatory core drills/conversations, gratitude, help/location practice, buying-item parity, and extended-introduction variants.');
