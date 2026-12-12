@@ -45,6 +45,15 @@ for(const answer of ['我想吃一个苹果','我想吃一碗米饭','我想吃�
  assert.equal(check({drill:foodDrill,answer,categories:productionCategories}).status,'correct',answer);
 }
 
+// Classifier compatibility: mismatches are rejected instead of silently accepted.
+for(const answer of ['我想吃一杯苹果','我想吃一瓶米饭','我想吃一根包子','我想吃一条香蕉','我想吃一碗鸡蛋']){
+ assert.equal(check({drill:foodDrill,answer,categories:productionCategories}).reason,'classifier_mismatch',answer);
+}
+// Omitting a classifier remains valid for basic beginner answers.
+for(const answer of ['我想吃苹果','我想吃米饭','我想吃饺子']){
+ assert.equal(check({drill:foodDrill,answer,categories:productionCategories}).status,'correct',answer);
+}
+
 const productionDrinkTerms=productionCategories.categories.find(c=>c.id==='drink_ready_to_consume').terms;
 for(const term of productionDrinkTerms){
  for(const answer of ['我想喝'+term.hanzi,'我要一杯'+term.hanzi]){
