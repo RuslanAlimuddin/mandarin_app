@@ -1161,7 +1161,8 @@
               "category_id": "food_not_drink",
               "unknown_policy": "needs_review",
               "max_suffix_chars": 8
-            }
+            },
+            "semantic_meaning_template": "Saya ingin makan {meaning}."
           },
           "expected_user_response_ids": [
             "d_want_2"
