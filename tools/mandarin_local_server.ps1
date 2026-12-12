@@ -164,45 +164,7 @@ try {
                     # Kompatibilitas sementara dengan audio.js versi lama.
                     $clientId = '__legacy__'
                 }
-                if ($clientId.Length -gt 80 -or $clientId -notmatch '^[A-Za-z0-9._:-]+
-            if ($method -ne 'GET' -and $method -ne 'HEAD') {
-                Send-Json $stream 405 @{ ok = $false; error = 'Metode tidak diizinkan.' }
-                continue
-            }
-
-            if ($requestPath -eq '/') { $requestPath = '/index.html' }
-            $relative = $requestPath.TrimStart('/').Replace('/', [IO.Path]::DirectorySeparatorChar)
-            $candidatePath = [IO.Path]::GetFullPath((Join-Path $root $relative))
-            $rootPrefix = $root.TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
-            if (-not $candidatePath.StartsWith($rootPrefix, [StringComparison]::OrdinalIgnoreCase)) {
-                Send-Json $stream 403 @{ ok = $false; error = 'Akses ditolak.' }
-                continue
-            }
-            if (Test-Path -LiteralPath $candidatePath -PathType Container) {
-                $candidatePath = Join-Path $candidatePath 'index.html'
-            }
-            if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
-                Send-Json $stream 404 @{ ok = $false; error = 'File tidak ditemukan.' }
-                continue
-            }
-
-            $bytes = [IO.File]::ReadAllBytes($candidatePath)
-            if ($method -eq 'HEAD') { $bytes = [byte[]]@() }
-            Send-Response $stream 200 (Get-ContentType $candidatePath) $bytes
-        } catch {
-            try {
-                Send-Json $stream 500 @{ ok = $false; error = 'Kesalahan server lokal.' }
-            } catch {}
-        } finally {
-            $stream.Dispose()
-            $client.Close()
-        }
-    }
-} finally {
-    $listener.Stop()
-    if ($sapi) { [void][Runtime.InteropServices.Marshal]::ReleaseComObject($sapi) }
-}
-) {
+                if ($clientId.Length -gt 80 -or $clientId -notmatch "^[A-Za-z0-9._:-]+$") {
                     Send-Json $stream 400 @{ ok = $false; error = 'Identitas sesi tidak valid.' }
                     continue
                 }
@@ -240,45 +202,7 @@ try {
                     if ([string]::IsNullOrWhiteSpace($playbackId)) {
                         $playbackId = [Guid]::NewGuid().ToString('N')
                     }
-                    if ($playbackId.Length -gt 80 -or $playbackId -notmatch '^[A-Za-z0-9._:-]+
-            if ($method -ne 'GET' -and $method -ne 'HEAD') {
-                Send-Json $stream 405 @{ ok = $false; error = 'Metode tidak diizinkan.' }
-                continue
-            }
-
-            if ($requestPath -eq '/') { $requestPath = '/index.html' }
-            $relative = $requestPath.TrimStart('/').Replace('/', [IO.Path]::DirectorySeparatorChar)
-            $candidatePath = [IO.Path]::GetFullPath((Join-Path $root $relative))
-            $rootPrefix = $root.TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
-            if (-not $candidatePath.StartsWith($rootPrefix, [StringComparison]::OrdinalIgnoreCase)) {
-                Send-Json $stream 403 @{ ok = $false; error = 'Akses ditolak.' }
-                continue
-            }
-            if (Test-Path -LiteralPath $candidatePath -PathType Container) {
-                $candidatePath = Join-Path $candidatePath 'index.html'
-            }
-            if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
-                Send-Json $stream 404 @{ ok = $false; error = 'File tidak ditemukan.' }
-                continue
-            }
-
-            $bytes = [IO.File]::ReadAllBytes($candidatePath)
-            if ($method -eq 'HEAD') { $bytes = [byte[]]@() }
-            Send-Response $stream 200 (Get-ContentType $candidatePath) $bytes
-        } catch {
-            try {
-                Send-Json $stream 500 @{ ok = $false; error = 'Kesalahan server lokal.' }
-            } catch {}
-        } finally {
-            $stream.Dispose()
-            $client.Close()
-        }
-    }
-} finally {
-    $listener.Stop()
-    if ($sapi) { [void][Runtime.InteropServices.Marshal]::ReleaseComObject($sapi) }
-}
-) {
+                    if ($playbackId.Length -gt 80 -or $playbackId -notmatch "^[A-Za-z0-9._:-]+$") {
                         Send-Json $stream 400 @{ ok = $false; error = 'Identitas pemutaran tidak valid.' }
                         continue
                     }
@@ -322,45 +246,7 @@ try {
                     Send-Json $stream 409 @{ ok = $false; error = 'Perintah Stop sudah kedaluwarsa.'; stale = $true }
                     continue
                 }
-                if ($playbackId.Length -gt 80 -or $playbackId -notmatch '^[A-Za-z0-9._:-]+
-            if ($method -ne 'GET' -and $method -ne 'HEAD') {
-                Send-Json $stream 405 @{ ok = $false; error = 'Metode tidak diizinkan.' }
-                continue
-            }
-
-            if ($requestPath -eq '/') { $requestPath = '/index.html' }
-            $relative = $requestPath.TrimStart('/').Replace('/', [IO.Path]::DirectorySeparatorChar)
-            $candidatePath = [IO.Path]::GetFullPath((Join-Path $root $relative))
-            $rootPrefix = $root.TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
-            if (-not $candidatePath.StartsWith($rootPrefix, [StringComparison]::OrdinalIgnoreCase)) {
-                Send-Json $stream 403 @{ ok = $false; error = 'Akses ditolak.' }
-                continue
-            }
-            if (Test-Path -LiteralPath $candidatePath -PathType Container) {
-                $candidatePath = Join-Path $candidatePath 'index.html'
-            }
-            if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
-                Send-Json $stream 404 @{ ok = $false; error = 'File tidak ditemukan.' }
-                continue
-            }
-
-            $bytes = [IO.File]::ReadAllBytes($candidatePath)
-            if ($method -eq 'HEAD') { $bytes = [byte[]]@() }
-            Send-Response $stream 200 (Get-ContentType $candidatePath) $bytes
-        } catch {
-            try {
-                Send-Json $stream 500 @{ ok = $false; error = 'Kesalahan server lokal.' }
-            } catch {}
-        } finally {
-            $stream.Dispose()
-            $client.Close()
-        }
-    }
-} finally {
-    $listener.Stop()
-    if ($sapi) { [void][Runtime.InteropServices.Marshal]::ReleaseComObject($sapi) }
-}
-) {
+                if ($playbackId.Length -gt 80 -or $playbackId -notmatch "^[A-Za-z0-9._:-]+$") {
                     Send-Json $stream 400 @{ ok = $false; error = 'Identitas pemutaran tidak valid.' }
                     continue
                 }
