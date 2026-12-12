@@ -181,5 +181,6 @@ assert.match(engineSource, /if\(sessionRecoveryRequired\)\{alert\(/);
 assert.match(engineSource, /if\(sessionReplacementAuthorized\)return null/);
 assert.match(engineSource, /replaceExisting:allowReplace\|\|!!activeSession/);
 assert.match(engineSource, /area\.value=raw===null/);
+assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
 
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
