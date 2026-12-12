@@ -25,11 +25,18 @@
       : (previousFollowup && previousFollowup.hanzi || '');
     var unitPrice = priceText.indexOf('九块钱一斤') >= 0 ? 9
       : priceText.indexOf('十块钱一斤') >= 0 ? 10 : 0;
-    if (!unitPrice) return currentFollowup;
-    // The seller must first state the counteroffer; settle only after the buyer accepts it.
+    if (!unitPrice || (turn !== 3 && turn !== 4)) return currentFollowup;
+    // Keep the seller's counteroffer visible. Calculate only after the buyer accepts it.
     if (turn === 3 && unitPrice === 9) return currentFollowup;
-    if (turn !== 3 && turn !== 4) return currentFollowup;
-    return createSettlement(quantityJin, unitPrice);
+    var settlement = createSettlement(quantityJin, unitPrice);
+    if (turn === 3 && unitPrice === 10) {
+      return {
+        hanzi: '好的，十块钱一斤。' + settlement.hanzi.replace(/^好的，/, ''),
+        pinyin: 'Hǎo de, shí kuài qián yì jīn. ' + settlement.pinyin.replace(/^Hǎo de, /, '').replace(/^([a-záéíóúǖǘǚǜ])/i, function (m) { return m.toUpperCase(); }),
+        meaning: 'Baik, harganya 10 yuan per 斤. ' + settlement.meaning.replace(/^Baik, /, '').replace(/^([a-z])/i, function (m) { return m.toUpperCase(); })
+      };
+    }
+    return settlement;
   }
   global.MandarinFruitPricing = {
     calculateTotal: calculateTotal,
