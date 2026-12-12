@@ -20,5 +20,37 @@ function validateSemanticSlot(input){
  if(m.status==='review_required')return {status:'needs_review',reason:'ambiguous_category',candidate};
  return {status:'incorrect',reason:'wrong_category',candidate};
 }
-root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot});
+
+function parseChineseInteger(value){
+ const digits={零:0,一:1,二:2,两:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9};
+ let section=0,number=0;
+ for(const ch of value){
+  if(Object.prototype.hasOwnProperty.call(digits,ch)){number=digits[ch];continue}
+  if(ch==='十'){section+=(number||1)*10;number=0;continue}
+  if(ch==='百'){section+=(number||1)*100;number=0;continue}
+  return NaN;
+ }
+ return section+number;
+}
+function parsePriceNumber(integer,fraction){
+ const n=/^\d+(?:\.\d+)?$/.test(integer)?Number(integer):parseChineseInteger(integer);
+ if(!Number.isFinite(n)||n<=0)return NaN;
+ if(fraction){
+  const digit=/^\d$/.test(fraction)?Number(fraction):parseChineseInteger(fraction);
+  if(!Number.isFinite(digit)||digit<0||digit>9)return NaN;
+  return n+digit/10;
+ }
+ return n;
+}
+function validatePricePerUnit(input){
+ const value=normalize(input.answer);
+ if(!value)return {status:'incorrect',reason:'empty'};
+ const match=value.match(/^(?:苹果)?(\d+(?:\.\d+)?|[零一二两三四五六七八九十百]+)(?:块钱|块|元)(?:([零一二三四五六七八九])毛|([零一二三四五六七八九]))?(?:一斤|每斤)$/u);
+ if(!match)return {status:'incorrect',reason:'price_format'};
+ const amount=parsePriceNumber(match[1],match[2]||match[3]||'');
+ if(!Number.isFinite(amount)||amount<=0)return {status:'incorrect',reason:'price_amount'};
+ return {status:'correct',reason:'valid_price',amount};
+}
+
+root.MandarinSemanticValidator=Object.freeze({normalize,validateSemanticSlot,validatePricePerUnit});
 })(typeof globalThis!=='undefined'?globalThis:this);
