@@ -26,13 +26,14 @@ Audit menemukan bahwa catatan sesi yang rusak atau tidak kompatibel dapat membua
 ## Verifikasi yang dilakukan
 
 - Pemeriksaan sintaks JavaScript untuk ketiga berkas yang diubah: lulus.
-- Uji runtime terisolasi terhadap session store: mencakup retensi catatan rusak, blokir overwrite, penggantian eksplisit, pemulihan sesi valid, autosave sesi valid, ketidakcocokan revisi, batas giliran, kegagalan pembacaan yang memblokir penulisan, dan penyimpanan kosong yang tetap dapat ditulis, serta pemblokiran penyelesaian saat pembacaan gagal/catatan hilang/berubah dan perilaku idempoten penanda selesai.
+- Uji runtime terisolasi yang telah dilakukan pada tahap sebelumnya mencakup retensi catatan rusak, blokir overwrite, penggantian eksplisit, pemulihan sesi valid, autosave sesi valid, ketidakcocokan revisi, batas giliran, kegagalan pembacaan yang memblokir penulisan, dan penyimpanan kosong yang tetap dapat ditulis.
+- Tes regresi baru ditambahkan untuk pemblokiran penyelesaian saat pembacaan gagal/catatan hilang/berubah serta perilaku idempoten penanda selesai. Tes tambahan ini belum dieksekusi dalam sesi audit ini.
 - Pemeriksaan kontrak kode UI: panel pemulihan, peringatan di dua halaman, pilihan mempertahankan sesi, salin data mentah, dan gerbang penggantian terdeteksi.
 - GitHub Actions untuk commit perubahan tidak memiliki workflow run yang tersedia.
 
 ## Batas verifikasi
 
-Belum dilakukan pengujian browser/manual pada perangkat pengguna, dan belum dijalankan seluruh rangkaian tes Node proyek. Uji runtime terisolasi bukan pengganti pengujian integrasi browser. Pengguna perlu memeriksa tampilan panel, perilaku tombol salin pada browser yang digunakan, serta alur batal/lanjut secara manual.
+Belum dijalankan ulang tes Node untuk patch terbaru ini, belum dilakukan pengujian browser/manual pada perangkat pengguna, dan belum dijalankan seluruh rangkaian tes Node proyek. Uji runtime terisolasi bukan pengganti pengujian integrasi browser. Pengguna perlu memeriksa tampilan panel, perilaku tombol salin pada browser yang digunakan, serta alur batal/lanjut secara manual.
 
 ## Keamanan branch
 
