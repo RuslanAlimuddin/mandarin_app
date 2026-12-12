@@ -858,7 +858,7 @@
         ],
         "category_id": "spoken_language",
         "unknown_policy": "needs_review",
-        "max_suffix_chars": 8
+        "max_suffix_chars": 16
       }
     },
     {
