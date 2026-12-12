@@ -218,7 +218,7 @@
       "id": "p_quantity",
       "title": "Menyebut jumlah barang",
       "function": "Menyatakan jumlah yang ingin dibeli",
-      "formula": "Subjek + 要 + angka + satuan",
+      "formula": "Permintaan jumlah: 我要 / 给我 / 我买 / 我想要 / 来 + angka + satuan",
       "slots": [
         {
           "name": "angka",
@@ -226,7 +226,11 @@
           "examples": [
             "一",
             "两",
-            "三"
+            "三",
+            "四",
+            "五",
+            "十",
+            "二十"
           ]
         },
         {
@@ -249,10 +253,22 @@
           "hanzi": "我要三个苹果。",
           "pinyin": "Wǒ yào sān ge píngguǒ.",
           "meaning": "Saya mau tiga buah apel."
+        },
+        {
+          "hanzi": "给我两斤苹果。",
+          "pinyin": "Gěi wǒ liǎng jīn píngguǒ.",
+          "meaning": "Beri saya dua 斤 apel."
+        },
+        {
+          "hanzi": "我想要十斤。",
+          "pinyin": "Wǒ xiǎng yào shí jīn.",
+          "meaning": "Saya ingin sepuluh 斤."
         }
       ],
       "common_mistakes": [
-        "Gunakan 两 sebelum satuan untuk menyatakan dua unit; 两斤 berarti dua 斤."
+        "Gunakan 两 sebelum satuan untuk menyatakan dua unit; 两斤 lebih alami daripada 二斤.",
+        "Angka harus diikuti satuan yang ditanyakan; untuk pertanyaan ini gunakan 斤.",
+        "Satuan 斤 adalah sekitar 500 gram di Tiongkok daratan; jangan disamakan dengan kilogram."
       ],
       "chunk_ids": [
         "buy_quantity"
