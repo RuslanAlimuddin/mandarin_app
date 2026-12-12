@@ -431,7 +431,7 @@
           "note": "Sepuluh yuan per 斤."
         }
       ],
-      "hint": "Jawab dengan harga + 块钱 + satuan.",
+      "hint": "Jawab dengan angka harga + 块/块钱/元 + 一斤 atau 每斤. Contoh: 十二块钱一斤、十五元一斤、十块五毛一斤。",
       "pattern_ids": [
         "p_price"
       ],
@@ -440,8 +440,11 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Tepat. Harga dapat dinyatakan dengan angka + 块钱 + satuan.",
-      "feedback_incorrect": "Contoh: 苹果十块钱一斤。"
+      "feedback_correct": "Tepat. Kamu menyebutkan harga satuan per 斤. Angka dan nominal boleh bervariasi.",
+      "feedback_incorrect": "Sebutkan nominal, mata uang (块、块钱、元), dan satuan 一斤 atau 每斤. Contoh: 十二块钱一斤。",
+      "validation": {
+        "type": "price_per_unit"
+      }
     },
     {
       "id": "d_quantity_1",
