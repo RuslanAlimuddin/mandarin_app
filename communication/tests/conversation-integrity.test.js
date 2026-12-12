@@ -2,7 +2,8 @@
 const assert = require('node:assert/strict');
 const conversations = require('../../data/communication/conversations.json').items;
 const drills = require('../../data/communication/drills.json').items;
-const pricing = require('../fruit-pricing.js');
+require('../fruit-pricing.js');
+const pricing = globalThis.MandarinFruitPricing;
 const byId = items => new Map(items.map(item => [item.id, item]));
 const drillById = byId(drills);
 const normalize = value => String(value || '').normalize('NFKC')
