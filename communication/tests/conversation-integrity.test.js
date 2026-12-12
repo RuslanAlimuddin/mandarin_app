@@ -11,6 +11,12 @@ const normalize = value => String(value || '').normalize('NFKC')
 const formsOf = answer => [answer.hanzi, ...(answer.accepted_forms || [])].map(normalize);
 const unique = values => new Set(values).size === values.length;
 
+// Every dialogue has an explicit session-content revision.
+for (const conversation of conversations) {
+  assert.ok(Number.isInteger(conversation.session_revision) && conversation.session_revision >= 1,
+    conversation.id + ' must declare a positive session_revision');
+}
+
 // Every dialogue reference must point to an existing drill.
 for (const conversation of conversations) {
   for (const turn of conversation.turns) {
