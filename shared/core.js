@@ -213,42 +213,31 @@ touchStreak();
 
 
 
-/* ── NAVBAR DROPDOWN BEHAVIOR ───────────────────────────────── */
+/* ── NAVBAR DROPDOWN KEYBOARD BEHAVIOR ────────────────────────── */
 (() => {
-  document.addEventListener('DOMContentLoaded', () => {
+  const initNavbarKeyboardBehavior = () => {
     const menus = Array.from(document.querySelectorAll('.app-nav details.nav-menu'));
     if (!menus.length) return;
 
-    // Keep the two top-level navigation dropdowns mutually exclusive.
-    document.addEventListener('click', event => {
-      const trigger = event.target.closest('.app-nav details.nav-menu > summary.nav-menu-trigger');
-
-      if (trigger) {
-        const currentMenu = trigger.parentElement;
-        if (!currentMenu.open) {
-          menus.forEach(menu => {
-            if (menu !== currentMenu) menu.open = false;
-          });
-        }
-        return;
-      }
-
-      // A click outside every navigation dropdown closes any open menu.
-      menus.forEach(menu => {
-        if (menu.open && !menu.contains(event.target)) menu.open = false;
-      });
-    });
-
-    // Escape closes the open dropdown and restores focus to its trigger.
+    // Escape closes the most recently opened menu and restores trigger focus.
+    // Capture phase ensures this works even if another handler stops bubbling.
     document.addEventListener('keydown', event => {
-      if (event.key !== 'Escape') return;
+      if (event.key !== 'Escape' && event.key !== 'Esc') return;
 
-      const openMenu = menus.find(menu => menu.open);
-      if (!openMenu) return;
+      const openMenus = menus.filter(menu => menu.open);
+      if (!openMenus.length) return;
 
+      const openMenu = openMenus[openMenus.length - 1];
       openMenu.open = false;
       const trigger = openMenu.querySelector(':scope > summary.nav-menu-trigger');
       if (trigger) trigger.focus();
-    });
-  });
+      event.preventDefault();
+    }, true);
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initNavbarKeyboardBehavior, { once: true });
+  } else {
+    initNavbarKeyboardBehavior();
+  }
 })();
