@@ -924,24 +924,39 @@
     },
     {
       "id": "d_buy_item_1",
-      "prompt_hanzi": "你想买什么？",
-      "prompt_pinyin": "Nǐ xiǎng mǎi shénme?",
-      "prompt_meaning": "Kamu ingin membeli apa?",
+      "prompt_hanzi": "你想买什么？请问一下价格。",
+      "prompt_pinyin": "Nǐ xiǎng mǎi shénme? Qǐng wèn yíxià jiàgé.",
+      "prompt_meaning": "Kamu ingin membeli apa? Sekalian tanyakan harganya.",
       "expected_answers": [
         {
-          "text": "我想买苹果",
-          "normalized": "我想买苹果",
-          "note": "Saya ingin membeli apel."
+          "text": "我想买苹果。这个苹果多少钱一斤？",
+          "normalized": "我想买苹果这个苹果多少钱一斤",
+          "note": "Saya ingin membeli apel. Berapa harga apel ini per 斤?"
         }
       ],
       "accepted_answers": [
         {
-          "text": "我要买苹果",
-          "normalized": "我要买苹果",
-          "note": "Saya mau membeli apel."
+          "text": "我要买苹果。这个苹果多少钱一斤？",
+          "normalized": "我要买苹果这个苹果多少钱一斤",
+          "note": "Saya mau membeli apel. Berapa harga apel ini per 斤?"
+        },
+        {
+          "text": "我想买苹果，这个多少钱一斤？",
+          "normalized": "我想买苹果这个多少钱一斤",
+          "note": "Saya ingin membeli apel. Berapa harga apel ini per 斤?"
+        },
+        {
+          "text": "我想买苹果，多少钱一斤？",
+          "normalized": "我想买苹果多少钱一斤",
+          "note": "Saya ingin membeli apel. Berapa harga per 斤?"
+        },
+        {
+          "text": "我要苹果，多少钱一斤？",
+          "normalized": "我要苹果多少钱一斤",
+          "note": "Saya mau apel. Berapa harganya per 斤?"
         }
       ],
-      "hint": "Gunakan 我想买 + nama barang atau 我要买 + nama barang. Contoh: 我想买苹果。",
+      "hint": "Nyatakan barang yang ingin dibeli dengan 我想买 / 我要买, lalu tanyakan harga menggunakan 多少钱一斤. Contoh: 我想买苹果。这个苹果多少钱一斤？",
       "pattern_ids": [
         "p_buy_item"
       ],
@@ -950,8 +965,8 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Benar. Kamu sudah menyatakan barang yang ingin dibeli.",
-      "feedback_incorrect": "Gunakan 我想买 atau 我要买, diikuti nama barang."
+      "feedback_correct": "Benar. Kamu sudah menyatakan barang yang ingin dibeli sekaligus menanyakan harganya.",
+      "feedback_incorrect": "Sebutkan barang yang ingin dibeli, lalu tanyakan harganya per 斤."
     }
   ]
 }
