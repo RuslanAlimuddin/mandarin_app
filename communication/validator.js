@@ -1,7 +1,7 @@
 (function(root){'use strict';
 function normalize(x){return String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase()}
-const measurePrefix=/^(?:一|两|二|三|四|五|六|七|八|九|十|几)(?:杯|瓶|碗|个|份|盒|罐|听|壶|盘|块|根|片|只|颗|袋|包)/u;
-function stripMeasurePrefix(value){return value.replace(measurePrefix,'')}
+const measurePrefix=/^((?:一|两|二|三|四|五|六|七|八|九|十|几))(杯|瓶|碗|个|份|盒|罐|听|壶|盘|块|根|片|只|颗|袋|包)/u;
+function stripMeasurePrefix(value){const match=value.match(measurePrefix);return {candidate:match?value.slice(match[0].length):value,classifier:match?match[2]:null}}
 function validateSemanticSlot(input){
  const d=input.drill||{},v=normalize(input.answer),cfg=d.validation||{};
  if(!v)return {status:'incorrect',reason:'empty'};
@@ -10,14 +10,18 @@ function validateSemanticSlot(input){
  if(!prefix)return {status:'incorrect',reason:'prefix'};
  const suffix=v.slice(prefix.length),max=cfg.max_suffix_chars||8;
  if(!suffix||Array.from(suffix).length>max||!/^[\p{Script=Han}]+$/u.test(suffix))return {status:'incorrect',reason:'slot_format'};
- const candidate=stripMeasurePrefix(suffix);
+ const parsed=stripMeasurePrefix(suffix),candidate=parsed.candidate;
  if(!candidate)return {status:'incorrect',reason:'slot_format'};
  const cats=(input.categories&&input.categories.categories)||[];
  const matches=cats.filter(c=>(c.terms||[]).some(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate)));
  if(!matches.length)return {status:'needs_review',reason:'unknown_term',candidate};
  if(matches.length>1)return {status:'needs_review',reason:'category_conflict',candidate};
  const m=matches[0];
- if(m.id===cfg.category_id&&m.status!=='review_required')return {status:'correct',reason:'accepted_category',candidate};
+ if(m.id===cfg.category_id&&m.status!=='review_required'){
+  const allowed=m.terms.find(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate));
+  if(parsed.classifier&&Array.isArray(allowed.classifiers)&&!allowed.classifiers.includes(parsed.classifier))return {status:'incorrect',reason:'classifier_mismatch',candidate,classifier:parsed.classifier};
+  return {status:'correct',reason:'accepted_category',candidate,classifier:parsed.classifier||null};
+ }
  if(m.status==='review_required')return {status:'needs_review',reason:'ambiguous_category',candidate};
  return {status:'incorrect',reason:'wrong_category',candidate};
 }
