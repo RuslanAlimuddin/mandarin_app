@@ -799,9 +799,9 @@
     },
     {
       "id": "d_language_1",
-      "prompt_hanzi": "你会说什么语言？",
-      "prompt_pinyin": "Nǐ huì shuō shénme yǔyán?",
-      "prompt_meaning": "Bahasa apa yang bisa kamu gunakan?",
+      "prompt_hanzi": "你会说哪些语言？",
+      "prompt_pinyin": "Nǐ huì shuō nǎxiē yǔyán?",
+      "prompt_meaning": "Bahasa apa saja yang bisa kamu gunakan?",
       "expected_answers": [
         {
           "text": "我会说印尼语",
