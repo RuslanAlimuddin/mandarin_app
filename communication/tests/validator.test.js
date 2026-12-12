@@ -16,4 +16,4 @@ assert.equal(check({drill:foodDrill,answer:'我想吃一个苹果',categories}).
 assert.equal(check({drill:foodDrill,answer:'我想吃一碗米饭',categories}).status,'correct');
 assert.equal(check({drill:foodDrill,answer:'我想吃一杯水',categories}).reason,'wrong_category');
 assert.equal(check({drill:foodDrill,answer:'我想吃一个可乐',categories}).reason,'unknown_term');
-console.log('PASS: 18 kasus validator semantik termasuk kata satuan.');
+console.log('PASS: 19 kasus validator semantik termasuk kata satuan.');
