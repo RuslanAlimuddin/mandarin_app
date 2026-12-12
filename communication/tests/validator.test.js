@@ -180,3 +180,26 @@ for(const [answer,status,reason,amount] of quantityCases){
  if(amount!==undefined)assert.equal(result.amount,amount,answer);
 }
 console.log('PASS: quantity slot ('+quantityCases.length+' cases).');
+
+
+// Multi-language speaking slot: each language must independently belong to the curated language category.
+const languageDrill={validation:{prefixes:['我会说一点儿','我会说'],category_id:'spoken_language',max_suffix_chars:16}};
+const languageCases=[
+ ['我会说印尼语','correct'],
+ ['我会说一点儿中文','correct'],
+ ['我会说印尼语和英语','correct'],
+ ['我会说印尼语和一点儿中文','correct'],
+ ['我会说一点儿中文和英语','correct'],
+ ['我会说印尼语和马来语和英语','correct'],
+ ['我会说米饭','incorrect'],
+ ['我会说印尼语和米饭','incorrect'],
+ ['我会说印尼语和火星语','needs_review'],
+ ['我会说印尼语和','incorrect'],
+ ['我会说印尼语和印尼语','incorrect'],
+ ['我会说','incorrect'],
+ ['我会说😊','incorrect']
+];
+for(const [answer,status] of languageCases){
+ assert.equal(check({drill:languageDrill,answer,categories:productionCategories}).status,status,answer);
+}
+console.log('PASS: spoken-language multi-slot ('+languageCases.length+' cases).');
