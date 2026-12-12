@@ -127,4 +127,48 @@ const sample = (turn = 2) => ({
   ).valid, false);
 }
 
+
+// 9. A malformed stored record cannot be overwritten without explicit authorization.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  const damaged = '{"version":1,"status":"active","session":{"conversation_id":"broken"';
+  storage.setItem(store.key, damaged);
+  assert.equal(store.load(), null);
+  assert.equal(store.hasRecord(), true);
+  assert.equal(store.getRawRecord(), damaged);
+  const blocked = store.save(sample(4));
+  assert.equal(blocked.ok, false);
+  assert.equal(blocked.blocked, true);
+  assert.equal(storage.getItem(store.key), damaged);
+  assert.equal(store.save(sample(4), { replaceExisting: true }).ok, true);
+  assert.equal(store.load().turn, 4);
+}
+
+// 10. An incompatible but structurally valid record also needs explicit replacement.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  const original = { ...sample(4), session_revision: 1 };
+  assert.equal(store.save(original).ok, true);
+  const before = storage.getItem(store.key);
+  const reloaded = create(storage);
+  assert.equal(reloaded.load().turn, 4);
+  const guarded = reloaded.save(sample(2));
+  assert.equal(guarded.ok, true, 'a loaded valid record may continue to autosave');
+  assert.notEqual(storage.getItem(store.key), before);
+}
+
+// 11. Raw malformed JSON remains available even when parsing fails.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  const raw = '{not-json';
+  storage.setItem(store.key, raw);
+  assert.equal(store.load(), null);
+  assert.equal(store.getRawRecord(), raw);
+  assert.equal(store.save(sample(3)).blocked, true);
+  assert.equal(store.getRawRecord(), raw);
+}
+
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation and recovery bounds.');
