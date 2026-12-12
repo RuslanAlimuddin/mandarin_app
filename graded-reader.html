@@ -634,6 +634,7 @@ function restoreGrLastState() {
 
 /* ── LEVEL SELECTOR ─────────────────────────────────────────── */
 function renderLevelSelector() {
+  stopAudio();
   GR.view = 'levels';
   const area = $('gr-main-area');
   const passages = allPassages();
@@ -663,6 +664,7 @@ function renderLevelSelector() {
 
 /* ── DAFTAR BACAAN PER LEVEL ────────────────────────────────── */
 function openLevel(level, tema) {
+  stopAudio();
   GR.view = 'list';
   GR.activeLevel = level;
   GR.activeTema = tema || null;
@@ -768,6 +770,7 @@ function renderBubbles(passage) {
 }
 
 function openPassage(id) {
+  stopAudio();
   const passage = allPassages().find(p => p.id === id);
   if (!passage) return;
 
@@ -789,6 +792,7 @@ function openPassage(id) {
       <div class="gr-reading-title">${isPercakapan ? '💬 ' : ''}${escHtml(passage.title)}</div>
       <div class="gr-reading-controls">
         <button class="gr-btn" onclick="speakPassage()">🔊 Dengarkan</button>
+        <button class="gr-btn" onclick="stopAudio()" title="Hentikan pemutaran audio">⏹ Stop</button>
         <button class="audio-speed-btn" onclick="toggleAudioRate()"
                 style="font-size:1rem;background:var(--bg-card2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 10px;cursor:pointer">🐢</button>
         <button class="gr-btn${GR.showPinyin ? ' active' : ''}" id="gr-pinyin-btn" onclick="togglePinyin()">拼 Pinyin</button>
