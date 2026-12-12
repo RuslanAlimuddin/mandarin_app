@@ -34,6 +34,23 @@ for(const [answer,status] of productionCases){
  const selectedDrill=answer.startsWith('我想喝')?drill:foodDrill;
  assert.equal(check({drill:selectedDrill,answer,categories:productionCategories}).status,status,answer);
 }
+
+const productionDrinkTerms=productionCategories.categories.find(c=>c.id==='drink_ready_to_consume').terms;
+for(const term of productionDrinkTerms){
+ for(const answer of ['我想喝'+term.hanzi,'我要一杯'+term.hanzi]){
+  assert.equal(check({drill,answer,categories:productionCategories}).status,'correct',answer);
+ }
+}
+const ingredientTerms=productionCategories.categories.find(c=>c.id==='drink_base_or_ingredient').terms;
+for(const term of ingredientTerms){
+ for(const answer of ['我想喝'+term.hanzi,'我要一杯'+term.hanzi]){
+  assert.equal(check({drill,answer,categories:productionCategories}).status,'incorrect',answer);
+ }
+}
+const productionAmbiguous=productionCategories.categories.find(c=>c.id==='ambiguous_food_drink').terms;
+for(const term of productionAmbiguous){
+ assert.equal(check({drill,answer:'我想喝'+term.hanzi,categories:productionCategories}).status,'needs_review','我想喝'+term.hanzi);
+}
 const nationalityDrill={validation:{prefix:'我是',category_id:'nationality_person',max_suffix_chars:8}};
 const nationalityCases=[
  ['我是印度尼西亚人','correct'],
