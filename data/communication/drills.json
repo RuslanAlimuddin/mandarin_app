@@ -569,7 +569,7 @@
           "note": "Bisakah dikurangi sedikit?"
         }
       ],
-      "hint": "Gunakan 可以/能 + 便宜一点 + 吗？",
+      "hint": "Gunakan 可以/能 + 便宜一点 + 吗？. Kamu juga bisa bertanya 最低多少钱？ (Harga paling rendah berapa?). Contoh: 可以便宜一点吗？ atau 这个有点贵，可以便宜一点吗？",
       "pattern_ids": [
         "p_bargain"
       ],
@@ -578,8 +578,8 @@
       ],
       "response_type": "text",
       "difficulty": 2,
-      "feedback_correct": "Bagus. Ini cara sopan untuk meminta harga lebih murah.",
-      "feedback_incorrect": "Contoh: 可以便宜一点吗？",
+      "feedback_correct": "Bagus. Kamu meminta potongan harga atau menanyakan harga terendah dengan sopan.",
+      "feedback_incorrect": "Contoh: 可以便宜一点吗？、能再便宜一点吗？ atau 最低多少钱？",
       "accepted_answers": [
         {
           "text": "便宜一点，可以吗？",
@@ -600,6 +600,21 @@
           "text": "便宜一点行吗？",
           "normalized": "便宜一点行吗",
           "note": "Variasi yang juga diterima pada dialog tawar-menawar."
+        },
+        {
+          "text": "能再便宜一点吗",
+          "normalized": "能再便宜一点吗",
+          "note": "Bisakah lebih murah sedikit lagi? (Néng zài piányi yìdiǎn ma?)"
+        },
+        {
+          "text": "这个有点贵，可以便宜一点吗",
+          "normalized": "这个有点贵，可以便宜一点吗",
+          "note": "Ini agak mahal, bisakah lebih murah sedikit? (Zhège yǒudiǎn guì, kěyǐ piányi yìdiǎn ma?)"
+        },
+        {
+          "text": "最低多少钱",
+          "normalized": "最低多少钱",
+          "note": "Harga paling rendah berapa? (Zuìdī duōshao qián?)"
         }
       ]
     },
@@ -688,6 +703,52 @@
           "note": "Variasi pembayaran yang wajar: Saya membayar menggunakan kartu bank."
         }
       ]
+    },
+    {
+      "id": "d_bargain_2",
+      "prompt_hanzi": "老板说：“九块钱一斤，不能再便宜了。”你怎么回答？",
+      "prompt_pinyin": "Lǎobǎn shuō: “Jiǔ kuài qián yì jīn, bù néng zài piányi le.” Nǐ zěnme huídá?",
+      "prompt_meaning": "Penjual berkata: “9 yuan per 斤, tidak bisa lebih murah lagi.” Bagaimana kamu menjawab?",
+      "expected_answers": [
+        {
+          "text": "好的，那我买两斤",
+          "normalized": "好的那我买两斤",
+          "note": "Baik, kalau begitu saya beli dua 斤."
+        },
+        {
+          "text": "好吧，我买一斤",
+          "normalized": "好吧我买一斤",
+          "note": "Baiklah, saya beli satu 斤."
+        }
+      ],
+      "accepted_answers": [
+        {
+          "text": "那我再看看",
+          "normalized": "那我再看看",
+          "note": "Kalau begitu saya lihat-lihat dulu."
+        },
+        {
+          "text": "太贵了，我不买了",
+          "normalized": "太贵了我不买了",
+          "note": "Terlalu mahal, saya tidak jadi membeli."
+        },
+        {
+          "text": "好，谢谢",
+          "normalized": "好谢谢",
+          "note": "Baik, terima kasih."
+        }
+      ],
+      "hint": "Jika setuju, katakan 好的，那我买两斤。 Jika belum cocok, kamu dapat berkata 那我再看看。 Jika batal, katakan 太贵了，我不买了。",
+      "pattern_ids": [
+        "p_bargain"
+      ],
+      "chunk_ids": [
+        "bargain_price"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Tepat. Kamu menanggapi batas harga penjual dengan menerima, menunda keputusan, atau membatalkan secara wajar.",
+      "feedback_incorrect": "Pilih respons yang sesuai: 好的，那我买两斤。 / 那我再看看。 / 太贵了，我不买了。"
     }
   ]
 }
