@@ -77,7 +77,7 @@
       "id": "p_want",
       "title": "Menyatakan keinginan",
       "function": "Mengatakan apa yang diinginkan",
-      "formula": "Subjek + 想 + kata kerja + objek",
+      "formula": "Subjek + 想 + kata kerja + objek; untuk memesan: 我要 + jumlah + kata penggolong + objek",
       "slots": [
         {
           "name": "subjek",
@@ -115,10 +115,16 @@
           "hanzi": "我想吃米饭。",
           "pinyin": "Wǒ xiǎng chī mǐfàn.",
           "meaning": "Saya ingin makan nasi."
+        },
+        {
+          "hanzi": "我要一杯咖啡。",
+          "pinyin": "Wǒ yào yì bēi kāfēi.",
+          "meaning": "Saya mau satu cangkir kopi."
         }
       ],
       "common_mistakes": [
-        "想 diletakkan sebelum kata kerja; jangan menambahkan 是 di antara subjek dan 想."
+        "想 diletakkan sebelum kata kerja; jangan menambahkan 是 di antara subjek dan 想.",
+        "Dalam pola pemesanan 我要, jumlah biasanya diikuti kata penggolong yang sesuai, misalnya 一杯咖啡 atau 一瓶水."
       ],
       "chunk_ids": [
         "want_water",
