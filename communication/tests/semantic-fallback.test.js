@@ -8,7 +8,7 @@ const end=source.indexOf('\nconst evaluateAnswer=',start);
 assert.ok(start>=0&&end>start,'production answer helpers must exist');
 const helpers=source.slice(start,end);
 const S={data:{semantic_categories:{categories:[
-{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶',meaning_id:'teh'},{hanzi:'水',meaning_id:'air'},{hanzi:'柠檬水',meaning_id:'air lemon'}]},
+{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶',meaning_id:'teh',classifiers:['杯','壶']},{hanzi:'水',meaning_id:'air',classifiers:['杯','瓶']},{hanzi:'柠檬水',meaning_id:'air lemon',classifiers:['杯','瓶']}]},
 {id:'drink_base_or_ingredient',status:'curated',terms:[{hanzi:'蜂蜜'}]},
 {id:'ambiguous_food_drink',status:'review_required',terms:[{hanzi:'汤'}]},
 {id:'food_not_drink',status:'curated',terms:[{hanzi:'米饭',meaning_id:'nasi'},{hanzi:'香蕉',meaning_id:'pisang'},{hanzi:'苹果',meaning_id:'apel'}]}
@@ -21,7 +21,7 @@ const cfg={
  {hanzi:'我想喝水。',followup:{hanzi:'好的，一杯水。'}}
  ],
  semantic_meaning_template:'Saya ingin minum {meaning}.',
- validation:{type:'semantic_slot',prefix:'我想喝',category_id:'drink_ready_to_consume',max_suffix_chars:8}
+ validation:{type:'semantic_slot',prefix:'我想喝',category_id:'drink_ready_to_consume',max_suffix_chars:8,require_curated_classifiers:true}
 };
 const neutral={hanzi:'好的。',pinyin:'Hǎo de.',meaning:'Baik.'};
 function submit(value){
@@ -39,6 +39,10 @@ const measuredSemantic=submit('我想喝一杯柠檬水。');
 assert.equal(measuredSemantic.advanced,true,'new curated semantic term with a measure phrase should advance through engine integration');
 assert.equal(measuredSemantic.source,'semantic');
 assert.equal(measuredSemantic.followup.hanzi,'好的。','measured semantic answer must use neutral fallback');
+const invalidMeasure=submit('我想喝一罐柠檬水。');
+assert.equal(invalidMeasure.advanced,false,'a classifier not curated for the beverage must not be accepted');
+assert.equal(invalidMeasure.status,'needs_review');
+assert.equal(invalidMeasure.reason,'classifier_needs_review');
 const semantic=submit('我想喝柠檬水。');
 assert.equal(semantic.advanced,true,'new but curated category term should advance');
 assert.equal(semantic.source,'semantic');
