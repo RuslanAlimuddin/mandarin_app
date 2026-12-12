@@ -63,3 +63,20 @@ for(const [answer,status] of priceCases){
  assert.equal(globalThis.MandarinSemanticValidator.validatePricePerUnit({answer}).status,status,answer);
 }
 console.log('PASS: price per-unit grammar ('+priceCases.length+' cases).');
+
+const nameCases=[
+ ['我叫安娜','correct'],['我的名字叫安娜','correct'],
+ ['我叫鲁斯兰·阿利穆丁','correct'],['我的名字叫鲁斯兰·阿利穆丁','correct'],
+ ['我叫Alexander','correct'],['我叫Mary-Jane','correct'],
+ ['我叫苹果','correct'],['我叫张三','correct'],
+ ['我叫','incorrect'],['我的名字叫','incorrect'],
+ ['我叫123','incorrect'],['我叫😊','incorrect'],
+ ['我叫·安娜','incorrect'],['我叫安娜·','incorrect'],
+ ['我叫安娜-','incorrect'],
+ ['我叫ABCDEFGHIJKLMNOPQRSTUVWXY','incorrect']
+];
+const nameDrill={validation:{type:'name_slot',prefixes:['我叫','我的名字叫'],max_suffix_chars:24}};
+for(const [answer,status] of nameCases){
+ assert.equal(globalThis.MandarinSemanticValidator.validateNameResponse({drill:nameDrill,answer}).status,status,answer);
+}
+console.log('PASS: name slot format ('+nameCases.length+' cases).');
