@@ -112,7 +112,8 @@
         "thanks_response"
       ],
       "estimated_duration": 3,
-      "completion_revision": 3
+      "completion_revision": 3,
+      "session_revision": 1
     },
     {
       "id": "c_order_drink",
@@ -379,7 +380,8 @@
         "want_ask"
       ],
       "estimated_duration": 3,
-      "completion_revision": 1
+      "completion_revision": 1,
+      "session_revision": 1
     },
     {
       "id": "c_shop_fruit",
@@ -766,7 +768,8 @@
         "buy_quantity",
         "bargain_price"
       ],
-      "estimated_duration": 5
+      "estimated_duration": 5,
+      "session_revision": 1
     },
     {
       "id": "c_extended_introduction",
@@ -846,7 +849,8 @@
         "intro_language",
         "intro_friend"
       ],
-      "estimated_duration": 4
+      "estimated_duration": 4,
+      "session_revision": 1
     },
     {
       "id": "c_ask_help",
@@ -988,7 +992,8 @@
         "polite_help"
       ],
       "estimated_duration": 3,
-      "completion_revision": 1
+      "completion_revision": 1,
+      "session_revision": 1
     },
     {
       "id": "c_find_location",
@@ -1067,7 +1072,8 @@
         "greet_thanks",
         "thanks_response"
       ],
-      "estimated_duration": 3
+      "estimated_duration": 3,
+      "session_revision": 1
     }
   ]
 }
