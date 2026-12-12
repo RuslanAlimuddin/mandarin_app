@@ -154,6 +154,7 @@ const quantityDrill={validation:{type:'quantity_slot',prefixes:['我想要','我
 const quantityCases=[
  ['我要一斤','correct','accepted_quantity',1],
  ['我要两斤','correct','accepted_quantity',2],
+ ['我要二斤','incorrect','quantity_format'],
  ['我要三斤苹果','correct','accepted_quantity',3],
  ['给我四斤','correct','accepted_quantity',4],
  ['我买五斤苹果','correct','accepted_quantity',5],
