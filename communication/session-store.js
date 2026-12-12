@@ -41,9 +41,11 @@ const validateForConversation = (session, conversation) => {
 function create(storage) {
   let warning = '';
   let trustedRecord = false;
+  let readFailed = false;
   const getRawRecord = () => {
-    try { return storage.getItem(KEY); }
+    try { const raw = storage.getItem(KEY); readFailed = false; return raw; }
     catch (error) {
+      readFailed = true;
       warning = 'Penyimpanan sesi tidak dapat dibaca; data lama dipertahankan.';
       return null;
     }
@@ -78,6 +80,10 @@ function create(storage) {
   const save = (session, options = {}) => {
     if (!isSession(session)) return { ok: false, message: 'Format sesi tidak valid.' };
     const raw = getRawRecord();
+    if (readFailed) {
+      warning = 'Penyimpanan sesi gagal dibaca. Penggantian diblokir untuk melindungi data lama.';
+      return { ok: false, message: warning, blocked: true, readFailed: true };
+    }
     if (raw !== null && !trustedRecord && options.replaceExisting !== true) {
       warning = 'Sesi lama belum diamankan. Salin atau tinjau data lama dan pilih penggantian secara sadar terlebih dahulu.';
       return { ok: false, message: warning, blocked: true };
@@ -108,7 +114,7 @@ function create(storage) {
     }
   };
   const hasRecord = () => { try { return storage.getItem(KEY) !== null; } catch (error) { warning = 'Penyimpanan sesi tidak dapat diperiksa; data lama dipertahankan.'; return true; } };
-  return { load: read, save, complete, hasRecord, getRawRecord, getWarning: () => warning, key: KEY };
+  return { load: read, save, complete, hasRecord, getRawRecord, hasReadFailure: () => readFailed, getWarning: () => warning, key: KEY };
 }
 window.MandarinConversationSessionStore = { create, isSession, validateForConversation };
 })();
