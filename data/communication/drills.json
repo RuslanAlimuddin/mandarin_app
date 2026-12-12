@@ -272,7 +272,7 @@
           "note": "Artinya ada di sini."
         }
       ],
-      "hint": "Jawab lokasi dengan 在…",
+      "hint": "Jawab dengan 在 + keterangan tempat. Contoh: 在前面、在左边、在楼上。",
       "pattern_ids": [
         "p_location"
       ],
@@ -281,8 +281,80 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Benar. 在… dapat menyatakan lokasi.",
-      "feedback_incorrect": "Contoh jawaban: 在那儿。"
+      "feedback_correct": "Benar. Lokasi dapat dijelaskan dengan 在 + arah atau posisi.",
+      "feedback_incorrect": "Gunakan 在 + keterangan tempat, misalnya 在前面 atau 在左边。",
+      "accepted_answers": [
+        {
+          "text": "在前面",
+          "normalized": "在前面",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di depan."
+        },
+        {
+          "text": "在后面",
+          "normalized": "在后面",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di belakang."
+        },
+        {
+          "text": "在左边",
+          "normalized": "在左边",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di sebelah kiri."
+        },
+        {
+          "text": "在右边",
+          "normalized": "在右边",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di sebelah kanan."
+        },
+        {
+          "text": "在楼上",
+          "normalized": "在楼上",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di lantai atas."
+        },
+        {
+          "text": "在楼下",
+          "normalized": "在楼下",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di lantai bawah."
+        },
+        {
+          "text": "在里面",
+          "normalized": "在里面",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di dalam."
+        },
+        {
+          "text": "在外面",
+          "normalized": "在外面",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di luar."
+        },
+        {
+          "text": "在旁边",
+          "normalized": "在旁边",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di samping."
+        },
+        {
+          "text": "在那边",
+          "normalized": "在那边",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di sebelah sana."
+        },
+        {
+          "text": "在这边",
+          "normalized": "在这边",
+          "note": "Contoh jawaban lokasi yang wajar: Ada di sebelah sini."
+        },
+        {
+          "text": "洗手间在前面",
+          "normalized": "洗手间在前面",
+          "note": "Contoh jawaban lokasi yang wajar: Toilet ada di depan."
+        },
+        {
+          "text": "洗手间在左边",
+          "normalized": "洗手间在左边",
+          "note": "Contoh jawaban lokasi yang wajar: Toilet ada di sebelah kiri."
+        },
+        {
+          "text": "洗手间在右边",
+          "normalized": "洗手间在右边",
+          "note": "Contoh jawaban lokasi yang wajar: Toilet ada di sebelah kanan."
+        }
+      ]
     },
     {
       "id": "d_country_1",
