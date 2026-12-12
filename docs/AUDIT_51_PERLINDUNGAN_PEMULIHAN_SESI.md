@@ -15,6 +15,7 @@ Audit menemukan bahwa catatan sesi yang rusak atau tidak kompatibel dapat membua
 4. **Salin data lama:** panel menampilkan isi mentah catatan sesi dalam area teks yang dapat dipilih dan disalin, termasuk jika JSON rusak.
 5. **Peringatan konsisten:** panel pemulihan ditampilkan pada halaman Mulai Berlatih dan halaman Percakapan.
 6. **Pengujian:** tes penyimpanan mencakup catatan rusak, larangan overwrite tanpa izin, penggantian eksplisit, pemulihan sesi valid, dan kontrak UI pemulihan.
+7. **Fail-closed saat pembacaan gagal:** kegagalan `getItem()` kini dibedakan dari penyimpanan kosong. Penulisan sesi baru diblokir bahkan jika izin penggantian eksplisit diberikan; tombol penggantian juga tidak ditampilkan saat data mentah tidak dapat dibaca.
 
 ## Berkas yang diubah
 
@@ -25,7 +26,7 @@ Audit menemukan bahwa catatan sesi yang rusak atau tidak kompatibel dapat membua
 ## Verifikasi yang dilakukan
 
 - Pemeriksaan sintaks JavaScript untuk ketiga berkas yang diubah: lulus.
-- Uji runtime terisolasi terhadap session store: lulus untuk retensi catatan rusak, blokir overwrite, penggantian eksplisit, pemulihan sesi valid, autosave sesi valid, ketidakcocokan revisi, dan batas giliran.
+- Uji runtime terisolasi terhadap session store: mencakup retensi catatan rusak, blokir overwrite, penggantian eksplisit, pemulihan sesi valid, autosave sesi valid, ketidakcocokan revisi, batas giliran, kegagalan pembacaan yang memblokir penulisan, dan penyimpanan kosong yang tetap dapat ditulis.
 - Pemeriksaan kontrak kode UI: panel pemulihan, peringatan di dua halaman, pilihan mempertahankan sesi, salin data mentah, dan gerbang penggantian terdeteksi.
 - GitHub Actions untuk commit perubahan tidak memiliki workflow run yang tersedia.
 
