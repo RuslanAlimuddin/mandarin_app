@@ -9,7 +9,7 @@ function validateMultiLanguageSlot(suffix,categories,cfg){
  const accepted=[];
  for(const rawPart of parts){
   const candidate=rawPart.startsWith('一点儿')?rawPart.slice(3):rawPart;
-  if(!candidate||!/^\\p{Script=Han}+$/u.test(candidate))return {status:'incorrect',reason:'slot_format'};
+  if(!candidate||!/^\p{Script=Han}+$/u.test(candidate))return {status:'incorrect',reason:'slot_format'};
   const matches=(categories||[]).filter(c=>(c.terms||[]).some(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate)));
   if(!matches.length)return {status:'needs_review',reason:'unknown_term',candidate};
   if(matches.length>1)return {status:'needs_review',reason:'category_conflict',candidate};
@@ -30,7 +30,7 @@ function validateSemanticSlot(input){
  if(!suffix||Array.from(suffix).length>max)return {status:'incorrect',reason:'slot_format'};
  const cats=(input.categories&&input.categories.categories)||[];
  if(cfg.category_id==='spoken_language')return validateMultiLanguageSlot(suffix,cats,cfg);
- if(!/^\\p{Script=Han}+$/u.test(suffix))return {status:'incorrect',reason:'slot_format'};
+ if(!/^\p{Script=Han}+$/u.test(suffix))return {status:'incorrect',reason:'slot_format'};
  const parsed=stripMeasurePrefix(suffix),candidate=parsed.candidate;
  const matches=cats.filter(c=>(c.terms||[]).some(t=>[t.hanzi,...(t.aliases||[])].some(a=>normalize(a)===candidate)));
  if(!matches.length)return {status:'needs_review',reason:'unknown_term',candidate};
