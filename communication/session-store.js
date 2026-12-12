@@ -1,10 +1,42 @@
 (() => {
 'use strict';
 const KEY = 'mandarin_communication_active_session_v1';
-const isSession = value => !!value && typeof value === 'object' &&
-  typeof value.conversation_id === 'string' &&
-  Number.isInteger(value.turn) && value.turn >= 0 &&
-  !!value.responses && typeof value.responses === 'object' && !Array.isArray(value.responses);
+const isPlainObject = value => !!value && typeof value === 'object' && !Array.isArray(value);
+const isResponse = value => isPlainObject(value) &&
+  typeof value.hanzi === 'string' && value.hanzi.trim().length > 0 &&
+  (value.pinyin === undefined || typeof value.pinyin === 'string') &&
+  (value.meaning === undefined || typeof value.meaning === 'string') &&
+  (value.skip_next_turn === undefined || typeof value.skip_next_turn === 'boolean') &&
+  (value.followup === undefined || value.followup === null ||
+    (isPlainObject(value.followup) &&
+      typeof value.followup.hanzi === 'string' && value.followup.hanzi.trim().length > 0 &&
+      (value.followup.pinyin === undefined || typeof value.followup.pinyin === 'string') &&
+      (value.followup.meaning === undefined || typeof value.followup.meaning === 'string')));
+const isSession = value => {
+  if (!isPlainObject(value) || typeof value.conversation_id !== 'string' ||
+      !value.conversation_id || !Number.isInteger(value.turn) || value.turn < 0 ||
+      (value.session_revision !== undefined &&
+        (!Number.isInteger(value.session_revision) || value.session_revision < 1)) ||
+      !isPlainObject(value.responses)) return false;
+  return Object.keys(value.responses).every(key => {
+    if (!/^(0|[1-9][0-9]*)$/.test(key)) return false;
+    const index = Number(key);
+    return Number.isSafeInteger(index) && index < value.turn &&
+      isResponse(value.responses[key]);
+  });
+};
+const validateForConversation = (session, conversation) => {
+  if (!isSession(session)) return { valid: false, reason: 'Struktur jawaban atau indeks giliran sesi tidak valid.' };
+  if (!isPlainObject(conversation) || !Array.isArray(conversation.turns))
+    return { valid: false, reason: 'Materi percakapan tidak tersedia.' };
+  if (session.turn >= conversation.turns.length)
+    return { valid: false, reason: 'Indeks giliran sesi tidak cocok dengan materi percakapan.' };
+  const savedRevision = session.session_revision === undefined ? 1 : session.session_revision;
+  const currentRevision = conversation.session_revision === undefined ? 1 : conversation.session_revision;
+  if (!Number.isInteger(currentRevision) || currentRevision < 1 || savedRevision !== currentRevision)
+    return { valid: false, reason: 'Versi materi percakapan berubah. Sesi lama dipertahankan dan tidak dipulihkan otomatis.' };
+  return { valid: true, reason: '' };
+};
 function create(storage) {
   let warning = '';
   const read = () => {
@@ -22,7 +54,9 @@ function create(storage) {
         warning = 'Isi sesi tersimpan tidak valid; data asli dipertahankan.';
         return null;
       }
-      return record.session;
+      const session = { ...record.session,
+        session_revision: record.session.session_revision === undefined ? 1 : record.session.session_revision };
+      return session;
     } catch (error) {
       warning = 'Sesi tidak dapat dibaca; data asli dipertahankan.';
       return null;
@@ -30,8 +64,10 @@ function create(storage) {
   };
   const save = session => {
     if (!isSession(session)) return { ok: false, message: 'Format sesi tidak valid.' };
+    const normalized = { ...session,
+      session_revision: session.session_revision === undefined ? 1 : session.session_revision };
     try {
-      storage.setItem(KEY, JSON.stringify({ version: 1, status: 'active', session }));
+      storage.setItem(KEY, JSON.stringify({ version: 1, status: 'active', session: normalized }));
       warning = '';
       return { ok: true };
     } catch (error) {
@@ -54,5 +90,5 @@ function create(storage) {
   const hasRecord = () => { try { return storage.getItem(KEY) !== null; } catch (error) { warning = 'Penyimpanan sesi tidak dapat diperiksa; data lama dipertahankan.'; return true; } };
   return { load: read, save, complete, hasRecord, getWarning: () => warning, key: KEY };
 }
-window.MandarinConversationSessionStore = { create, isSession };
+window.MandarinConversationSessionStore = { create, isSession, validateForConversation };
 })();
