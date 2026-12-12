@@ -123,7 +123,7 @@
           "note": "Saya ingin minum jus."
         }
       ],
-      "hint": "Gunakan 我想喝 + nama minuman atau 我要 + jumlah + minuman. Contoh: 我想喝茶、我想喝一杯水、我要一杯咖啡。",
+      "hint": "Gunakan 我想喝 + nama minuman atau 我要 + jumlah + minuman. Contoh: 我想喝茶、我想喝一杯水、我要一杯咖啡. Jika memakai kata penggolong seperti 杯 atau 瓶, pilih yang sesuai dengan minumannya.",
       "pattern_ids": [
         "p_want"
       ],
@@ -142,7 +142,8 @@
         "prefixes": [
           "我想喝",
           "我要"
-        ]
+        ],
+        "require_curated_classifiers": true
       }
     },
     {
