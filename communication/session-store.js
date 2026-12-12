@@ -25,6 +25,7 @@ const isSession = value => {
       isResponse(value.responses[key]);
   });
 };
+// Increment conversation.session_revision whenever its turns or response semantics change.
 const validateForConversation = (session, conversation) => {
   if (!isSession(session)) return { valid: false, reason: 'Struktur jawaban atau indeks giliran sesi tidak valid.' };
   if (!isPlainObject(conversation) || !Array.isArray(conversation.turns))
