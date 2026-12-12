@@ -386,6 +386,90 @@
         "belanja",
         "pembayaran"
       ]
+    },
+    {
+      "id": "intro_residence",
+      "situation_id": "introduction",
+      "function": "menyatakan tempat tinggal",
+      "hanzi": "我住在雅加达。",
+      "pinyin": "Wǒ zhù zài Yǎjiādá.",
+      "meaning": "Saya tinggal di Jakarta.",
+      "context": "Gunakan 我住在 + nama kota/tempat tinggal. Ganti 雅加达 dengan kota tempat tinggalmu.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "我住在泗水。",
+          "pinyin": "Wǒ zhù zài Sìshuǐ.",
+          "meaning": "Saya tinggal di Surabaya."
+        }
+      ],
+      "pattern_ids": [
+        "p_residence"
+      ],
+      "audio_text": "我住在雅加达",
+      "level_estimate": 1,
+      "tags": [
+        "perkenalan",
+        "tempat tinggal"
+      ]
+    },
+    {
+      "id": "intro_language",
+      "situation_id": "introduction",
+      "function": "menyatakan bahasa yang dikuasai",
+      "hanzi": "我会说印尼语。",
+      "pinyin": "Wǒ huì shuō Yìnníyǔ.",
+      "meaning": "Saya bisa berbahasa Indonesia.",
+      "context": "Gunakan 我会说 + nama bahasa. 会 menyatakan kemampuan.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "我会说一点儿中文。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+          "meaning": "Saya bisa sedikit berbahasa Mandarin."
+        }
+      ],
+      "pattern_ids": [
+        "p_language"
+      ],
+      "audio_text": "我会说印尼语",
+      "level_estimate": 1,
+      "tags": [
+        "perkenalan",
+        "bahasa"
+      ]
+    },
+    {
+      "id": "intro_friend",
+      "situation_id": "introduction",
+      "function": "memperkenalkan teman",
+      "hanzi": "这是我的朋友。",
+      "pinyin": "Zhè shì wǒ de péngyou.",
+      "meaning": "Ini teman saya.",
+      "context": "Gunakan 这是我的 + hubungan untuk memperkenalkan seseorang.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "他叫大卫。",
+          "pinyin": "Tā jiào Dàwèi.",
+          "meaning": "Namanya David (laki-laki)."
+        },
+        {
+          "hanzi": "她叫安娜。",
+          "pinyin": "Tā jiào Ānnà.",
+          "meaning": "Namanya Anna (perempuan)."
+        }
+      ],
+      "pattern_ids": [
+        "p_introduce_person"
+      ],
+      "audio_text": "这是我的朋友",
+      "level_estimate": 1,
+      "tags": [
+        "perkenalan",
+        "teman",
+        "memperkenalkan orang"
+      ]
     }
   ]
 }
