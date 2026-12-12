@@ -292,7 +292,8 @@
               "hanzi": "好的，我给你准备。",
               "pinyin": "Hǎo de, wǒ gěi nǐ zhǔnbèi.",
               "meaning": "Baik, saya siapkan."
-            }
+            },
+            "semantic_meaning_template": "Saya ingin minum {meaning}."
           }
         },
         {
