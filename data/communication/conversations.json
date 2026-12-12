@@ -41,7 +41,7 @@
           "speaker": "A",
           "hanzi": "你是哪国人？",
           "pinyin": "Nǐ shì nǎ guó rén?",
-          "meaning": "Kamu orang negara mana?",
+          "meaning": "Kamu berasal dari negara mana?",
           "audio_text": "你是哪国人",
           "expected_user_response_ids": [
             "d_country_1"
