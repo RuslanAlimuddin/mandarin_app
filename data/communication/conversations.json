@@ -502,6 +502,45 @@
                   "pinyin": "Hǎo de, jiù àn shí kuài qián yì jīn.",
                   "meaning": "Baik, harganya tetap 10 yuan per 斤."
                 }
+              },
+              {
+                "hanzi": "能再便宜一点吗？",
+                "accepted_forms": [
+                  "能再便宜一点吗"
+                ],
+                "pinyin": "Néng zài piányi yìdiǎn ma?",
+                "meaning": "Bisakah lebih murah sedikit lagi?",
+                "followup": {
+                  "hanzi": "九块钱一斤，不能再便宜了。",
+                  "pinyin": "Jiǔ kuài qián yì jīn, bù néng zài piányi le.",
+                  "meaning": "9 yuan per 斤, tidak bisa lebih murah lagi."
+                }
+              },
+              {
+                "hanzi": "这个有点贵，可以便宜一点吗？",
+                "accepted_forms": [
+                  "这个有点贵可以便宜一点吗"
+                ],
+                "pinyin": "Zhège yǒudiǎn guì, kěyǐ piányi yìdiǎn ma?",
+                "meaning": "Ini agak mahal, bisakah lebih murah sedikit?",
+                "followup": {
+                  "hanzi": "九块钱一斤，不能再便宜了。",
+                  "pinyin": "Jiǔ kuài qián yì jīn, bù néng zài piányi le.",
+                  "meaning": "9 yuan per 斤, tidak bisa lebih murah lagi."
+                }
+              },
+              {
+                "hanzi": "最低多少钱？",
+                "accepted_forms": [
+                  "最低多少钱"
+                ],
+                "pinyin": "Zuìdī duōshao qián?",
+                "meaning": "Harga paling rendah berapa?",
+                "followup": {
+                  "hanzi": "九块钱一斤，不能再便宜了。",
+                  "pinyin": "Jiǔ kuài qián yì jīn, bù néng zài piányi le.",
+                  "meaning": "9 yuan per 斤, tidak bisa lebih murah lagi."
+                }
               }
             ]
           }
@@ -530,7 +569,10 @@
                   "可以。",
                   "行。",
                   "没问题。",
-                  "好的，没问题。"
+                  "好的，没问题。",
+                  {
+                    "hanzi": "好，那我买。"
+                  }
                 ],
                 "pinyin": "Hǎo de.",
                 "meaning": "Baik, saya setuju.",
