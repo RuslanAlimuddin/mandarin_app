@@ -750,6 +750,105 @@
       "difficulty": 2,
       "feedback_correct": "Tepat. Kamu dapat menerima harga tanpa mengubah jumlah, menunda keputusan, atau membatalkan pembelian.",
       "feedback_incorrect": "Gunakan respons yang sesuai: 好，那我买。 / 那我再看看。 / 太贵了，我不买了。"
+    },
+    {
+      "id": "d_residence_1",
+      "prompt_hanzi": "你住在哪儿？",
+      "prompt_pinyin": "Nǐ zhù zài nǎr?",
+      "prompt_meaning": "Kamu tinggal di mana?",
+      "expected_answers": [
+        {
+          "text": "我住在雅加达",
+          "normalized": "我住在雅加达",
+          "note": "Contoh; ganti kota sesuai tempat tinggal."
+        }
+      ],
+      "hint": "Gunakan 我住在 + nama kota. Contoh: 我住在雅加达、我住在泗水。",
+      "pattern_ids": [
+        "p_residence"
+      ],
+      "chunk_ids": [
+        "intro_residence"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Benar. 住在 digunakan untuk menyebut tempat tinggal.",
+      "feedback_incorrect": "Gunakan 我住在 + nama kota. Nama kota yang belum terdaftar perlu ditinjau.",
+      "validation": {
+        "type": "semantic_slot",
+        "prefix": "我住在",
+        "category_id": "residence_place",
+        "unknown_policy": "needs_review",
+        "max_suffix_chars": 8
+      }
+    },
+    {
+      "id": "d_language_1",
+      "prompt_hanzi": "你会说什么语言？",
+      "prompt_pinyin": "Nǐ huì shuō shénme yǔyán?",
+      "prompt_meaning": "Bahasa apa yang bisa kamu gunakan?",
+      "expected_answers": [
+        {
+          "text": "我会说印尼语",
+          "normalized": "我会说印尼语",
+          "note": "Saya bisa berbahasa Indonesia."
+        },
+        {
+          "text": "我会说一点儿中文",
+          "normalized": "我会说一点儿中文",
+          "note": "Saya bisa sedikit berbahasa Mandarin."
+        }
+      ],
+      "hint": "Gunakan 我会说 + nama bahasa. Untuk mengatakan sedikit Mandarin, gunakan 我会说一点儿中文。",
+      "pattern_ids": [
+        "p_language"
+      ],
+      "chunk_ids": [
+        "intro_language"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Bagus. 会说 menyatakan kemampuan berbicara suatu bahasa.",
+      "feedback_incorrect": "Gunakan 我会说 + bahasa, misalnya 我会说印尼语 atau 我会说一点儿中文。",
+      "validation": {
+        "type": "semantic_slot",
+        "prefixes": [
+          "我会说一点儿",
+          "我会说"
+        ],
+        "category_id": "spoken_language",
+        "unknown_policy": "needs_review",
+        "max_suffix_chars": 8
+      }
+    },
+    {
+      "id": "d_introduce_person_1",
+      "prompt_hanzi": "这是谁？",
+      "prompt_pinyin": "Zhè shì shéi?",
+      "prompt_meaning": "Ini siapa?",
+      "expected_answers": [
+        {
+          "text": "这是我的朋友。她叫安娜。",
+          "normalized": "这是我的朋友她叫安娜",
+          "note": "Memperkenalkan teman perempuan."
+        },
+        {
+          "text": "这是我的朋友。他叫大卫。",
+          "normalized": "这是我的朋友他叫大卫",
+          "note": "Memperkenalkan teman laki-laki."
+        }
+      ],
+      "hint": "Gunakan 这是我的朋友 lalu sebutkan namanya dengan 她叫… untuk perempuan atau 他叫… untuk laki-laki.",
+      "pattern_ids": [
+        "p_introduce_person"
+      ],
+      "chunk_ids": [
+        "intro_friend"
+      ],
+      "response_type": "text",
+      "difficulty": 1,
+      "feedback_correct": "Tepat. Perhatikan perbedaan tulisan 他 (laki-laki) dan 她 (perempuan); keduanya dibaca tā.",
+      "feedback_incorrect": "Contoh: 这是我的朋友。她叫安娜。 atau 这是我的朋友。他叫大卫。"
     }
   ]
 }
