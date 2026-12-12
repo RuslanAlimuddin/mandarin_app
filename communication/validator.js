@@ -5,9 +5,10 @@ function stripMeasurePrefix(value){return value.replace(measurePrefix,'')}
 function validateSemanticSlot(input){
  const d=input.drill||{},v=normalize(input.answer),cfg=d.validation||{};
  if(!v)return {status:'incorrect',reason:'empty'};
- const p=normalize(cfg.prefix||'');
- if(!p||!v.startsWith(p))return {status:'incorrect',reason:'prefix'};
- const suffix=v.slice(p.length),max=cfg.max_suffix_chars||8;
+ const prefixes=(cfg.prefixes||[cfg.prefix]).filter(Boolean).map(normalize);
+ const prefix=prefixes.find(p=>v.startsWith(p));
+ if(!prefix)return {status:'incorrect',reason:'prefix'};
+ const suffix=v.slice(prefix.length),max=cfg.max_suffix_chars||8;
  if(!suffix||Array.from(suffix).length>max||!/^[\p{Script=Han}]+$/u.test(suffix))return {status:'incorrect',reason:'slot_format'};
  const candidate=stripMeasurePrefix(suffix);
  if(!candidate)return {status:'incorrect',reason:'slot_format'};
