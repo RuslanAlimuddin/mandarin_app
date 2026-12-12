@@ -51,3 +51,15 @@ for(const [answer,status] of nationalityCases){
  assert.equal(check({drill:nationalityDrill,answer,categories:productionCategories}).status,status,answer);
 }
 console.log('PASS: 19 kasus fixture + 11 kategori produksi + 10 kebangsaan.');
+
+const priceCases=[
+ ['十块钱一斤','correct'],['苹果十块钱一斤','correct'],['十二块钱一斤','correct'],
+ ['十五元每斤','correct'],['十块五毛一斤','correct'],['十块五一斤','correct'],
+ ['10元一斤','correct'],['10.5元一斤','correct'],['零元一斤','incorrect'],
+ ['十块钱','incorrect'],['十块钱一公斤','incorrect'],['十块钱一斤苹果一共','incorrect'],
+ ['十块钱一斤半','incorrect'],['苹果很好吃','incorrect'],['十块钱每个','incorrect']
+];
+for(const [answer,status] of priceCases){
+ assert.equal(globalThis.MandarinSemanticValidator.validatePricePerUnit({answer}).status,status,answer);
+}
+console.log('PASS: price per-unit grammar ('+priceCases.length+' cases).');
