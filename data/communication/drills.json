@@ -343,23 +343,52 @@
         {
           "text": "可以",
           "normalized": "可以",
-          "note": "Bisa."
+          "note": "Bisa. Jawaban singkat dan alami."
         },
         {
           "text": "可以，我帮你",
           "normalized": "可以我帮你",
           "note": "Bisa, saya bantu kamu."
+        },
+        {
+          "text": "当然可以",
+          "normalized": "当然可以",
+          "note": "Tentu saja bisa."
+        },
+        {
+          "text": "没问题",
+          "normalized": "没问题",
+          "note": "Tidak masalah."
+        },
+        {
+          "text": "好的，我来帮你",
+          "normalized": "好的我来帮你",
+          "note": "Baik, saya akan membantu kamu."
         }
       ],
-      "hint": "Jawab singkat: bisa atau tidak bisa.",
-      "pattern_ids": [],
+      "hint": "Jika bersedia, jawab 可以、当然可以 atau 没问题. Kamu juga dapat menjawab dengan kalimat lengkap: 可以，我帮你. Jika tidak bisa, tolak dengan sopan: 对不起，我现在没空.",
+      "pattern_ids": [
+        "p_help"
+      ],
       "chunk_ids": [
         "polite_help"
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Tepat. 可以 adalah jawaban afirmatif yang wajar.",
-      "feedback_incorrect": "Jawaban singkat yang sesuai: 可以。"
+      "feedback_correct": "Tepat. Kamu dapat menerima permintaan dengan 可以 / 当然可以 / 没问题, atau menolak dengan sopan.",
+      "feedback_incorrect": "Jawab apakah kamu bisa membantu. Contoh: 可以，我帮你。 Jika tidak bisa: 对不起，我现在没空。",
+      "accepted_answers": [
+        {
+          "text": "对不起，我现在没空",
+          "normalized": "对不起我现在没空",
+          "note": "Maaf, sekarang saya tidak ada waktu."
+        },
+        {
+          "text": "不好意思，我现在不能帮你",
+          "normalized": "不好意思我现在不能帮你",
+          "note": "Maaf, sekarang saya tidak bisa membantu kamu."
+        }
+      ]
     },
     {
       "id": "d_price_1",
