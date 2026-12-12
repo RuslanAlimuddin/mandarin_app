@@ -26,7 +26,7 @@ Audit menemukan bahwa catatan sesi yang rusak atau tidak kompatibel dapat membua
 ## Verifikasi yang dilakukan
 
 - Pemeriksaan sintaks JavaScript untuk ketiga berkas yang diubah: lulus.
-- Uji runtime terisolasi terhadap session store: mencakup retensi catatan rusak, blokir overwrite, penggantian eksplisit, pemulihan sesi valid, autosave sesi valid, ketidakcocokan revisi, batas giliran, kegagalan pembacaan yang memblokir penulisan, dan penyimpanan kosong yang tetap dapat ditulis.
+- Uji runtime terisolasi terhadap session store: mencakup retensi catatan rusak, blokir overwrite, penggantian eksplisit, pemulihan sesi valid, autosave sesi valid, ketidakcocokan revisi, batas giliran, kegagalan pembacaan yang memblokir penulisan, dan penyimpanan kosong yang tetap dapat ditulis, serta pemblokiran penyelesaian saat pembacaan gagal/catatan hilang/berubah dan perilaku idempoten penanda selesai.
 - Pemeriksaan kontrak kode UI: panel pemulihan, peringatan di dua halaman, pilihan mempertahankan sesi, salin data mentah, dan gerbang penggantian terdeteksi.
 - GitHub Actions untuk commit perubahan tidak memiliki workflow run yang tersedia.
 
@@ -37,3 +37,5 @@ Belum dilakukan pengujian browser/manual pada perangkat pengguna, dan belum dija
 ## Keamanan branch
 
 Semua perubahan dibuat pada `audit-pengembangan`. Branch `main` tidak diubah.
+
+8. **Perlindungan saat menyelesaikan sesi:** `complete()` kini memeriksa kegagalan pembacaan, keberadaan catatan, status/struktur catatan, dan kecocokan dengan catatan tepercaya terakhir sebelum menulis penanda selesai. Jika pembacaan gagal, catatan hilang, atau catatan berubah di luar alur tepercaya, penulisan diblokir. Penanda selesai yang sudah ada diperlakukan secara idempoten tanpa ditulis ulang.
