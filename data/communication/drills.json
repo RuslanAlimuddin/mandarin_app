@@ -701,6 +701,16 @@
           "text": "我用银行卡付款",
           "normalized": "我用银行卡付款",
           "note": "Variasi pembayaran yang wajar: Saya membayar menggunakan kartu bank."
+        },
+        {
+          "text": "刷卡。",
+          "normalized": "刷卡",
+          "note": "Bentuk singkat yang lazim dalam konteks memilih pembayaran dengan kartu."
+        },
+        {
+          "text": "我用银行卡支付。",
+          "normalized": "我用银行卡支付",
+          "note": "Variasi yang juga diterima: Saya membayar menggunakan kartu bank."
         }
       ]
     },
