@@ -409,9 +409,9 @@
                 "pinyin": "Wǒ yào liǎng jīn.",
                 "meaning": "Saya mau satu kilogram (dua 斤).",
                 "followup": {
-                  "hanzi": "好的，两斤。苹果十块钱一斤。",
-                  "pinyin": "Hǎo de, liǎng jīn. Píngguǒ shí kuài qián yì jīn.",
-                  "meaning": "Baik, dua 斤. Harga apel 10 yuan per 斤."
+                  "hanzi": "好的，两斤。",
+                  "pinyin": "Hǎo de, liǎng jīn.",
+                  "meaning": "Baik, 2 斤."
                 }
               },
               {
@@ -426,9 +426,9 @@
                 "pinyin": "Wǒ yào yì jīn.",
                 "meaning": "Saya mau setengah kilogram (satu 斤).",
                 "followup": {
-                  "hanzi": "好的，一斤。苹果十块钱一斤。",
-                  "pinyin": "Hǎo de, yì jīn. Píngguǒ shí kuài qián yì jīn.",
-                  "meaning": "Baik, satu 斤. Harga apel 10 yuan per 斤."
+                  "hanzi": "好的，一斤。",
+                  "pinyin": "Hǎo de, yì jīn.",
+                  "meaning": "Baik, 1 斤."
                 }
               },
               {
@@ -443,9 +443,9 @@
                 "pinyin": "Wǒ yào sān jīn.",
                 "meaning": "Saya mau tiga 斤 (1,5 kilogram).",
                 "followup": {
-                  "hanzi": "好的，三斤。苹果十块钱一斤。",
-                  "pinyin": "Hǎo de, sān jīn. Píngguǒ shí kuài qián yì jīn.",
-                  "meaning": "Baik, tiga 斤. Harga apel 10 yuan per 斤."
+                  "hanzi": "好的，三斤。",
+                  "pinyin": "Hǎo de, sān jīn.",
+                  "meaning": "Baik, 3 斤."
                 }
               }
             ]
