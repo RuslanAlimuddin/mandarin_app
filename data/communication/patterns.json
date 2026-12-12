@@ -500,6 +500,145 @@
       ],
       "difficulty": 1,
       "prerequisites": []
+    },
+    {
+      "id": "p_residence",
+      "title": "Menyebutkan tempat tinggal",
+      "function": "Menyatakan kota tempat tinggal",
+      "formula": "Subjek + 住在 + nama kota/tempat",
+      "slots": [
+        {
+          "name": "tempat tinggal",
+          "type": "nama kota atau tempat",
+          "examples": [
+            "雅加达",
+            "泗水",
+            "万隆"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我住在雅加达。",
+          "pinyin": "Wǒ zhù zài Yǎjiādá.",
+          "meaning": "Saya tinggal di Jakarta."
+        },
+        {
+          "hanzi": "你住在哪儿？",
+          "pinyin": "Nǐ zhù zài nǎr?",
+          "meaning": "Kamu tinggal di mana?"
+        }
+      ],
+      "common_mistakes": [
+        "住在 diikuti tempat; jangan menghilangkan 在 dalam pola ini."
+      ],
+      "chunk_ids": [
+        "intro_residence"
+      ],
+      "drill_ids": [
+        "d_residence_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_name"
+      ]
+    },
+    {
+      "id": "p_language",
+      "title": "Menyebutkan bahasa yang dikuasai",
+      "function": "Menyatakan kemampuan berbahasa",
+      "formula": "Subjek + 会说 + nama bahasa",
+      "slots": [
+        {
+          "name": "bahasa",
+          "type": "nama bahasa",
+          "examples": [
+            "印尼语",
+            "中文",
+            "英语"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我会说印尼语。",
+          "pinyin": "Wǒ huì shuō Yìnníyǔ.",
+          "meaning": "Saya bisa berbahasa Indonesia."
+        },
+        {
+          "hanzi": "我会说一点儿中文。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+          "meaning": "Saya bisa sedikit berbahasa Mandarin."
+        }
+      ],
+      "common_mistakes": [
+        "会 menyatakan kemampuan; 说 berarti berbicara atau menggunakan bahasa."
+      ],
+      "chunk_ids": [
+        "intro_language"
+      ],
+      "drill_ids": [
+        "d_language_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_name"
+      ]
+    },
+    {
+      "id": "p_introduce_person",
+      "title": "Memperkenalkan orang lain",
+      "function": "Memperkenalkan teman dan menyebut namanya",
+      "formula": "这是 + hubungan / 他或她 + 叫 + nama",
+      "slots": [
+        {
+          "name": "hubungan",
+          "type": "hubungan dengan orang",
+          "examples": [
+            "我的朋友",
+            "我的同学",
+            "我的家人"
+          ]
+        },
+        {
+          "name": "nama",
+          "type": "nama orang",
+          "examples": [
+            "安娜",
+            "大卫"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这是我的朋友。",
+          "pinyin": "Zhè shì wǒ de péngyou.",
+          "meaning": "Ini teman saya."
+        },
+        {
+          "hanzi": "她叫安娜。",
+          "pinyin": "Tā jiào Ānnà.",
+          "meaning": "Namanya Anna (perempuan)."
+        },
+        {
+          "hanzi": "他叫大卫。",
+          "pinyin": "Tā jiào Dàwèi.",
+          "meaning": "Namanya David (laki-laki)."
+        }
+      ],
+      "common_mistakes": [
+        "他 digunakan untuk laki-laki; 她 digunakan untuk perempuan. Keduanya dibaca tā."
+      ],
+      "chunk_ids": [
+        "intro_friend"
+      ],
+      "drill_ids": [
+        "d_introduce_person_1"
+      ],
+      "difficulty": 1,
+      "prerequisites": [
+        "p_name"
+      ]
     }
   ]
 }
