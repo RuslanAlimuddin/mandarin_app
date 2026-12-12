@@ -7,7 +7,7 @@ try{const raw=localStorage.getItem(key);if(raw){const parsed=JSON.parse(raw);if(
 const save=()=>{if(!progressWritable){$('save-status').textContent=progressWarning||'Progres tidak dapat disimpan dengan aman.';return false}try{progress._schema_version=2;localStorage.setItem(key,JSON.stringify(progress));$('save-status').textContent='Progres belajar tersimpan di perangkat ini';return true}catch(e){$('save-status').textContent='Progres belajar tidak tersimpan; latihan tetap berjalan.';return false}};
 activeSession=sessionStore.load();
 if(!activeSession&&sessionStore.getWarning())progressWarning=sessionStore.getWarning();
-if(activeSession&&Object.prototype.hasOwnProperty.call(progress,'_active_conversation')){delete progress._active_conversation;save()}
+if((activeSession||(!sessionStore.getWarning()&&sessionStore.hasRecord?.()))&&Object.prototype.hasOwnProperty.call(progress,'_active_conversation')){delete progress._active_conversation;save()}
 if(!activeSession&&!sessionStore.hasRecord?.()&&sessionStore.isSession?.(progress._active_conversation)){
 const migration=sessionStore.save(progress._active_conversation);
 if(migration.ok){activeSession=progress._active_conversation;delete progress._active_conversation;save()}
