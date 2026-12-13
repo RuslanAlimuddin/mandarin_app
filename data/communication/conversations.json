@@ -82,17 +82,8 @@
           "pinyin": "Zàijiàn!",
           "meaning": "Sampai jumpa!",
           "audio_text": "再见",
-          "response_options": [
-            {
-              "hanzi": "再见！",
-              "pinyin": "Zàijiàn!",
-              "meaning": "Sampai jumpa!"
-            },
-            {
-              "hanzi": "回头见！",
-              "pinyin": "Huítóu jiàn!",
-              "meaning": "Sampai nanti / sampai jumpa lagi!"
-            }
+          "expected_user_response_ids": [
+            "d_farewell_1"
           ]
         }
       ],
