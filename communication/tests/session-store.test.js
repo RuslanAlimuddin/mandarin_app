@@ -132,6 +132,21 @@ const sample = (turn = 2) => ({
 }
 
 
+// 8b. The engine-facing store exposes the validators used by resume recovery.
+{
+  const storage = new FakeStorage();
+  const store = create(storage);
+  const session = { ...sample(4), session_revision: 3 };
+  assert.equal(store.save(session).ok, true);
+  const restored = store.load();
+  assert.equal(typeof store.isSession, 'function');
+  assert.equal(typeof store.validateForConversation, 'function');
+  assert.equal(store.isSession(restored), true);
+  assert.equal(store.validateForConversation(
+    restored, { session_revision: 3, turns: [{}, {}, {}, {}, {}, {}] }
+  ).valid, true);
+}
+
 // 9. A malformed stored record cannot be overwritten without explicit authorization.
 {
   const storage = new FakeStorage();
@@ -348,7 +363,7 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
 // 21. Re-entering the same conversation resumes; choosing another requires confirmation.
 {
   const engine = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
-  assert.match(engine, /if\(activeSession&&activeSession\.conversation_id===c\.id\)\{resumeConversation\(\);return\}/);
+  assert.match(engine, /if\(activeSession&&activeSession\.conversation_id===c\.id&&!sessionReplacementAuthorized\)\{resumeConversation\(\);return\}/);
   assert.match(engine, /if\(activeSession&&!confirm\('Ada percakapan lain yang belum selesai/);
   assert.match(engine, /responseCount:Object\.keys\(x\.responses\|\|\{\}\)\.length/);
   assert.match(engine, /saved\.responseCount\+' jawaban/);
