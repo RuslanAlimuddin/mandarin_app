@@ -360,7 +360,12 @@
             {
               "hanzi": "再见！",
               "pinyin": "Zàijiàn!",
-              "meaning": "Sampai jumpa!"
+              "meaning": "Sampai jumpa!",
+              "followup": {
+                "hanzi": "再见！",
+                "pinyin": "Zàijiàn!",
+                "meaning": "Sampai jumpa!"
+              }
             }
           ]
         }
