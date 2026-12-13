@@ -354,4 +354,14 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
   assert.match(engine, /saved\.responseCount\+' jawaban/);
 }
 
+// 22. A failed resume must be visible, and an explicitly authorized replacement must not be intercepted.
+{
+  const engine = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
+  assert.match(engine, /activeSession&&activeSession\.conversation_id===c\.id&&!sessionReplacementAuthorized/);
+  assert.match(engine, /if\(!saved\)\{if\(sessionRecoveryRequired\|\|sessionWarning\|\|sessionStore\.getWarning\(\)\)render\(\)/);
+  assert.match(engine, /else alert\('Sesi percakapan tidak dapat dipulihkan\. Tidak ada data yang dihapus\.'/);
+  assert.match(engine, /if\(activeSession&&!sessionReplacementAuthorized&&!confirm/);
+  assert.match(engine, /if\(sessionReplacementAuthorized&&!confirm/);
+}
+
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation, fail-closed completion, and completed-session archival.');
