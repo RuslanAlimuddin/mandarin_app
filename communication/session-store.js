@@ -203,7 +203,7 @@ function create(storage) {
     }
   };
   const hasRecord = () => { try { return storage.getItem(KEY) !== null; } catch (error) { warning = 'Penyimpanan sesi tidak dapat diperiksa; data lama dipertahankan.'; return true; } };
-  return { load: read, save, complete, listCompleted, hasRecord, getRawRecord, hasReadFailure: () => readFailed, getWarning: () => warning, key: KEY, archiveKey: ARCHIVE_KEY };
+  return { load: read, save, complete, listCompleted, hasRecord, getRawRecord, hasReadFailure: () => readFailed, getWarning: () => warning, isSession, validateForConversation, key: KEY, archiveKey: ARCHIVE_KEY };
 }
 window.MandarinConversationSessionStore = { create, isSession, validateForConversation };
 })();
