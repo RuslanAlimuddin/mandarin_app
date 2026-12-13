@@ -345,4 +345,13 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
   assert.equal(store.listCompleted().length, 1);
 }
 
+// 21. Re-entering the same conversation resumes; choosing another requires confirmation.
+{
+  const engine = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
+  assert.match(engine, /if\(activeSession&&activeSession\.conversation_id===c\.id\)\{resumeConversation\(\);return\}/);
+  assert.match(engine, /if\(activeSession&&!confirm\('Ada percakapan lain yang belum selesai/);
+  assert.match(engine, /responseCount:Object\.keys\(x\.responses\|\|\{\}\)\.length/);
+  assert.match(engine, /saved\.responseCount\+' jawaban/);
+}
+
 console.log('PASS: restart recovery, isolated progress, terminal marker, storage-failure preservation, legacy revisions, revision mismatch, response validation, fail-closed completion, and completed-session archival.');
