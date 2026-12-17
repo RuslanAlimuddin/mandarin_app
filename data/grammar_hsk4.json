@@ -1579,15 +1579,59 @@
           "id": "hsk4-9.1",
           "number": "9.1",
           "title": "Pengulangan Kata Sifat (Adjective Reduplication)",
-          "fungsi": "Menekankan sifat atau membuatnya lebih hidup .",
-          "table": []
+          "fungsi": "Pengulangan kata sifat membentuk gambaran keadaan yang lebih jelas, ekspresif, atau menekankan kualitas. Bentuk yang umum mencakup AA, AABB, dan bentuk berimbuhan seperti ABB; fungsi gramatikalnya bergantung pada konstruksi kalimat.",
+          "table": [
+            {
+              "jenis": "Atributif",
+              "pola": "AA + 的 + Nomina",
+              "contoh": "她有一双明亮亮的眼睛。",
+              "pinyin": "Tā yǒu yì shuāng míngliàngliàng de yǎnjing.",
+              "terjemahan": "Dia memiliki sepasang mata yang sangat cerah."
+            },
+            {
+              "jenis": "Adverbial",
+              "pola": "AABB + 地 + V",
+              "contoh": "孩子们高高兴兴地回家了。",
+              "pinyin": "Háizimen gāogāoxìngxìng de huí jiā le.",
+              "terjemahan": "Anak-anak pulang dengan gembira."
+            },
+            {
+              "jenis": "Komplemen keadaan",
+              "pola": "V + 得 + AABB",
+              "contoh": "她把房间收拾得干干净净。",
+              "pinyin": "Tā bǎ fángjiān shōushi de gāngānjìngjìng.",
+              "terjemahan": "Dia membereskan kamar hingga benar-benar bersih dan rapi."
+            }
+          ]
         },
         {
           "id": "hsk4-9.2",
           "number": "9.2",
           "title": "Pengulangan Kata Kerja (Verb Reduplication)",
-          "fungsi": "Melembutkan tindakan atau menunjukkan durasi singkat .",
-          "table": []
+          "fungsi": "Pengulangan kata kerja (动词重叠) biasanya melembutkan ajakan/perintah, membatasi tindakan sebagai percobaan atau kegiatan singkat, dan membuat tuturan terdengar lebih santai. Selain VV, pola V一V juga umum.",
+          "table": [
+            {
+              "jenis": "Afirmatif",
+              "pola": "V + V",
+              "pinyin": "Wǒmen tǎolùn tǎolùn zhège wèntí ba.",
+              "terjemahan": "Mari kita diskusikan masalah ini sebentar.",
+              "contoh": "我们讨论讨论这个问题吧。"
+            },
+            {
+              "jenis": "Afirmatif",
+              "pola": "V + 一 + V",
+              "contoh": "你先考虑一考虑我的建议。",
+              "pinyin": "Nǐ xiān kǎolǜ yi kǎolǜ wǒ de jiànyì.",
+              "terjemahan": "Pertimbangkan dulu saran saya."
+            },
+            {
+              "jenis": "Afirmatif",
+              "pola": "V + V",
+              "contoh": "我想再研究研究这个方案。",
+              "pinyin": "Wǒ xiǎng zài yánjiū yánjiū zhège fāng'àn.",
+              "terjemahan": "Saya ingin meneliti rencana ini lebih lanjut."
+            }
+          ]
         }
       ]
     },
@@ -1776,7 +1820,7 @@
           "id": "hsk4-13.1",
           "number": "13.1",
           "title": "让 (ràng) - Membiarkan/Menyuruh",
-          "fungsi": "",
+          "fungsi": "让 dalam konstruksi kausatif menghubungkan penyebab atau pihak yang memberi izin/perintah dengan orang yang melakukan tindakan. Maknanya dapat berupa menyuruh, membiarkan, atau membuat seseorang melakukan sesuatu; konteks menentukan tafsirnya.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1798,7 +1842,7 @@
           "id": "hsk4-13.2",
           "number": "13.2",
           "title": "叫 (jiào) - Menyuruh",
-          "fungsi": "",
+          "fungsi": "叫 dalam penggunaan kausatif yang bersifat percakapan berarti menyuruh atau meminta seseorang melakukan tindakan. Pola umumnya ialah subjek + 叫 + orang yang diperintah + verba.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1813,7 +1857,7 @@
           "id": "hsk4-13.3",
           "number": "13.3",
           "title": "使 (shǐ) - Menyebabkan",
-          "fungsi": "",
+          "fungsi": "使 menyatakan hubungan sebab-akibat: subjek atau keadaan menyebabkan objek mengalami perubahan atau melakukan sesuatu. Dibandingkan 让 dan 叫, 使 cenderung lebih formal dan sering muncul dalam tulisan atau penjelasan.",
           "table": [
             {
               "jenis": "Afirmatif",
