@@ -143,7 +143,7 @@
      "id": "hsk3-2.1",
      "number": "2.1",
      "title": "Kata Penggolong \"把\" (bǎ)",
-     "fungsi": "Untuk benda bergagang (pisau, payung, kursi, dll.) .",
+     "fungsi": "把 digunakan sebagai kata penggolong untuk sejumlah benda yang lazim digenggam, memiliki pegangan, atau secara konvensional menggunakan 把, misalnya 刀、伞、椅子. Pemilihan kata penggolong mengikuti kebiasaan bahasa, bukan semata-mata bentuk fisik benda.",
      "table": [
       {
        "jenis": "Afirmatif",
@@ -625,18 +625,18 @@
      "id": "hsk3-5.1",
      "number": "5.1",
      "title": "Kata Depan \"把\" (bǎ) - Struktur Disposisi",
-     "fungsi": "Menempatkan objek sebelum kata kerja untuk menunjukkan dampak terhadap objek .",
+     "fungsi": "Konstruksi 把 menempatkan objek sebelum kata kerja untuk menekankan tindakan atau penanganan terhadap objek. Setelah kata kerja, informasi yang diperlukan dapat berupa hasil, arah, lokasi, keadaan, aspek, atau unsur lain yang membuat tindakan terhadap objek cukup jelas. Tidak semua kalimat 把 harus memiliki komplemen hasil yang dinyatakan secara eksplisit.",
      "table": [
       {
        "jenis": "Afirmatif",
        "pola": "S + 把 + O + V + 在/到/给 + Tempat/Orang",
        "contoh": "我把裙子放到椅子上。",
        "pinyin": "Wǒ bǎ qúnzi fàng dào yǐzi shàng.",
-       "terjemahan": "Saya menaruh rok di kursi."
+       "terjemahan": "Saya meletakkan rok di atas kursi."
       },
       {
        "jenis": "Afirmatif",
-       "pola": "S + 把 + O + V + 结果/补语",
+       "pola": "S + 把 + O + V + 了",
        "contoh": "我把房间打扫了。",
        "pinyin": "Wǒ bǎ fángjiān dǎsǎo le.",
        "terjemahan": "Saya sudah membersihkan kamar."
@@ -1618,7 +1618,7 @@
        "pola": "S+把+O1+V(给)+O2",
        "contoh": "我把钱还给他了。",
        "pinyin": "Wǒ bǎ qián huán gěi tā le.",
-       "terjemahan": "Saya mengembalikan uangnya padanya."
+       "terjemahan": "Saya sudah mengembalikan uang itu kepadanya."
       }
      ],
      "id": "hsk3-12.2",
@@ -1630,7 +1630,7 @@
     {
      "title": "把字句1(3) — 把+O+V+Komplemen",
      "title_cn": "“把”字句1(3)：主语+把+宾语+动词+结果/趋向/状态补语",
-     "fungsi": "Bentuk 把字句 paling umum: menekankan HASIL yang terjadi pada objek setelah aksi dilakukan. Kata kerja WAJIB diikuti komplemen (tidak boleh berdiri sendiri).",
+     "fungsi": "Konstruksi 把 umumnya memerlukan informasi yang menjelaskan tindakan atau keadaan objek secara memadai. Informasi tersebut dapat berupa komplemen hasil, arah, lokasi, keadaan, aspek, atau unsur lain sesuai konteks. Komplemen hasil bukan satu-satunya bentuk yang dapat digunakan.",
      "table": [
       {
        "jenis": "Komplemen hasil",
@@ -1744,7 +1744,7 @@
     {
      "title": "A不比B+Adj — Menyangkal Lebih",
      "title_cn": "比较句2(4)：A不比B+形容词",
-     "fungsi": "Menyangkal bahwa A lebih [sifat] daripada B (bukan berarti A kurang, tapi menyatakan keduanya kurang lebih setara).",
+     "fungsi": "Menyangkal bahwa A lebih memiliki sifat tertentu daripada B. A dapat sama dengan B atau memiliki sifat tersebut pada tingkat yang lebih rendah; konstruksi 不比 tidak dengan sendirinya menyatakan kesetaraan.",
      "table": [
       {
        "jenis": "Negatif",
