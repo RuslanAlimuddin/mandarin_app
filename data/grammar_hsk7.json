@@ -445,9 +445,9 @@
             {
               "jenis": "Deklaratif",
               "pola": "Subjek + 屡屡 + Verb",
-              "contoh": "他屡次犯同样的错误。",
-              "pinyin": "Tā lǚcì fàn tóngyàng de cuòwù.",
-              "terjemahan": "Dia berulang kali membuat kesalahan yang sama."
+              "contoh": "他在工作中屡屡取得突破。",
+              "pinyin": "Tā zài gōngzuò zhōng lǚlǚ qǔdé tūpò.",
+              "terjemahan": "Dalam pekerjaannya, dia berulang kali mencapai terobosan."
             }
           ]
         },
@@ -640,28 +640,6 @@
               "terjemahan": "Melihat tangan kasar ayah, saya tanpa sadar menangis."
             }
           ]
-        },
-        {
-          "id": "hsk7-2.16",
-          "number": "2.16",
-          "title": "未免 (wèimiǎn) - Agak (Kritik Halus)",
-          "fungsi": "Menyatakan kritik halus \"agak terlalu\" .",
-          "table": [
-            {
-              "jenis": "Deklaratif",
-              "pola": "未免 + Adj/Verb",
-              "contoh": "这道题未免也太难了吧。",
-              "pinyin": "Zhè dào tí wèimiǎn yě tài nán le ba.",
-              "terjemahan": "Soal ini agak terlalu sulit."
-            },
-            {
-              "jenis": "Deklaratif",
-              "pola": "未免 + Adj/Verb",
-              "contoh": "你这样说她，未免也太过分了。",
-              "pinyin": "Nǐ zhèyàng shuō tā, wèimiǎn yě tài guòfèn le.",
-              "terjemahan": "Kamu bicara seperti itu tentang dia, agak terlalu berlebihan."
-            }
-          ]
         }
       ]
     },
@@ -836,9 +814,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "Klausa 1 + 继而 + Klausa 2",
-              "contoh": "他本来不同意的，可继而一想，又觉得是一个好机会。",
-              "pinyin": "Tā běnlái bù tóngyì de, kě jì'ér yī xiǎng, yòu juéde shì yī gè hǎo jīhuì.",
-              "terjemahan": "Awalnya dia tidak setuju, tapi kemudian berpikir, merasa itu adalah kesempatan baik."
+              "contoh": "他先是提出反对意见，继而又列举了几个理由。",
+              "pinyin": "Tā xiān shì tíchū fǎnduì yìjiàn, jì'ér yòu lièjǔ le jǐ ge lǐyóu.",
+              "terjemahan": "Mula-mula dia menyampaikan keberatan, kemudian mengemukakan beberapa alasan。"
             },
             {
               "jenis": "Afirmatif",
@@ -1120,9 +1098,9 @@
             {
               "jenis": "Deklaratif",
               "pola": "... + 如此一来 + Kesimpulan",
-              "contoh": "如此一來，问题就解决了。",
+              "contoh": "如此一来，问题就解决了。",
               "pinyin": "Rúcǐ yīlái, wèntí jiù jiějué le.",
-              "terjemahan": "Dengan demikian, masalahnya selesai."
+              "terjemahan": "Dengan demikian, masalahnya pun terselesaikan。"
             }
           ]
         },
