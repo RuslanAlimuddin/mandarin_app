@@ -1161,14 +1161,14 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "S + 让 + Pelaku + V",
-              "contoh": "他的身份让记者曝光了。",
-              "pinyin": "Tā de shēnfèn ràng jìzhě bàoguāng le.",
+              "pola": "S + 让 + Pelaku + (给) + V + 其他成分",
+              "contoh": "他的身份让记者给曝光了。",
+              "pinyin": "Tā de shēnfèn ràng jìzhě gěi bàoguāng le.",
               "terjemahan": "Identitasnya diungkap oleh wartawan."
             },
             {
               "jenis": "Afirmatif",
-              "pola": "S + 叫 + Pelaku + V",
+              "pola": "S + 叫 + Pelaku + V + 补语",
               "contoh": "他叫人骗走了三千块钱。",
               "pinyin": "Tā jiào rén piàn zǒu le sānqiān kuài qián.",
               "terjemahan": "Dia tertipu hingga kehilangan tiga ribu yuan."
