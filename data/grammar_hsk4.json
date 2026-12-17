@@ -1584,9 +1584,9 @@
             {
               "jenis": "Atributif",
               "pola": "AA + 的 + Nomina",
-              "contoh": "她有一双明亮亮的眼睛。",
-              "pinyin": "Tā yǒu yì shuāng míngliàngliàng de yǎnjing.",
-              "terjemahan": "Dia memiliki sepasang mata yang sangat cerah."
+              "contoh": "他的脸红红的。",
+              "pinyin": "Tā de liǎn hónghóng de.",
+              "terjemahan": "Wajahnya merah merona."
             },
             {
               "jenis": "Adverbial",
@@ -1612,24 +1612,24 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "V + V",
-              "pinyin": "Wǒmen tǎolùn tǎolùn zhège wèntí ba.",
-              "terjemahan": "Mari kita diskusikan masalah ini sebentar.",
-              "contoh": "我们讨论讨论这个问题吧。"
+              "pola": "V + V (verba satu suku kata)",
+              "contoh": "你先想一想再回答。",
+              "pinyin": "Nǐ xiān xiǎng yi xiǎng zài huídá.",
+              "terjemahan": "Pikirkan dulu sebelum menjawab."
             },
             {
               "jenis": "Afirmatif",
-              "pola": "V + 一 + V",
-              "contoh": "你先考虑一考虑我的建议。",
-              "pinyin": "Nǐ xiān kǎolǜ yi kǎolǜ wǒ de jiànyì.",
-              "terjemahan": "Pertimbangkan dulu saran saya."
+              "pola": "V + V (verba dua suku kata)",
+              "contoh": "这个问题我们需要再讨论讨论。",
+              "pinyin": "Zhège wèntí wǒmen xūyào zài tǎolùn tǎolùn.",
+              "terjemahan": "Masalah ini perlu kita diskusikan lagi sebentar."
             },
             {
               "jenis": "Afirmatif",
-              "pola": "V + V",
-              "contoh": "我想再研究研究这个方案。",
-              "pinyin": "Wǒ xiǎng zài yánjiū yánjiū zhège fāng'àn.",
-              "terjemahan": "Saya ingin meneliti rencana ini lebih lanjut."
+              "pola": "V + V (verba dua suku kata)",
+              "contoh": "我想跟你商量商量这件事。",
+              "pinyin": "Wǒ xiǎng gēn nǐ shāngliang shāngliang zhè jiàn shì.",
+              "terjemahan": "Saya ingin membicarakan hal ini denganmu sebentar."
             }
           ]
         }
