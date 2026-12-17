@@ -1573,10 +1573,10 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "通过 + Situation + 使 + Result",
+              "pola": "Subjek + 通过 + Cara + 使 + Penerima + Hasil",
               "contoh": "政府通过发展经济，使人民的生活水平得到提高。",
               "pinyin": "Zhèngfǔ tōngguò fāzhǎn jīngjì, shǐ rénmín de shēnghuó shuǐpíng dédào tígāo.",
-              "terjemahan": "Pemerintah meningkatkan taraf hidup masyarakat melalui pengembangan ekonomi。"
+              "terjemahan": "Pemerintah meningkatkan taraf hidup masyarakat melalui pengembangan ekonomi."
             }
           ]
         },
