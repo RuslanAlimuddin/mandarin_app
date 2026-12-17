@@ -804,10 +804,10 @@
       },
       {
        "jenis": "Negatif",
-       "pola": "从 + Tempat + 不 + V",
-       "contoh": "他从这里不回家。",
-       "pinyin": "Tā cóng zhèlǐ bù huíjiā.",
-       "terjemahan": "Dia tidak pulang dari sini."
+       "pola": "S + 不 + 从 + Tempat + V",
+       "contoh": "他不从这里回家。",
+       "pinyin": "Tā bù cóng zhèlǐ huíjiā.",
+       "terjemahan": "Dia tidak pulang melalui sini."
       }
      ]
     },
