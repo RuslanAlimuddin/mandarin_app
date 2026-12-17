@@ -85,9 +85,9 @@
             {
               "jenis": "Deklaratif",
               "pola": "Subjek + 有 + Angka + 枚 + KB",
-              "contoh": "参赛者每人可领取一枚号码牌。",
-              "pinyin": "Cānsàizhě měi rén kě lǐngqǔ yī méi hàomǎpái.",
-              "terjemahan": "Setiap peserta dapat menerima satu nomor peserta."
+              "contoh": "参赛者胸前别着一枚金属徽章。",
+              "pinyin": "Cānsàizhě xiōngqián biézhe yī méi jīnshǔ huīzhāng.",
+              "terjemahan": "Para peserta mengenakan sebuah lencana logam di dada."
             }
           ]
         },
@@ -107,9 +107,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 则 + KB",
-              "contoh": "警方公布了两则与案件有关的线索。",
-              "pinyin": "Jǐngfāng gōngbù le liǎng zé yǔ ànjiàn yǒuguān de xiànsuǒ.",
-              "terjemahan": "Polisi mengumumkan dua petunjuk yang berkaitan dengan kasus tersebut."
+              "contoh": "警方公布了两则与案件有关的消息。",
+              "pinyin": "Jǐngfāng gōngbù le liǎng zé yǔ ànjiàn yǒuguān de xiāoxi.",
+              "terjemahan": "Polisi mengumumkan dua informasi yang berkaitan dengan kasus tersebut."
             },
             {
               "jenis": "Interogatif",
@@ -373,9 +373,9 @@
             {
               "jenis": "Deklaratif",
               "pola": "Subjek + 一连 + 数量 + Verb",
-              "contoh": "设备连续出现故障，生产线一连停了两天。",
-              "pinyin": "Shèbèi liánxù chūxiàn gùzhàng, shēngchǎnxiàn yīlián tíng le liǎng tiān.",
-              "terjemahan": "Peralatan terus mengalami gangguan sehingga lini produksi berhenti selama dua hari berturut-turut."
+              "contoh": "设备故障频发，生产线一连停了两天。",
+              "pinyin": "Shèbèi gùzhàng pínfā, shēngchǎnxiàn yīlián tíng le liǎng tiān.",
+              "terjemahan": "Peralatan sering mengalami gangguan sehingga lini produksi berhenti selama dua hari berturut-turut."
             }
           ]
         },
@@ -659,9 +659,9 @@
             {
               "jenis": "Deklaratif",
               "pola": "未免 + Adj/Verb",
-              "contoh": "为了这么小的事争吵半天，未免有些不值得。",
-              "pinyin": "Wèile zhème xiǎo de shì zhēngchǎo bàntiān, wèimiǎn yǒuxiē bù zhídé.",
-              "terjemahan": "Bertengkar begitu lama hanya karena masalah sekecil ini rasanya agak tidak sepadan."
+              "contoh": "为了这么小的事争吵半天，未免太不值得了。",
+              "pinyin": "Wèile zhème xiǎo de shì zhēngchǎo bàntiān, wèimiǎn tài bù zhídé le.",
+              "terjemahan": "Bertengkar berjam-jam hanya karena hal sekecil ini rasanya benar-benar tidak sepadan."
             }
           ]
         },
@@ -681,9 +681,9 @@
             {
               "jenis": "Deklaratif",
               "pola": "到底 + ... !",
-              "contoh": "他找了很久，到底找到了那份合同。",
-              "pinyin": "Tā zhǎo le hěn jiǔ, dàodǐ zhǎodào le nà fèn hétong.",
-              "terjemahan": "Setelah lama mencari, akhirnya dia menemukan kontrak itu."
+              "contoh": "经过多方寻找，他到底还是找到了那份合同。",
+              "pinyin": "Jīngguò duōfāng xúnzhǎo, tā dàodǐ háishi zhǎodào le nà fèn hétong.",
+              "terjemahan": "Setelah mencari ke berbagai tempat, akhirnya dia tetap berhasil menemukan kontrak itu."
             }
           ]
         },
