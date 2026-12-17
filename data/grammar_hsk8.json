@@ -1526,16 +1526,16 @@
       {
        "jenis": "Afirmatif",
        "pola": "Subjek + 叫 + Pelaku + V",
-       "contoh": "小王叫妈妈弄得大吃一惊。",
-       "pinyin": "Xiǎo Wáng jiào māma nòng de dà chī yī jīng.",
-       "terjemahan": "Xiao Wang sangat terkejut dibuat oleh ibunya ."
+       "contoh": "小王叫妈妈批评了一顿。",
+       "pinyin": "Xiǎo Wáng jiào māma pīpíng le yí dùn.",
+       "terjemahan": "Xiao Wang dimarahi habis-habisan oleh ibunya."
       },
       {
        "jenis": "Afirmatif",
        "pola": "Subjek + 让 + Pelaku + V",
-       "contoh": "这件事让他知道了。",
-       "pinyin": "Zhè jiàn shì ràng tā zhīdào le.",
-       "terjemahan": "Hal ini diketahui olehnya."
+       "contoh": "他让老板批评了一顿。",
+       "pinyin": "Tā ràng lǎobǎn pīpíng le yí dùn.",
+       "terjemahan": "Dia dimarahi oleh atasannya."
       },
       {
        "jenis": "Negatif",
