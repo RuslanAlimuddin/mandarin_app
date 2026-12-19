@@ -142,3 +142,16 @@ for(const answer of foodAnswers){
 assert.ok(engine.includes('response_by_previous_answer?.[normalizeAnswer(S.responses[i-1]?.hanzi)]'),'dialogue transcript must select the response matching the previous learner answer');
 assert.ok(engine.includes('S.responses[S.turn-1]?.hanzi'),'audio playback must use the personalized seller response when available');
 
+
+
+const helpConversation=conversations.items.find(x=>x.id==='c_ask_help');
+const helpFirst=helpConversation.turns[1].response_input.accepted_answers;
+const helpSecond=helpConversation.turns[2].response_input.accepted_answers;
+assert.equal(helpConversation.turns.length,3,'help dialogue must add one meaningful follow-up request');
+assert.ok(helpFirst.filter(x=>x.skip_next_turn).length===2,'polite refusal choices must skip the follow-up request');
+assert.ok(helpFirst.filter(x=>!x.skip_next_turn).every(x=>x.followup?.hanzi==='太好了！'),'acceptance choices must lead naturally into the follow-up request');
+assert.equal(helpSecond.length,3,'follow-up request must accept several natural helpful responses');
+assert.ok(helpSecond.every(x=>x.followup?.hanzi),'each second-turn answer must receive a natural thanks response');
+assert.ok(engine.includes('if(i>0&&S.responses[i-1]?.skip_next_turn)return;'),'transcript must hide a conditionally skipped turn');
+assert.ok(engine.includes('||!!chosen.skip_next_turn'),'accepted answer metadata must support conditional branching');
+
