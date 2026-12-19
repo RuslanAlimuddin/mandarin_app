@@ -350,28 +350,6 @@
       "name": "Kata Penggolong (Measure Words) Baru",
       "points": [
         {
-          "id": "hsk6-2.1",
-          "number": "2.1",
-          "title": "串 (chuàn) - Rangkaian",
-          "fungsi": "Untuk benda yang dirangkai seperti manik-manik, tusuk sate, kunci, dll..",
-          "table": [
-            {
-              "jenis": "Afirmatif",
-              "pola": "Angka + 串 + KB",
-              "contoh": "一串钥匙",
-              "pinyin": "Yí chuàn yàoshi",
-              "terjemahan": "Satu gantungan kunci"
-            },
-            {
-              "jenis": "Afirmatif",
-              "pola": "Angka + 串 + KB",
-              "contoh": "一串葡萄",
-              "pinyin": "Yí chuàn pútáo",
-              "terjemahan": "Serangkai anggur"
-            }
-          ]
-        },
-        {
           "id": "hsk6-2.2",
           "number": "2.2",
           "title": "滴 (dī) - Tetesan",
@@ -1973,7 +1951,7 @@
     }
   ],
   "metadata": {
-    "total_points": 90,
-    "audit_status": "Audit lengkap vs silabus resmi: 90 poin (12 kategori)."
+    "total_points": 89,
+    "audit_status": "Audit lengkap vs silabus resmi: 89 poin (12 kategori)."
   }
 }
