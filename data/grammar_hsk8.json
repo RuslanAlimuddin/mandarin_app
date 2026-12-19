@@ -2189,15 +2189,9 @@
   "kesalahan_umum": [
     {
       "kategori": "",
-      "salah": "他又买了一本语法书，还是看不懂。",
+      "salah": "他再买了一本语法书，还是看不懂。",
       "benar": "他又买了一本语法书，还是看不懂。",
-      "penjelasan": "\"又\" untuk pengulangan, \"还是\" untuk hasil tetap sama"
-    },
-    {
-      "kategori": "",
-      "salah": "他就去过中国一次。",
-      "benar": "他就去过中国一次。",
-      "penjelasan": "\"就\" + 数量 = \"hanya\""
+      "penjelasan": "Untuk pengulangan tindakan yang sudah terjadi, gunakan 又; 再 lazim dipakai untuk tindakan berikutnya atau pengulangan yang belum terjadi."
     },
     {
       "kategori": "",
@@ -2348,12 +2342,6 @@
       "salah": "他一次就考过了HSK8级。(OK)",
       "benar": "—",
       "penjelasan": "\"就\" + 数量 = \"hanya\""
-    },
-    {
-      "kategori": "",
-      "salah": "她越唱越好听。",
-      "benar": "她越唱越好听。",
-      "penjelasan": "\"越...越...\" urutan benar"
     }
   ]
 }
