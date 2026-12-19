@@ -60,3 +60,10 @@ assert.match(engine,/function writing\(\)/,'writing progression must exist');
 assert.match(engine,/SALIN HANZI/,'writing must include copy stage');
 assert.match(engine,/LENGKAPI HANZI/,'writing must include fill stage');
 assert.match(engine,/SUSUN KALIMAT/,'writing must include composition stage');
+
+assert.match(engine,/Latihan pendukung \(opsional\)/,'stage home must offer optional supporting skill practice');
+assert.match(engine,/nav\('listening',true\)/,'stage listening must retain the active curriculum stage');
+assert.match(engine,/nav\('speaking',true\)/,'stage speaking must retain the active curriculum stage');
+assert.match(engine,/nav\('writing',true\)/,'stage writing must retain the active curriculum stage');
+assert.match(engine,/graded-reader\.html/,'stage home must link to graded reading and comprehension');
+assert.match(engine,/Tidak menjadi syarat kelulusan tahap/,'supporting skills must not become mandatory stage gates');
