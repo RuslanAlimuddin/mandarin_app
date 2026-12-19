@@ -161,3 +161,15 @@ assert.equal(helpConversation.completion_revision,2,'dialogue revision must inva
 assert.equal(helpConversation.session_revision,2,'dialogue session revision must invalidate stale in-progress sessions');
 assert.ok(helpFirst.filter(x=>x.skip_next_turn).every(x=>x.followup?.hanzi==='没关系，那我问问别人。'),'refusal path must end with a coherent response');
 
+
+
+const locationConversation=conversations.items.find(x=>x.id==='c_find_location');
+assert.equal(locationConversation.turns.length,4,'location dialogue must include a direction-confirmation exchange');
+const locationConfirmation=locationConversation.turns[2].response_input;
+assert.ok(locationConfirmation,'the listener must confirm the directions before the dialogue closes');
+assert.equal(locationConfirmation.accepted_answers.length,3,'direction confirmation must accept three natural beginner responses');
+assert.ok(locationConfirmation.accepted_answers.every(x=>x.hanzi&&x.pinyin&&x.meaning),'each direction confirmation answer must include Hanzi, pinyin, and meaning');
+assert.equal(locationConversation.turns[3].hanzi,'谢谢你！','the dialogue must close with a natural thank-you');
+assert.equal(locationConversation.completion_revision,2,'dialogue revision must invalidate earlier completion evidence');
+assert.equal(locationConversation.session_revision,2,'dialogue session revision must invalidate stale in-progress sessions');
+
