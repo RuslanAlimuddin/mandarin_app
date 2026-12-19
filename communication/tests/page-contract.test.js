@@ -72,7 +72,7 @@ for(const quantity of [1,2,3]){
   const total=quantity*unitPrice;
   assert.equal(fruitPricing.calculateTotal(quantity,unitPrice),total,'fruit total must match quantity × unit price');
   const settlement=fruitPricing.createSettlement(quantity,unitPrice);
-  assert.ok(settlement.hanzi.includes(String({18:'十八',20:'二十',27:'二十七',30:'三十'}[total])),'settlement must state the calculated total in Hanzi');
+  assert.ok(settlement.hanzi.includes(String({9:'九',10:'十',18:'十八',20:'二十',27:'二十七',30:'三十'}[total])),'settlement must state the calculated total in Hanzi');
  }
 }
 const originalPrice=fruitPricing.resolveConversationFollowup(3,2,{hanzi:'好的，就按十块钱一斤。'},null);
