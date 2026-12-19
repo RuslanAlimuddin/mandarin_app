@@ -65,6 +65,22 @@ assert.match(engine,/Pola nama sesuai\. Pastikan nama dan ejaannya benar\./,'nam
 
 require('../validator.js');
 const semanticValidator=globalThis.MandarinSemanticValidator;
+require('../fruit-pricing.js');
+const fruitPricing=globalThis.MandarinFruitPricing;
+for(const quantity of [1,2,3]){
+ for(const unitPrice of [9,10]){
+  const total=quantity*unitPrice;
+  assert.equal(fruitPricing.calculateTotal(quantity,unitPrice),total,'fruit total must match quantity × unit price');
+  const settlement=fruitPricing.createSettlement(quantity,unitPrice);
+  assert.ok(settlement.hanzi.includes(String({18:'十八',20:'二十',27:'二十七',30:'三十'}[total])),'settlement must state the calculated total in Hanzi');
+ }
+}
+const originalPrice=fruitPricing.resolveConversationFollowup(3,2,{hanzi:'好的，就按十块钱一斤。'},null);
+assert.match(originalPrice.hanzi,/两斤一共二十块/,'accepting original price must settle at 10 yuan per 斤');
+const counterPrice=fruitPricing.resolveConversationFollowup(4,2,{hanzi:'好的，我给你称。'},{hanzi:'九块钱一斤，不能再便宜了。'});
+assert.match(counterPrice.hanzi,/两斤一共十八块/,'accepting seller counteroffer must settle at 9 yuan per 斤');
+assert.match(fruitPricing.resolveConversationFollowup(3,2,{hanzi:'九块钱一斤，不能再便宜了。'},null).hanzi,/九块钱一斤/,'counteroffer turn must preserve seller response without premature settlement');
+
 const drinkCategory=semantic.categories.find(x=>x.id==='drink_ready_to_consume');
 const drinkDrill={validation:{prefixes:['我想喝','我要'],category_id:'drink_ready_to_consume',max_suffix_chars:8,require_curated_classifiers:true}};
 const drinkCategories={categories:[drinkCategory]};
