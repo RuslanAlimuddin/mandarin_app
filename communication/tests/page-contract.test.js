@@ -39,4 +39,13 @@ for(const c of conversations.items){
  }
 }
 assert.match(engine,/const neutralFollowup=cfg\.semantic_fallback_followup\|\|\{hanzi:'好的。'/,'semantic fallback must remain neutral and configurable');
-console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, and explicit semantic answers.');
+assert.ok(scripts.includes('shared/audio.js'),'speaking practice must retain shared local TTS');
+assert.match(html,/data-mode="speaking"/,'practice navigation must expose speaking mode');
+assert.match(engine,/function speaking\(\)/,'speaking mode must exist');
+assert.match(engine,/navigator\.mediaDevices\?\.getUserMedia/,'microphone access must be feature-detected');
+assert.match(engine,/new MediaRecorder\(/,'speaking mode must record locally through MediaRecorder');
+assert.match(engine,/URL\.createObjectURL\(blob\)/,'recording preview must use a local object URL');
+assert.match(engine,/URL\.revokeObjectURL\(speechObjectUrl\)/,'temporary recording URL must be released');
+assert.match(engine,/Catatan: penilaian di atas adalah refleksi mandiri/,'self-assessment must not be represented as automatic pronunciation scoring');
+
+console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
