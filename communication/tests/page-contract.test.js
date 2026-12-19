@@ -46,6 +46,11 @@ assert.match(engine,/navigator\.mediaDevices\?\.getUserMedia/,'microphone access
 assert.match(engine,/new MediaRecorder\(/,'speaking mode must record locally through MediaRecorder');
 assert.match(engine,/URL\.createObjectURL\(blob\)/,'recording preview must use a local object URL');
 assert.match(engine,/URL\.revokeObjectURL\(speechObjectUrl\)/,'temporary recording URL must be released');
+assert.match(engine,/getTracks\(\)\.forEach\(track=>track\.stop\(\)\)/,'microphone tracks must stop after recording');
+assert.match(engine,/Batas rekaman 20 detik/,'recording duration must be bounded');
+assert.match(engine,/clearTimeout\(speechRecordingTimer\)/,'recording timer must be cleared');
+assert.match(engine,/if\(S\.mode==='speaking'&&m!=='speaking'\)releaseSpeechPractice\(\)/,'leaving speaking mode must release temporary recording resources');
+
 assert.match(engine,/Catatan: penilaian di atas adalah refleksi mandiri/,'self-assessment must not be represented as automatic pronunciation scoring');
 
 console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
