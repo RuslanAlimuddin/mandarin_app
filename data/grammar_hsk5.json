@@ -146,17 +146,17 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Angka + 串 + KB",
-              "contoh": "一串葡萄",
-              "pinyin": "Yí chuàn pútáo",
-              "terjemahan": "Serangkai anggur"
+              "pola": "Subjek + 一串 + KB + Predikat",
+              "contoh": "一串钥匙放在办公室的抽屉里。",
+              "pinyin": "Yí chuàn yàoshi fàng zài bàngōngshì de chōuti lǐ.",
+              "terjemahan": "Serangkaian kunci diletakkan di dalam laci kantor."
             },
             {
-              "jenis": "Interogatif",
-              "pola": "几 + 串 + KB + ?",
-              "contoh": "几串钥匙？",
-              "pinyin": "Jǐ chuàn yàoshi?",
-              "terjemahan": "Berapa gantungan kunci?"
+              "jenis": "Deklaratif",
+              "pola": "把 + 一串 + KB + V + 到 + Tempat",
+              "contoh": "请把这一串钥匙交给值班人员。",
+              "pinyin": "Qǐng bǎ zhè yí chuàn yàoshi jiāo gěi zhíbān rényuán.",
+              "terjemahan": "Tolong serahkan serangkaian kunci ini kepada petugas jaga."
             }
           ]
         },
@@ -168,17 +168,17 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Angka + 堆 + KB",
-              "contoh": "一堆垃圾",
-              "pinyin": "Yì duī lājī",
-              "terjemahan": "Setumpuk sampah"
+              "pola": "Tempat + 堆着 + 几堆 + KB",
+              "contoh": "仓库门口堆着几堆待检的原材料。",
+              "pinyin": "Cāngkù ménkǒu duīzhe jǐ duī dàijiǎn de yuáncáiliào.",
+              "terjemahan": "Di pintu gudang terdapat beberapa tumpukan bahan baku yang menunggu pemeriksaan."
             },
             {
-              "jenis": "Interogatif",
-              "pola": "几 + 堆 + KB + ?",
-              "contoh": "几堆书？",
-              "pinyin": "Jǐ duī shū?",
-              "terjemahan": "Berapa tumpukan buku?"
+              "jenis": "Deklaratif",
+              "pola": "Subjek + 先 + 把 + 几堆 + KB + 分类",
+              "contoh": "我们先把这几堆材料分类，再登记数量。",
+              "pinyin": "Wǒmen xiān bǎ zhè jǐ duī cáiliào fēnlèi, zài dēngjì shùliàng.",
+              "terjemahan": "Kita kelompokkan dahulu beberapa tumpukan bahan ini, lalu catat jumlahnya."
             }
           ]
         },
@@ -190,24 +190,17 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Angka + 群 + KB",
-              "contoh": "一群学生",
-              "pinyin": "Yì qún xuésheng",
-              "terjemahan": "Sekelompok murid"
+              "pola": "一群 + KB + 正在 + V",
+              "contoh": "一群技术人员正在检查设备。",
+              "pinyin": "Yì qún jìshù rényuán zhèngzài jiǎnchá shèbèi.",
+              "terjemahan": "Sekelompok teknisi sedang memeriksa peralatan."
             },
             {
-              "jenis": "Afirmatif",
-              "pola": "Angka + 群 + KB",
-              "contoh": "一群羊",
-              "pinyin": "Yì qún yáng",
-              "terjemahan": "Sekawanan domba"
-            },
-            {
-              "jenis": "Interogatif",
-              "pola": "几 + 群 + KB + ?",
-              "contoh": "几群人？",
-              "pinyin": "Jǐ qún rén?",
-              "terjemahan": "Berapa kelompok orang?"
+              "jenis": "Deklaratif",
+              "pola": "Subjek + 可以向 + 那群 + KB + V",
+              "contoh": "遇到问题时，可以向那群工程师请教。",
+              "pinyin": "Yùdào wèntí shí, kěyǐ xiàng nà qún gōngchéngshī qǐngjiào.",
+              "terjemahan": "Ketika menghadapi masalah, kita dapat meminta petunjuk kepada kelompok insinyur itu."
             }
           ]
         },
@@ -219,24 +212,17 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Angka + 套 + KB",
-              "contoh": "一套衣服",
-              "pinyin": "Yí tào yīfu",
-              "terjemahan": "Satu set pakaian"
+              "pola": "这 + 套 + KB + 包括 + A + 和 + B",
+              "contoh": "这套设备包括主机和配件。",
+              "pinyin": "Zhè tào shèbèi bāokuò zhǔjī hé pèijiàn.",
+              "terjemahan": "Perangkat lengkap ini mencakup unit utama dan aksesori."
             },
             {
-              "jenis": "Afirmatif",
-              "pola": "Angka + 套 + KB",
-              "contoh": "一套家具",
-              "pinyin": "Yí tào jiājù",
-              "terjemahan": "Satu set perabotan"
-            },
-            {
-              "jenis": "Interogatif",
-              "pola": "几 + 套 + KB + ?",
-              "contoh": "几套房子？",
-              "pinyin": "Jǐ tào fángzi?",
-              "terjemahan": "Berapa unit rumah?"
+              "jenis": "Deklaratif",
+              "pola": "Subjek + 按照 + KB + 交付 + 数量 + 套 + KB",
+              "contoh": "供应商按合同交付了两套完整的检测设备。",
+              "pinyin": "Gōngyìngshāng àn hétong jiāofù le liǎng tào wánzhěng de jiǎncè shèbèi.",
+              "terjemahan": "Pemasok telah menyerahkan dua set lengkap peralatan pemeriksaan sesuai kontrak."
             }
           ]
         },
@@ -248,17 +234,17 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Angka + 批 + KB",
-              "contoh": "一批货物",
-              "pinyin": "Yì pī huòwù",
-              "terjemahan": "Satu gelombang barang"
+              "pola": "第 + 序数 + 批 + KB + 已经 + V",
+              "contoh": "第一批货物已经通过检验。",
+              "pinyin": "Dì yī pī huòwù yǐjīng tōngguò jiǎnyàn.",
+              "terjemahan": "Gelombang pertama barang sudah lolos pemeriksaan."
             },
             {
-              "jenis": "Interogatif",
-              "pola": "几 + 批 + KB + ?",
-              "contoh": "几批学生？",
-              "pinyin": "Jǐ pī xuésheng?",
-              "terjemahan": "Berapa gelombang murid?"
+              "jenis": "Deklaratif",
+              "pola": "第 + 序数 + 批 + KB + 还在 + V",
+              "contoh": "第二批货物还在运输途中。",
+              "pinyin": "Dì èr pī huòwù hái zài yùnshū túzhōng.",
+              "terjemahan": "Gelombang kedua barang masih dalam perjalanan."
             }
           ]
         }
@@ -478,8 +464,8 @@
         {
           "id": "hsk5-4.5",
           "number": "4.5",
-          "title": "反正 (fǎnzhèng) - Bagaimanapun / Pokoknya",
-          "fungsi": "Menyatakan \"bagaimanapun\" atau \"pokoknya\", menekankan bahwa hasil tetap sama.",
+          "title": "反正 (fǎnzhèng) - Pokoknya / Bagaimanapun",
+          "fungsi": "Menegaskan bahwa suatu keputusan, keadaan, atau hasil tetap berlaku terlepas dari hal lain yang dibicarakan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -494,6 +480,20 @@
               "contoh": "随便你信不信，反正我不信。",
               "pinyin": "Suíbiàn nǐ xìn bú xìn, fǎnzhèng wǒ bú xìn.",
               "terjemahan": "Terserah kamu percaya atau tidak, pokoknya saya tidak percaya."
+            },
+            {
+              "jenis": "Afirmatif",
+              "pola": "反正 + Klausa",
+              "contoh": "反正事情已经决定了，我们就按计划进行吧。",
+              "pinyin": "Fǎnzhèng shìqing yǐjīng juédìng le, wǒmen jiù àn jìhuà jìnxíng ba.",
+              "terjemahan": "Bagaimanapun, keputusan sudah dibuat. Mari kita lanjutkan sesuai rencana."
+            },
+            {
+              "jenis": "Deklaratif",
+              "pola": "反正 + Klausa",
+              "contoh": "反正我也不着急，慢慢来。",
+              "pinyin": "Fǎnzhèng wǒ yě bù zhāojí, mànmàn lái.",
+              "terjemahan": "Pokoknya saya juga tidak terburu-buru, santai saja."
             }
           ]
         },
@@ -631,8 +631,8 @@
         {
           "id": "hsk5-4.11",
           "number": "4.11",
-          "title": "尽量 (jǐnliàng) - Sebisanya / Seoptimal mungkin",
-          "fungsi": "Menyatakan \"sebisanya\" atau \"seoptimal mungkin\".",
+          "title": "尽量 (jǐnliàng) - Sebisa Mungkin",
+          "fungsi": "Menyatakan upaya untuk melakukan sesuatu semaksimal mungkin sesuai kemampuan atau keadaan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -647,6 +647,20 @@
               "contoh": "尽量快一点吧。",
               "pinyin": "Jǐnliàng kuài yìdiǎn ba.",
               "terjemahan": "Cobalah secepat mungkin."
+            },
+            {
+              "jenis": "Afirmatif",
+              "pola": "尽量 + V",
+              "contoh": "我尽量早点完成。",
+              "pinyin": "Wǒ jǐnliàng zǎodiǎn wánchéng.",
+              "terjemahan": "Saya akan sebisa mungkin selesai lebih awal."
+            },
+            {
+              "jenis": "Imperatif",
+              "pola": "尽量 + V + 吧",
+              "contoh": "尽量放松吧。",
+              "pinyin": "Jǐnliàng fàngsōng ba.",
+              "terjemahan": "Cobalah sesantai mungkin."
             }
           ]
         },
@@ -734,50 +748,6 @@
               "contoh": "再也不去了！",
               "pinyin": "Zài yě bú qù le!",
               "terjemahan": "Tidak akan pergi lagi!"
-            }
-          ]
-        },
-        {
-          "id": "hsk5-4.15",
-          "number": "4.15",
-          "title": "反正 (fǎnzhèng) - Bagaimanapun juga",
-          "fungsi": "Menyatakan \"bagaimanapun juga\" untuk menunjukkan bahwa hasil tetap sama.",
-          "table": [
-            {
-              "jenis": "Afirmatif",
-              "pola": "反正 + Klausa",
-              "contoh": "反正事情已经决定了，我们就按计划进行吧。",
-              "pinyin": "Fǎnzhèng shìqing yǐjīng juédìng le, wǒmen jiù àn jìhuà jìnxíng ba.",
-              "terjemahan": "Bagaimanapun, keputusan sudah dibuat. Mari kita lanjutkan sesuai rencana."
-            },
-            {
-              "jenis": "Deklaratif",
-              "pola": "反正 + Klausa",
-              "contoh": "反正我也不着急，慢慢来。",
-              "pinyin": "Fǎnzhèng wǒ yě bù zhāojí, mànmàn lái.",
-              "terjemahan": "Pokoknya saya juga tidak terburu-buru, santai saja."
-            }
-          ]
-        },
-        {
-          "id": "hsk5-4.16",
-          "number": "4.16",
-          "title": "尽量 (jǐnliàng) - Sebisanya",
-          "fungsi": "Menyatakan \"sebisanya\" atau \"seoptimal mungkin\".",
-          "table": [
-            {
-              "jenis": "Afirmatif",
-              "pola": "尽量 + V",
-              "contoh": "我尽量早点完成。",
-              "pinyin": "Wǒ jǐnliàng zǎodiǎn wánchéng.",
-              "terjemahan": "Saya akan sebisa mungkin selesai lebih awal."
-            },
-            {
-              "jenis": "Imperatif",
-              "pola": "尽量 + V + 吧",
-              "contoh": "尽量放松吧。",
-              "pinyin": "Jǐnliàng fàngsōng ba.",
-              "terjemahan": "Cobalah sesantai mungkin."
             }
           ]
         }
@@ -2715,7 +2685,7 @@
     }
   ],
   "metadata": {
-    "total_points": 101,
-    "audit_status": "Audit lengkap vs silabus resmi: 101 poin (19 kategori)."
+    "total_points": 99,
+    "audit_status": "Audit lengkap vs silabus resmi: 99 poin (19 kategori)."
   }
 }
