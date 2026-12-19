@@ -909,9 +909,9 @@
                 "pinyin": "Kěyǐ.",
                 "meaning": "Bisa.",
                 "followup": {
-                  "hanzi": "太好了，谢谢你！",
-                  "pinyin": "Tài hǎo le, xièxie nǐ!",
-                  "meaning": "Bagus sekali, terima kasih!"
+                  "hanzi": "太好了！",
+                  "pinyin": "Tài hǎo le!",
+                  "meaning": "Bagus sekali!"
                 }
               },
               {
@@ -922,9 +922,9 @@
                 "pinyin": "Dāngrán kěyǐ.",
                 "meaning": "Tentu saja bisa.",
                 "followup": {
-                  "hanzi": "太好了，谢谢你！",
-                  "pinyin": "Tài hǎo le, xièxie nǐ!",
-                  "meaning": "Bagus sekali, terima kasih!"
+                  "hanzi": "太好了！",
+                  "pinyin": "Tài hǎo le!",
+                  "meaning": "Bagus sekali!"
                 }
               },
               {
@@ -935,9 +935,9 @@
                 "pinyin": "Méi wèntí.",
                 "meaning": "Tidak masalah.",
                 "followup": {
-                  "hanzi": "太好了，谢谢你！",
-                  "pinyin": "Tài hǎo le, xièxie nǐ!",
-                  "meaning": "Bagus sekali, terima kasih!"
+                  "hanzi": "太好了！",
+                  "pinyin": "Tài hǎo le!",
+                  "meaning": "Bagus sekali!"
                 }
               },
               {
@@ -948,9 +948,9 @@
                 "pinyin": "Hǎo de, wǒ lái bāng nǐ.",
                 "meaning": "Baik, saya akan membantu kamu.",
                 "followup": {
-                  "hanzi": "太好了，谢谢你！",
-                  "pinyin": "Tài hǎo le, xièxie nǐ!",
-                  "meaning": "Bagus sekali, terima kasih!"
+                  "hanzi": "太好了！",
+                  "pinyin": "Tài hǎo le!",
+                  "meaning": "Bagus sekali!"
                 }
               },
               {
@@ -964,7 +964,8 @@
                   "hanzi": "没关系，那我问问别人。",
                   "pinyin": "Méi guānxi, nà wǒ wènwen biérén.",
                   "meaning": "Tidak apa-apa, kalau begitu saya tanya orang lain."
-                }
+                },
+                "skip_next_turn": true
               },
               {
                 "hanzi": "不好意思，我现在不能帮你",
@@ -977,6 +978,55 @@
                   "hanzi": "没关系，那我问问别人。",
                   "pinyin": "Méi guānxi, nà wǒ wènwen biérén.",
                   "meaning": "Tidak apa-apa, kalau begitu saya tanya orang lain."
+                },
+                "skip_next_turn": true
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我有一个问题，你能帮我看一下吗？",
+          "pinyin": "Wǒ yǒu yí ge wèntí, nǐ néng bāng wǒ kàn yíxià ma?",
+          "meaning": "Saya punya satu pertanyaan. Bisakah kamu membantu saya melihatnya?",
+          "audio_text": "我有一个问题，你能帮我看一下吗",
+          "response_input": {
+            "instruction": "Tanggapi permintaan lanjutan dengan bersedia membantu dan mempersilakan lawan bicara menjelaskan.",
+            "placeholder": "Contoh: 当然可以，我看看。",
+            "hints": [
+              "Terima dengan sopan: 当然可以 atau 没问题.",
+              "Tambahkan 我看看 (saya lihat) atau 你说吧 (silakan katakan)."
+            ],
+            "feedback_incorrect": "Tunjukkan bahwa kamu bersedia membantu, lalu persilakan lawan bicara menjelaskan.",
+            "accepted_answers": [
+              {
+                "hanzi": "当然可以，我看看。",
+                "pinyin": "Dāngrán kěyǐ, wǒ kànkan.",
+                "meaning": "Tentu saja, saya lihat.",
+                "followup": {
+                  "hanzi": "谢谢你！",
+                  "pinyin": "Xièxie nǐ!",
+                  "meaning": "Terima kasih!"
+                }
+              },
+              {
+                "hanzi": "没问题，我来看看。",
+                "pinyin": "Méi wèntí, wǒ lái kànkan.",
+                "meaning": "Tidak masalah, saya akan melihatnya.",
+                "followup": {
+                  "hanzi": "太感谢你了！",
+                  "pinyin": "Tài gǎnxiè nǐ le!",
+                  "meaning": "Terima kasih banyak!"
+                }
+              },
+              {
+                "hanzi": "可以，你说吧。",
+                "pinyin": "Kěyǐ, nǐ shuō ba.",
+                "meaning": "Bisa, silakan katakan.",
+                "followup": {
+                  "hanzi": "谢谢你！",
+                  "pinyin": "Xièxie nǐ!",
+                  "meaning": "Terima kasih!"
                 }
               }
             ]
