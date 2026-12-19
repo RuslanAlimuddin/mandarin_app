@@ -1737,21 +1737,21 @@
         {
           "id": "hsk5-8.14",
           "number": "8.14",
-          "title": "一旦...就... (yīdàn...jiù...) - Begitu...langsung...",
+          "title": "一旦...就... (yídàn...jiù...) - Begitu...langsung...",
           "fungsi": "Menyatakan bahwa begitu kondisi A terpenuhi, hasil B akan segera terjadi.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一旦 + Kondisi + 就 + Hasil",
               "contoh": "一旦你决定了，就不要后悔。",
-              "pinyin": "Yīdàn nǐ juédìng le, jiù búyào hòuhuǐ.",
+              "pinyin": "Yídàn nǐ juédìng le, jiù búyào hòuhuǐ.",
               "terjemahan": "Begitu kamu memutuskan, jangan menyesal."
             },
             {
               "jenis": "Afirmatif",
               "pola": "一旦 + Kondisi + 就 + Hasil",
               "contoh": "一旦发生火灾，一定要冷静。",
-              "pinyin": "Yīdàn fāshēng huǒzāi, yīdìng yào lěngjìng.",
+              "pinyin": "Yídàn fāshēng huǒzāi, yídìng yào lěngjìng.",
               "terjemahan": "Begitu terjadi kebakaran, harus tetap tenang."
             }
           ]
