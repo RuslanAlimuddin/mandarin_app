@@ -155,3 +155,9 @@ assert.ok(helpSecond.every(x=>x.followup?.hanzi),'each second-turn answer must r
 assert.ok(engine.includes('if(i>0&&S.responses[i-1]?.skip_next_turn)return;'),'transcript must hide a conditionally skipped turn');
 assert.ok(engine.includes('||!!chosen.skip_next_turn'),'accepted answer metadata must support conditional branching');
 
+
+
+assert.equal(helpConversation.completion_revision,2,'dialogue revision must invalidate earlier completion evidence');
+assert.equal(helpConversation.session_revision,2,'dialogue session revision must invalidate stale in-progress sessions');
+assert.ok(helpFirst.filter(x=>x.skip_next_turn).every(x=>x.followup?.hanzi==='没关系，那我问问别人。'),'refusal path must end with a coherent response');
+
