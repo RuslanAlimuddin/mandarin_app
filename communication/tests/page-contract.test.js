@@ -53,6 +53,15 @@ assert.match(engine,/if\(S\.mode==='speaking'&&m!=='speaking'\)releaseSpeechPrac
 
 assert.match(engine,/Catatan: penilaian di atas adalah refleksi mandiri/,'self-assessment must not be represented as automatic pronunciation scoring');
 
+
+for(const [id,forms] of Object.entries({d_greet_1:['嗨'],d_thanks_1:['别客气'],d_farewell_1:['明天见','好的，明天见']})){
+ const drill=drills.items.find(x=>x.id===id);
+ assert.ok(drill,id+': drill must exist');
+ const accepted=(drill.accepted_answers||[]).map(x=>x.text);
+ for(const form of forms)assert.ok(accepted.includes(form),id+': natural response variant must be accepted: '+form);
+}
+assert.match(engine,/Pola nama sesuai\. Pastikan nama dan ejaannya benar\./,'name-slot feedback must clarify that it validates response shape, not the truth of the supplied name');
+
 console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
 
 assert.match(html,/data-mode=\"writing\"/,'practice navigation must expose writing progression');
