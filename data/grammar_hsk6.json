@@ -509,9 +509,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "异常 + Adj",
-              "contoh": "情况异常复杂。",
-              "pinyin": "Qíngkuàng yìcháng fùzá.",
-              "terjemahan": "Situasi sangat rumit."
+              "contoh": "现场情况异常复杂，暂时无法确认故障原因。",
+              "pinyin": "Xiànchǎng qíngkuàng yìcháng fùzá, zànshí wúfǎ quèrèn gùzhàng yuányīn.",
+              "terjemahan": "Kondisi di lokasi sangat rumit sehingga penyebab kerusakan belum dapat dipastikan untuk sementara."
             }
           ]
         },
@@ -1058,9 +1058,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "鉴于 + Pengamatan, Kesimpulan",
-              "contoh": "鉴于这是紧急情况，我们应该尽快做出决定。",
-              "pinyin": "Jiànyú zhè shì jǐnjí qíngkuàng, wǒmen yīnggāi jǐnkuài zuòchū juédìng.",
-              "terjemahan": "Mengingat ini adalah situasi darurat, kita harus segera memutuskan."
+              "contoh": "鉴于设备温度持续升高，我们必须立即停机检查。",
+              "pinyin": "Jiànyú shèbèi wēndù chíxù shēnggāo, wǒmen bìxū lìjí tíngjī jiǎnchá.",
+              "terjemahan": "Mengingat suhu peralatan terus meningkat, kita harus segera menghentikan mesin dan melakukan pemeriksaan."
             }
           ]
         }
