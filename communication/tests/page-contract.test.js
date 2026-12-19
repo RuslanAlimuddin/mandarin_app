@@ -79,6 +79,10 @@ assert.notEqual(semanticValidator.validateQuantityResponse({drill:quantityDrill,
 assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两块钱一斤'}).status,'correct','两块钱一斤 is a natural price expression');
 assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两块一斤'}).status,'correct','两块一斤 is a natural price expression');
 assert.notEqual(semanticValidator.validatePricePerUnit({drill:{},answer:'010元一斤'}).status,'correct','price numbers must not contain leading zeroes');
+assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'一百二块钱一斤'}).amount,120,'colloquial 一百二 in a price context means 120');
+assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两百三元一斤'}).amount,230,'colloquial 两百三 in a price context means 230');
+assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'一百零二元一斤'}).amount,102,'explicit zero form preserves the exact value 102');
+
 
 
 console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
