@@ -126,3 +126,19 @@ assert.match(engine,/nav\('speaking',true\)/,'stage speaking must retain the act
 assert.match(engine,/nav\('writing',true\)/,'stage writing must retain the active curriculum stage');
 assert.match(engine,/graded-reader\.html/,'stage home must link to graded reading and comprehension');
 assert.match(engine,/Tidak menjadi syarat kelulusan tahap/,'supporting skills must not become mandatory stage gates');
+
+
+const foodConversation=conversations.items.find(x=>x.id==='c_order_food');
+const foodQuestionIndex=foodConversation.turns.findIndex(x=>x.response_input);
+const foodAnswers=foodConversation.turns[foodQuestionIndex].response_input.accepted_answers;
+const foodServing=foodConversation.turns[foodQuestionIndex+1];
+assert.ok(foodServing.response_by_previous_answer,'food seller response must adapt to the learner\'s selected food');
+for(const answer of foodAnswers){
+ const key=String(answer.hanzi).normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'').toLowerCase();
+ const reply=foodServing.response_by_previous_answer[key];
+ assert.ok(reply&&reply.hanzi&&reply.pinyin&&reply.meaning&&reply.audio_text,'food choice must have a complete personalized seller response: '+answer.hanzi);
+ assert.ok(reply.hanzi.includes(answer.hanzi.replace(/^我想吃/u,'').replace(/。$/u,'')),'seller response must echo the selected food: '+answer.hanzi);
+}
+assert.match(engine,/response_by_previous_answer\?\.\[normalizeAnswer\(S\.responses\[i-1\]\?\.hanzi\)\]/,'dialogue transcript must select the response matching the previous learner answer');
+assert.match(engine,/S\.responses\[S\.turn-1\]\?\.hanzi/,'audio playback must use the personalized seller response when available');
+
