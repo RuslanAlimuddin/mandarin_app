@@ -1768,9 +1768,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "S + 给 + Pelaku + V + 补语",
-              "contoh": "钱包给小偷偷走了。",
-              "pinyin": "Qiánbāo gěi xiǎotōu tōu zǒu le.",
-              "terjemahan": "Dompet dicuri pencuri."
+              "contoh": "我的包给人拿走了。",
+              "pinyin": "Wǒ de bāo gěi rén ná zǒu le.",
+              "terjemahan": "Tas saya dibawa pergi orang."
             },
             {
               "jenis": "Negatif",
@@ -1790,9 +1790,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "S + 叫 + Pelaku + V",
-              "contoh": "我叫他骂了一顿。",
-              "pinyin": "Wǒ jiào tā mà le yí dùn.",
-              "terjemahan": "Saya dimarahi olehnya."
+              "contoh": "他叫老板批评了一顿。",
+              "pinyin": "Tā jiào lǎobǎn pīpíng le yí dùn.",
+              "terjemahan": "Dia dimarahi oleh bos."
             }
           ]
         },
@@ -1825,16 +1825,16 @@
             {
               "jenis": "Afirmatif",
               "pola": "S + 让 + O + V",
-              "contoh": "老师让我们做作业。",
-              "pinyin": "Lǎoshī ràng wǒmen zuò zuòyè.",
-              "terjemahan": "Guru menyuruh kami mengerjakan PR."
+              "contoh": "经理让技术员检查设备。",
+              "pinyin": "Jīnglǐ ràng jìshùyuán jiǎnchá shèbèi.",
+              "terjemahan": "Manajer menyuruh teknisi memeriksa peralatan."
             },
             {
               "jenis": "Negatif",
               "pola": "S + 不让 + O + V",
-              "contoh": "他不让我去。",
-              "pinyin": "Tā bù ràng wǒ qù.",
-              "terjemahan": "Dia tidak membiarkan saya pergi."
+              "contoh": "公司不让员工在这里抽烟。",
+              "pinyin": "Gōngsī bù ràng yuángōng zài zhèlǐ chōuyān.",
+              "terjemahan": "Perusahaan tidak mengizinkan karyawan merokok di sini."
             }
           ]
         },
@@ -1847,9 +1847,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "S + 叫 + O + V",
-              "contoh": "妈妈叫我回家吃饭。",
-              "pinyin": "Māma jiào wǒ huí jiā chīfàn.",
-              "terjemahan": "Ibu menyuruh saya pulang makan."
+              "contoh": "医生叫我多喝水。",
+              "pinyin": "Yīshēng jiào wǒ duō hē shuǐ.",
+              "terjemahan": "Dokter menyuruh saya lebih banyak minum air."
             }
           ]
         },
@@ -1862,9 +1862,9 @@
             {
               "jenis": "Afirmatif",
               "pola": "S + 使 + O + V",
-              "contoh": "这件事使我明白了。",
-              "pinyin": "Zhè jiàn shì shǐ wǒ míngbai le.",
-              "terjemahan": "Hal ini membuat saya mengerti."
+              "contoh": "这次事故使大家更加重视安全。",
+              "pinyin": "Zhè cì shìgù shǐ dàjiā gèngjiā zhòngshì ānquán.",
+              "terjemahan": "Kecelakaan ini membuat semua orang semakin memperhatikan keselamatan."
             },
             {
               "jenis": "Afirmatif",
