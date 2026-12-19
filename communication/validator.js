@@ -1,6 +1,6 @@
 (function(root){'use strict';
 function normalize(x){return String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase()}
-const measurePrefix=/^((?:一|两|二|三|四|五|六|七|八|九|十|几))(杯|瓶|碗|个|份|盒|罐|听|壶|盘|块|根|片|只|颗|袋|包)/u;
+const measurePrefix=/^((?:一|两|三|四|五|六|七|八|九|十|几))(杯|瓶|碗|个|份|盒|罐|听|壶|盘|块|根|片|只|颗|袋|包)/u;
 function stripMeasurePrefix(value){const match=value.match(measurePrefix);return {candidate:match?value.slice(match[0].length):value,classifier:match?match[2]:null}}
 function validateMultiLanguageSlot(suffix,categories,cfg){
  const parts=suffix.split('和');
