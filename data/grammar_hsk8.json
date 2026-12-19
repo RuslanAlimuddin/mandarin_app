@@ -56,9 +56,9 @@
             {
               "jenis": "Negatif",
               "pola": "没有 + Angka + 粒 + KB",
-              "contoh": "这粒种子保存了几十年，仍然能够发芽。",
-              "pinyin": "Zhè lì zhǒngzi bǎocún le jǐ shí nián, réngrán nénggòu fāyá.",
-              "terjemahan": "Biji ini telah disimpan selama puluhan tahun dan masih dapat berkecambah."
+              "contoh": "桌上没有一粒灰尘。",
+              "pinyin": "Zhuō shàng méiyǒu yì lì huīchén.",
+              "terjemahan": "Tidak ada sebutir debu pun di atas meja."
             }
           ]
         },
@@ -112,7 +112,7 @@
               "terjemahan": "Polisi mengumumkan dua informasi yang berkaitan dengan kasus tersebut."
             },
             {
-              "jenis": "Interogatif",
+              "jenis": "Afirmatif",
               "pola": "几 + 则 + KB + ?",
               "contoh": "这则消息在网上引起了广泛讨论。",
               "pinyin": "Zhè zé xiāoxi zài wǎngshàng yǐnqǐ le guǎngfàn tǎolùn.",
@@ -141,7 +141,7 @@
               "terjemahan": "Petugas memeriksa kabel setiap lampu."
             },
             {
-              "jenis": "Interogatif",
+              "jenis": "Afirmatif",
               "pola": "几 + 盏 + KB + ?",
               "contoh": "停电后，房间里只剩下一盏台灯。",
               "pinyin": "Tíngdiàn hòu, fángjiān lǐ zhǐ shèngxià yì zhǎn táidēng.",
@@ -199,7 +199,7 @@
               "terjemahan": "Perusahaan baru-baru ini menyelesaikan beberapa transaksi merger dan akuisisi besar."
             },
             {
-              "jenis": "Interogatif",
+              "jenis": "Afirmatif",
               "pola": "几 + 宗 + KB + ?",
               "contoh": "这宗交易涉及多家供应商。",
               "pinyin": "Zhè zōng jiāoyì shèjí duō jiā gōngyìngshāng.",
@@ -228,7 +228,7 @@
               "terjemahan": "Tempat wisata tersebut menerima lebih dari 500.000 kunjungan wisatawan tahun lalu."
             },
             {
-              "jenis": "Interogatif",
+              "jenis": "Afirmatif",
               "pola": "多少 + 人次 + ?",
               "contoh": "系统记录的是访问人次，而不是独立访客数。",
               "pinyin": "Xìtǒng jìlù de shì fǎngwèn réncì, ér bú shì dúlì fǎngkè shù.",
@@ -1760,7 +1760,7 @@
           "fungsi": "Mirip pola sebelumnya, dipakai untuk menekankan lewat perbandingan: kalau hal yang lebih mudah/kuat saja begitu, apalagi yang lebih sulit/lemah.",
           "table": [
             {
-              "jenis": "Deklaratif",
+              "jenis": "Interogatif",
               "pola": "Subjek1 + 尚且 + Predikat，（更）何况 + Subjek2",
               "contoh": "大人尚且觉得难，何况孩子呢？",
               "pinyin": "Dàrén shàngqiě juéde nán, hékuàng háizi ne?",
@@ -2040,7 +2040,7 @@
           "fungsi": "Ungkapan keheranan/menyangkal bahwa suatu reaksi berlebihan dibanding penyebabnya.",
           "table": [
             {
-              "jenis": "Deklaratif",
+              "jenis": "Interogatif",
               "pola": "何至于 + Klausa",
               "contoh": "不就是迟到了一次吗，何至于这么生气？",
               "pinyin": "Bú jiùshì chídàole yícì ma, hézhìyú zhème shēngqì?",
@@ -2130,7 +2130,7 @@
           "fungsi": "Menegur seseorang dengan menyoroti status/perannya yang seharusnya membuatnya bersikap lebih baik.",
           "table": [
             {
-              "jenis": "Deklaratif",
+              "jenis": "Interogatif",
               "pola": "你说你一个 + X，……",
               "contoh": "你说你一个大人，怎么还这么不懂事？",
               "pinyin": "Nǐ shuō nǐ yíge dàren, zěnme hái zhème bù dǒngshì?",
@@ -2175,7 +2175,7 @@
           "fungsi": "Bentuk sastra/formal untuk menyangkal kemungkinan sesuatu karena syarat dasarnya saja belum terpenuhi.",
           "table": [
             {
-              "jenis": "Deklaratif",
+              "jenis": "Interogatif",
               "pola": "谈何 + KB",
               "contoh": "连基本生活都保证不了，谈何理想？",
               "pinyin": "Lián jīběn shēnghuó dōu bǎozhèng bùliǎo, tánhé lǐxiǎng?",
