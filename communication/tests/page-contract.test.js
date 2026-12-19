@@ -60,6 +60,9 @@ assert.match(engine,/function writing\(\)/,'writing progression must exist');
 assert.match(engine,/SALIN HANZI/,'writing must include copy stage');
 assert.match(engine,/LENGKAPI HANZI/,'writing must include fill stage');
 assert.match(engine,/SUSUN KALIMAT/,'writing must include composition stage');
+assert.match(engine,/bukan latihan menulis tangan atau urutan guratan/,'typed writing scope must be explicit');
+assert.match(engine,/bukan urutan guratan tulisan tangan/,'copy task must not claim handwriting stroke-order assessment');
+assert.match(engine,/TULIS JAWABAN/,'composition stage must be labeled as writing a response, not sentence construction');
 
 assert.match(engine,/Latihan pendukung \(opsional\)/,'stage home must offer optional supporting skill practice');
 assert.match(engine,/nav\('listening',true\)/,'stage listening must retain the active curriculum stage');
