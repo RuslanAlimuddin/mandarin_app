@@ -12,7 +12,7 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Angka + 栋 + KB",
+              "pola": "Subjek + 有 + 多少 + 栋 + KB + ?",
               "contoh": "这栋办公楼共有二十八层。",
               "pinyin": "Zhè dòng bàngōnglóu gòng yǒu èrshíbā céng.",
               "terjemahan": "Gedung perkantoran ini memiliki 28 lantai."
@@ -113,7 +113,7 @@
             },
             {
               "jenis": "Afirmatif",
-              "pola": "几 + 则 + KB + ?",
+              "pola": "这 + 则 + KB + + 在/被 + 谓语",
               "contoh": "这则消息在网上引起了广泛讨论。",
               "pinyin": "Zhè zé xiāoxi zài wǎngshàng yǐnqǐ le guǎngfàn tǎolùn.",
               "terjemahan": "Berita ini memicu diskusi luas di internet."
@@ -142,7 +142,7 @@
             },
             {
               "jenis": "Afirmatif",
-              "pola": "几 + 盏 + KB + ?",
+              "pola": "Tempat + 只剩下 + 一盏 + KB",
               "contoh": "停电后，房间里只剩下一盏台灯。",
               "pinyin": "Tíngdiàn hòu, fángjiān lǐ zhǐ shèngxià yì zhǎn táidēng.",
               "terjemahan": "Setelah listrik padam, hanya tersisa sebuah lampu meja di dalam ruangan."
@@ -200,7 +200,7 @@
             },
             {
               "jenis": "Afirmatif",
-              "pola": "几 + 宗 + KB + ?",
+              "pola": "这 + 宗 + KB + + 谓语",
               "contoh": "这宗交易涉及多家供应商。",
               "pinyin": "Zhè zōng jiāoyì shèjí duō jiā gōngyìngshāng.",
               "terjemahan": "Transaksi ini melibatkan beberapa pemasok."
@@ -229,7 +229,7 @@
             },
             {
               "jenis": "Afirmatif",
-              "pola": "多少 + 人次 + ?",
+              "pola": "Subjek + 记录/统计 + 的是 + 人次",
               "contoh": "系统记录的是访问人次，而不是独立访客数。",
               "pinyin": "Xìtǒng jìlù de shì fǎngwèn réncì, ér bú shì dúlì fǎngkè shù.",
               "terjemahan": "Sistem mencatat jumlah kunjungan, bukan jumlah pengunjung unik."
