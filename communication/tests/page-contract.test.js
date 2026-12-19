@@ -54,3 +54,9 @@ assert.match(engine,/if\(S\.mode==='speaking'&&m!=='speaking'\)releaseSpeechPrac
 assert.match(engine,/Catatan: penilaian di atas adalah refleksi mandiri/,'self-assessment must not be represented as automatic pronunciation scoring');
 
 console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
+
+assert.match(html,/data-mode=\"writing\"/,'practice navigation must expose writing progression');
+assert.match(engine,/function writing\(\)/,'writing progression must exist');
+assert.match(engine,/SALIN HANZI/,'writing must include copy stage');
+assert.match(engine,/LENGKAPI HANZI/,'writing must include fill stage');
+assert.match(engine,/SUSUN KALIMAT/,'writing must include composition stage');
