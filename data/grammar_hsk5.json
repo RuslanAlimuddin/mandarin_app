@@ -70,9 +70,9 @@
             {
               "jenis": "Interogatif",
               "pola": "Subjek + 难免 + V + 吗?",
-              "contoh": "这难免会发生吗？",
-              "pinyin": "Zhè nánmiǎn huì fāshēng ma?",
-              "terjemahan": "Apakah ini mau tidak mau akan terjadi?"
+              "contoh": "这种情况难免会发生吗？",
+              "pinyin": "Zhè zhǒng qíngkuàng nánmiǎn huì fāshēng ma?",
+              "terjemahan": "Apakah kejadian seperti ini sulit dihindari?"
             },
             {
               "jenis": "Deklaratif",
@@ -84,9 +84,9 @@
             {
               "jenis": "Ekslamatif",
               "pola": "难免 + V + 啊！",
-              "contoh": "难免会这样啊！",
-              "pinyin": "Nánmiǎn huì zhèyàng a!",
-              "terjemahan": "Tidak terhindarkan akan seperti ini!"
+              "contoh": "这种情况难免会出现啊！",
+              "pinyin": "Zhè zhǒng qíngkuàng nánmiǎn huì chūxiàn a!",
+              "terjemahan": "Situasi seperti ini memang sulit dihindari!"
             }
           ]
         },
