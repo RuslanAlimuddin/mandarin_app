@@ -1178,7 +1178,39 @@
               "pinyin": "Xièxie!",
               "meaning": "Terima kasih!"
             }
-          ]
+          ],
+          "response_by_previous_answer": {
+            "我想吃米饭": {
+              "hanzi": "好的，米饭，请稍等！",
+              "pinyin": "Hǎo de, mǐfàn, qǐng shāo děng!",
+              "meaning": "Baik, nasi. Silakan tunggu sebentar.",
+              "audio_text": "好的，米饭，请稍等"
+            },
+            "我想吃面包": {
+              "hanzi": "好的，面包，请稍等！",
+              "pinyin": "Hǎo de, miànbāo, qǐng shāo děng!",
+              "meaning": "Baik, roti. Silakan tunggu sebentar.",
+              "audio_text": "好的，面包，请稍等"
+            },
+            "我想吃苹果": {
+              "hanzi": "好的，苹果，请稍等！",
+              "pinyin": "Hǎo de, píngguǒ, qǐng shāo děng!",
+              "meaning": "Baik, apel. Silakan tunggu sebentar.",
+              "audio_text": "好的，苹果，请稍等"
+            },
+            "我想吃面条": {
+              "hanzi": "好的，面条，请稍等！",
+              "pinyin": "Hǎo de, miàntiáo, qǐng shāo děng!",
+              "meaning": "Baik, mi. Silakan tunggu sebentar.",
+              "audio_text": "好的，面条，请稍等"
+            },
+            "我想吃饺子": {
+              "hanzi": "好的，饺子，请稍等！",
+              "pinyin": "Hǎo de, jiǎozi, qǐng shāo děng!",
+              "meaning": "Baik, pangsit. Silakan tunggu sebentar.",
+              "audio_text": "好的，饺子，请稍等"
+            }
+          }
         }
       ],
       "support_level": 1,
