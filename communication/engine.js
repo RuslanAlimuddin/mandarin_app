@@ -108,8 +108,8 @@ box.append(assessment,btn('Ungkapan berikutnya',()=>{releaseSpeechPractice();S.s
 root.append(box);
 }
 function writing(){
- section('Menulis','Latihan bertahap: salin Hanzi, lengkapi bagian yang hilang, lalu susun jawaban sendiri. Progres disimpan lokal; hasil latihan ini bukan penilaian tingkat kemahiran.');
- const stages=[{label:'1. Salin'},{label:'2. Lengkapi'},{label:'3. Susun kalimat'}];
+ section('Menulis','Latihan bertahap dengan mengetik Hanzi: salin ungkapan, lengkapi karakter yang hilang, lalu tulis jawaban sendiri. Ini bukan latihan menulis tangan atau urutan guratan. Progres disimpan lokal; hasil latihan ini bukan penilaian tingkat kemahiran.');
+ const stages=[{label:'1. Salin'},{label:'2. Lengkapi'},{label:'3. Tulis jawaban'}];
  const tabs=el('div','practice-actions');
  stages.forEach((s,i)=>tabs.append(btn(s.label,()=>{S.writeStage=i;S.writeIndex=0;writing()},'btn '+((S.writeStage||0)===i?'btn-primary':'btn-secondary'))));
  root.append(tabs);
@@ -117,7 +117,7 @@ function writing(){
  if(stageIndex===0){
   const pool=items('chunks');if(!pool.length){root.append(el('p','muted','Belum ada ungkapan untuk disalin.'),links());return}
   S.writeIndex=(S.writeIndex||0)%pool.length;const q=pool[S.writeIndex],box=el('article','exercise-card');
-  box.append(el('span','eyebrow','SALIN HANZI '+(S.writeIndex+1)+' / '+pool.length),el('strong','hanzi',q.hanzi),el('p','pinyin',q.pinyin),el('p','meaning',q.meaning),el('p','muted','Salin Hanzi di atas dengan memperhatikan urutan dan bentuk karakter.'));
+  box.append(el('span','eyebrow','SALIN HANZI '+(S.writeIndex+1)+' / '+pool.length),el('strong','hanzi',q.hanzi),el('p','pinyin',q.pinyin),el('p','meaning',q.meaning),el('p','muted','Ketik ulang Hanzi di atas dengan teliti. Latihan ini menguji pengenalan dan pengetikan karakter, bukan urutan guratan tulisan tangan.'));
   const input=el('input','answer-input');input.placeholder='Ketik ulang Hanzi di sini…';const fb=el('p','feedback','');
   box.append(input,btn('Periksa salinan',()=>{const ok=normalizeAnswer(input.value)===normalizeAnswer(q.hanzi);fb.textContent=ok?'Tepat. Salinan cocok dengan contoh.':'Belum sama. Periksa kembali setiap karakter dan tanda baca.';fb.className='feedback '+(ok?'correct':'incorrect');if(ok){progress['writing:copy:'+q.id]=true;save()}},'btn btn-primary'),fb);
   box.append(btn('Ungkapan berikutnya',()=>{S.writeIndex=(S.writeIndex+1)%pool.length;writing()},'btn btn-secondary'));root.append(box);
@@ -128,7 +128,7 @@ function writing(){
   box.append(input,btn('Periksa isian',()=>{const ok=normalizeAnswer(input.value)===normalizeAnswer(q.answer);fb.textContent=ok?'Benar. Karakter yang hilang tepat.':'Belum tepat. Coba perhatikan petunjuk dan makna kalimat.';fb.className='feedback '+(ok?'correct':'incorrect');if(ok){progress['writing:fill:'+q.id]=true;save()}},'btn btn-primary'),fb,btn('Soal berikutnya',()=>{S.writeIndex=(S.writeIndex+1)%qs.length;writing()},'btn btn-secondary'));root.append(box);
  }else{
   const ids=['d_name_1','d_want_1','d_want_2'];const ds=items('drills').filter(d=>ids.includes(d.id));if(!ds.length){root.append(el('p','muted','Materi susun kalimat belum tersedia.'),links());return}
-  S.writeIndex=(S.writeIndex||0)%ds.length;const q=ds[S.writeIndex],box=el('article','exercise-card');box.append(el('span','eyebrow','SUSUN KALIMAT '+(S.writeIndex+1)+' / '+ds.length),el('p','meaning',q.prompt_meaning),el('p','muted','Tulis jawaban Mandarin sendiri. Gunakan pola dan kosakata yang sudah dipelajari.'));
+  S.writeIndex=(S.writeIndex||0)%ds.length;const q=ds[S.writeIndex],box=el('article','exercise-card');box.append(el('span','eyebrow','TULIS JAWABAN '+(S.writeIndex+1)+' / '+ds.length),el('p','meaning',q.prompt_meaning),el('p','muted','Tulis jawaban Mandarin sendiri. Gunakan pola dan kosakata yang sudah dipelajari.'));
   const input=el('input','answer-input');input.placeholder='Tulis jawaban dalam Hanzi…';const fb=el('p','feedback','');
   box.append(input,btn('Periksa kalimat',()=>{const result=evaluateAnswer(q,input.value);fb.textContent=result.message;fb.className='feedback '+(result.status==='correct'?'correct':result.status==='needs_review'?'needs-review':'incorrect');if(result.status==='correct'){progress['writing:compose:'+q.id]=true;save()}},'btn btn-primary'),fb);
   const hint=el('p','hint',q.hint||'');hint.hidden=true;box.append(btn('Petunjuk',()=>hint.hidden=!hint.hidden,'text-btn'),hint,btn('Contoh jawaban',()=>{const ex=box.querySelector('.writing-example');if(ex){ex.hidden=!ex.hidden;return}const p=el('p','example-answer',q.expected_answers.map(a=>a.text).join(' / '));p.className='example-answer writing-example';box.append(p)},'text-btn'),btn('Soal berikutnya',()=>{S.writeIndex=(S.writeIndex+1)%ds.length;writing()},'btn btn-secondary'));root.append(box);
