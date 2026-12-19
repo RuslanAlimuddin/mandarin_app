@@ -73,6 +73,13 @@ assert.notEqual(semanticValidator.validateSemanticSlot({drill:drinkDrill,answer:
 const quantityDrill={validation:{prefixes:['我要','我想要','给我','我买','来'],min_quantity:1,max_quantity:99}};
 assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要二十斤'}).status,'correct','二十斤 remains valid');
 assert.notEqual(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要二斤'}).status,'correct','二斤 must not be accepted for the number two before 斤');
+assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要两斤'}).status,'correct','两斤 is the standard spoken form for two 斤');
+assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要两斤苹果'}).status,'correct','两斤苹果 must be accepted');
+assert.notEqual(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要01斤'}).status,'correct','quantity numbers must not contain leading zeroes');
+assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两块钱一斤'}).status,'correct','两块钱一斤 is a natural price expression');
+assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两块一斤'}).status,'correct','两块一斤 is a natural price expression');
+assert.notEqual(semanticValidator.validatePricePerUnit({drill:{},answer:'010元一斤'}).status,'correct','price numbers must not contain leading zeroes');
+
 
 console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
 
