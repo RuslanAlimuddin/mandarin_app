@@ -62,7 +62,9 @@ assert.match(engine,/LENGKAPI HANZI/,'writing must include fill stage');
 assert.match(engine,/SUSUN KALIMAT/,'writing must include composition stage');
 assert.match(engine,/bukan latihan menulis tangan atau urutan guratan/,'typed writing scope must be explicit');
 assert.match(engine,/bukan urutan guratan tulisan tangan/,'copy task must not claim handwriting stroke-order assessment');
-assert.match(engine,/TULIS JAWABAN/,'composition stage must be labeled as writing a response, not sentence construction');
+assert.match(engine,/TULIS RESPONS/,'composition stage must be labeled as writing a response');
+assert.match(engine,/const ds=items\('drills'\)\.filter\(d=>d\.id!=='d_name_2'\)/,'writing responses must follow drills available in the active curriculum stage, excluding the cloze-only item');
+assert.match(engine,/jangan hanya menyalin contoh/,'writing prompts must ask learners to produce their own response');
 
 assert.match(engine,/Latihan pendukung \(opsional\)/,'stage home must offer optional supporting skill practice');
 assert.match(engine,/nav\('listening',true\)/,'stage listening must retain the active curriculum stage');
