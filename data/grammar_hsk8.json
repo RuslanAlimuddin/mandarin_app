@@ -43,14 +43,14 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 粒 + KB",
               "contoh": "显微镜下还能看到一粒细小的沙子。",
-              "pinyin": "Xiǎnwēijìng xià hái néng kàn dào yī lì xìxiǎo de shāzi.",
+              "pinyin": "Xiǎnwēijìng xià hái néng kàn dào yí lì xìxiǎo de shāzi.",
               "terjemahan": "Di bawah mikroskop masih terlihat sebutir pasir yang sangat kecil."
             },
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 粒 + KB",
               "contoh": "请按说明服用，不要一次吞下好几粒药。",
-              "pinyin": "Qǐng àn shuōmíng fúyòng, búyào yīcì tūnxià hǎo jǐ lì yào.",
+              "pinyin": "Qǐng àn shuōmíng fúyòng, búyào yícì tūnxià hǎo jǐ lì yào.",
               "terjemahan": "Minumlah sesuai petunjuk; jangan menelan beberapa butir obat sekaligus."
             },
             {
@@ -66,13 +66,13 @@
           "id": "hsk8-1.3",
           "number": "1.3",
           "title": "枚 (méi) - Untuk Benda Kecil/Pipih",
-          "fungsi": "Untuk benda kecil yang pipih atau berbentuk koin .",
+          "fungsi": "Untuk benda kecil yang pipih atau berbentuk koin.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 枚 + KB",
               "contoh": "考古人员发现了一枚古代铜钱。",
-              "pinyin": "Kǎogǔ rényuán fāxiàn le yī méi gǔdài tóngqián.",
+              "pinyin": "Kǎogǔ rényuán fāxiàn le yì méi gǔdài tóngqián.",
               "terjemahan": "Para arkeolog menemukan sekeping uang logam kuno."
             },
             {
@@ -86,7 +86,7 @@
               "jenis": "Deklaratif",
               "pola": "Subjek + 有 + Angka + 枚 + KB",
               "contoh": "参赛者胸前别着一枚金属徽章。",
-              "pinyin": "Cānsàizhě xiōngqián biézhe yī méi jīnshǔ huīzhāng.",
+              "pinyin": "Cānsàizhě xiōngqián biézhe yì méi jīnshǔ huīzhāng.",
               "terjemahan": "Para peserta mengenakan sebuah lencana logam di dada."
             }
           ]
@@ -95,13 +95,13 @@
           "id": "hsk8-1.4",
           "number": "1.4",
           "title": "则 (zé) - Untuk Berita/Cerita",
-          "fungsi": "Untuk berita, cerita pendek, atau pengumuman .",
+          "fungsi": "Untuk berita, cerita pendek, atau pengumuman.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 则 + KB",
               "contoh": "网站刚刚发布了一则重要公告。",
-              "pinyin": "Wǎngzhàn gānggāng fābù le yī zé zhòngyào gōnggào.",
+              "pinyin": "Wǎngzhàn gānggāng fābù le yì zé zhòngyào gōnggào.",
               "terjemahan": "Situs web baru saja menerbitkan sebuah pengumuman penting."
             },
             {
@@ -130,7 +130,7 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 盏 + KB",
               "contoh": "走廊尽头还亮着一盏应急灯。",
-              "pinyin": "Zǒuláng jìntóu hái liàngzhe yī zhǎn yìngjí dēng.",
+              "pinyin": "Zǒuláng jìntóu hái liàngzhe yì zhǎn yìngjí dēng.",
               "terjemahan": "Di ujung koridor masih menyala sebuah lampu darurat."
             },
             {
@@ -144,7 +144,7 @@
               "jenis": "Interogatif",
               "pola": "几 + 盏 + KB + ?",
               "contoh": "停电后，房间里只剩下一盏台灯。",
-              "pinyin": "Tíngdiàn hòu, fángjiān lǐ zhǐ shèngxià yī zhǎn táidēng.",
+              "pinyin": "Tíngdiàn hòu, fángjiān lǐ zhǐ shèngxià yì zhǎn táidēng.",
               "terjemahan": "Setelah listrik padam, hanya tersisa sebuah lampu meja di dalam ruangan."
             }
           ]
@@ -246,7 +246,7 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 份 + KB",
               "contoh": "一份报告",
-              "pinyin": "Yī fèn bàogào",
+              "pinyin": "Yí fèn bàogào",
               "terjemahan": "Satu laporan"
             },
             {
@@ -260,7 +260,7 @@
               "jenis": "Deklaratif",
               "pola": "Subjek + V + 了 + Angka + 份 + KB",
               "contoh": "他买了一份报纸。",
-              "pinyin": "Tā mǎi le yī fèn bàozhǐ.",
+              "pinyin": "Tā mǎi le yí fèn bàozhǐ.",
               "terjemahan": "Dia membeli satu eksemplar koran."
             }
           ]
@@ -274,14 +274,14 @@
           "id": "hsk8-2.1",
           "number": "2.1",
           "title": "多半 (duōbàn) - Kemungkinan Besar",
-          "fungsi": "Menyatakan \"kemungkinan besar\" atau \"sebagian besar\" .",
+          "fungsi": "Menyatakan \"kemungkinan besar\" atau \"sebagian besar\".",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "多半 + Verb",
               "contoh": "她多半会来的。",
               "pinyin": "Tā duōbàn huì lái de.",
-              "terjemahan": "Dia kemungkinan besar akan datang ."
+              "terjemahan": "Dia kemungkinan besar akan datang."
             },
             {
               "jenis": "Deklaratif",
@@ -302,14 +302,14 @@
               "jenis": "Afirmatif",
               "pola": "稍微 + Adj/Verb",
               "contoh": "稍微好一点",
-              "pinyin": "Shāowēi hǎo yī diǎn",
+              "pinyin": "Shāowēi hǎo yì diǎn",
               "terjemahan": "Sedikit lebih baik"
             },
             {
               "jenis": "Afirmatif",
               "pola": "稍微 + Adj/Verb",
               "contoh": "气温稍微升高了一些。",
-              "pinyin": "Qìwēn shāowēi shēnggāo le yīxiē.",
+              "pinyin": "Qìwēn shāowēi shēnggāo le yìxiē.",
               "terjemahan": "Suhu sedikit naik."
             },
             {
@@ -325,7 +325,7 @@
           "id": "hsk8-2.3",
           "number": "2.3",
           "title": "始终 (shǐzhōng) - Sepanjang Waktu",
-          "fungsi": "Menyatakan konsistensi dari awal hingga akhir .",
+          "fungsi": "Menyatakan konsistensi dari awal hingga akhir.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -353,28 +353,28 @@
         {
           "id": "hsk8-2.4",
           "number": "2.4",
-          "title": "一连 (yīlián) - Berturut-turut",
-          "fungsi": "Menyatakan \"berturut-turut\" untuk tindakan yang berurutan .",
+          "title": "一连 (yìlián) - Berturut-turut",
+          "fungsi": "Menyatakan \"berturut-turut\" untuk tindakan yang berurutan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一连 + 数量 + 时间 + Verb",
               "contoh": "施工队一连工作了十几个小时，终于完成了抢修。",
-              "pinyin": "Shīgōngduì yīlián gōngzuò le shí jǐ ge xiǎoshí, zhōngyú wánchéng le qiǎngxiū.",
+              "pinyin": "Shīgōngduì yìlián gōngzuò le shí jǐ ge xiǎoshí, zhōngyú wánchéng le qiǎngxiū.",
               "terjemahan": "Tim konstruksi bekerja belasan jam berturut-turut dan akhirnya menyelesaikan perbaikan darurat."
             },
             {
               "jenis": "Afirmatif",
               "pola": "一连 + 数量 + Verb",
               "contoh": "他一连三次申请调岗，都没有得到答复。",
-              "pinyin": "Tā yīlián sān cì shēnqǐng diàogǎng, dōu méiyǒu dédào dáfù.",
+              "pinyin": "Tā yìlián sān cì shēnqǐng diàogǎng, dōu méiyǒu dédào dáfù.",
               "terjemahan": "Dia mengajukan permohonan pindah posisi tiga kali berturut-turut, tetapi tidak mendapat jawaban."
             },
             {
               "jenis": "Deklaratif",
               "pola": "Subjek + 一连 + 数量 + Verb",
               "contoh": "设备故障频发，生产线一连停了两天。",
-              "pinyin": "Shèbèi gùzhàng pínfā, shēngchǎnxiàn yīlián tíng le liǎng tiān.",
+              "pinyin": "Shèbèi gùzhàng pínfā, shēngchǎnxiàn yìlián tíng le liǎng tiān.",
               "terjemahan": "Peralatan sering mengalami gangguan sehingga lini produksi berhenti selama dua hari berturut-turut."
             }
           ]
@@ -383,20 +383,20 @@
           "id": "hsk8-2.5",
           "number": "2.5",
           "title": "再三 (zàisān) - Berulang Kali",
-          "fungsi": "Menyatakan \"berulang kali\" untuk penekanan .",
+          "fungsi": "Menyatakan \"berulang kali\" untuk penekanan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "再三 + Verb",
               "contoh": "他再三解释，妈妈也不相信。",
               "pinyin": "Tā zàisān jiěshì, māma yě bù xiāngxìn.",
-              "terjemahan": "Dia berulang kali menjelaskan, tetapi ibunya tidak percaya ."
+              "terjemahan": "Dia berulang kali menjelaskan, tetapi ibunya tidak percaya."
             },
             {
               "jenis": "Negatif",
               "pola": "不 + 再三 + Verb",
               "contoh": "不必再三道歉",
-              "pinyin": "Bùbì zàisān dàoqiàn",
+              "pinyin": "Búbì zàisān dàoqiàn",
               "terjemahan": "Tidak perlu berulang kali minta maaf"
             }
           ]
@@ -405,7 +405,7 @@
           "id": "hsk8-2.6",
           "number": "2.6",
           "title": "万万 (wànwàn) - Pasti (Negasi Kuat)",
-          "fungsi": "Menyatakan negasi atau perintah yang sangat kuat .",
+          "fungsi": "Menyatakan negasi atau perintah yang sangat kuat.",
           "table": [
             {
               "jenis": "Negatif",
@@ -427,7 +427,7 @@
           "id": "hsk8-2.7",
           "number": "2.7",
           "title": "反正 (fǎnzhèng) - Bagaimanapun",
-          "fungsi": "Menyatakan \"bagaimanapun\" atau \"pokoknya\" .",
+          "fungsi": "Menyatakan \"bagaimanapun\" atau \"pokoknya\".",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -449,14 +449,14 @@
           "id": "hsk8-2.8",
           "number": "2.8",
           "title": "几乎 (jīhū) - Hampir",
-          "fungsi": "Menyatakan \"hampir\" (90%+) .",
+          "fungsi": "Menyatakan \"hampir\" (90%+).",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "几乎 + Verb/Adj",
               "contoh": "全班同学几乎都参加了这次活动。",
               "pinyin": "Quánbān tóngxué jīhū dōu cānjiā le zhè cì huódòng.",
-              "terjemahan": "Hampir semua siswa di kelas berpartisipasi dalam kegiatan ini ."
+              "terjemahan": "Hampir semua siswa di kelas berpartisipasi dalam kegiatan ini."
             },
             {
               "jenis": "Negatif",
@@ -471,14 +471,14 @@
           "id": "hsk8-2.9",
           "number": "2.9",
           "title": "反而 (fǎn'ér) - Malah",
-          "fungsi": "Menyatakan hasil yang bertentangan dengan harapan .",
+          "fungsi": "Menyatakan hasil yang bertentangan dengan harapan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "反而 + Verb",
               "contoh": "雨不但没停，反而下得更大了。",
-              "pinyin": "Yǔ bùdàn méi tíng, fǎn'ér xià de gèng dà le.",
-              "terjemahan": "Hujan bukan hanya tidak berhenti, malah semakin deras ."
+              "pinyin": "Yǔ búdàn méi tíng, fǎn'ér xià de gèng dà le.",
+              "terjemahan": "Hujan bukan hanya tidak berhenti, malah semakin deras."
             },
             {
               "jenis": "Deklaratif",
@@ -493,14 +493,14 @@
           "id": "hsk8-2.10",
           "number": "2.10",
           "title": "却 (què) - Tetapi (Kontras)",
-          "fungsi": "Menyatakan kontras atau perbedaan .",
+          "fungsi": "Menyatakan kontras atau perbedaan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Subjek + 却 + Verb",
               "contoh": "他的学历不高，经验却很丰富。",
               "pinyin": "Tā de xuélì bù gāo, jīngyàn què hěn fēngfù.",
-              "terjemahan": "Pendidikannya tidak tinggi, tetapi pengalamannya sangat kaya ."
+              "terjemahan": "Pendidikannya tidak tinggi, tetapi pengalamannya sangat kaya."
             },
             {
               "jenis": "Deklaratif",
@@ -515,14 +515,14 @@
           "id": "hsk8-2.11",
           "number": "2.11",
           "title": "原来 (yuánlái) - Ternyata",
-          "fungsi": "Menyatakan penemuan fakta yang sebelumnya tidak diketahui .",
+          "fungsi": "Menyatakan penemuan fakta yang sebelumnya tidak diketahui.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "原来 + Verb",
               "contoh": "我很久没见到他了，原来他回国了。",
               "pinyin": "Wǒ hěn jiǔ méi jiàndào tā le, yuánlái tā huíguó le.",
-              "terjemahan": "Saya sudah lama tidak melihatnya, ternyata dia sudah pulang ke negaranya ."
+              "terjemahan": "Saya sudah lama tidak melihatnya, ternyata dia sudah pulang ke negaranya."
             },
             {
               "jenis": "Deklaratif",
@@ -537,7 +537,7 @@
           "id": "hsk8-2.12",
           "number": "2.12",
           "title": "竟然 / 居然 (jìngrán / jūrán) - Ternyata (Tak Terduga)",
-          "fungsi": "Menyatakan keterkejutan atas fakta yang tidak terduga .",
+          "fungsi": "Menyatakan keterkejutan atas fakta yang tidak terduga.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -566,7 +566,7 @@
           "id": "hsk8-2.13",
           "number": "2.13",
           "title": "仍旧 / 依旧 (réngjiù / yījiù) - Masih",
-          "fungsi": "Menyatakan \"masih\" (formal) .",
+          "fungsi": "Menyatakan \"masih\" (formal).",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -579,7 +579,7 @@
               "jenis": "Afirmatif",
               "pola": "依旧 + Verb",
               "contoh": "一切依旧。",
-              "pinyin": "Yīqiè yījiù.",
+              "pinyin": "Yíqiè yījiù.",
               "terjemahan": "Semuanya masih sama."
             }
           ]
@@ -610,7 +610,7 @@
           "id": "hsk8-2.15",
           "number": "2.15",
           "title": "悄悄 (qiāoqiāo) - Diam-diam",
-          "fungsi": "Menyatakan \"diam-diam\" .",
+          "fungsi": "Menyatakan \"diam-diam\".",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -669,7 +669,7 @@
           "id": "hsk8-2.18",
           "number": "2.18",
           "title": "到底 (dàodǐ) - Akhirnya/Sebenarnya",
-          "fungsi": "Menekankan pertanyaan atau menunjukkan bahwa sesuatu akhirnya terjadi .",
+          "fungsi": "Menekankan pertanyaan atau menunjukkan bahwa sesuatu akhirnya terjadi.",
           "table": [
             {
               "jenis": "Interogatif",
@@ -740,21 +740,21 @@
           "id": "hsk8-3.1",
           "number": "3.1",
           "title": "于 (yú) - Di/Pada/Dari (Formal)",
-          "fungsi": "Bentuk formal dari \"在/从\" untuk waktu dan tempat .",
+          "fungsi": "Bentuk formal dari \"在/从\" untuk waktu dan tempat.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "于 + Waktu/Tempat",
               "contoh": "他出生于1949年。",
               "pinyin": "Tā chūshēng yú 1949 nián.",
-              "terjemahan": "Dia lahir pada tahun 1949 ."
+              "terjemahan": "Dia lahir pada tahun 1949."
             },
             {
               "jenis": "Afirmatif",
               "pola": "于 + Waktu/Tempat",
               "contoh": "我毕业于北京大学。",
               "pinyin": "Wǒ bìyè yú Běijīng dàxué.",
-              "terjemahan": "Saya lulus dari Universitas Beijing ."
+              "terjemahan": "Saya lulus dari Universitas Beijing."
             },
             {
               "jenis": "Afirmatif",
@@ -769,21 +769,21 @@
           "id": "hsk8-3.2",
           "number": "3.2",
           "title": "由 (yóu) - Oleh/Dari (Formal)",
-          "fungsi": "Menunjukkan pelaku atau asal .",
+          "fungsi": "Menunjukkan pelaku atau asal.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "由 + Pelaku + Verb",
               "contoh": "这件事由小李负责安排。",
               "pinyin": "Zhè jiàn shì yóu xiǎo Lǐ fùzé ānpái.",
-              "terjemahan": "Hal ini diatur oleh Xiao Li ."
+              "terjemahan": "Hal ini diatur oleh Xiao Li."
             },
             {
               "jenis": "Afirmatif",
               "pola": "由 + 组成/构成",
               "contoh": "水是由氢和氧化合而成的。",
               "pinyin": "Shuǐ shì yóu qīng hé yǎng huàhé ér chéng de.",
-              "terjemahan": "Air terbentuk dari hidrogen dan oksigen ."
+              "terjemahan": "Air terbentuk dari hidrogen dan oksigen."
             },
             {
               "jenis": "Negatif",
@@ -805,28 +805,28 @@
           "id": "hsk8-3.3",
           "number": "3.3",
           "title": "以 (yǐ) - Dengan/Berdasarkan (Formal)",
-          "fungsi": "Menunjukkan cara atau dasar .",
+          "fungsi": "Menunjukkan cara atau dasar.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "以 + Dasar + Verb",
               "contoh": "我们要以最高标准要求运动员。",
               "pinyin": "Wǒmen yào yǐ zuìgāo biāozhǔn yāoqiú yùndòngyuán.",
-              "terjemahan": "Kita harus menuntut atlet dengan standar tertinggi ."
+              "terjemahan": "Kita harus menuntut atlet dengan standar tertinggi."
             },
             {
               "jenis": "Afirmatif",
               "pola": "以 + 比分",
               "contoh": "中国队以三比一战胜了日本队。",
               "pinyin": "Zhōngguó duì yǐ sān bǐ yī zhànshèng le Rìběn duì.",
-              "terjemahan": "Tim China mengalahkan tim Jepang dengan skor 3:1 ."
+              "terjemahan": "Tim China mengalahkan tim Jepang dengan skor 3:1."
             },
             {
               "jenis": "Afirmatif",
               "pola": "以...为...",
               "contoh": "这次的展览是以环境保护为主题的。",
               "pinyin": "Zhè cì de zhǎnlǎn shì yǐ huánjìng bǎohù wéi zhǔtí de.",
-              "terjemahan": "Pameran ini bertemakan perlindungan lingkungan ."
+              "terjemahan": "Pameran ini bertemakan perlindungan lingkungan."
             }
           ]
         },
@@ -834,21 +834,21 @@
           "id": "hsk8-3.4",
           "number": "3.4",
           "title": "自 (zì) - Dari (Formal)",
-          "fungsi": "Bentuk formal dari \"从\" untuk asal .",
+          "fungsi": "Bentuk formal dari \"从\" untuk asal.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "自 + Tempat/Waktu",
               "contoh": "自大学毕业后，小王一直在找工作。",
               "pinyin": "Zì dàxué bìyè hòu, xiǎo Wáng yīzhí zài zhǎo gōngzuò.",
-              "terjemahan": "Setelah lulus universitas, Xiao Wang terus mencari pekerjaan ."
+              "terjemahan": "Setelah lulus universitas, Xiao Wang terus mencari pekerjaan."
             },
             {
               "jenis": "Afirmatif",
               "pola": "来自 + Tempat",
               "contoh": "我们班的同学来自5个国家。",
               "pinyin": "Wǒmen bān de tóngxué láizì 5 gè guójiā.",
-              "terjemahan": "Teman sekelas kami berasal dari 5 negara ."
+              "terjemahan": "Teman sekelas kami berasal dari 5 negara."
             }
           ]
         },
@@ -856,21 +856,21 @@
           "id": "hsk8-3.5",
           "number": "3.5",
           "title": "向 (xiàng) - Kepada/Menuju",
-          "fungsi": "Menunjukkan arah atau penerima .",
+          "fungsi": "Menunjukkan arah atau penerima.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "向 + Penerima/Arah + Verb",
               "contoh": "我们详细地向老师介绍了那里的情况。",
               "pinyin": "Wǒmen xiángxì de xiàng lǎoshī jièshào le nàlǐ de qíngkuàng.",
-              "terjemahan": "Kami menjelaskan situasi di sana secara detail kepada guru ."
+              "terjemahan": "Kami menjelaskan situasi di sana secara detail kepada guru."
             },
             {
               "jenis": "Afirmatif",
               "pola": "V + 向 + Arah",
               "contoh": "小鸟自由地飞向了天空。",
               "pinyin": "Xiǎoniǎo zìyóu de fēi xiàng le tiānkōng.",
-              "terjemahan": "Burung kecil terbang bebas menuju langit ."
+              "terjemahan": "Burung kecil terbang bebas menuju langit."
             }
           ]
         },
@@ -878,14 +878,14 @@
           "id": "hsk8-3.6",
           "number": "3.6",
           "title": "按照 (ànzhào) - Sesuai Dengan",
-          "fungsi": "Menunjukkan kepatuhan terhadap aturan/standar .",
+          "fungsi": "Menunjukkan kepatuhan terhadap aturan/standar.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "按照 + Aturan/Standar + V",
               "contoh": "按照年龄分组锻炼。",
               "pinyin": "Ànzhào niánlíng fēnzǔ duànliàn.",
-              "terjemahan": "Berlatih dalam kelompok sesuai usia ."
+              "terjemahan": "Berlatih dalam kelompok sesuai usia."
             },
             {
               "jenis": "Imperatif",
@@ -907,14 +907,14 @@
           "id": "hsk8-3.7",
           "number": "3.7",
           "title": "凭 (píng) - Berdasarkan/Mengandalkan",
-          "fungsi": "Menunjukkan dasar atau landasan .",
+          "fungsi": "Menunjukkan dasar atau landasan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "凭 + Dasar + V",
               "contoh": "他凭自己的努力考上了北京大学。",
               "pinyin": "Tā píng zìjǐ de nǔlì kǎo shàng le Běijīng dàxué.",
-              "terjemahan": "Dia berdasarkan usahanya sendiri lulus ke Universitas Beijing ."
+              "terjemahan": "Berkat usahanya sendiri, dia berhasil diterima di Universitas Beijing."
             },
             {
               "jenis": "Interogatif",
@@ -966,7 +966,7 @@
           "id": "hsk8-3.10",
           "number": "3.10",
           "title": "为 (wèi) - Untuk/Demi",
-          "fungsi": "Menunjukkan tujuan .",
+          "fungsi": "Menunjukkan tujuan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -993,14 +993,14 @@
           "id": "hsk8-4.1",
           "number": "4.1",
           "title": "既然...就... (jìrán...jiù...) - Karena...maka...",
-          "fungsi": "Menyatakan sebab-akibat dengan alasan yang jelas .",
+          "fungsi": "Menyatakan sebab-akibat dengan alasan yang jelas.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "既然 + Sebab + 就 + Hasil",
               "contoh": "你既然决定要去留学，就别再犹豫了。",
               "pinyin": "Jìrán nǐ juédìng yào qù liúxué, jiù bié zài yóuyù le.",
-              "terjemahan": "Karena kamu sudah memutuskan pergi belajar di luar negeri, jangan ragu lagi ."
+              "terjemahan": "Karena kamu sudah memutuskan pergi belajar di luar negeri, jangan ragu lagi."
             },
             {
               "jenis": "Afirmatif",
@@ -1022,7 +1022,7 @@
           "id": "hsk8-4.2",
           "number": "4.2",
           "title": "非但...反而... (fēidàn...fǎn'ér...) - Bukan hanya...malah...",
-          "fungsi": "Menyatakan kontras antara harapan dan kenyataan .",
+          "fungsi": "Menyatakan kontras antara harapan dan kenyataan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1044,14 +1044,14 @@
           "id": "hsk8-4.3",
           "number": "4.3",
           "title": "即使...也... (jíshǐ...yě...) - Bahkan jika...tetap...",
-          "fungsi": "Menyatakan kondisi hipotetis yang kuat .",
+          "fungsi": "Menyatakan kondisi hipotetis yang kuat.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "即使 + Kondisi + 也 + Hasil",
               "contoh": "即使很难，我也要试一试。",
-              "pinyin": "Jíshǐ hěn nán, wǒ yě yào shì yī shì.",
-              "terjemahan": "Bahkan jika sangat sulit, saya tetap ingin mencoba ."
+              "pinyin": "Jíshǐ hěn nán, wǒ yě yào shì yi shì.",
+              "terjemahan": "Bahkan jika sangat sulit, saya tetap ingin mencoba."
             },
             {
               "jenis": "Afirmatif",
@@ -1073,7 +1073,7 @@
           "id": "hsk8-4.4",
           "number": "4.4",
           "title": "除非...否则/不然... (chúfēi...fǒuzé/bùrán...) - Kecuali...jika tidak...",
-          "fungsi": "Menyatakan kondisi yang diperlukan agar hasil terjadi .",
+          "fungsi": "Menyatakan kondisi yang diperlukan agar hasil terjadi.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1095,14 +1095,14 @@
           "id": "hsk8-4.5",
           "number": "4.5",
           "title": "不是...而是... (bùshì...érshì...) - Bukan...melainkan...",
-          "fungsi": "Menyatakan koreksi atau kontras .",
+          "fungsi": "Menyatakan koreksi atau kontras.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "不是 + A + 而是 + B",
               "contoh": "她不是韩国人，而是日本人。",
               "pinyin": "Tā bú shì Hánguó rén, ér shì Rìběn rén.",
-              "terjemahan": "Dia bukan orang Korea, melainkan orang Jepang ."
+              "terjemahan": "Dia bukan orang Korea, melainkan orang Jepang."
             },
             {
               "jenis": "Afirmatif",
@@ -1117,14 +1117,14 @@
           "id": "hsk8-4.6",
           "number": "4.6",
           "title": "不是...就是... (bùshì...jiùshì...) - Entah...atau...",
-          "fungsi": "Menyatakan pilihan antara dua hal .",
+          "fungsi": "Menyatakan pilihan antara dua hal.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "不是 + A + 就是 + B",
               "contoh": "这次出差不是小王去，就是小李去。",
               "pinyin": "Zhè cì chūchāi bú shì xiǎo Wáng qù, jiù shì xiǎo Lǐ qù.",
-              "terjemahan": "Perjalanan dinas ini entah Xiao Wang pergi, atau Xiao Li pergi ."
+              "terjemahan": "Untuk perjalanan dinas kali ini, yang berangkat adalah Xiao Wang atau Xiao Li."
             }
           ]
         },
@@ -1132,14 +1132,14 @@
           "id": "hsk8-4.7",
           "number": "4.7",
           "title": "与其...不如... (yǔqí...bùrú...) - Lebih baik...daripada...",
-          "fungsi": "Menyatakan preferensi .",
+          "fungsi": "Menyatakan preferensi.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "与其 + A + 不如 + B",
               "contoh": "与其看这样的电影，不如回家睡觉。",
               "pinyin": "Yǔqí kàn zhèyàng de diànyǐng, bùrú huí jiā shuìjiào.",
-              "terjemahan": "Lebih baik pulang tidur daripada nonton film seperti ini ."
+              "terjemahan": "Lebih baik pulang tidur daripada nonton film seperti ini."
             },
             {
               "jenis": "Afirmatif",
@@ -1154,7 +1154,7 @@
           "id": "hsk8-4.8",
           "number": "4.8",
           "title": "不论/无论...都/也... (bùlùn/wúlùn...dōu/yě...) - Tidak peduli...tetap...",
-          "fungsi": "Menyatakan tidak peduli dengan kondisi, hasil tetap sama .",
+          "fungsi": "Menyatakan tidak peduli dengan kondisi, hasil tetap sama.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1176,7 +1176,7 @@
           "id": "hsk8-4.9",
           "number": "4.9",
           "title": "以免 (yǐmiǎn) - Agar Tidak",
-          "fungsi": "Menyatakan \"agar tidak\" untuk menghindari akibat negatif .",
+          "fungsi": "Menyatakan \"agar tidak\" untuk menghindari akibat negatif.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1486,7 +1486,7 @@
               "pola": "Subjek + 被 + Pelaku + V + 补语",
               "contoh": "书被小王借走了。",
               "pinyin": "Shū bèi xiǎo Wáng jiè zǒu le.",
-              "terjemahan": "Buku dipinjam oleh Xiao Wang ."
+              "terjemahan": "Buku dipinjam oleh Xiao Wang."
             },
             {
               "jenis": "Afirmatif",
