@@ -315,6 +315,14 @@
       display: block;
     }
 
+    .gr-comprehension{background:var(--bg-card);border:1px solid var(--border-gold);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:12px}
+    .gr-comprehension h2{margin:0;font-size:1rem;color:var(--text-main)}
+    .gr-question{border-top:1px solid var(--border);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+    .gr-question p{margin:0;color:var(--text-main);font-size:.9rem;line-height:1.6}
+    .gr-option{display:flex;gap:8px;color:var(--text-dim);font-size:.84rem;cursor:pointer}
+    .gr-question-feedback,.gr-comprehension-note{font-size:.78rem;color:var(--text-muted);line-height:1.5}
+    .gr-comprehension-result{display:none;padding:12px;background:var(--bg-card2);border-radius:var(--radius);font-size:.84rem}
+    .gr-comprehension-result.visible{display:block}
     /* ── Upload modal ────────────────────────────────────── */
     .gr-modal-backdrop {
       display: none;
@@ -738,6 +746,32 @@ function tokenizePassage(text, glossary) {
   return tokens;
 }
 
+const GR_COMPREHENSION={
+hsk1_01:[{q:'王明几点起床？',o:['六点','七点','八点'],a:1,e:'Ia bangun pukul tujuh (我每天七点起床)。'}],
+hsk2_01:[{q:'叙述者打算和谁去公园？',o:['家人','朋友','同事'],a:1,e:'Ia berencana pergi bersama teman (和朋友一起)。'}],
+hsk3_01:[{q:'叙述者上个月去北京做什么？',o:['工作','旅游','学习'],a:1,e:'Ia pergi ke Beijing untuk berwisata (去北京旅游)。'}],
+hsk4_01:[{q:'专家建议人们即使很忙也应该做什么？',o:['抽时间运动和休息','延长工作时间','停止所有活动'],a:0,e:'Ahli menyarankan menyisihkan waktu untuk olahraga, istirahat, atau kegiatan yang disukai.'}],
+hsk5_01:[{q:'共享经济让用户怎样使用物品？',o:['必须购买','通过应用租用','只可免费领取'],a:1,e:'Pengguna dapat menyewa barang melalui aplikasi tanpa menanggung biaya pembelian dan perawatan.'}],
+hsk6_01:[{q:'作者认为文化传承不应该意味着什么？',o:['一成不变地复刻过去','理解文化核心','结合现代审美'],a:0,e:'Pelestarian bukan menyalin masa lalu secara kaku; budaya perlu dipahami dan dihidupkan kembali.'}],
+hsk7_01:[{q:'功利主义教育观忽略了什么？',o:['升学率','人格塑造与独立思考','就业前景'],a:1,e:'Penulis menekankan karakter, pemikiran mandiri, dan rasa ingin tahu sepanjang hayat.'}],
+tema_tekstilfashion_hsk8:[{q:'快时尚会造成哪些环境问题？',o:['耗水、废水、纺织垃圾和碳排放','只增加噪音','没有环境影响'],a:0,e:'Teks menyebut konsumsi air, limbah pewarnaan, sampah tekstil, dan emisi karbon.'}],
+kebijakan_publik_hsk9:[{q:'作者建议怎样权衡城市更新中的不同利益？',o:['秘密决定','只考虑效率','多方参与并保持信息透明'],a:2,e:'Teks mengusulkan mekanisme konsultasi dengan partisipasi luas dan transparansi.'}]
+};
+function renderComprehension(p){
+ const qs=GR_COMPREHENSION[p.id];if(!qs)return '';
+ return '<section class="gr-comprehension"><h2>🧠 Uji Pemahaman Bacaan</h2><p class="gr-comprehension-note">Jawab berdasarkan isi bacaan sebelum membuka terjemahan.</p>'+
+ qs.map((q,i)=>'<div class="gr-question"><p><strong>'+(i+1)+'.</strong> '+escHtml(q.q)+'</p>'+
+ q.o.map((v,j)=>'<label class="gr-option"><input type="radio" name="gr-cq-'+i+'" value="'+j+'"> '+escHtml(v)+'</label>').join('')+
+ '<div class="gr-question-feedback" id="gr-cf-'+i+'"></div></div>').join('')+
+ '<button class="gr-btn" onclick="checkComprehension()">Periksa Jawaban</button><div class="gr-comprehension-result" id="gr-cr" aria-live="polite"></div></section>';
+}
+function checkComprehension(){
+ const qs=GR_COMPREHENSION[GR.activePassage&&GR.activePassage.id];if(!qs)return;
+ let score=0,answered=0;
+ qs.forEach((q,i)=>{const v=document.querySelector('input[name="gr-cq-'+i+'"]:checked');const f=document.getElementById('gr-cf-'+i);
+ if(!v){f.textContent='Belum dijawab.';return;}answered++;const ok=Number(v.value)===q.a;if(ok)score++;f.textContent=(ok?'✓ Benar. ':'✗ Belum tepat. ')+q.e;});
+ const r=document.getElementById('gr-cr');r.textContent=answered<qs.length?'Dijawab '+answered+'/'+qs.length+'. Skor sementara '+score+'/'+qs.length+'.':'Hasil: '+score+'/'+qs.length+' benar.';r.classList.add('visible');
+}
 /* ── LAYAR BACA ─────────────────────────────────────────────── */
 function renderWordSpan(t, idx) {
   if (t.type === 'word') {
@@ -807,6 +841,7 @@ function openPassage(id) {
       <span class="gr-lookup-id" id="gr-lookup-id"></span>
     </div>
     ${isPercakapan ? '' : `<div class="gr-translation" id="gr-translation">${escHtml(passage.translation || '')}</div>`}
+    ${renderComprehension(passage)}
   `;
 
   document.querySelectorAll('.gr-word').forEach(span => {
