@@ -593,8 +593,8 @@
         {
           "id": "hsk4-4.9",
           "number": "4.9",
-          "title": "Kata Keterangan \"到底\" (dàodǐ) - Akhirnya (Tanya)",
-          "fungsi": "Menekankan pertanyaan (serupa dengan 究竟).",
+          "title": "Kata Keterangan \"到底\" (dàodǐ) - Penegasan Pertanyaan dan Hasil Akhir",
+          "fungsi": "Dalam pertanyaan, 到底 menegaskan pertanyaan dan menunjukkan desakan untuk memperoleh jawaban. Dalam pernyataan, 到底 dapat menandai hasil akhir setelah pertimbangan atau proses.",
           "table": [
             {
               "jenis": "Interogatif",
@@ -604,11 +604,11 @@
               "terjemahan": "Kamu akhirnya pergi atau tidak?"
             },
             {
-              "jenis": "Ekslamatif",
-              "pola": "到底 + ... !",
-              "contoh": "到底成功了！",
-              "pinyin": "Dàodǐ chénggōng le!",
-              "terjemahan": "Akhirnya berhasil!"
+              "jenis": "Deklaratif",
+              "pola": "Subjek + 到底 + 还是 + V + 了",
+              "contoh": "他到底还是答应了。",
+              "pinyin": "Tā dàodǐ háishi dāying le.",
+              "terjemahan": "Pada akhirnya, dia tetap menyetujuinya."
             }
           ]
         },
