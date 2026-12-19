@@ -2,7 +2,7 @@
 'use strict';
 const names=['chunks','patterns','drills','conversations','curriculum','semantic_categories'], S={data:{},mode:'home',activeStageId:null,drill:0,listen:0,speak:0,conv:0,turn:0,search:'',responses:{},hideCurrentPrompt:false}, $=id=>document.getElementById(id), root=$('practice-content'), key='mandarin_communication_progress_v1';
 let progress={},progressWritable=true,progressWarning='',sessionWarning='',activeSession=null,sessionStore,sessionRecoveryRequired=false,sessionReplacementAuthorized=false;
-let speechStream=null,speechRecorder=null,speechParts=[],speechObjectUrl=null;
+let speechStream=null,speechRecorder=null,speechParts=[],speechObjectUrl=null,speechRecordingTimer=null;
 try{sessionStore=window.MandarinConversationSessionStore.create(window.localStorage)}catch(e){sessionStore={load:()=>null,save:()=>({ok:false,message:'Penyimpanan sesi tidak tersedia.'}),complete:()=>({ok:false,message:'Status sesi selesai tidak dapat disimpan.'}),getWarning:()=> 'Penyimpanan sesi tidak tersedia.'}}
 try{const raw=localStorage.getItem(key);if(raw){const parsed=JSON.parse(raw);if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)){progressWritable=false;progressWarning='Format progres lama tidak dikenali; data asli tidak ditimpa.'}else{progress=parsed;if(Number(progress._schema_version||1)>2){progressWritable=false;progressWarning='Progres berasal dari versi aplikasi lebih baru; data tidak ditimpa.'}}}}catch(e){progressWritable=false;progressWarning='Progres tidak dapat dibaca; data asli tidak ditimpa.'}
 const save=()=>{if(!progressWritable){$('save-status').textContent=progressWarning||'Progres tidak dapat disimpan dengan aman.';return false}try{progress._schema_version=2;localStorage.setItem(key,JSON.stringify(progress));$('save-status').textContent='Progres belajar tersimpan di perangkat ini';return true}catch(e){$('save-status').textContent='Progres belajar tidak tersimpan; latihan tetap berjalan.';return false}};
@@ -25,7 +25,7 @@ const section=(h,p)=>{root.replaceChildren(el('h1','page-title',h),el('p','page-
 const links=()=>{const box=el('div','foundation-links');box.append(el('strong','','Fitur fondasi belajar'));[['Kamus','kamus.html'],['Flashcard','flashcard.html'],['Word Builder','wordbuilder.html'],['Tata Bahasa','tatabahasa.html'],['Peta Bahasa','peta-bahasa.html'],['Bacaan','graded-reader.html'],['Tone','tone.html']].forEach(([n,u])=>{const a=el('a','foundation-link',n);a.href=u;box.append(a)});return box};
 function stage(){return S.activeStageId?S.data.curriculum.stages.find(x=>x.stage_id===S.activeStageId)||null:null}
 function items(name){const all=S.data[name].items||[],st=stage();if(!st)return all;const field={chunks:'chunk_ids',patterns:'pattern_ids',drills:'drill_ids',conversations:'conversation_ids'}[name];return field?all.filter(x=>(st[field]||[]).includes(x.id)):all}
-function releaseSpeechPractice(){if(speechRecorder&&speechRecorder.state!=='inactive'){try{speechRecorder.stop()}catch(_){}}if(speechStream){speechStream.getTracks().forEach(track=>track.stop());speechStream=null}if(speechObjectUrl){URL.revokeObjectURL(speechObjectUrl);speechObjectUrl=null}speechRecorder=null;speechParts=[];}
+function releaseSpeechPractice(){if(speechRecordingTimer){clearTimeout(speechRecordingTimer);speechRecordingTimer=null}if(speechRecorder&&speechRecorder.state!=='inactive'){try{speechRecorder.stop()}catch(_){}}if(speechStream){speechStream.getTracks().forEach(track=>track.stop());speechStream=null}if(speechObjectUrl){URL.revokeObjectURL(speechObjectUrl);speechObjectUrl=null}speechRecorder=null;speechParts=[];}
 function nav(m,keepStage=false){if(S.mode==='speaking'&&m!=='speaking')releaseSpeechPractice();if(!keepStage)S.activeStageId=null;S.mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));render()}
 function enterStage(id){S.activeStageId=id;S.search='';S.drill=0;nav('chunks',true)}
 function card(h,p,fn,label){const c=el('article','practice-card');c.append(el('h3','',h),el('p','muted',p),btn(label||'Mulai',fn,'btn btn-primary'));return c}
@@ -60,6 +60,7 @@ speechRecorder=mimeType?new MediaRecorder(speechStream,{mimeType}):new MediaReco
 speechRecorder.ondataavailable=event=>{if(event.data&&event.data.size)speechParts.push(event.data)};
 speechRecorder.onerror=()=>{status.textContent='Perekaman mengalami kendala. Periksa izin mikrofon dan coba lagi.';status.className='feedback incorrect';releaseSpeechPractice();record.disabled=false;stop.disabled=true};
 speechRecorder.onstop=()=>{
+if(speechRecordingTimer){clearTimeout(speechRecordingTimer);speechRecordingTimer=null}
 if(speechStream){speechStream.getTracks().forEach(track=>track.stop());speechStream=null}
 if(speechParts.length){
 const blob=new Blob(speechParts,{type:speechRecorder?.mimeType||'audio/webm'});
@@ -75,7 +76,8 @@ record.disabled=false;stop.disabled=true;
 };
 speechRecorder.start();
 record.disabled=true;stop.disabled=false;
-status.textContent='Sedang merekam… Ucapkan ungkapan dengan jelas.';
+status.textContent='Sedang merekam… Ucapkan ungkapan dengan jelas. Batas rekaman 20 detik.';
+speechRecordingTimer=setTimeout(()=>{if(speechRecorder&&speechRecorder.state==='recording'){status.textContent='Batas 20 detik tercapai. Rekaman dihentikan.';speechRecorder.stop()}},20000);
 status.className='feedback';
 }catch(error){
 const message=error?.name==='NotAllowedError'?'Izin mikrofon ditolak. Izinkan akses mikrofon pada browser untuk menggunakan latihan ini.':error?.name==='NotFoundError'?'Mikrofon tidak ditemukan pada perangkat ini.':'Mikrofon tidak dapat diakses. Pastikan halaman dibuka melalui konteks aman (localhost/127.0.0.1) dan izin mikrofon tersedia.';
