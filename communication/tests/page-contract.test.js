@@ -75,6 +75,11 @@ assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,ans
 assert.notEqual(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要二斤'}).status,'correct','二斤 must not be accepted for the number two before 斤');
 assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要两斤'}).status,'correct','两斤 is the standard spoken form for two 斤');
 assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要两斤苹果'}).status,'correct','两斤苹果 must be accepted');
+const fruitQuantityDrill={validation:{prefixes:['我要','我想要','给我','我买','来'],min_quantity:1,max_quantity:3}};
+assert.equal(semanticValidator.validateQuantityResponse({drill:fruitQuantityDrill,answer:'我要3斤'}).status,'correct','Arabic 3斤 is valid in the fruit dialogue');
+assert.notEqual(semanticValidator.validateQuantityResponse({drill:fruitQuantityDrill,answer:'我要4斤'}).status,'correct','fruit dialogue must reject quantities outside its supported 1–3 斤 range');
+assert.match(engine,/\(\[一两三123\]\)斤/,'fruit settlement must recognize both Chinese and Arabic numerals');
+assert.match(engine,/S\.turn===2\?\{\.\.\.d,validation:\{\.\.\.d\.validation,max_quantity:3\}\}/,'fruit conversation must enforce its supported quantity range without narrowing general drills');
 assert.notEqual(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要01斤'}).status,'correct','quantity numbers must not contain leading zeroes');
 assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两块钱一斤'}).status,'correct','两块钱一斤 is a natural price expression');
 assert.equal(semanticValidator.validatePricePerUnit({drill:{},answer:'两块一斤'}).status,'correct','两块一斤 is a natural price expression');
