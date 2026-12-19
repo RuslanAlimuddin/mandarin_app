@@ -8,13 +8,13 @@
           "id": "hsk7-1.1",
           "number": "1.1",
           "title": "栋 (dòng) - Untuk Bangunan",
-          "fungsi": "Kata penggolong untuk bangunan/gedung .",
+          "fungsi": "Kata penggolong untuk bangunan/gedung.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 栋 + KB",
               "contoh": "一栋楼",
-              "pinyin": "Yī dòng lóu",
+              "pinyin": "Yí dòng lóu",
               "terjemahan": "Satu gedung"
             },
             {
@@ -43,7 +43,7 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 粒 + KB",
               "contoh": "一粒米",
-              "pinyin": "Yī lì mǐ",
+              "pinyin": "Yí lì mǐ",
               "terjemahan": "Satu butir beras"
             },
             {
@@ -57,7 +57,7 @@
               "jenis": "Negatif",
               "pola": "没有 + Angka + 粒 + KB",
               "contoh": "没有一粒米",
-              "pinyin": "Méiyǒu yī lì mǐ",
+              "pinyin": "Méiyǒu yí lì mǐ",
               "terjemahan": "Tidak ada sebutir beras pun"
             },
             {
@@ -79,7 +79,7 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 枚 + KB",
               "contoh": "一枚硬币",
-              "pinyin": "Yī méi yìngbì",
+              "pinyin": "Yì méi yìngbì",
               "terjemahan": "Satu koin"
             },
             {
@@ -108,7 +108,7 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 则 + KB",
               "contoh": "一则新闻",
-              "pinyin": "Yī zé xīnwén",
+              "pinyin": "Yì zé xīnwén",
               "terjemahan": "Satu berita"
             },
             {
@@ -131,13 +131,13 @@
           "id": "hsk7-1.5",
           "number": "1.5",
           "title": "盏 (zhǎn) - Untuk Lampu",
-          "fungsi": "Untuk lampu .",
+          "fungsi": "Untuk lampu.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 盏 + KB",
               "contoh": "一盏灯",
-              "pinyin": "Yī zhǎn dēng",
+              "pinyin": "Yì zhǎn dēng",
               "terjemahan": "Satu lampu"
             },
             {
@@ -166,14 +166,14 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 幢 + KB",
               "contoh": "一幢楼",
-              "pinyin": "Yī zhuàng lóu",
+              "pinyin": "Yí zhuàng lóu",
               "terjemahan": "Satu gedung besar"
             },
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 幢 + KB",
               "contoh": "一幢大厦",
-              "pinyin": "Yī zhuàng dàshà",
+              "pinyin": "Yí zhuàng dàshà",
               "terjemahan": "Satu gedung pencakar langit"
             },
             {
@@ -195,14 +195,14 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 宗 + KB",
               "contoh": "一宗案件",
-              "pinyin": "Yī zōng ànjiàn",
+              "pinyin": "Yì zōng ànjiàn",
               "terjemahan": "Satu kasus"
             },
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 宗 + KB",
               "contoh": "一宗生意",
-              "pinyin": "Yī zōng shēngyi",
+              "pinyin": "Yì zōng shēngyi",
               "terjemahan": "Satu transaksi bisnis"
             },
             {
@@ -225,21 +225,21 @@
               "pola": "Angka + 人次",
               "contoh": "接待三千人次",
               "pinyin": "Jiēdài sānqiān réncì",
-              "terjemahan": "Menerima tiga ribu orang-kali"
+              "terjemahan": "Melayani total tiga ribu kunjungan orang."
             },
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 人次",
               "contoh": "参观人数达一万人次",
-              "pinyin": "Cānguān rénshù dá yī wàn réncì",
-              "terjemahan": "Jumlah pengunjung mencapai sepuluh ribu orang-kali"
+              "pinyin": "Cānguān rénshù dá yí wàn réncì",
+              "terjemahan": "Jumlah kunjungan mencapai sepuluh ribu orang."
             },
             {
               "jenis": "Interogatif",
               "pola": "多少 + 人次 + ?",
               "contoh": "参观了多少人次？",
               "pinyin": "Cānguān le duōshao réncì?",
-              "terjemahan": "Berapa orang-kali yang berkunjung?"
+              "terjemahan": "Berapa jumlah kunjungan orang?"
             }
           ]
         }
@@ -310,7 +310,7 @@
           "id": "hsk7-2.3",
           "number": "2.3",
           "title": "颇为 / 颇 (pōwéi / pō) - Agak/Sangat (Formal)",
-          "fungsi": "Menyatakan \"agak\" atau \"sangat\" dalam konteks formal .",
+          "fungsi": "Menyatakan \"agak\" atau \"sangat\" dalam konteks formal.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -339,7 +339,7 @@
           "id": "hsk7-2.4",
           "number": "2.4",
           "title": "极为 (jíwéi) - Sangat (Formal)",
-          "fungsi": "Menyatakan \"sangat\" dalam konteks formal .",
+          "fungsi": "Menyatakan \"sangat\" dalam konteks formal.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -368,7 +368,7 @@
           "id": "hsk7-2.5",
           "number": "2.5",
           "title": "蛮 (mán) - Agak (Kolokial)",
-          "fungsi": "Menyatakan \"agak\" dalam percakapan informal .",
+          "fungsi": "Menyatakan \"agak\" dalam percakapan informal.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -483,28 +483,28 @@
         {
           "id": "hsk7-2.9",
           "number": "2.9",
-          "title": "一连 (yīlián) - Berturut-turut",
+          "title": "一连 (yìlián) - Berturut-turut",
           "fungsi": "Menyatakan \"berturut-turut\".",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一连 + 数量 + 时间 + Verb",
               "contoh": "一连三天下雨",
-              "pinyin": "Yīlián sān tiān xiàyǔ",
+              "pinyin": "Yìlián sān tiān xiàyǔ",
               "terjemahan": "Hujan tiga hari berturut-turut"
             },
             {
               "jenis": "Afirmatif",
               "pola": "一连 + 数量 + Verb",
               "contoh": "一连问了三个问题",
-              "pinyin": "Yīlián wèn le sān gè wèntí",
+              "pinyin": "Yìlián wèn le sān gè wèntí",
               "terjemahan": "Bertanya tiga pertanyaan berturut-turut"
             },
             {
               "jenis": "Deklaratif",
               "pola": "Subjek + 一连 + 数量 + Verb",
               "contoh": "这场大雨一连下了十多天。",
-              "pinyin": "Zhè chǎng dàyǔ yīlián xià le shí duō tiān.",
+              "pinyin": "Zhè chǎng dàyǔ yìlián xià le shí duō tiān.",
               "terjemahan": "Hujan deras ini turun lebih dari sepuluh hari berturut-turut."
             }
           ]
@@ -513,20 +513,20 @@
           "id": "hsk7-2.10",
           "number": "2.10",
           "title": "不妨 (bùfáng) - Tidak Ada Salahnya",
-          "fungsi": "Menyatakan saran \"tidak ada salahnya\" .",
+          "fungsi": "Menyatakan saran \"tidak ada salahnya\".",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "不妨 + Verb",
               "contoh": "不妨试一试",
-              "pinyin": "Bùfáng shì yī shì",
+              "pinyin": "Bùfáng shì yi shì",
               "terjemahan": "Tidak ada salahnya mencoba"
             },
             {
               "jenis": "Saran",
               "pola": "Subjek + 不妨 + Verb",
               "contoh": "关于这个问题，咱们不妨听一听别人的建议。",
-              "pinyin": "Guānyú zhège wèntí, zánmen bùfáng tīng yī tīng biérén de jiànyì.",
+              "pinyin": "Guānyú zhège wèntí, zánmen bùfáng tīng yi tīng biérén de jiànyì.",
               "terjemahan": "Mengenai masalah ini, tidak ada salahnya kita mendengarkan saran orang lain."
             }
           ]
@@ -535,7 +535,7 @@
           "id": "hsk7-2.11",
           "number": "2.11",
           "title": "万万 (wànwàn) - Pasti (Negasi Kuat)",
-          "fungsi": "Menyatakan negasi atau perintah yang sangat kuat .",
+          "fungsi": "Menyatakan negasi atau perintah yang sangat kuat.",
           "table": [
             {
               "jenis": "Negatif",
@@ -557,7 +557,7 @@
           "id": "hsk7-2.12",
           "number": "2.12",
           "title": "未免 (wèimiǎn) - Agak (Kritik Halus)",
-          "fungsi": "Menyatakan kritik halus \"agak terlalu\" .",
+          "fungsi": "Menyatakan kritik halus \"agak terlalu\".",
           "table": [
             {
               "jenis": "Deklaratif",
@@ -579,7 +579,7 @@
           "id": "hsk7-2.13",
           "number": "2.13",
           "title": "白白 (báibái) - Sia-sia",
-          "fungsi": "Menyatakan hasil yang sia-sia/tidak berguna .",
+          "fungsi": "Menyatakan hasil yang sia-sia/tidak berguna.",
           "table": [
             {
               "jenis": "Negatif",
@@ -623,7 +623,7 @@
           "id": "hsk7-2.15",
           "number": "2.15",
           "title": "不由得 (bùyóude) - Tanpa Sadar",
-          "fungsi": "Menyatakan tindakan yang dilakukan \"tanpa sadar\" atau spontan .",
+          "fungsi": "Menyatakan tindakan yang dilakukan \"tanpa sadar\" atau spontan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -650,7 +650,7 @@
           "id": "hsk7-3.1",
           "number": "3.1",
           "title": "顺着 (shùn zhe) - Mengikuti / Sepanjang",
-          "fungsi": "Menunjukkan arah atau jalur yang diikuti .",
+          "fungsi": "Menunjukkan arah atau jalur yang diikuti.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -760,13 +760,13 @@
           "id": "hsk7-3.6",
           "number": "3.6",
           "title": "趁 (chèn) - Selagi / Memanfaatkan",
-          "fungsi": "Menunjukkan memanfaatkan kesempatan atau kondisi .",
+          "fungsi": "Menunjukkan memanfaatkan kesempatan atau kondisi.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "趁 + Kondisi + Verb",
               "contoh": "趁你还年轻，一定要多尝试。",
-              "pinyin": "Chèn nǐ hái niánqīng, yīdìng yào duō chángshì.",
+              "pinyin": "Chèn nǐ hái niánqīng, yídìng yào duō chángshì.",
               "terjemahan": "Selagi kamu masih muda, harus banyak mencoba."
             },
             {
@@ -809,7 +809,7 @@
           "id": "hsk7-4.2",
           "number": "4.2",
           "title": "继而 (jì'ér) - Kemudian (Formal)",
-          "fungsi": "Menyatakan urutan waktu dalam konteks formal .",
+          "fungsi": "Menyatakan urutan waktu dalam konteks formal.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -831,7 +831,7 @@
           "id": "hsk7-4.3",
           "number": "4.3",
           "title": "要不是 (yàobushi) - Seandainya Tidak",
-          "fungsi": "Menyatakan kondisi kontrafaktual \"seandainya tidak\" .",
+          "fungsi": "Menyatakan kondisi kontrafaktual \"seandainya tidak\".",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -875,7 +875,7 @@
           "id": "hsk7-4.5",
           "number": "4.5",
           "title": "莫非 (mòfēi) - Mungkinkah (Retoris)",
-          "fungsi": "Pertanyaan retoris \"mungkinkah\" .",
+          "fungsi": "Pertanyaan retoris \"mungkinkah\".",
           "table": [
             {
               "jenis": "Interogatif",
@@ -897,7 +897,7 @@
           "id": "hsk7-4.6",
           "number": "4.6",
           "title": "及至 (jízhì) - Sampai",
-          "fungsi": "Menyatakan \"sampai\" atau \"hingga\" .",
+          "fungsi": "Menyatakan \"sampai\" atau \"hingga\".",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -912,7 +912,7 @@
           "id": "hsk7-4.7",
           "number": "4.7",
           "title": "以至于 (yǐzhìyú) - Sehingga",
-          "fungsi": "Menyatakan akibat/kesimpulan yang logis .",
+          "fungsi": "Menyatakan akibat/kesimpulan yang logis.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -932,13 +932,13 @@
           "id": "hsk7-5.1",
           "number": "5.1",
           "title": "之 (zhī) - (Struktural Formal)",
-          "fungsi": "Partikel struktural formal setara dengan 的 .",
+          "fungsi": "Partikel struktural formal setara dengan 的.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Kata Benda + 之 + Kata Benda",
               "contoh": "我们可以将北京描绘为一本梦之书。",
-              "pinyin": "Wǒmen kěyǐ jiāng Běijīng miáohuì wéi yī běn mèng zhī shū.",
+              "pinyin": "Wǒmen kěyǐ jiāng Běijīng miáohuì wéi yì běn mèng zhī shū.",
               "terjemahan": "Kita bisa menggambarkan Beijing sebagai buku mimpi."
             },
             {
@@ -954,13 +954,13 @@
           "id": "hsk7-5.2",
           "number": "5.2",
           "title": "而已 (éryǐ) - Saja (Formal)",
-          "fungsi": "Menyatakan \"saja\" atau \"hanya\" dalam konteks formal .",
+          "fungsi": "Menyatakan \"saja\" atau \"hanya\" dalam konteks formal.",
           "table": [
             {
               "jenis": "Deklaratif",
               "pola": "... + 而已",
               "contoh": "这算什么，只是一堆纸而已。",
-              "pinyin": "Zhè suàn shénme, zhǐ shì yī duī zhǐ éryǐ.",
+              "pinyin": "Zhè suàn shénme, zhǐ shì yì duī zhǐ éryǐ.",
               "terjemahan": "Apa ini, hanya setumpuk kertas saja."
             },
             {
@@ -976,7 +976,7 @@
           "id": "hsk7-5.3",
           "number": "5.3",
           "title": "也罢 (yěbà) - Biarlah (Partikel Konsesi)",
-          "fungsi": "Menyatakan konsesi \"biarlah\" .",
+          "fungsi": "Menyatakan konsesi \"biarlah\".",
           "table": [
             {
               "jenis": "Deklaratif",
@@ -1002,7 +1002,7 @@
               "jenis": "Deklaratif",
               "pola": "总而言之 + Kesimpulan",
               "contoh": "总而言之，这是一个很好的机会。",
-              "pinyin": "Zǒng'éryánzhī, zhè shì yī gè hěn hǎo de jīhuì.",
+              "pinyin": "Zǒng'éryánzhī, zhè shì yí ge hěn hǎo de jīhuì.",
               "terjemahan": "Singkatnya, ini adalah kesempatan yang sangat baik."
             }
           ]
@@ -1092,14 +1092,14 @@
         {
           "id": "hsk7-6.7",
           "number": "6.7",
-          "title": "如此一来 (yīcǐ yīlái) - Dengan Demikian",
+          "title": "如此一来 (yìcǐ yìlái) - Dengan Demikian",
           "fungsi": "Menyatakan \"dengan demikian\" untuk kesimpulan logis.",
           "table": [
             {
               "jenis": "Deklaratif",
               "pola": "... + 如此一来 + Kesimpulan",
               "contoh": "如此一来，问题就解决了。",
-              "pinyin": "Rúcǐ yīlái, wèntí jiù jiějué le.",
+              "pinyin": "Rúcǐ yìlái, wèntí jiù jiějué le.",
               "terjemahan": "Dengan demikian, masalahnya pun terselesaikan."
             }
           ]
@@ -1107,14 +1107,14 @@
         {
           "id": "hsk7-6.8",
           "number": "6.8",
-          "title": "一言以蔽之 (yīyán yǐ bì zhī) - Singkatnya",
+          "title": "一言以蔽之 (yìyán yǐ bì zhī) - Singkatnya",
           "fungsi": "Menyatakan \"singkatnya\" untuk menyimpulkan.",
           "table": [
             {
               "jenis": "Deklaratif",
               "pola": "一言以蔽之 + Kesimpulan",
               "contoh": "一言以蔽之，我们必须合作。",
-              "pinyin": "Yīyán yǐ bì zhī, wǒmen bìxū hézuò.",
+              "pinyin": "Yìyán yǐ bì zhī, wǒmen bìxū hézuò.",
               "terjemahan": "Singkatnya, kita harus bekerja sama."
             }
           ]
@@ -1128,7 +1128,7 @@
           "id": "hsk7-7.1",
           "number": "7.1",
           "title": "把字句 - Omission (Penggunaan Tanpa Komplemen)",
-          "fungsi": "Dalam HSK 7, pembelajar sering lupa bahwa \"把\" memerlukan elemen tambahan setelah kata kerja .",
+          "fungsi": "Dalam HSK 7, pembelajar sering lupa bahwa \"把\" memerlukan elemen tambahan setelah kata kerja.",
           "table": []
         },
         {
@@ -1221,7 +1221,7 @@
               "jenis": "Interogatif",
               "pola": "岂不 + Verb",
               "contoh": "如果他要来，岂不是一件好事？",
-              "pinyin": "Rúguǒ tā yào lái, qǐbù shì yī jiàn hǎoshì?",
+              "pinyin": "Rúguǒ tā yào lái, qǐbù shì yí jiàn hǎoshì?",
               "terjemahan": "Kalau dia mau datang, bukankah itu hal yang baik?"
             }
           ]
@@ -1273,7 +1273,7 @@
               "jenis": "Afirmatif",
               "pola": "Angka + 之多",
               "contoh": "参加人数达一千人之多。",
-              "pinyin": "Cānjiā rénshù dá yīqiān rén zhīduō.",
+              "pinyin": "Cānjiā rénshù dá yìqiān rén zhīduō.",
               "terjemahan": "Jumlah peserta mencapai seribu orang."
             }
           ]
