@@ -28,7 +28,7 @@ for(const c of conversations.items){
    assert.ok(categoryIds.has(cfg.validation.category_id),c.id+' turn '+i+': missing semantic category');
    const category=semantic.categories.find(x=>x.id===cfg.validation.category_id);
    for(const a of cfg.accepted_answers){
-    const normalized=String(a.hanzi||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'');
+    const normalized=String(a.hanzi||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'');
     const prefix=cfg.validation.prefix;
     assert.ok(normalized.startsWith(prefix),c.id+' turn '+i+': explicit answer violates semantic prefix: '+a.hanzi);
     const suffix=normalized.slice(prefix.length);
@@ -134,11 +134,11 @@ const foodAnswers=foodConversation.turns[foodQuestionIndex].response_input.accep
 const foodServing=foodConversation.turns[foodQuestionIndex+1];
 assert.ok(foodServing.response_by_previous_answer,'food seller response must adapt to the learner\'s selected food');
 for(const answer of foodAnswers){
- const key=String(answer.hanzi).normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\\s/g,'').toLowerCase();
+ const key=String(answer.hanzi).normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase();
  const reply=foodServing.response_by_previous_answer[key];
  assert.ok(reply&&reply.hanzi&&reply.pinyin&&reply.meaning&&reply.audio_text,'food choice must have a complete personalized seller response: '+answer.hanzi);
  assert.ok(reply.hanzi.includes(answer.hanzi.replace(/^我想吃/u,'').replace(/。$/u,'')),'seller response must echo the selected food: '+answer.hanzi);
 }
-assert.match(engine,/response_by_previous_answer\?\.\[normalizeAnswer\(S\.responses\[i-1\]\?\.hanzi\)\]/,'dialogue transcript must select the response matching the previous learner answer');
-assert.match(engine,/S\.responses\[S\.turn-1\]\?\.hanzi/,'audio playback must use the personalized seller response when available');
+assert.ok(engine.includes('response_by_previous_answer?.[normalizeAnswer(S.responses[i-1]?.hanzi)]'),'dialogue transcript must select the response matching the previous learner answer');
+assert.ok(engine.includes('S.responses[S.turn-1]?.hanzi'),'audio playback must use the personalized seller response when available');
 
