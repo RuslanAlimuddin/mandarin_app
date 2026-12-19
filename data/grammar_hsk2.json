@@ -8,7 +8,7 @@
           "id": "hsk2-1.1",
           "number": "1.1",
           "title": "Kata Kerja Bantu \"可能\" (kěnéng) - Kemungkinan",
-          "fungsi": "Menyatakan kemungkinan atau \"mungkin\" .",
+          "fungsi": "Menyatakan kemungkinan atau \"mungkin\".",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -51,7 +51,7 @@
           "id": "hsk2-1.2",
           "number": "1.2",
           "title": "Kata Kerja Bantu \"该/应该\" (gāi / yīnggāi) - Seharusnya",
-          "fungsi": "Menyatakan kewajiban atau sesuatu yang seharusnya dilakukan .",
+          "fungsi": "Menyatakan kewajiban atau sesuatu yang seharusnya dilakukan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -87,7 +87,7 @@
           "id": "hsk2-1.3",
           "number": "1.3",
           "title": "Kata Kerja Bantu \"愿意\" (yuànyì) - Bersedia",
-          "fungsi": "Menyatakan kesediaan atau kerelaan .",
+          "fungsi": "Menyatakan kesediaan atau kerelaan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -121,7 +121,7 @@
           "id": "hsk2-2.1",
           "number": "2.1",
           "title": "Kata Penggolong \"条\" (tiáo)",
-          "fungsi": "Untuk benda panjang/fleksibel seperti ikan, celana, jalan .",
+          "fungsi": "Untuk benda panjang/fleksibel seperti ikan, celana, jalan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -143,7 +143,7 @@
           "id": "hsk2-2.2",
           "number": "2.2",
           "title": "Kata Penggolong \"位\" (wèi)",
-          "fungsi": "Untuk orang (sopan) .",
+          "fungsi": "Untuk orang (sopan).",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -165,7 +165,7 @@
           "id": "hsk2-2.3",
           "number": "2.3",
           "title": "Kata Penggolong \"间\" (jiān)",
-          "fungsi": "Untuk ruangan atau bagian .",
+          "fungsi": "Untuk ruangan atau bagian.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -187,7 +187,7 @@
           "id": "hsk2-2.4",
           "number": "2.4",
           "title": "Kata Penggolong \"名\" (míng)",
-          "fungsi": "Untuk orang (formal) .",
+          "fungsi": "Untuk orang (formal).",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -202,7 +202,7 @@
           "id": "hsk2-2.5",
           "number": "2.5",
           "title": "Kata Penggolong \"次\" (cì)",
-          "fungsi": "Untuk jumlah kejadian/kali .",
+          "fungsi": "Untuk jumlah kejadian/kali.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -224,7 +224,7 @@
           "id": "hsk2-2.6",
           "number": "2.6",
           "title": "Kata Penggolong \"包\" (bāo)",
-          "fungsi": "Untuk bungkusan/kantong .",
+          "fungsi": "Untuk bungkusan/kantong.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -239,7 +239,7 @@
           "id": "hsk2-2.7",
           "number": "2.7",
           "title": "Kata Penggolong \"件\" (jiàn)",
-          "fungsi": "Untuk pakaian atau urusan .",
+          "fungsi": "Untuk pakaian atau urusan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -261,7 +261,7 @@
           "id": "hsk2-2.8",
           "number": "2.8",
           "title": "Kata Penggolong \"层\" (céng)",
-          "fungsi": "Untuk lapisan .",
+          "fungsi": "Untuk lapisan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -276,7 +276,7 @@
           "id": "hsk2-2.9",
           "number": "2.9",
           "title": "Kata Penggolong \"封\" (fēng)",
-          "fungsi": "Untuk surat .",
+          "fungsi": "Untuk surat.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -291,7 +291,7 @@
           "id": "hsk2-2.10",
           "number": "2.10",
           "title": "Kata Penggolong \"遍\" (biàn)",
-          "fungsi": "Untuk frekuensi tindakan dari awal sampai akhir .",
+          "fungsi": "Untuk frekuensi tindakan dari awal sampai akhir.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -306,7 +306,7 @@
           "id": "hsk2-2.11",
           "number": "2.11",
           "title": "Kata Penggolong \"下\" (xià)",
-          "fungsi": "Untuk tindakan singkat .",
+          "fungsi": "Untuk tindakan singkat.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -333,7 +333,7 @@
           "id": "hsk2-3.1",
           "number": "3.1",
           "title": "Partikel \"着\" (zhe) - Keberlangsungan",
-          "fungsi": "Menunjukkan bahwa suatu keadaan atau tindakan sedang berlangsung/berlanjut .",
+          "fungsi": "Menunjukkan bahwa suatu keadaan atau tindakan sedang berlangsung/berlanjut.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -376,7 +376,7 @@
           "id": "hsk2-3.2",
           "number": "3.2",
           "title": "Partikel \"过\" (guo) - Pengalaman",
-          "fungsi": "Menunjukkan bahwa seseorang pernah mengalami sesuatu di masa lalu .",
+          "fungsi": "Menunjukkan bahwa seseorang pernah mengalami sesuatu di masa lalu.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -412,7 +412,7 @@
           "id": "hsk2-3.3",
           "number": "3.3",
           "title": "Partikel \"得\" (de) - Komplemen",
-          "fungsi": "Menghubungkan kata kerja dengan komplemen keadaan .",
+          "fungsi": "Menghubungkan kata kerja dengan komplemen keadaan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -453,7 +453,7 @@
           "id": "hsk2-4.1",
           "number": "4.1",
           "title": "Kata Keterangan \"已经\" (yǐjīng) - Sudah",
-          "fungsi": "Menunjukkan bahwa suatu tindakan telah selesai atau mencapai tingkat tertentu .",
+          "fungsi": "Menunjukkan bahwa suatu tindakan telah selesai atau mencapai tingkat tertentu.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -482,7 +482,7 @@
           "id": "hsk2-4.2",
           "number": "4.2",
           "title": "Kata Keterangan \"正在\" (zhèngzài) - Sedang",
-          "fungsi": "Menunjukkan tindakan yang sedang berlangsung .",
+          "fungsi": "Menunjukkan tindakan yang sedang berlangsung.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -511,7 +511,7 @@
           "id": "hsk2-4.3",
           "number": "4.3",
           "title": "Kata Keterangan \"快/快要/就要\" (kuài/kuàiyào/jiùyào) - Hampir/Akan",
-          "fungsi": "Menunjukkan bahwa sesuatu akan segera terjadi .",
+          "fungsi": "Menunjukkan bahwa sesuatu akan segera terjadi.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -528,11 +528,11 @@
               "terjemahan": "Minggu depan akan ujian."
             },
             {
-              "jenis": "Negatif",
-              "pola": "不会 + 快要 + V",
-              "contoh": "不会快要下雨。",
-              "pinyin": "Bú huì kuàiyào xiàyǔ.",
-              "terjemahan": "Tidak akan segera hujan."
+              "jenis": "Perbandingan negatif",
+              "pola": "Subjek + 还没 + V",
+              "contoh": "雨还没下。",
+              "pinyin": "Yǔ hái méi xià.",
+              "terjemahan": "Hujan belum turun."
             }
           ]
         },
@@ -540,7 +540,7 @@
           "id": "hsk2-4.4",
           "number": "4.4",
           "title": "Kata Keterangan \"还\" (hái) - Masih/Juga",
-          "fungsi": "Menunjukkan kelanjutan tindakan atau penambahan .",
+          "fungsi": "Menunjukkan kelanjutan tindakan atau penambahan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -569,7 +569,7 @@
           "id": "hsk2-4.5",
           "number": "4.5",
           "title": "Kata Keterangan \"就\" (jiù) - Segera/Hanya",
-          "fungsi": "Menunjukkan tindakan terjadi lebih cepat dari perkiraan .",
+          "fungsi": "Menunjukkan tindakan terjadi lebih cepat dari perkiraan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -591,7 +591,7 @@
           "id": "hsk2-4.6",
           "number": "4.6",
           "title": "Kata Keterangan \"别\" (bié) - Jangan",
-          "fungsi": "Imperatif negatif .",
+          "fungsi": "Imperatif negatif.",
           "table": [
             {
               "jenis": "Imperatif",
@@ -613,7 +613,7 @@
           "id": "hsk2-4.7",
           "number": "4.7",
           "title": "Kata Keterangan \"最\" (zuì) - Paling",
-          "fungsi": "Superlatif .",
+          "fungsi": "Superlatif.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -635,7 +635,7 @@
           "id": "hsk2-4.8",
           "number": "4.8",
           "title": "Kata Keterangan \"更\" (gèng) - Lebih",
-          "fungsi": "Perbandingan .",
+          "fungsi": "Perbandingan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -657,7 +657,7 @@
           "id": "hsk2-4.9",
           "number": "4.9",
           "title": "Kata Keterangan \"有点儿\" (yǒudiǎnr) - Agak",
-          "fungsi": "Menyatakan agak (biasanya untuk hal negatif) .",
+          "fungsi": "Menyatakan agak (biasanya untuk hal negatif).",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -679,7 +679,7 @@
           "id": "hsk2-4.10",
           "number": "4.10",
           "title": "Kata Keterangan \"经常\" (jīngcháng) - Sering",
-          "fungsi": "Menyatakan frekuensi .",
+          "fungsi": "Menyatakan frekuensi.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -701,7 +701,7 @@
           "id": "hsk2-4.11",
           "number": "4.11",
           "title": "Kata Keterangan \"多\" (duō) - Berapa (Tanya)",
-          "fungsi": "Kata tanya untuk menanyakan derajat .",
+          "fungsi": "Kata tanya untuk menanyakan derajat.",
           "table": [
             {
               "jenis": "Interogatif",
@@ -730,7 +730,7 @@
           "id": "hsk2-4.12",
           "number": "4.12",
           "title": "Kata Keterangan \"真\" (zhēn) - Sungguh",
-          "fungsi": "Penekanan .",
+          "fungsi": "Penekanan.",
           "table": [
             {
               "jenis": "Ekslamatif",
@@ -750,7 +750,7 @@
           "id": "hsk2-5.1",
           "number": "5.1",
           "title": "Kata Depan \"比\" (bǐ) - Daripada",
-          "fungsi": "Membandingkan dua hal .",
+          "fungsi": "Membandingkan dua hal.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -793,7 +793,7 @@
           "id": "hsk2-5.2",
           "number": "5.2",
           "title": "Kata Depan \"从\" (cóng) - Dari",
-          "fungsi": "Menunjukkan asal waktu atau tempat .",
+          "fungsi": "Menunjukkan asal waktu atau tempat.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -815,7 +815,7 @@
           "id": "hsk2-5.3",
           "number": "5.3",
           "title": "Kata Depan \"往/向\" (wǎng/xiàng) - Ke arah",
-          "fungsi": "Menunjukkan arah .",
+          "fungsi": "Menunjukkan arah.",
           "table": [
             {
               "jenis": "Imperatif",
@@ -837,7 +837,7 @@
           "id": "hsk2-5.4",
           "number": "5.4",
           "title": "Kata Depan \"离\" (lí) - Dari (Jarak)",
-          "fungsi": "Menunjukkan jarak antara dua tempat .",
+          "fungsi": "Menunjukkan jarak antara dua tempat.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -859,7 +859,7 @@
           "id": "hsk2-5.5",
           "number": "5.5",
           "title": "Kata Depan \"给\" (gěi) - Kepada",
-          "fungsi": "Menunjukkan penerima .",
+          "fungsi": "Menunjukkan penerima.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -881,7 +881,7 @@
           "id": "hsk2-5.6",
           "number": "5.6",
           "title": "Kata Depan \"跟\" (gēn) - Dengan",
-          "fungsi": "Menunjukkan kebersamaan .",
+          "fungsi": "Menunjukkan kebersamaan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -901,7 +901,7 @@
           "id": "hsk2-6.1",
           "number": "6.1",
           "title": "Konjungsi \"因为...所以...\" (yīnwèi...suǒyǐ...) - Karena...jadi...",
-          "fungsi": "Menunjukkan hubungan sebab-akibat .",
+          "fungsi": "Menunjukkan hubungan sebab-akibat.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -923,7 +923,7 @@
           "id": "hsk2-6.2",
           "number": "6.2",
           "title": "Konjungsi \"虽然...但是...\" (suīrán...dànshì...) - Meskipun...tetapi...",
-          "fungsi": "Menunjukkan hubungan konsesi/bertentangan .",
+          "fungsi": "Menunjukkan hubungan konsesi/bertentangan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -945,7 +945,7 @@
           "id": "hsk2-6.3",
           "number": "6.3",
           "title": "Konjungsi \"还是\" (háishi) - Atau (Tanya)",
-          "fungsi": "Pilihan dalam pertanyaan .",
+          "fungsi": "Pilihan dalam pertanyaan.",
           "table": [
             {
               "jenis": "Interogatif",
@@ -960,7 +960,7 @@
           "id": "hsk2-6.4",
           "number": "6.4",
           "title": "Konjungsi \"那\" (nà) - Kalau begitu",
-          "fungsi": "Menghubungkan konsekuensi .",
+          "fungsi": "Menghubungkan konsekuensi.",
           "table": [
             {
               "jenis": "Deklaratif",
@@ -980,7 +980,7 @@
           "id": "hsk2-7.1",
           "number": "7.1",
           "title": "Kalimat \"是...的\" - Penekanan (Lanjutan)",
-          "fungsi": "Menekankan informasi (waktu, tempat, cara, pelaku) pada masa lalu .",
+          "fungsi": "Menekankan informasi (waktu, tempat, cara, pelaku) pada masa lalu.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -994,7 +994,7 @@
               "pola": "S + 不是 + Info + V + 的",
               "contoh": "这件衣服不是妈妈买的。",
               "pinyin": "Zhè jiàn yīfu bú shì māma mǎi de.",
-              "terjemahan": "Baju ini bukan dibeli ibu."
+              "terjemahan": "Baju ini bukan ibu yang membelinya."
             },
             {
               "jenis": "Interogatif",
@@ -1016,7 +1016,7 @@
           "id": "hsk2-7.2",
           "number": "7.2",
           "title": "Kalimat \"是...的\" - Frasa \"的\"",
-          "fungsi": "Menggunakan \"的\" untuk membentuk frasa nama .",
+          "fungsi": "Menggunakan \"的\" untuk membentuk frasa nama.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1038,7 +1038,7 @@
           "id": "hsk2-7.3",
           "number": "7.3",
           "title": "Kalimat Keberadaan - Lanjutan",
-          "fungsi": "Menyatakan keberadaan di suatu lokasi .",
+          "fungsi": "Menyatakan keberadaan di suatu lokasi.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1067,7 +1067,7 @@
           "id": "hsk2-7.5",
           "number": "7.5",
           "title": "Kalimat Perintah dengan \"吧\" (ba)",
-          "fungsi": "Saran atau permintaan .",
+          "fungsi": "Saran atau permintaan.",
           "table": [
             {
               "jenis": "Imperatif",
@@ -1089,7 +1089,7 @@
           "id": "hsk2-7.6",
           "number": "7.6",
           "title": "Kalimat \"又...又...\" - ...dan...",
-          "fungsi": "Menyatakan dua sifat atau tindakan secara bersamaan .",
+          "fungsi": "Menyatakan dua sifat atau tindakan secara bersamaan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1111,7 +1111,7 @@
           "id": "hsk2-7.7",
           "number": "7.7",
           "title": "Kalimat \"一...就...\" - Begitu...langsung...",
-          "fungsi": "Menyatakan dua tindakan terjadi berurutan .",
+          "fungsi": "Menyatakan dua tindakan terjadi berurutan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1126,7 +1126,7 @@
           "id": "hsk2-7.8",
           "number": "7.8",
           "title": "Kalimat \"越来越...\" - Semakin...",
-          "fungsi": "Menyatakan perubahan bertahap .",
+          "fungsi": "Menyatakan perubahan bertahap.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1148,7 +1148,7 @@
           "id": "hsk2-7.9",
           "number": "7.9",
           "title": "Kalimat \"都...了\" - Sudah/Ternyata",
-          "fungsi": "Menyatakan keterkejutan bahwa sesuatu sudah terjadi .",
+          "fungsi": "Menyatakan keterkejutan bahwa sesuatu sudah terjadi.",
           "table": [
             {
               "jenis": "Ekslamatif",
@@ -1175,7 +1175,7 @@
           "id": "hsk2-8.1",
           "number": "8.1",
           "title": "Komplemen Hasil (Resultative Complement)",
-          "fungsi": "Menunjukkan hasil dari suatu tindakan .",
+          "fungsi": "Menunjukkan hasil dari suatu tindakan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1232,7 +1232,7 @@
           "id": "hsk2-8.2",
           "number": "8.2",
           "title": "Komplemen Arah (Directional Complement)",
-          "fungsi": "Menunjukkan arah pergerakan .",
+          "fungsi": "Menunjukkan arah pergerakan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1324,7 +1324,7 @@
           "id": "hsk2-8.3",
           "number": "8.3",
           "title": "Komplemen Keadaan (State/Degree Complement)",
-          "fungsi": "Menggambarkan bagaimana suatu tindakan dilakukan .",
+          "fungsi": "Menggambarkan bagaimana suatu tindakan dilakukan.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1367,7 +1367,7 @@
           "id": "hsk2-8.4",
           "number": "8.4",
           "title": "Komplemen Jumlah (Quantity Complement)",
-          "fungsi": "Menunjukkan jumlah waktu atau frekuensi .",
+          "fungsi": "Menunjukkan jumlah waktu atau frekuensi.",
           "table": [
             {
               "jenis": "Afirmatif",
@@ -1486,7 +1486,7 @@
           "id": "hsk2-11.1",
           "number": "11.1",
           "title": "Kata Tanya \"多久\" (duō jiǔ) - Berapa Lama",
-          "fungsi": "Menanyakan durasi .",
+          "fungsi": "Menanyakan durasi.",
           "table": [
             {
               "jenis": "Interogatif",
@@ -1508,7 +1508,7 @@
           "id": "hsk2-11.2",
           "number": "11.2",
           "title": "Ekspresi Waktu \"...的时候\" (de shíhou) - Ketika...",
-          "fungsi": "Menyatakan waktu ketika sesuatu terjadi .",
+          "fungsi": "Menyatakan waktu ketika sesuatu terjadi.",
           "table": [
             {
               "jenis": "Deklaratif",
