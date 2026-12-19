@@ -87,7 +87,9 @@ function parseChineseInteger(value){
  return section+number;
 }
 function parsePriceNumber(integer,fraction){
- const n=/^(?:0|[1-9]\d*)(?:\.\d+)?$/.test(integer)?Number(integer):parseChineseInteger(integer);
+ const digits={一:1,二:2,两:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9};
+ const colloquialHundred=integer.match(/^([一二两三四五六七八九])百([一二两三四五六七八九])$/u);
+ const n=/^(?:0|[1-9]\d*)(?:\.\d+)?$/.test(integer)?Number(integer):colloquialHundred?digits[colloquialHundred[1]]*100+digits[colloquialHundred[2]]*10:parseChineseInteger(integer);
  if(!Number.isFinite(n)||n<=0)return NaN;
  if(fraction){
   const digit=/^\d$/.test(fraction)?Number(fraction):parseChineseInteger(fraction);
