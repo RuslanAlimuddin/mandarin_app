@@ -50,22 +50,22 @@
         {
           "id": "hsk5-1.2",
           "number": "1.2",
-          "title": "难免 (nánmiǎn) - Tidak Terhindarkan / Mau Tidak Mau",
-          "fungsi": "Menyatakan bahwa suatu tindakan atau hasil sulit dihindari.",
+          "title": "难免 (nánmiǎn) - Sulit Dihindari / Tak Terelakkan",
+          "fungsi": "Menyatakan bahwa suatu keadaan atau hasil sulit dihindari dan cenderung terjadi, terutama dalam kondisi tertentu.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "Subjek + 难免 + V",
               "contoh": "他难免会犯错。",
               "pinyin": "Tā nánmiǎn huì fàncuò.",
-              "terjemahan": "Dia mau tidak mau akan membuat kesalahan."
+              "terjemahan": "Dia kemungkinan besar akan melakukan kesalahan."
             },
             {
-              "jenis": "Negatif",
-              "pola": "Subjek + 不 + 难免 + V",
-              "contoh": "这不容易避免。",
-              "pinyin": "Zhè bù róngyì bìmiǎn.",
-              "terjemahan": "Ini tidak mudah dihindari."
+              "jenis": "Ungkapan terkait",
+              "pola": "Subjek + 很难避免",
+              "contoh": "这类问题很难避免。",
+              "pinyin": "Zhè lèi wèntí hěn nán bìmiǎn.",
+              "terjemahan": "Masalah seperti ini sulit dihindari."
             },
             {
               "jenis": "Interogatif",
@@ -79,7 +79,7 @@
               "pola": "Subjek + 难免 + V",
               "contoh": "第一次做，难免会出错。",
               "pinyin": "Dì-yī cì zuò, nánmiǎn huì chūcuò.",
-              "terjemahan": "Pertama kali melakukannya, tidak terhindarkan akan membuat kesalahan."
+              "terjemahan": "Karena baru pertama kali melakukannya, kesalahan sulit dihindari."
             },
             {
               "jenis": "Ekslamatif",
