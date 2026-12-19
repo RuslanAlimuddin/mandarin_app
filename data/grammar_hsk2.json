@@ -1057,13 +1057,6 @@
           ]
         },
         {
-          "id": "hsk2-7.4",
-          "number": "7.4",
-          "title": "Kalimat \"把\" (bǎ) - Belum di HSK 2",
-          "fungsi": "",
-          "table": []
-        },
-        {
           "id": "hsk2-7.5",
           "number": "7.5",
           "title": "Kalimat Perintah dengan \"吧\" (ba)",
@@ -2103,7 +2096,7 @@
     }
   ],
   "metadata": {
-    "total_points": 75,
-    "audit_status": "Audit lengkap vs silabus resmi: 75 poin (16 kategori)."
+    "total_points": 74,
+    "audit_status": "Audit lengkap vs silabus resmi: 74 poin (16 kategori)."
   }
 }
