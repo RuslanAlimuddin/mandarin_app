@@ -28,7 +28,14 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Tepat. Sapaan dapat dibalas dengan 你好。",
-      "feedback_incorrect": "Coba jawab dengan 你好。"
+      "feedback_incorrect": "Coba jawab dengan 你好。",
+      "accepted_answers": [
+        {
+          "text": "嗨",
+          "normalized": "嗨",
+          "note": "Sapaan informal yang wajar untuk membalas halo."
+        }
+      ]
     },
     {
       "id": "d_name_1",
@@ -908,6 +915,11 @@
           "text": "不用谢",
           "normalized": "不用谢",
           "note": "Tidak perlu berterima kasih."
+        },
+        {
+          "text": "别客气",
+          "normalized": "别客气",
+          "note": "Variasi alami untuk mengatakan tidak perlu sungkan setelah ucapan terima kasih."
         }
       ],
       "hint": "Balas dengan 不客气 (bú kèqi) atau 不用谢 (bú yòng xiè).",
@@ -996,7 +1008,19 @@
       "response_type": "text",
       "difficulty": 1,
       "feedback_correct": "Tepat. 再见 dan 回头见 dapat digunakan untuk berpamitan.",
-      "feedback_incorrect": "Coba gunakan 再见 atau 回头见 untuk mengakhiri percakapan."
+      "feedback_incorrect": "Coba gunakan 再见 atau 回头见 untuk mengakhiri percakapan.",
+      "accepted_answers": [
+        {
+          "text": "明天见",
+          "normalized": "明天见",
+          "note": "Balasan yang paling langsung sesuai konteks janji bertemu besok."
+        },
+        {
+          "text": "好的，明天见",
+          "normalized": "好的明天见",
+          "note": "Balasan lengkap dan alami: baik, sampai besok."
+        }
+      ]
     }
   ]
 }
