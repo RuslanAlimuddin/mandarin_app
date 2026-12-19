@@ -75,7 +75,7 @@ function validateNameResponse(input){
 }
 
 function parseChineseInteger(value){
- if(!/^(?:[一二两三四五六七八九]百)?(?:零?[一二三四五六七八九]?十)?(?:零?[一二三四五六七八九])?$/u.test(value)||!/[一二两三四五六七八九十百]/u.test(value))return NaN;
+ if(!/^(?:两|(?:[一二两三四五六七八九]百)?(?:零?[一二三四五六七八九]?十)?(?:零?[一二三四五六七八九])?)$/u.test(value)||!/[一二两三四五六七八九十百]/u.test(value))return NaN;
  const digits={零:0,一:1,二:2,两:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9};
  let section=0,number=0;
  for(const ch of value){
@@ -87,7 +87,7 @@ function parseChineseInteger(value){
  return section+number;
 }
 function parsePriceNumber(integer,fraction){
- const n=/^\d+(?:\.\d+)?$/.test(integer)?Number(integer):parseChineseInteger(integer);
+ const n=/^(?:0|[1-9]\d*)(?:\.\d+)?$/.test(integer)?Number(integer):parseChineseInteger(integer);
  if(!Number.isFinite(n)||n<=0)return NaN;
  if(fraction){
   const digit=/^\d$/.test(fraction)?Number(fraction):parseChineseInteger(fraction);
@@ -104,7 +104,7 @@ function validateQuantityResponse(input){
  if(!prefix)return {status:'incorrect',reason:'prefix'};
  const suffix=value.slice(prefix.length),match=suffix.match(/^([一二两三四五六七八九十百]+|\d+)斤(苹果)?$/u);
  if(!match||match[1].startsWith('零')||match[1]==='二')return {status:'incorrect',reason:'quantity_format'};
- const amount=/^\d+$/.test(match[1])?Number(match[1]):parseChineseInteger(match[1]);
+ const amount=/^(?:[1-9]\d*)$/.test(match[1])?Number(match[1]):(/^(?:0|[1-9]\d*)$/.test(match[1])?Number(match[1]):parseChineseInteger(match[1]));
  const min=cfg.min_quantity??1,max=cfg.max_quantity??99;
  if(!Number.isInteger(amount)||amount<min||amount>max)return {status:'incorrect',reason:'quantity_range',amount};
  return {status:'correct',reason:'accepted_quantity',amount,unit:'斤',item:match[2]||null};
