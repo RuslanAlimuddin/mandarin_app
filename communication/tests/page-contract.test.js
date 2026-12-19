@@ -62,6 +62,18 @@ for(const [id,forms] of Object.entries({d_greet_1:['嗨'],d_thanks_1:['别客气
 }
 assert.match(engine,/Pola nama sesuai\. Pastikan nama dan ejaannya benar\./,'name-slot feedback must clarify that it validates response shape, not the truth of the supplied name');
 
+
+require('../validator.js');
+const semanticValidator=globalThis.MandarinSemanticValidator;
+const drinkCategory=semantic.categories.find(x=>x.id==='drink_ready_to_consume');
+const drinkDrill={validation:{prefixes:['我想喝','我要'],category_id:'drink_ready_to_consume',max_suffix_chars:8,require_curated_classifiers:true}};
+const drinkCategories={categories:[drinkCategory]};
+assert.equal(semanticValidator.validateSemanticSlot({drill:drinkDrill,answer:'我想喝两杯水',categories:drinkCategories}).status,'correct','两杯水 must be accepted');
+assert.notEqual(semanticValidator.validateSemanticSlot({drill:drinkDrill,answer:'我想喝二杯水',categories:drinkCategories}).status,'correct','二杯水 must not be accepted as a standard measure phrase');
+const quantityDrill={validation:{prefixes:['我要','我想要','给我','我买','来'],min_quantity:1,max_quantity:99}};
+assert.equal(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要二十斤'}).status,'correct','二十斤 remains valid');
+assert.notEqual(semanticValidator.validateQuantityResponse({drill:quantityDrill,answer:'我要二斤'}).status,'correct','二斤 must not be accepted for the number two before 斤');
+
 console.log('PASS: latihan page contract, local script order, 6 data dependencies, conversation references, semantic answers, and local speaking practice contract.');
 
 assert.match(html,/data-mode=\"writing\"/,'practice navigation must expose writing progression');
