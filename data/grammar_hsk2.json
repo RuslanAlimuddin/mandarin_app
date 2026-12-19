@@ -368,7 +368,7 @@
               "pola": "Subjek + V + 着 + O",
               "contoh": "他看着电脑。",
               "pinyin": "Tā kàn zhe diànnǎo.",
-              "terjemahan": "Dia (terus) melihat komputer."
+              "terjemahan": "Dia sedang menatap komputer."
             }
           ]
         },
@@ -579,11 +579,11 @@
               "terjemahan": "Dia sudah tidur jam 10 tadi malam."
             },
             {
-              "jenis": "Deklaratif",
-              "pola": "就 + 是",
-              "contoh": "这就是我的家。",
-              "pinyin": "Zhè jiù shì wǒ de jiā.",
-              "terjemahan": "Inilah rumah saya."
+              "jenis": "Afirmatif",
+              "pola": "Subjek + Waktu + 就 + V + 了",
+              "contoh": "他今天六点就下班了。",
+              "pinyin": "Tā jīntiān liù diǎn jiù xiàbān le.",
+              "terjemahan": "Hari ini dia sudah pulang kerja pukul enam (lebih awal dari perkiraan)."
             }
           ]
         },
@@ -646,10 +646,10 @@
             },
             {
               "jenis": "Negatif",
-              "pola": "不 + 更 + KS",
-              "contoh": "不更好",
-              "pinyin": "Bù gèng hǎo",
-              "terjemahan": "Tidak lebih baik"
+              "pola": "Subjek + 不比 + Pembanding + 更 + KS",
+              "contoh": "这个办法不比原来的办法更好。",
+              "pinyin": "Zhège bànfǎ bù bǐ yuánlái de bànfǎ gèng hǎo.",
+              "terjemahan": "Cara ini tidak lebih baik daripada cara sebelumnya."
             }
           ]
         },
