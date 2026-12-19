@@ -2013,9 +2013,9 @@
     },
     {
       "kategori": "\"了\" (le) - Posisi yang Salah",
-      "salah": "我吃饭了。",
+      "salah": "我了吃饭。",
       "benar": "我吃饭了。",
-      "penjelasan": "了 di akhir kalimat = perubahan situasi"
+      "penjelasan": "了 tidak diletakkan sebelum kata kerja dalam pola ini. Partikel 了 di akhir kalimat dapat menandai perubahan situasi atau keadaan baru."
     },
     {
       "kategori": "\"了\" (le) - Posisi yang Salah",
