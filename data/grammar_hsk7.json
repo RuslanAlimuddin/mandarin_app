@@ -225,21 +225,21 @@
               "pola": "Angka + 人次",
               "contoh": "接待三千人次",
               "pinyin": "Jiēdài sānqiān réncì",
-              "terjemahan": "Melayani total tiga ribu kunjungan orang."
+              "terjemahan": "Menerima total tiga ribu kunjungan."
             },
             {
               "jenis": "Afirmatif",
               "pola": "Angka + 人次",
               "contoh": "参观人数达一万人次",
               "pinyin": "Cānguān rénshù dá yí wàn réncì",
-              "terjemahan": "Jumlah kunjungan mencapai sepuluh ribu orang."
+              "terjemahan": "Jumlah kunjungan mencapai sepuluh ribu."
             },
             {
               "jenis": "Interogatif",
               "pola": "多少 + 人次 + ?",
               "contoh": "参观了多少人次？",
               "pinyin": "Cānguān le duōshao réncì?",
-              "terjemahan": "Berapa jumlah kunjungan orang?"
+              "terjemahan": "Berapa jumlah kunjungan?"
             }
           ]
         }
