@@ -1093,10 +1093,43 @@
         },
         {
           "speaker": "A",
-          "hanzi": "谢谢！",
-          "pinyin": "Xièxie!",
+          "hanzi": "那我按你说的方向走，对吗？",
+          "pinyin": "Nà wǒ àn nǐ shuō de fāngxiàng zǒu, duì ma?",
+          "meaning": "Jadi, saya mengikuti arah yang kamu tunjukkan, benar begitu?",
+          "audio_text": "那我按你说的方向走，对吗",
+          "response_input": {
+            "instruction": "Pastikan lawan bicara memahami petunjukmu. Konfirmasikan dengan jawaban singkat dan alami.",
+            "placeholder": "Contoh: 对，往那边走就行。",
+            "hints": [
+              "Konfirmasi: 对 (benar) atau 是的 (ya).",
+              "Kamu dapat menambahkan 往那边走就行 (ikuti arah itu saja)."
+            ],
+            "feedback_incorrect": "Konfirmasikan bahwa arah yang kamu berikan benar, misalnya 对，往那边走就行。",
+            "accepted_answers": [
+              {
+                "hanzi": "对，往那边走就行。",
+                "pinyin": "Duì, wǎng nàbiān zǒu jiù xíng.",
+                "meaning": "Benar, ikuti arah itu saja."
+              },
+              {
+                "hanzi": "是的，往那边走。",
+                "pinyin": "Shì de, wǎng nàbiān zǒu.",
+                "meaning": "Ya, berjalanlah ke arah itu."
+              },
+              {
+                "hanzi": "对，你往那边走吧。",
+                "pinyin": "Duì, nǐ wǎng nàbiān zǒu ba.",
+                "meaning": "Benar, silakan berjalan ke arah itu."
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
           "meaning": "Terima kasih!",
-          "audio_text": "谢谢",
+          "audio_text": "谢谢你",
           "response_options": [
             {
               "hanzi": "不客气！",
@@ -1124,7 +1157,8 @@
         "thanks_response"
       ],
       "estimated_duration": 3,
-      "session_revision": 1
+      "session_revision": 2,
+      "completion_revision": 2
     },
     {
       "id": "c_order_food",
