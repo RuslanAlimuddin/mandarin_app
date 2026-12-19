@@ -12,7 +12,7 @@
           "table": [
             {
               "jenis": "Afirmatif",
-              "pola": "Subjek + 有 + 多少 + 栋 + KB + ?",
+              "pola": "Angka + 栋 + KB",
               "contoh": "这栋办公楼共有二十八层。",
               "pinyin": "Zhè dòng bàngōnglóu gòng yǒu èrshíbā céng.",
               "terjemahan": "Gedung perkantoran ini memiliki 28 lantai."
@@ -26,7 +26,7 @@
             },
             {
               "jenis": "Interogatif",
-              "pola": "没有 + Angka + 栋 + KB",
+              "pola": "Subjek + 有 + 多少 + 栋 + KB + ?",
               "contoh": "这片住宅区有多少栋楼？",
               "pinyin": "Zhè piàn zhùzháiqū yǒu duōshao dòng lóu?",
               "terjemahan": "Ada berapa gedung di kawasan perumahan ini?"
@@ -113,7 +113,7 @@
             },
             {
               "jenis": "Afirmatif",
-              "pola": "这 + 则 + KB + + 在/被 + 谓语",
+              "pola": "这 + 则 + KB + 谓语",
               "contoh": "这则消息在网上引起了广泛讨论。",
               "pinyin": "Zhè zé xiāoxi zài wǎngshàng yǐnqǐ le guǎngfàn tǎolùn.",
               "terjemahan": "Berita ini memicu diskusi luas di internet."
@@ -200,7 +200,7 @@
             },
             {
               "jenis": "Afirmatif",
-              "pola": "这 + 宗 + KB + + 谓语",
+              "pola": "这 + 宗 + KB + 谓语",
               "contoh": "这宗交易涉及多家供应商。",
               "pinyin": "Zhè zōng jiāoyì shèjí duō jiā gōngyìngshāng.",
               "terjemahan": "Transaksi ini melibatkan beberapa pemasok."
