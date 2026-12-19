@@ -29,7 +29,7 @@
               "pola": "超— + Kata",
               "contoh": "超市",
               "pinyin": "Chāoshì",
-              "terjemahan": "Supermarket (pasar yang melebihi)"
+              "terjemahan": "Supermarket"
             }
           ]
         },
@@ -514,11 +514,11 @@
               "terjemahan": "Dia sangat pintar."
             },
             {
-              "jenis": "Negatif",
-              "pola": "不 + 特 + Adj",
-              "contoh": "不特好",
-              "pinyin": "Bù tè hǎo",
-              "terjemahan": "Tidak terlalu baik"
+              "jenis": "Negatif (pola umum)",
+              "pola": "Subjek + 不怎么 + Adj",
+              "contoh": "这道菜不怎么好吃。",
+              "pinyin": "Zhè dào cài bù zěnme hǎochī.",
+              "terjemahan": "Masakan ini tidak terlalu enak."
             }
           ]
         },
@@ -570,21 +570,21 @@
         {
           "id": "hsk6-3.5",
           "number": "3.5",
-          "title": "一同 (yītóng) - Bersama-sama",
+          "title": "一同 (yìtóng) - Bersama-sama",
           "fungsi": "Bentuk formal dari 一起 untuk \"bersama-sama\".",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一同 + Verb",
               "contoh": "请大家一同参加。",
-              "pinyin": "Qǐng dàjiā yītóng cānjiā.",
+              "pinyin": "Qǐng dàjiā yìtóng cānjiā.",
               "terjemahan": "Mohon semua orang berpartisipasi bersama."
             },
             {
               "jenis": "Imperatif",
               "pola": "一同 + Verb",
               "contoh": "一同去吧！",
-              "pinyin": "Yītóng qù ba!",
+              "pinyin": "Yìtóng qù ba!",
               "terjemahan": "Ayo pergi bersama!"
             }
           ]
@@ -607,14 +607,14 @@
         {
           "id": "hsk6-3.7",
           "number": "3.7",
-          "title": "一时 (yīshí) - Sesaat / Untuk sementara",
+          "title": "一时 (yìshí) - Sesaat / Untuk sementara",
           "fungsi": "Menyatakan \"untuk sementara\" atau \"pada saat itu\".",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一时 + Verb",
               "contoh": "一时想不起来了。",
-              "pinyin": "Yīshí xiǎng bù qǐlái le.",
+              "pinyin": "Yìshí xiǎng bù qǐlái le.",
               "terjemahan": "Untuk sementara tidak bisa mengingat."
             }
           ]
@@ -629,7 +629,7 @@
               "jenis": "Afirmatif",
               "pola": "不时 + Verb",
               "contoh": "他不时抬头看一看。",
-              "pinyin": "Tā bùshí táitóu kàn yī kàn.",
+              "pinyin": "Tā bùshí táitóu kàn yi kàn.",
               "terjemahan": "Dia sesekali mendongak melihat."
             }
           ]
@@ -659,7 +659,7 @@
               "jenis": "Afirmatif",
               "pola": "依旧 + Verb",
               "contoh": "一切依旧。",
-              "pinyin": "Yīqiè yījiù.",
+              "pinyin": "Yíqiè yījiù.",
               "terjemahan": "Semuanya masih sama."
             }
           ]
@@ -667,14 +667,14 @@
         {
           "id": "hsk6-3.11",
           "number": "3.11",
-          "title": "一向 (yīxiàng) - Selalu / Sejak dulu",
+          "title": "一向 (yíxiàng) - Selalu / Sejak dulu",
           "fungsi": "Menyatakan \"selalu\" atau \"sejak dulu\".",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一向 + Verb",
               "contoh": "他一向很准时。",
-              "pinyin": "Tā yīxiàng hěn zhǔnshí.",
+              "pinyin": "Tā yíxiàng hěn zhǔnshí.",
               "terjemahan": "Dia selalu tepat waktu."
             }
           ]
@@ -682,21 +682,21 @@
         {
           "id": "hsk6-3.12",
           "number": "3.12",
-          "title": "一再 (yīzài) - Berulang kali",
+          "title": "一再 (yízài) - Berulang kali",
           "fungsi": "Menyatakan \"berulang kali\" dengan rasa ketekunan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一再 + Verb",
               "contoh": "他一再请求原谅。",
-              "pinyin": "Tā yīzài qǐngqiú yuánliàng.",
+              "pinyin": "Tā yízài qǐngqiú yuánliàng.",
               "terjemahan": "Dia berulang kali meminta maaf."
             },
             {
               "jenis": "Afirmatif",
               "pola": "一再 + Verb",
               "contoh": "他一再叮嘱我要小心。",
-              "pinyin": "Tā yīzài dīngzhǔ wǒ yào xiǎoxīn.",
+              "pinyin": "Tā yízài dīngzhǔ wǒ yào xiǎoxīn.",
               "terjemahan": "Dia berulang kali mengingatkan saya untuk hati-hati."
             }
           ]
@@ -904,7 +904,7 @@
               "jenis": "Afirmatif",
               "pola": "向来 + Verb",
               "contoh": "我向来努力，所以每一次考试都获得满分。",
-              "pinyin": "Wǒ xiànglái nǔlì, suǒyǐ měi yī cì kǎoshì dōu huòdé mǎnfēn.",
+              "pinyin": "Wǒ xiànglái nǔlì, suǒyǐ měi yícì kǎoshì dōu huòdé mǎnfēn.",
               "terjemahan": "Saya selama ini berusaha, jadi setiap ujian mendapat nilai sempurna."
             }
           ]
@@ -964,7 +964,7 @@
               "jenis": "Afirmatif",
               "pola": "无非 + Verb",
               "contoh": "我无非是想要一台电脑！",
-              "pinyin": "Wǒ wúfēi shì xiǎng yào yī tái diànnǎo!",
+              "pinyin": "Wǒ wúfēi shì xiǎng yào yì tái diànnǎo!",
               "terjemahan": "Saya hanya ingin punya komputer!"
             }
           ]
@@ -979,7 +979,7 @@
               "jenis": "Interogatif",
               "pola": "何必 + Verb",
               "contoh": "都是一家人，你们何必这么客气？",
-              "pinyin": "Dōu shì yī jiā rén, nǐmen hébì zhème kèqi?",
+              "pinyin": "Dōu shì yì jiā rén, nǐmen hébì zhème kèqi?",
               "terjemahan": "Sama-sama keluarga, untuk apa kalian sungkan?"
             }
           ]
@@ -987,14 +987,14 @@
         {
           "id": "hsk6-3.30",
           "number": "3.30",
-          "title": "一再 (yīzài) - Berulang kali (Formal)",
+          "title": "一再 (yízài) - Berulang kali (Formal)",
           "fungsi": "Menyatakan \"berulang kali\" dengan penekanan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一再 + Verb",
               "contoh": "我一再跟你说，出门在外要小心。",
-              "pinyin": "Wǒ yīzài gēn nǐ shuō, chūmén zàiwài yào xiǎoxīn.",
+              "pinyin": "Wǒ yízài gēn nǐ shuō, chūmén zàiwài yào xiǎoxīn.",
               "terjemahan": "Saya sudah berulang kali bilang, harus hati-hati di perjalanan."
             }
           ]
@@ -1190,14 +1190,14 @@
         {
           "id": "hsk6-5.6",
           "number": "5.6",
-          "title": "一则...二则... (yīzé...èrzé...) - Pertama...kedua...",
+          "title": "一则...二则... (yìzé...èrzé...) - Pertama...kedua...",
           "fungsi": "Menyatakan dua alasan.",
           "table": [
             {
               "jenis": "Afirmatif",
               "pola": "一则 + Sebab 1 + 二则 + Sebab 2",
               "contoh": "一则是那里的宾馆很贵，二则是那里没有什么好看的风景。",
-              "pinyin": "Yīzé shì nàlǐ de bīnguǎn hěn guì, èrzé shì nàlǐ méiyǒu shénme hǎokàn de fēngjǐng.",
+              "pinyin": "Yìzé shì nàlǐ de bīnguǎn hěn guì, èrzé shì nàlǐ méiyǒu shénme hǎokàn de fēngjǐng.",
               "terjemahan": "Pertama hotel di sana mahal, kedua tidak ada pemandangan bagus."
             }
           ]
@@ -1486,7 +1486,7 @@
               "jenis": "Interogatif",
               "pola": "岂不是 + Rhetorical Q",
               "contoh": "如果他要来，岂不是一件好事？",
-              "pinyin": "Rúguǒ tā yào lái, qǐbù shì yī jiàn hǎoshì?",
+              "pinyin": "Rúguǒ tā yào lái, qǐbù shì yí jiàn hǎoshì?",
               "terjemahan": "Kalau dia mau datang, bukankah itu hal yang baik?"
             }
           ]
@@ -1531,7 +1531,7 @@
               "jenis": "Afirmatif",
               "pola": "不愧是 + N",
               "contoh": "他真不愧是光荣的人民教师。",
-              "pinyin": "Tā zhēn bùkuì shì guāngróng de rénmín jiàoshī.",
+              "pinyin": "Tā zhēn búkuì shì guāngróng de rénmín jiàoshī.",
               "terjemahan": "Dia sungguh layak disebut guru rakyat yang terhormat."
             }
           ]
