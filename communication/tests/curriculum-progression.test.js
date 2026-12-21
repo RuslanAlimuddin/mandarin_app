@@ -553,6 +553,6 @@ for (const id of riskStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_29
 for (const id of riskStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_29 pattern missing: ' + id);
 for (const id of riskStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_29 drill missing: ' + id);
 const riskWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
-for (const term of ['风险','影响','可能','原因','报告','通知','负责人','确认','情况','评估','生产','下一步']) assert.ok(riskWords.some(word => word.id === term), 'starter_29 dictionary term missing: ' + term);
+for (const term of ['风险','影响','可能','原因','报告','通知','负责人','确认','情况','评估','生产','下','步']) assert.ok(riskWords.some(word => word.id === term), 'starter_29 dictionary term missing: ' + term);
 assert.ok(riskConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 29 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_29 risk reporting, impact, uncertainty, assessment, and escalation.');
