@@ -1032,9 +1032,9 @@
     },
     {
       "id": "d_work_check_1",
-      "prompt_hanzi": "主管说“请先检查设备。”你怎么回答？",
-      "prompt_pinyin": "Zhǔguǎn shuō “Qǐng xiān jiǎnchá shèbèi.” Nǐ zěnme huídá?",
-      "prompt_meaning": "Atasan berkata, “Tolong periksa peralatan terlebih dahulu.” Bagaimana kamu menjawab jika sudah paham?",
+      "prompt_hanzi": "经理说“请先检查设备。”你怎么回答？",
+      "prompt_pinyin": "Jīnglǐ shuō “Qǐng xiān jiǎnchá shèbèi.” Nǐ zěnme huídá?",
+      "prompt_meaning": "Manajer berkata, “Tolong periksa peralatan terlebih dahulu.” Bagaimana kamu menjawab jika sudah paham?",
       "expected_answers": [
         {
           "text": "我明白了",
@@ -1061,9 +1061,9 @@
     },
     {
       "id": "d_work_clarify_1",
-      "prompt_hanzi": "工作指示不清楚时，你怎么请对方再说一次？",
-      "prompt_pinyin": "Gōngzuò zhǐshì bù qīngchu shí, nǐ zěnme qǐng duìfāng zài shuō yí cì?",
-      "prompt_meaning": "Jika instruksi kerja belum kamu pahami, bagaimana meminta lawan bicara mengulanginya?",
+      "prompt_hanzi": "你不明白时，怎么请别人再说一次？",
+      "prompt_pinyin": "Nǐ bù míngbai shí, zěnme qǐng biérén zài shuō yí cì?",
+      "prompt_meaning": "Jika kamu belum paham, bagaimana meminta orang lain mengulanginya?",
       "expected_answers": [
         {
           "text": "不好意思，我不太明白，请再说一遍",
