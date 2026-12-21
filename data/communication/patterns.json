@@ -2983,6 +2983,135 @@
       "prerequisites": [
         "p_delivery_doc_review"
       ]
+    },
+    {
+      "id": "p_invoice_request_status",
+      "title": "Meminta dan mengonfirmasi penerimaan faktur",
+      "function": "Meminta pemasok mengirim faktur dan menjelaskan apakah faktur sudah diterima.",
+      "formula": "请把 + faktur + 发给我。；我还没有收到 + faktur。；我收到了 + faktur。",
+      "slots": [
+        {
+          "name": "dokumen",
+          "type": "faktur",
+          "examples": [
+            "发票"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请把发票发给我。",
+          "pinyin": "Qǐng bǎ fāpiào fā gěi wǒ.",
+          "meaning": "Tolong kirimkan faktur kepada saya."
+        },
+        {
+          "hanzi": "我还没有收到发票。",
+          "pinyin": "Wǒ hái méiyǒu shōudào fāpiào.",
+          "meaning": "Saya belum menerima faktur."
+        }
+      ],
+      "common_mistakes": [
+        "Bedakan faktur belum diterima dan faktur sudah diterima.",
+        "Jangan menyatakan faktur sudah diterima sebelum benar-benar menerimanya."
+      ],
+      "chunk_ids": [
+        "invoice_request",
+        "invoice_not_received",
+        "invoice_received"
+      ],
+      "drill_ids": [
+        "d_invoice_request_1",
+        "d_invoice_status_1",
+        "d_invoice_received_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_delivery_doc_request"
+      ]
+    },
+    {
+      "id": "p_invoice_amount_review",
+      "title": "Memeriksa nominal faktur dan melaporkan ketidaksesuaian",
+      "function": "Menanyakan nominal pada faktur dan meminta pemasok memeriksa jika nominal tidak sesuai.",
+      "formula": "发票上的金额 + 对吗？；金额不对，请确认。",
+      "slots": [
+        {
+          "name": "nominal",
+          "type": "jumlah uang pada faktur",
+          "examples": [
+            "金额"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "发票上的金额对吗？",
+          "pinyin": "Fāpiào shàng de jīn'é duì ma?",
+          "meaning": "Apakah nominal pada faktur sudah benar?"
+        },
+        {
+          "hanzi": "金额不对，请确认。",
+          "pinyin": "Jīn'é bú duì, qǐng quèrèn.",
+          "meaning": "Nominalnya tidak sesuai. Tolong periksa."
+        }
+      ],
+      "common_mistakes": [
+        "Bandingkan nominal dengan pesanan, kontrak, dan persetujuan yang berlaku.",
+        "Jangan mengubah nominal atau menyetujui faktur yang belum diverifikasi."
+      ],
+      "chunk_ids": [
+        "invoice_amount_check",
+        "invoice_amount_mismatch"
+      ],
+      "drill_ids": [
+        "d_invoice_amount_1",
+        "d_invoice_mismatch_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_invoice_request_status"
+      ]
+    },
+    {
+      "id": "p_payment_schedule_status",
+      "title": "Menyampaikan status jadwal pembayaran",
+      "function": "Menyatakan jadwal pembayaran belum dikonfirmasi dan berjanji memberi kabar setelah memperoleh konfirmasi resmi.",
+      "formula": "付款时间 + 还没有确认。确认后 + 告诉 + pihak terkait。",
+      "slots": [
+        {
+          "name": "status",
+          "type": "status jadwal pembayaran",
+          "examples": [
+            "还没有确认"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "付款时间还没有确认。",
+          "pinyin": "Fùkuǎn shíjiān hái méiyǒu quèrèn.",
+          "meaning": "Waktu pembayaran belum dikonfirmasi."
+        },
+        {
+          "hanzi": "确认后告诉你。",
+          "pinyin": "Quèrèn hòu gàosu nǐ.",
+          "meaning": "Saya akan memberi tahu setelah ada konfirmasi."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menjanjikan tanggal pembayaran sebelum disetujui pihak berwenang.",
+        "Bedakan jadwal yang masih menunggu konfirmasi dengan pembayaran yang sudah dilakukan."
+      ],
+      "chunk_ids": [
+        "payment_schedule_pending"
+      ],
+      "drill_ids": [
+        "d_payment_schedule_1"
+      ],
+      "difficulty": 5,
+      "prerequisites": [
+        "p_invoice_amount_review"
+      ]
     }
   ]
 }
