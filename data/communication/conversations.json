@@ -1367,6 +1367,176 @@
       "estimated_duration": 4,
       "completion_revision": 2,
       "session_revision": 2
+    },
+    {
+      "id": "c_work_instruction_basic",
+      "situation_id": "work_instruction",
+      "title": "Menerima instruksi dan melaporkan hasil pemeriksaan",
+      "objective": "Memahami instruksi pemeriksaan peralatan, meminta pengulangan atau tempo bicara yang lebih lambat bila belum paham, lalu melaporkan pemeriksaan selesai atau menemukan masalah.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Rekan kerja atau atasan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "早上好！",
+          "pinyin": "Zǎoshang hǎo!",
+          "meaning": "Selamat pagi!",
+          "audio_text": "早上好",
+          "response_options": [
+            {
+              "hanzi": "早上好！",
+              "pinyin": "Zǎoshang hǎo!",
+              "meaning": "Selamat pagi!"
+            },
+            {
+              "hanzi": "你好！",
+              "pinyin": "Nǐ hǎo!",
+              "meaning": "Halo!"
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请先检查设备。",
+          "pinyin": "Qǐng xiān jiǎnchá shèbèi.",
+          "meaning": "Tolong periksa peralatan terlebih dahulu.",
+          "audio_text": "请先检查设备",
+          "response_input": {
+            "instruction": "Jawab sesuai keadaanmu: konfirmasikan jika sudah paham, atau minta pengulangan/tempo lebih lambat jika belum paham.",
+            "placeholder": "Contoh: 我明白了。 / 不好意思，我不太明白。请再说一遍。",
+            "hints": [
+              "Sudah paham: 我明白了。",
+              "Belum paham: 不好意思，我不太明白。请再说一遍。",
+              "Perlu tempo lebih lambat: 请说慢一点。"
+            ],
+            "feedback_incorrect": "Pilih respons yang jujur: konfirmasi pemahaman atau minta instruksi diulang.",
+            "accepted_answers": [
+              {
+                "hanzi": "我明白了。",
+                "pinyin": "Wǒ míngbai le.",
+                "meaning": "Saya mengerti.",
+                "followup": {
+                  "hanzi": "好的，检查完告诉我。",
+                  "pinyin": "Hǎo de, jiǎnchá wán gàosu wǒ.",
+                  "meaning": "Baik, beri tahu saya setelah selesai memeriksa."
+                }
+              },
+              {
+                "hanzi": "不好意思，我不太明白。请再说一遍。",
+                "pinyin": "Bù hǎoyìsi, wǒ bú tài míngbai. Qǐng zài shuō yí biàn.",
+                "meaning": "Maaf, saya kurang paham. Tolong ulangi sekali lagi.",
+                "followup": {
+                  "hanzi": "好的，请先检查设备，再告诉我结果。",
+                  "pinyin": "Hǎo de, qǐng xiān jiǎnchá shèbèi, zài gàosu wǒ jiéguǒ.",
+                  "meaning": "Baik, tolong periksa peralatan terlebih dahulu, lalu beri tahu saya hasilnya."
+                }
+              },
+              {
+                "hanzi": "请说慢一点。",
+                "pinyin": "Qǐng shuō màn yìdiǎn.",
+                "meaning": "Tolong bicara sedikit lebih pelan.",
+                "followup": {
+                  "hanzi": "好的。我慢一点说，请先检查设备。",
+                  "pinyin": "Hǎo de. Wǒ màn yìdiǎn shuō, qǐng xiān jiǎnchá shèbèi.",
+                  "meaning": "Baik. Saya akan berbicara sedikit lebih pelan. Tolong periksa peralatan terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "检查完了吗？",
+          "pinyin": "Jiǎnchá wán le ma?",
+          "meaning": "Apakah pemeriksaannya sudah selesai?",
+          "audio_text": "检查完了吗",
+          "response_input": {
+            "instruction": "Laporkan dengan jujur apakah pemeriksaan selesai atau apakah peralatan bermasalah.",
+            "placeholder": "Contoh: 我检查完了。 / 设备有问题。",
+            "hints": [
+              "Jika pemeriksaan selesai: 我检查完了。",
+              "Jika menemukan masalah: 设备有问题。"
+            ],
+            "feedback_incorrect": "Gunakan 我检查完了 untuk menyatakan selesai, atau 设备有问题 untuk melaporkan masalah.",
+            "accepted_answers": [
+              {
+                "hanzi": "我检查完了。",
+                "pinyin": "Wǒ jiǎnchá wán le.",
+                "meaning": "Saya sudah selesai memeriksa.",
+                "followup": {
+                  "hanzi": "好的，谢谢你！",
+                  "pinyin": "Hǎo de, xièxie nǐ!",
+                  "meaning": "Baik, terima kasih!"
+                }
+              },
+              {
+                "hanzi": "设备有问题。",
+                "pinyin": "Shèbèi yǒu wèntí.",
+                "meaning": "Peralatan bermasalah.",
+                "followup": {
+                  "hanzi": "我知道了，我会报告经理。",
+                  "pinyin": "Wǒ zhīdào le, wǒ huì bàogào jīnglǐ.",
+                  "meaning": "Saya mengerti. Saya akan melaporkannya kepada manajer."
+                }
+              },
+              {
+                "hanzi": "机器有问题。",
+                "pinyin": "Jīqì yǒu wèntí.",
+                "meaning": "Mesin bermasalah.",
+                "followup": {
+                  "hanzi": "我知道了，我会报告经理。",
+                  "pinyin": "Wǒ zhīdào le, wǒ huì bàogào jīnglǐ.",
+                  "meaning": "Saya mengerti. Saya akan melaporkannya kepada manajer."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaning": "Terima kasih!",
+          "audio_text": "谢谢你",
+          "response_options": [
+            {
+              "hanzi": "不客气！",
+              "pinyin": "Bú kèqi!",
+              "meaning": "Sama-sama!"
+            },
+            {
+              "hanzi": "不用谢！",
+              "pinyin": "Bú yòng xiè!",
+              "meaning": "Tidak perlu berterima kasih!"
+            }
+          ]
+        }
+      ],
+      "support_level": 2,
+      "pattern_ids": [
+        "p_work_instruction",
+        "p_work_clarify",
+        "p_work_report"
+      ],
+      "chunk_ids": [
+        "work_check_equipment",
+        "work_understand",
+        "work_clarify_repeat",
+        "work_speak_slow",
+        "work_finish_check",
+        "work_report_problem"
+      ],
+      "estimated_duration": 5,
+      "completion_revision": 1,
+      "session_revision": 1
     }
   ]
 }
