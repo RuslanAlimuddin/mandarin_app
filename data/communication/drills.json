@@ -2538,8 +2538,8 @@
     },
     {
       "id": "d_supplier_price_1",
-      "prompt_hanzi": "你想问这个东西多少钱。怎么说？",
-      "prompt_pinyin": "Nǐ xiǎng wèn zhège dōngxi duōshao qián. Zěnme shuō?",
+      "prompt_hanzi": "你想问这个东西的价格。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng wèn zhège dōngxi de jiàgé. Zěnme shuō?",
       "prompt_meaning": "Kamu ingin menanyakan harga barang ini. Bagaimana mengatakannya?",
       "expected_answers": [
         {
@@ -2562,9 +2562,9 @@
     },
     {
       "id": "d_supplier_quantity_1",
-      "prompt_hanzi": "你们需要买十个。怎么说？",
-      "prompt_pinyin": "Nǐmen xūyào mǎi shí ge. Zěnme shuō?",
-      "prompt_meaning": "Kalian perlu membeli sepuluh buah. Bagaimana mengatakannya?",
+      "prompt_hanzi": "你们买十个。怎么说？",
+      "prompt_pinyin": "Nǐmen mǎi shí ge. Zěnme shuō?",
+      "prompt_meaning": "Kalian membeli sepuluh buah. Bagaimana mengatakannya?",
       "expected_answers": [
         {
           "text": "我们需要买十个。",
@@ -2586,9 +2586,9 @@
     },
     {
       "id": "d_supplier_discount_1",
-      "prompt_hanzi": "如果买十个，你想请对方把价格降低一点。怎么说？",
-      "prompt_pinyin": "Rúguǒ mǎi shí ge, nǐ xiǎng qǐng duìfāng bǎ jiàgé jiàngdī yìdiǎn. Zěnme shuō?",
-      "prompt_meaning": "Jika membeli sepuluh buah, kamu ingin meminta harga sedikit lebih murah. Bagaimana mengatakannya?",
+      "prompt_hanzi": "如果买十个，你想问价格可以便宜一点吗。怎么说？",
+      "prompt_pinyin": "Rúguǒ mǎi shí ge, nǐ xiǎng wèn jiàgé kěyǐ piányi yìdiǎn ma. Zěnme shuō?",
+      "prompt_meaning": "Jika membeli sepuluh buah, kamu ingin menanyakan apakah harganya bisa sedikit lebih murah. Bagaimana mengatakannya?",
       "expected_answers": [
         {
           "text": "如果买十个，价格可以便宜一点吗？",
@@ -2610,9 +2610,9 @@
     },
     {
       "id": "d_supplier_counteroffer_1",
-      "prompt_hanzi": "对方提出每个九十块钱。请复述价格。",
-      "prompt_pinyin": "Duìfāng tíchū měi ge jiǔshí kuài qián. Qǐng fùshù jiàgé.",
-      "prompt_meaning": "Pihak pemasok menawarkan harga 90 yuan per buah. Ulangi harga tersebut dalam bahasa Mandarin.",
+      "prompt_hanzi": "九十块钱一个。你怎么说？",
+      "prompt_pinyin": "Jiǔshí kuài qián yí ge. Nǐ zěnme shuō?",
+      "prompt_meaning": "Pemasok menyebut harga 90 yuan per buah. Ulangi harga tersebut dalam bahasa Mandarin.",
       "expected_answers": [
         {
           "text": "九十块钱一个。",
@@ -2634,9 +2634,9 @@
     },
     {
       "id": "d_supplier_agree_1",
-      "prompt_hanzi": "价格已经说清楚了，你同意这个价格。怎么回答？",
-      "prompt_pinyin": "Jiàgé yǐjīng shuō qīngchu le, nǐ tóngyì zhège jiàgé. Zěnme huídá?",
-      "prompt_meaning": "Harga sudah dijelaskan dan kamu menyetujuinya. Bagaimana menjawab?",
+      "prompt_hanzi": "这个价格可以。你同意。怎么说？",
+      "prompt_pinyin": "Zhège jiàgé kěyǐ. Nǐ tóngyì. Zěnme shuō?",
+      "prompt_meaning": "Harga ini bisa diterima dan kamu setuju. Bagaimana menjawab?",
       "expected_answers": [
         {
           "text": "可以，我们同意这个价格。",
@@ -2658,9 +2658,9 @@
     },
     {
       "id": "d_supplier_payment_1",
-      "prompt_hanzi": "你想问能不能用现金支付。怎么说？",
-      "prompt_pinyin": "Nǐ xiǎng wèn néng bu néng yòng xiànjīn zhīfù. Zěnme shuō?",
-      "prompt_meaning": "Kamu ingin bertanya apakah bisa membayar dengan uang tunai. Bagaimana mengatakannya?",
+      "prompt_hanzi": "你想用现金支付。怎么问？",
+      "prompt_pinyin": "Nǐ xiǎng yòng xiànjīn zhīfù. Zěnme wèn?",
+      "prompt_meaning": "Kamu ingin membayar dengan uang tunai. Bagaimana menanyakannya?",
       "expected_answers": [
         {
           "text": "可以用现金支付吗？",
