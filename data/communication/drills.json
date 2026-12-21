@@ -886,7 +886,7 @@
           "note": "Memperkenalkan teman laki-laki."
         }
       ],
-      "hint": "Gunakan 这是我的朋友 lalu sebutkan namanya dengan 她叫… untuk perempuan atau 他叫… untuk laki-laki.",
+      "hint": "Gunakan 这是我的朋友 lalu sebutkan namanya dengan 她叫… untuk perempuan atau 他叫… untuk laki-laki. Nama teman boleh kamu ganti sendiri.",
       "pattern_ids": [
         "p_introduce_person"
       ],
@@ -895,8 +895,16 @@
       ],
       "response_type": "text",
       "difficulty": 1,
-      "feedback_correct": "Tepat. Perhatikan perbedaan tulisan 他 (laki-laki) dan 她 (perempuan); keduanya dibaca tā.",
-      "feedback_incorrect": "Contoh: 这是我的朋友。她叫安娜。 atau 这是我的朋友。他叫大卫。"
+      "feedback_correct": "Pola perkenalan teman sesuai. Pastikan nama dan penggunaan 他 (laki-laki) atau 她 (perempuan) sudah tepat; pemeriksa hanya menilai bentuk kalimat, bukan identitas nama.",
+      "feedback_incorrect": "Gunakan pola 这是我的朋友。她叫 + nama (perempuan) atau 这是我的朋友。他叫 + nama (laki-laki).",
+      "validation": {
+        "type": "name_slot",
+        "prefixes": [
+          "这是我的朋友她叫",
+          "这是我的朋友他叫"
+        ],
+        "max_suffix_chars": 8
+      }
     },
     {
       "id": "d_thanks_1",
