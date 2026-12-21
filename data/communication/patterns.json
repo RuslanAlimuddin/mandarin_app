@@ -4029,6 +4029,111 @@
       "prerequisites": [
         "p_audit_trace_source"
       ]
+    },
+    {
+      "id": "p_risk_report_assessment",
+      "title": "Melaporkan potensi risiko dan meminta penilaian",
+      "function": "Menyampaikan adanya kondisi berisiko dan meminta pihak berwenang menilainya.",
+      "formula": "这里可能有风险；请评估一下。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "这里可能有风险。",
+          "pinyin": "Zhèlǐ kěnéng yǒu fēngxiǎn.",
+          "meaning": "Di sini mungkin ada risiko."
+        },
+        {
+          "hanzi": "请评估一下。",
+          "pinyin": "Qǐng pínggū yíxià.",
+          "meaning": "Tolong lakukan penilaian."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut dugaan sebagai fakta yang sudah terbukti.",
+        "Penilaian tingkat risiko harus mengikuti matriks dan prosedur perusahaan."
+      ],
+      "chunk_ids": [
+        "risk_report_potential",
+        "risk_urgency_assessment"
+      ],
+      "drill_ids": [
+        "d_risk_report_1",
+        "d_risk_urgency_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_audit_control_revision"
+      ]
+    },
+    {
+      "id": "p_risk_explain_impact",
+      "title": "Menjelaskan dampak dan hal yang belum diketahui",
+      "function": "Menjelaskan dampak yang telah diamati serta membedakannya dari penyebab atau konsekuensi yang belum dipastikan.",
+      "formula": "这可能影响生产；原因还不清楚。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "这可能影响生产。",
+          "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn.",
+          "meaning": "Ini mungkin berdampak pada produksi."
+        },
+        {
+          "hanzi": "原因还不清楚。",
+          "pinyin": "Yuányīn hái bù qīngchu.",
+          "meaning": "Penyebabnya masih belum jelas."
+        }
+      ],
+      "common_mistakes": [
+        "Bedakan dampak yang sudah terjadi dengan dampak yang masih mungkin terjadi.",
+        "Jangan menebak penyebab atau memperbesar konsekuensi tanpa bukti."
+      ],
+      "chunk_ids": [
+        "risk_describe_impact",
+        "risk_state_uncertainty"
+      ],
+      "drill_ids": [
+        "d_risk_impact_1",
+        "d_risk_unknown_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_risk_report_assessment"
+      ]
+    },
+    {
+      "id": "p_risk_escalate_followup",
+      "title": "Mengeskalasi risiko dan mengonfirmasi tindak lanjut",
+      "function": "Menyampaikan masalah kepada penanggung jawab dan meminta keputusan atau arahan berikutnya.",
+      "formula": "请马上通知负责人；请确认下一步怎么做。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请马上通知负责人。",
+          "pinyin": "Qǐng mǎshàng tōngzhī fùzérén.",
+          "meaning": "Tolong segera beri tahu penanggung jawab."
+        },
+        {
+          "hanzi": "请确认下一步怎么做。",
+          "pinyin": "Qǐng quèrèn xià yí bù zěnme zuò.",
+          "meaning": "Tolong konfirmasikan langkah berikutnya."
+        }
+      ],
+      "common_mistakes": [
+        "Eskalasi tidak sama dengan mengambil alih kewenangan keputusan.",
+        "Untuk bahaya langsung, jangan menunggu percakapan latihan; ikuti prosedur darurat lokasi."
+      ],
+      "chunk_ids": [
+        "risk_escalate_owner",
+        "risk_confirm_next_action"
+      ],
+      "drill_ids": [
+        "d_risk_escalate_1",
+        "d_risk_action_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_risk_explain_impact"
+      ]
     }
   ]
 }
