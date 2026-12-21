@@ -676,3 +676,28 @@ const customerReviewWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app
 for (const term of ['客户','反馈','问题','再次','出现','需要','确认','原因','可以','制定','改进','计划','负责人','完成','时间','以后','我们','向','您','更新','进展']) assert.ok(customerReviewWords.some(word => word.id === term), 'starter_34 dictionary term missing: ' + term);
 assert.ok(customerReview.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 34 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_34 customer feedback review, recurrence checks, improvement planning, and accountable follow-up.');
+
+
+
+const managementEvaluationStage = stage('starter_35');
+assert.ok(managementEvaluationStage && managementEvaluationStage.prerequisites.includes('starter_34'), 'starter_35 must follow continuous customer improvement');
+assert.equal(managementEvaluationStage.pattern_ids.length, 3);
+assert.equal(managementEvaluationStage.chunk_ids.length, 6);
+assert.equal(managementEvaluationStage.drill_ids.length, 6);
+assert.equal(managementEvaluationStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(managementEvaluationStage.completion_criteria.required_conversation_ids.includes('c_management_service_evaluation'));
+const managementEvaluation = maps.conversations.get('c_management_service_evaluation');
+assert.equal(managementEvaluation.turns.length, 5, 'stage 35 must present evidence, comparison, gaps, recommendation, and management decision');
+assert.ok(managementEvaluation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('根据数据') && x.hanzi.includes('实际结果')));
+assert.ok(managementEvaluation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('上个月') && x.hanzi.includes('问题减少')));
+assert.ok(managementEvaluation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('还没有完成') && x.hanzi.includes('分析')));
+assert.ok(managementEvaluation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('建议') && x.hanzi.includes('措施')));
+assert.ok(managementEvaluation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('管理层') && x.hanzi.includes('负责人')));
+assert.ok(/jangan menyatakan target tercapai|data yang sebanding|rekomendasi bukan keputusan/i.test(managementEvaluation.safety_note));
+for (const id of managementEvaluationStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_35 chunk missing: ' + id);
+for (const id of managementEvaluationStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_35 pattern missing: ' + id);
+for (const id of managementEvaluationStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_35 drill missing: ' + id);
+const managementWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['根据','数据','实际','结果','达到','目标','与','上个月','相比','问题','减少','我们','建议','继续','执行','这','项','措施','这部分','还','没有','完成','需要','分析','目前','不能','确认','全部','原因','请','管理','层','计划','和','负责人','以后','会','记录']) assert.ok(managementWords.some(word => word.id === term), 'starter_35 dictionary term missing: ' + term);
+assert.ok(managementEvaluation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 35 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_35 evidence-based management presentation, gaps, recommendations, and decisions.');
