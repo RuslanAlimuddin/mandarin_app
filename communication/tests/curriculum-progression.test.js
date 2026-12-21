@@ -579,3 +579,26 @@ const incidentWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words
 for (const term of ['事件','双方','说法','分别','说明','目前','事实','确认','核实','相关','信息','统一','通知','负责人','沟通','进展','情况','经过']) assert.ok(incidentWords.some(word => word.id === term), 'starter_30 dictionary term missing: ' + term);
 assert.ok(incidentConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 30 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_30 neutral incident communication, fact verification, unified updates, and follow-up ownership.');
+
+const customerIncidentStage = stage('starter_31');
+assert.ok(customerIncidentStage && customerIncidentStage.prerequisites.includes('starter_30'), 'starter_31 must follow internal incident communication');
+assert.equal(customerIncidentStage.pattern_ids.length, 3);
+assert.equal(customerIncidentStage.chunk_ids.length, 6);
+assert.equal(customerIncidentStage.drill_ids.length, 6);
+assert.equal(customerIncidentStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(customerIncidentStage.completion_criteria.required_conversation_ids.includes('c_external_customer_incident_update'));
+const customerIncident = maps.conversations.get('c_external_customer_incident_update');
+assert.equal(customerIncident.turns.length, 5);
+assert.ok(customerIncident.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('生产受到影响')));
+assert.ok(customerIncident.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('原因还没有确认')));
+assert.ok(customerIncident.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('恢复时间还没有确定')));
+assert.ok(customerIncident.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('已经收到您的要求')));
+assert.ok(customerIncident.turns[3].response_input.accepted_answers.some(x => x.followup.hanzi.includes('尽快答复')));
+assert.ok(/jangan menebak|tidak berarti persetujuan|prosedur perusahaan/i.test(customerIncident.safety_note));
+for (const id of customerIncidentStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_31 chunk missing: ' + id);
+for (const id of customerIncidentStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_31 pattern missing: ' + id);
+for (const id of customerIncidentStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_31 drill missing: ' + id);
+const customerWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['客户','生产','影响','目前','已经','确认','原因','没有','相关','信息','恢复','时间','确定','以后','联系','您','收到','要求','尽快','答复','问题','正常','告诉','处理','结果','如果','消息','通知']) assert.ok(customerWords.some(word => word.id === term), 'starter_31 dictionary term missing: ' + term);
+assert.ok(customerIncident.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 31 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_31 external customer updates, uncertainty, expectation management, and request follow-up.');
