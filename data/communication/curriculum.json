@@ -1240,6 +1240,46 @@
           "c_external_customer_incident_update"
         ]
       }
+    },
+    {
+      "stage_id": "starter_32",
+      "title": "Menegosiasikan solusi dan memulihkan hubungan bisnis",
+      "objective": "Memahami kebutuhan utama pelanggan setelah gangguan, menawarkan pilihan penyelesaian yang dapat dipertanggungjawabkan, membahas biaya dan syarat, meminta persetujuan internal bila diperlukan, lalu mengonfirmasi kesepakatan serta tindak lanjut kedua pihak.",
+      "order": 32,
+      "chunk_ids": [
+        "customer_clarify_need",
+        "customer_offer_options",
+        "customer_compare_option",
+        "customer_confirm_terms",
+        "customer_approval",
+        "customer_agreed_next_step"
+      ],
+      "pattern_ids": [
+        "p_customer_understand_priority",
+        "p_customer_offer_options",
+        "p_customer_confirm_resolution"
+      ],
+      "drill_ids": [
+        "d_customer_need_1",
+        "d_customer_options_1",
+        "d_customer_priority_1",
+        "d_customer_terms_1",
+        "d_customer_approval_1",
+        "d_customer_agreement_1"
+      ],
+      "conversation_ids": [
+        "c_customer_resolution_agreement"
+      ],
+      "prerequisites": [
+        "starter_31"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_customer_resolution_agreement"
+        ]
+      }
     }
   ]
 }
