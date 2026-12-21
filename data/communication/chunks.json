@@ -1079,6 +1079,168 @@
         "serah-terima",
         "shift"
       ]
+    },
+    {
+      "id": "task_goal_question",
+      "situation_id": "work_coordination",
+      "function": "menanyakan tujuan tugas",
+      "hanzi": "这个任务的目标是什么？",
+      "pinyin": "Zhège rènwu de mùbiāo shì shénme?",
+      "meaning": "Apa tujuan tugas ini?",
+      "context": "Gunakan ketika hasil yang diharapkan dari suatu tugas belum jelas.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "今天的工作目标是什么？",
+          "pinyin": "Jīntiān de gōngzuò mùbiāo shì shénme?",
+          "meaning": "Apa tujuan pekerjaan hari ini?"
+        }
+      ],
+      "pattern_ids": [
+        "p_task_goal"
+      ],
+      "audio_text": "这个任务的目标是什么",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "tujuan",
+        "klarifikasi"
+      ]
+    },
+    {
+      "id": "task_priority_question",
+      "situation_id": "work_coordination",
+      "function": "menanyakan prioritas tugas",
+      "hanzi": "今天先做什么任务？",
+      "pinyin": "Jīntiān xiān zuò shénme rènwu?",
+      "meaning": "Hari ini tugas apa yang dikerjakan lebih dahulu?",
+      "context": "Gunakan saat ada beberapa tugas dan urutan pengerjaannya belum dijelaskan.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "这两个任务，先做哪个？",
+          "pinyin": "Zhè liǎng ge rènwu, xiān zuò nǎ ge?",
+          "meaning": "Dari dua tugas ini, yang mana dikerjakan lebih dahulu?"
+        }
+      ],
+      "pattern_ids": [
+        "p_task_priority"
+      ],
+      "audio_text": "今天先做什么任务",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "prioritas",
+        "klarifikasi"
+      ]
+    },
+    {
+      "id": "task_sequence",
+      "situation_id": "work_coordination",
+      "function": "menyebutkan urutan dua pekerjaan",
+      "hanzi": "先检查机器，然后记录结果。",
+      "pinyin": "Xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+      "meaning": "Periksa mesin terlebih dahulu, kemudian catat hasilnya.",
+      "context": "Contoh urutan yang harus dikonfirmasi dengan instruksi penanggung jawab dan prosedur tempat kerja.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "先做这个任务，然后做那个任务。",
+          "pinyin": "Xiān zuò zhège rènwu, ránhòu zuò nàge rènwu.",
+          "meaning": "Kerjakan tugas ini dahulu, kemudian tugas itu."
+        }
+      ],
+      "pattern_ids": [
+        "p_task_confirm"
+      ],
+      "audio_text": "先检查机器然后记录结果",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "urutan",
+        "koordinasi"
+      ]
+    },
+    {
+      "id": "task_confirm_order",
+      "situation_id": "work_coordination",
+      "function": "mengonfirmasi urutan pekerjaan",
+      "hanzi": "我先检查机器，然后记录结果，可以吗？",
+      "pinyin": "Wǒ xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ, kěyǐ ma?",
+      "meaning": "Saya periksa mesin terlebih dahulu, lalu mencatat hasilnya, boleh?",
+      "context": "Ulangi urutan yang dipahami dan minta konfirmasi sebelum melanjutkan jika instruksi belum jelas.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "我先做这个任务，可以吗？",
+          "pinyin": "Wǒ xiān zuò zhège rènwu, kěyǐ ma?",
+          "meaning": "Bolehkah saya mengerjakan tugas ini terlebih dahulu?"
+        }
+      ],
+      "pattern_ids": [
+        "p_task_confirm"
+      ],
+      "audio_text": "我先检查机器然后记录结果可以吗",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "konfirmasi",
+        "urutan"
+      ]
+    },
+    {
+      "id": "task_need_more_time",
+      "situation_id": "work_coordination",
+      "function": "melaporkan kebutuhan waktu tambahan",
+      "hanzi": "这个任务需要更多时间。",
+      "pinyin": "Zhège rènwu xūyào gèng duō shíjiān.",
+      "meaning": "Tugas ini membutuhkan lebih banyak waktu.",
+      "context": "Sampaikan lebih awal jika waktu yang tersedia tidak cukup; jangan menyembunyikan keterlambatan atau mengubah prioritas sendiri.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "我需要更多时间。",
+          "pinyin": "Wǒ xūyào gèng duō shíjiān.",
+          "meaning": "Saya membutuhkan lebih banyak waktu."
+        }
+      ],
+      "pattern_ids": [
+        "p_task_confirm"
+      ],
+      "audio_text": "这个任务需要更多时间",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "waktu",
+        "laporan"
+      ]
+    },
+    {
+      "id": "task_request_direction",
+      "situation_id": "work_coordination",
+      "function": "meminta penanggung jawab menentukan tugas yang didahulukan",
+      "hanzi": "现在有两个任务，请告诉我先做哪个。",
+      "pinyin": "Xiànzài yǒu liǎng ge rènwu, qǐng gàosu wǒ xiān zuò nǎ ge.",
+      "meaning": "Sekarang ada dua tugas. Tolong beri tahu saya mana yang harus dikerjakan lebih dahulu.",
+      "context": "Gunakan ketika dua tuntutan pekerjaan bersamaan dan prioritas belum dipastikan.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "请告诉我先做什么。",
+          "pinyin": "Qǐng gàosu wǒ xiān zuò shénme.",
+          "meaning": "Tolong beri tahu saya apa yang harus dikerjakan lebih dahulu."
+        }
+      ],
+      "pattern_ids": [
+        "p_task_priority"
+      ],
+      "audio_text": "现在有两个任务请告诉我先做哪个",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "koordinasi",
+        "prioritas"
+      ]
     }
   ]
 }
