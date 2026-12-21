@@ -3428,6 +3428,126 @@
         "perubahan rencana",
         "komunikasi antarbagian"
       ]
+    },
+    {
+      "id": "quality_result_not_match",
+      "situation_id": "production_quality_corrective",
+      "function": "menyampaikan hasil pemeriksaan tidak sesuai persyaratan",
+      "hanzi": "检查结果不符合要求。",
+      "pinyin": "Jiǎnchá jiéguǒ bù fúhé yāoqiú.",
+      "meaning": "Hasil pemeriksaan tidak memenuhi persyaratan.",
+      "context": "Gunakan ketika hasil pemeriksaan yang tercatat tidak memenuhi persyaratan yang berlaku.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_quality_report_finding"
+      ],
+      "audio_text": "检查结果不符合要求",
+      "level_estimate": 6,
+      "tags": [
+        "mutu produksi",
+        "hasil pemeriksaan"
+      ]
+    },
+    {
+      "id": "quality_report_finding",
+      "situation_id": "production_quality_corrective",
+      "function": "melaporkan temuan masalah mutu",
+      "hanzi": "我们发现了质量问题。",
+      "pinyin": "Wǒmen fāxiàn le zhìliàng wèntí.",
+      "meaning": "Kami menemukan masalah mutu.",
+      "context": "Jelaskan temuan yang diamati; jangan menebak penyebabnya.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_quality_report_finding"
+      ],
+      "audio_text": "我们发现了质量问题",
+      "level_estimate": 6,
+      "tags": [
+        "mutu produksi",
+        "temuan mutu"
+      ]
+    },
+    {
+      "id": "quality_request_recheck",
+      "situation_id": "production_quality_corrective",
+      "function": "meminta pemeriksaan ulang",
+      "hanzi": "请再检查一次。",
+      "pinyin": "Qǐng zài jiǎnchá yí cì.",
+      "meaning": "Tolong periksa sekali lagi.",
+      "context": "Minta petugas berwenang melakukan pemeriksaan ulang sesuai prosedur.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_quality_recheck_record"
+      ],
+      "audio_text": "请再检查一次",
+      "level_estimate": 6,
+      "tags": [
+        "mutu produksi",
+        "pemeriksaan ulang"
+      ]
+    },
+    {
+      "id": "quality_record_result",
+      "situation_id": "production_quality_corrective",
+      "function": "meminta hasil pemeriksaan dicatat",
+      "hanzi": "请记录检查结果。",
+      "pinyin": "Qǐng jìlù jiǎnchá jiéguǒ.",
+      "meaning": "Tolong catat hasil pemeriksaan.",
+      "context": "Catat hasil aktual sesuai format dan prosedur yang berlaku.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_quality_recheck_record"
+      ],
+      "audio_text": "请记录检查结果",
+      "level_estimate": 6,
+      "tags": [
+        "mutu produksi",
+        "pencatatan mutu"
+      ]
+    },
+    {
+      "id": "quality_corrective_action",
+      "situation_id": "production_quality_corrective",
+      "function": "meminta konfirmasi tindakan perbaikan",
+      "hanzi": "请确认改进措施。",
+      "pinyin": "Qǐng quèrèn gǎijìn cuòshī.",
+      "meaning": "Tolong konfirmasikan tindakan perbaikan.",
+      "context": "Tindakan korektif harus ditetapkan atau disetujui pihak berwenang.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_quality_corrective_followup"
+      ],
+      "audio_text": "请确认改进措施",
+      "level_estimate": 6,
+      "tags": [
+        "mutu produksi",
+        "tindakan korektif"
+      ]
+    },
+    {
+      "id": "quality_confirm_followup",
+      "situation_id": "production_quality_corrective",
+      "function": "meminta konfirmasi hasil penanganan",
+      "hanzi": "请确认处理结果。",
+      "pinyin": "Qǐng quèrèn chǔlǐ jiéguǒ.",
+      "meaning": "Tolong konfirmasikan hasil penanganannya.",
+      "context": "Jangan menyatakan masalah selesai sebelum tindak lanjut diverifikasi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_quality_corrective_followup"
+      ],
+      "audio_text": "请确认处理结果",
+      "level_estimate": 6,
+      "tags": [
+        "mutu produksi",
+        "verifikasi tindak lanjut"
+      ]
     }
   ]
 }
