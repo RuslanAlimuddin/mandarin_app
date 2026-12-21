@@ -2162,6 +2162,161 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Jika urutan atau tujuan instruksi yang berkaitan dengan keselamatan belum jelas, hentikan bagian pekerjaan yang berisiko dan minta arahan penanggung jawab yang berwenang. Materi bahasa ini tidak menggantikan SOP, izin kerja, atau prosedur keselamatan lokasi."
+    },
+    {
+      "id": "c_work_condition_change",
+      "situation_id": "work_condition_change",
+      "title": "Melaporkan perubahan kondisi dan dampak operasional",
+      "objective": "Melaporkan kejadian yang diamati, menyampaikan dampak yang diketahui, jujur tentang penyebab yang belum diketahui, dan meminta arahan penanggung jawab.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "刚才发生什么事了？",
+          "pinyin": "Gāngcái fāshēng shénme shì le?",
+          "meaning": "Apa yang baru saja terjadi?",
+          "audio_text": "刚才发生什么事了",
+          "response_input": {
+            "instruction": "Laporkan kejadian yang benar-benar kamu amati.",
+            "placeholder": "Contoh: 刚才机器停止工作了。",
+            "hints": [
+              "刚才机器停止工作了。"
+            ],
+            "feedback_incorrect": "Laporkan kejadian yang terlihat atau diketahui, jangan menebak penyebab.",
+            "accepted_answers": [
+              {
+                "hanzi": "刚才机器停止工作了。",
+                "pinyin": "Gāngcái jīqì tíngzhǐ gōngzuò le.",
+                "meaning": "Tadi mesin berhenti bekerja.",
+                "followup": {
+                  "hanzi": "我知道了。现在生产受影响吗？",
+                  "pinyin": "Wǒ zhīdào le. Xiànzài shēngchǎn shòu yǐngxiǎng ma?",
+                  "meaning": "Saya mengerti. Apakah produksi sekarang terdampak?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "现在生产受影响吗？",
+          "pinyin": "Xiànzài shēngchǎn shòu yǐngxiǎng ma?",
+          "meaning": "Apakah produksi sekarang terdampak?",
+          "audio_text": "现在生产受影响吗",
+          "response_input": {
+            "instruction": "Jawab berdasarkan dampak yang memang kamu ketahui.",
+            "placeholder": "Contoh: 这个问题影响生产。",
+            "hints": [
+              "这个问题影响生产。",
+              "这个问题影响工作。"
+            ],
+            "feedback_incorrect": "Sampaikan dampak yang diketahui. Jangan mengarang jumlah atau tingkat dampak.",
+            "accepted_answers": [
+              {
+                "hanzi": "这个问题影响生产。",
+                "pinyin": "Zhège wèntí yǐngxiǎng shēngchǎn.",
+                "meaning": "Masalah ini memengaruhi produksi.",
+                "followup": {
+                  "hanzi": "你知道机器为什么停止工作吗？",
+                  "pinyin": "Nǐ zhīdào jīqì wèishénme tíngzhǐ gōngzuò ma?",
+                  "meaning": "Apakah kamu tahu mengapa mesin berhenti bekerja?"
+                }
+              },
+              {
+                "hanzi": "这个问题影响工作。",
+                "pinyin": "Zhège wèntí yǐngxiǎng gōngzuò.",
+                "meaning": "Masalah ini memengaruhi pekerjaan.",
+                "followup": {
+                  "hanzi": "你知道机器为什么停止工作吗？",
+                  "pinyin": "Nǐ zhīdào jīqì wèishénme tíngzhǐ gōngzuò ma?",
+                  "meaning": "Apakah kamu tahu mengapa mesin berhenti bekerja?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你知道机器为什么停止工作吗？",
+          "pinyin": "Nǐ zhīdào jīqì wèishénme tíngzhǐ gōngzuò ma?",
+          "meaning": "Apakah kamu tahu mengapa mesin berhenti bekerja?",
+          "audio_text": "你知道机器为什么停止工作吗",
+          "response_input": {
+            "instruction": "Jika penyebab belum diperiksa atau dikonfirmasi, katakan bahwa kamu belum mengetahuinya. Jangan membuat diagnosis.",
+            "placeholder": "Contoh: 我不知道原因。",
+            "hints": [
+              "我不知道原因。"
+            ],
+            "feedback_incorrect": "Jangan menebak. Gunakan 我不知道原因。",
+            "accepted_answers": [
+              {
+                "hanzi": "我不知道原因。",
+                "pinyin": "Wǒ bù zhīdào yuányīn.",
+                "meaning": "Saya tidak tahu penyebabnya.",
+                "followup": {
+                  "hanzi": "好的。请不要自己修理。",
+                  "pinyin": "Hǎo de. Qǐng bú yào zìjǐ xiūlǐ.",
+                  "meaning": "Baik. Tolong jangan memperbaikinya sendiri."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "现在需要我做什么？",
+          "pinyin": "Xiànzài xūyào wǒ zuò shénme?",
+          "meaning": "Apa yang perlu saya lakukan sekarang?",
+          "audio_text": "现在需要我做什么",
+          "response_input": {
+            "instruction": "Minta arahan penanggung jawab tentang langkah berikutnya.",
+            "placeholder": "Contoh: 请告诉我现在怎么办。",
+            "hints": [
+              "请告诉我现在怎么办。"
+            ],
+            "feedback_incorrect": "Minta arahan yang jelas: 请告诉我现在怎么办。",
+            "accepted_answers": [
+              {
+                "hanzi": "请告诉我现在怎么办。",
+                "pinyin": "Qǐng gàosu wǒ xiànzài zěnme bàn.",
+                "meaning": "Tolong beri tahu saya apa yang harus dilakukan sekarang.",
+                "followup": {
+                  "hanzi": "好的。先等技术人员检查。",
+                  "pinyin": "Hǎo de. Xiān děng jìshù rényuán jiǎnchá.",
+                  "meaning": "Baik. Tunggu teknisi memeriksa terlebih dahulu."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_report_change",
+        "p_report_impact",
+        "p_report_unknown_cause"
+      ],
+      "chunk_ids": [
+        "change_machine_stopped",
+        "change_condition_now",
+        "change_production_impact",
+        "change_work_impact",
+        "change_cause_unknown",
+        "change_request_direction"
+      ],
+      "estimated_duration": 6,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Jika mesin atau kondisi kerja berubah dan berpotensi membahayakan, hentikan pekerjaan yang berisiko sesuai SOP, beri tahu penanggung jawab, dan tunggu pemeriksaan personel berwenang. Jangan mendiagnosis atau memperbaiki sendiri. Dialog ini hanya latihan bahasa dan tidak menggantikan prosedur keselamatan lokasi."
     }
   ]
 }
