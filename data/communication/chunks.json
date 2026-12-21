@@ -4399,6 +4399,127 @@
         "waktu",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "management_report_evidence",
+      "situation_id": "management_evaluation_presentation",
+      "function": "menyampaikan hasil berdasarkan data",
+      "hanzi": "根据数据，实际结果已经达到目标。",
+      "pinyin": "Gēnjù shùjù, shíjì jiéguǒ yǐjīng dádào mùbiāo.",
+      "meaning": "Berdasarkan data, hasil aktual sudah mencapai target.",
+      "context": "Gunakan hanya jika data resmi dan definisi target mendukung kesimpulan tersebut.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_evidence_summary"
+      ],
+      "audio_text": "根据数据实际结果已经达到目标",
+      "level_estimate": 7,
+      "tags": [
+        "manajemen",
+        "data",
+        "evaluasi"
+      ]
+    },
+    {
+      "id": "management_compare_period",
+      "situation_id": "management_evaluation_presentation",
+      "function": "membandingkan periode",
+      "hanzi": "与上个月相比，问题减少了。",
+      "pinyin": "Yǔ shàng ge yuè xiāngbǐ, wèntí jiǎnshǎo le.",
+      "meaning": "Dibandingkan bulan lalu, masalah berkurang.",
+      "context": "Pastikan periode, cakupan, dan metode pencatatan sama sebelum membandingkan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_evidence_summary"
+      ],
+      "audio_text": "与上个月相比问题减少了",
+      "level_estimate": 7,
+      "tags": [
+        "manajemen",
+        "perbandingan"
+      ]
+    },
+    {
+      "id": "management_state_gap",
+      "situation_id": "management_evaluation_presentation",
+      "function": "menjelaskan bagian yang belum selesai",
+      "hanzi": "这部分还没有完成，需要进一步分析。",
+      "pinyin": "Zhè bùfen hái méiyǒu wánchéng, xūyào jìnyíbù fēnxī.",
+      "meaning": "Bagian ini belum selesai dan perlu dianalisis lebih lanjut.",
+      "context": "Jelaskan keterbatasan hasil secara terbuka dan spesifik.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_explain_gap"
+      ],
+      "audio_text": "这部分还没有完成需要进一步分析",
+      "level_estimate": 7,
+      "tags": [
+        "manajemen",
+        "kesenjangan"
+      ]
+    },
+    {
+      "id": "management_state_unknown",
+      "situation_id": "management_evaluation_presentation",
+      "function": "menyatakan penyebab yang belum pasti",
+      "hanzi": "目前还不能确认全部原因。",
+      "pinyin": "Mùqián hái bù néng quèrèn quánbù yuányīn.",
+      "meaning": "Saat ini belum dapat dipastikan seluruh penyebabnya.",
+      "context": "Jangan mengisi kekosongan bukti dengan dugaan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_explain_gap"
+      ],
+      "audio_text": "目前还不能确认全部原因",
+      "level_estimate": 7,
+      "tags": [
+        "manajemen",
+        "ketidakpastian"
+      ]
+    },
+    {
+      "id": "management_recommend_action",
+      "situation_id": "management_evaluation_presentation",
+      "function": "merekomendasikan tindakan",
+      "hanzi": "我们建议继续执行这项措施。",
+      "pinyin": "Wǒmen jiànyì jìxù zhíxíng zhè xiàng cuòshī.",
+      "meaning": "Kami menyarankan untuk melanjutkan tindakan ini.",
+      "context": "Sertakan alasan, bukti hasil, biaya, dan risiko bila relevan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_recommend_decision"
+      ],
+      "audio_text": "我们建议继续执行这项措施",
+      "level_estimate": 7,
+      "tags": [
+        "manajemen",
+        "rekomendasi"
+      ]
+    },
+    {
+      "id": "management_request_decision",
+      "situation_id": "management_evaluation_presentation",
+      "function": "meminta konfirmasi manajemen",
+      "hanzi": "请管理层确认计划和负责人。",
+      "pinyin": "Qǐng guǎnlǐ céng quèrèn jìhuà hé fùzérén.",
+      "meaning": "Mohon manajemen mengonfirmasi rencana dan penanggung jawab.",
+      "context": "Keputusan dan penugasan harus disetujui pihak yang berwenang.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_recommend_decision"
+      ],
+      "audio_text": "请管理层确认计划和负责人",
+      "level_estimate": 7,
+      "tags": [
+        "manajemen",
+        "keputusan"
+      ]
     }
   ]
 }
