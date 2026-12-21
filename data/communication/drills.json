@@ -5439,6 +5439,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Waktu harus dikonfirmasi.",
       "feedback_incorrect": "Gunakan: 请确认完成时间。"
+    },
+    {
+      "id": "d_management_evidence_1",
+      "prompt_hanzi": "怎样说明实际结果已经达到目标？",
+      "prompt_pinyin": "Zěnyàng shuōmíng shíjì jiéguǒ yǐjīng dádào mùbiāo?",
+      "prompt_meaning": "Bagaimana menyampaikan bahwa hasil aktual sudah mencapai target berdasarkan data?",
+      "expected_answers": [
+        {
+          "text": "根据数据，实际结果已经达到目标。",
+          "normalized": "根据数据实际结果已经达到目标",
+          "note": "Pernyataan harus didukung data resmi."
+        }
+      ],
+      "hint": "根据数据，实际结果已经达到目标。",
+      "pattern_ids": [
+        "p_management_evidence_summary"
+      ],
+      "chunk_ids": [
+        "management_report_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tepat. Hasil dikaitkan dengan data.",
+      "feedback_incorrect": "Gunakan: 根据数据，实际结果已经达到目标。"
+    },
+    {
+      "id": "d_management_compare_1",
+      "prompt_hanzi": "怎样比较本月和上个月的问题数量？",
+      "prompt_pinyin": "Zěnyàng bǐjiào běn yuè hé shàng ge yuè de wèntí shùliàng?",
+      "prompt_meaning": "Bagaimana membandingkan jumlah masalah bulan ini dengan bulan lalu?",
+      "expected_answers": [
+        {
+          "text": "与上个月相比，问题减少了。",
+          "normalized": "与上个月相比问题减少了",
+          "note": "Gunakan hanya jika data sebanding menunjukkan penurunan."
+        }
+      ],
+      "hint": "与上个月相比，问题减少了。",
+      "pattern_ids": [
+        "p_management_evidence_summary"
+      ],
+      "chunk_ids": [
+        "management_compare_period"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Pastikan periode dan metode pencatatan sebanding.",
+      "feedback_incorrect": "Gunakan: 与上个月相比，问题减少了。"
+    },
+    {
+      "id": "d_management_gap_1",
+      "prompt_hanzi": "怎样说明有一部分工作还没有完成？",
+      "prompt_pinyin": "Zěnyàng shuōmíng yǒu yí bùfen gōngzuò hái méiyǒu wánchéng?",
+      "prompt_meaning": "Bagaimana menyampaikan bahwa sebagian pekerjaan belum selesai?",
+      "expected_answers": [
+        {
+          "text": "这部分还没有完成，需要进一步分析。",
+          "normalized": "这部分还没有完成需要进一步分析",
+          "note": "Jelaskan bagian yang belum selesai dan kebutuhan analisis."
+        }
+      ],
+      "hint": "这部分还没有完成，需要进一步分析。",
+      "pattern_ids": [
+        "p_management_explain_gap"
+      ],
+      "chunk_ids": [
+        "management_state_gap"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tepat. Jangan menyembunyikan pekerjaan yang belum selesai.",
+      "feedback_incorrect": "Gunakan: 这部分还没有完成，需要进一步分析。"
+    },
+    {
+      "id": "d_management_unknown_1",
+      "prompt_hanzi": "原因还没有全部查明时，怎样说明？",
+      "prompt_pinyin": "Yuányīn hái méiyǒu quánbù chámíng shí, zěnyàng shuōmíng?",
+      "prompt_meaning": "Bagaimana menyampaikan bahwa seluruh penyebab belum diketahui?",
+      "expected_answers": [
+        {
+          "text": "目前还不能确认全部原因。",
+          "normalized": "目前还不能确认全部原因",
+          "note": "Jangan menyatakan dugaan sebagai fakta."
+        }
+      ],
+      "hint": "目前还不能确认全部原因。",
+      "pattern_ids": [
+        "p_management_explain_gap"
+      ],
+      "chunk_ids": [
+        "management_state_unknown"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Nyatakan batas pengetahuan secara jujur.",
+      "feedback_incorrect": "Gunakan: 目前还不能确认全部原因。"
+    },
+    {
+      "id": "d_management_recommend_1",
+      "prompt_hanzi": "怎样提出继续执行有效措施的建议？",
+      "prompt_pinyin": "Zěnyàng tíchū jìxù zhíxíng yǒuxiào cuòshī de jiànyì?",
+      "prompt_meaning": "Bagaimana merekomendasikan melanjutkan tindakan yang efektif?",
+      "expected_answers": [
+        {
+          "text": "我们建议继续执行这项措施。",
+          "normalized": "我们建议继续执行这项措施",
+          "note": "Rekomendasi harus didukung bukti hasil."
+        }
+      ],
+      "hint": "我们建议继续执行这项措施。",
+      "pattern_ids": [
+        "p_management_recommend_decision"
+      ],
+      "chunk_ids": [
+        "management_recommend_action"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tepat. Sampaikan sebagai rekomendasi, bukan keputusan final.",
+      "feedback_incorrect": "Gunakan: 我们建议继续执行这项措施。"
+    },
+    {
+      "id": "d_management_decision_1",
+      "prompt_hanzi": "怎样请管理层确认计划和负责人？",
+      "prompt_pinyin": "Zěnyàng qǐng guǎnlǐ céng quèrèn jìhuà hé fùzérén?",
+      "prompt_meaning": "Bagaimana meminta manajemen mengonfirmasi rencana dan penanggung jawab?",
+      "expected_answers": [
+        {
+          "text": "请管理层确认计划和负责人。",
+          "normalized": "请管理层确认计划和负责人",
+          "note": "Keputusan berada pada pihak berwenang."
+        }
+      ],
+      "hint": "请管理层确认计划和负责人。",
+      "pattern_ids": [
+        "p_management_recommend_decision"
+      ],
+      "chunk_ids": [
+        "management_request_decision"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Minta keputusan secara jelas.",
+      "feedback_incorrect": "Gunakan: 请管理层确认计划和负责人。"
     }
   ]
 }
