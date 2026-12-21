@@ -2555,6 +2555,128 @@
         "tanda tangan",
         "otorisasi"
       ]
+    },
+    {
+      "id": "invoice_request",
+      "situation_id": "supplier_invoice_payment",
+      "function": "meminta pemasok mengirim faktur",
+      "hanzi": "请把发票发给我。",
+      "pinyin": "Qǐng bǎ fāpiào fā gěi wǒ.",
+      "meaning": "Tolong kirimkan faktur kepada saya.",
+      "context": "Gunakan ketika faktur belum tersedia dan perlu diminta kepada pemasok.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_invoice_request_status"
+      ],
+      "audio_text": "请把发票发给我",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "faktur",
+        "dokumen"
+      ]
+    },
+    {
+      "id": "invoice_not_received",
+      "situation_id": "supplier_invoice_payment",
+      "function": "menyatakan faktur belum diterima",
+      "hanzi": "我还没有收到发票。",
+      "pinyin": "Wǒ hái méiyǒu shōudào fāpiào.",
+      "meaning": "Saya belum menerima faktur.",
+      "context": "Nyatakan status faktur yang sebenarnya.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_invoice_request_status"
+      ],
+      "audio_text": "我还没有收到发票",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "status faktur"
+      ]
+    },
+    {
+      "id": "invoice_received",
+      "situation_id": "supplier_invoice_payment",
+      "function": "mengonfirmasi faktur telah diterima",
+      "hanzi": "我收到了发票。",
+      "pinyin": "Wǒ shōudào le fāpiào.",
+      "meaning": "Saya sudah menerima faktur.",
+      "context": "Gunakan setelah faktur benar-benar diterima; penerimaan tidak berarti faktur telah disetujui.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_invoice_request_status"
+      ],
+      "audio_text": "我收到了发票",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "penerimaan faktur"
+      ]
+    },
+    {
+      "id": "invoice_amount_check",
+      "situation_id": "supplier_invoice_payment",
+      "function": "menanyakan apakah nominal faktur benar",
+      "hanzi": "发票上的金额对吗？",
+      "pinyin": "Fāpiào shàng de jīn'é duì ma?",
+      "meaning": "Apakah nominal pada faktur sudah benar?",
+      "context": "Periksa nominal terhadap dokumen pesanan, kontrak, dan persetujuan resmi.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_invoice_amount_review"
+      ],
+      "audio_text": "发票上的金额对吗",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "nominal",
+        "faktur"
+      ]
+    },
+    {
+      "id": "invoice_amount_mismatch",
+      "situation_id": "supplier_invoice_payment",
+      "function": "melaporkan nominal faktur tidak sesuai",
+      "hanzi": "金额不对，请确认。",
+      "pinyin": "Jīn'é bú duì, qǐng quèrèn.",
+      "meaning": "Nominalnya tidak sesuai. Tolong periksa.",
+      "context": "Sampaikan ketidaksesuaian yang telah ditemukan dan minta pemeriksaan; jangan menetapkan sendiri nominal pengganti.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_invoice_amount_review"
+      ],
+      "audio_text": "金额不对请确认",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "ketidaksesuaian nominal"
+      ]
+    },
+    {
+      "id": "payment_schedule_pending",
+      "situation_id": "supplier_invoice_payment",
+      "function": "menyampaikan jadwal pembayaran belum dikonfirmasi",
+      "hanzi": "付款时间还没有确认。确认后告诉你。",
+      "pinyin": "Fùkuǎn shíjiān hái méiyǒu quèrèn. Quèrèn hòu gàosu nǐ.",
+      "meaning": "Waktu pembayaran belum dikonfirmasi. Saya akan memberi tahu setelah ada konfirmasi.",
+      "context": "Gunakan jika jadwal masih menunggu keputusan resmi; jangan memberikan janji pembayaran sendiri.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_payment_schedule_status"
+      ],
+      "audio_text": "付款时间还没有确认确认后告诉你",
+      "level_estimate": 5,
+      "tags": [
+        "pemasok",
+        "jadwal pembayaran"
+      ]
     }
   ]
 }
