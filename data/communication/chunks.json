@@ -3908,6 +3908,127 @@
         "insiden",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "customer_confirm_impact",
+      "situation_id": "external_customer_incident_update",
+      "function": "menyampaikan dampak yang sudah dikonfirmasi",
+      "hanzi": "目前已经确认，生产受到影响。",
+      "pinyin": "Mùqián yǐjīng quèrèn, shēngchǎn shòudào yǐngxiǎng.",
+      "meaning": "Saat ini sudah dikonfirmasi bahwa produksi terdampak.",
+      "context": "Sampaikan hanya dampak yang telah diperiksa dan disetujui untuk diinformasikan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_report_confirmed_impact"
+      ],
+      "audio_text": "目前已经确认生产受到影响",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "insiden",
+        "dampak terkonfirmasi"
+      ]
+    },
+    {
+      "id": "customer_cause_unknown",
+      "situation_id": "external_customer_incident_update",
+      "function": "menyatakan penyebab belum dikonfirmasi",
+      "hanzi": "原因还没有确认。",
+      "pinyin": "Yuányīn hái méiyǒu quèrèn.",
+      "meaning": "Penyebabnya belum dikonfirmasi.",
+      "context": "Jangan berspekulasi tentang penyebab atau menyalahkan pihak lain.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_report_confirmed_impact"
+      ],
+      "audio_text": "原因还没有确认",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "ketidakpastian"
+      ]
+    },
+    {
+      "id": "customer_timeline_unknown",
+      "situation_id": "external_customer_incident_update",
+      "function": "menyatakan waktu pemulihan belum pasti",
+      "hanzi": "恢复时间还没有确定。",
+      "pinyin": "Huīfù shíjiān hái méiyǒu quèdìng.",
+      "meaning": "Waktu pemulihan belum dapat dipastikan.",
+      "context": "Jangan membuat janji waktu tanpa informasi resmi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_manage_expectations"
+      ],
+      "audio_text": "恢复时间还没有确定",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "jadwal"
+      ]
+    },
+    {
+      "id": "customer_update_after_confirm",
+      "situation_id": "external_customer_incident_update",
+      "function": "menyampaikan komitmen pembaruan setelah verifikasi",
+      "hanzi": "确认以后，我们会联系您。",
+      "pinyin": "Quèrèn yǐhòu, wǒmen huì liánxì nín.",
+      "meaning": "Setelah dikonfirmasi, kami akan menghubungi Anda.",
+      "context": "Pastikan saluran kontak dan penanggung jawab tindak lanjut telah ditetapkan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_manage_expectations"
+      ],
+      "audio_text": "确认以后我们会联系您",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "pembaruan"
+      ]
+    },
+    {
+      "id": "customer_request_received",
+      "situation_id": "external_customer_incident_update",
+      "function": "mengonfirmasi permintaan pelanggan telah diterima",
+      "hanzi": "我们已经收到您的要求。",
+      "pinyin": "Wǒmen yǐjīng shōudào nín de yāoqiú.",
+      "meaning": "Kami sudah menerima permintaan Anda.",
+      "context": "Konfirmasi penerimaan tanpa menyiratkan bahwa permintaan sudah disetujui.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_acknowledge_request"
+      ],
+      "audio_text": "我们已经收到您的要求",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "permintaan"
+      ]
+    },
+    {
+      "id": "customer_reply_soon",
+      "situation_id": "external_customer_incident_update",
+      "function": "menyampaikan tindak lanjut jawaban",
+      "hanzi": "我们会尽快答复。",
+      "pinyin": "Wǒmen huì jǐnkuài dáfù.",
+      "meaning": "Kami akan memberikan jawaban sesegera mungkin.",
+      "context": "Gunakan untuk komitmen komunikasi yang realistis, bukan janji penyelesaian masalah.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_acknowledge_request"
+      ],
+      "audio_text": "我们会尽快答复",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "tindak lanjut"
+      ]
     }
   ]
 }
