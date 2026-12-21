@@ -3567,6 +3567,150 @@
       "difficulty": 5,
       "feedback_correct": "Benar. Kamu menunda jawaban sampai informasi dikonfirmasi.",
       "feedback_incorrect": "Gunakan: 确认后给你答复。"
+    },
+    {
+      "id": "d_meeting_compare_advanced_1",
+      "prompt_hanzi": "会议上有两个方案。你想先比较它们。怎么说？",
+      "prompt_pinyin": "Huìyì shàng yǒu liǎng ge fāng'àn. Nǐ xiǎng xiān bǐjiào tāmen. Zěnme shuō?",
+      "prompt_meaning": "Ada dua rencana dalam rapat. Kamu ingin membandingkannya terlebih dahulu.",
+      "expected_answers": [
+        {
+          "text": "我想比较一下这两个方案。",
+          "normalized": "我想比较一下这两个方案",
+          "note": "Respons komunikasi rapat yang tepat."
+        }
+      ],
+      "hint": "我想比较一下这两个方案。",
+      "pattern_ids": [
+        "p_meeting_evaluate_options"
+      ],
+      "chunk_ids": [
+        "meeting_compare_options"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
+      "feedback_incorrect": "Gunakan: 我想比较一下这两个方案。"
+    },
+    {
+      "id": "d_meeting_cost_1",
+      "prompt_hanzi": "说明应该根据数据评估方案的效果和成本。",
+      "prompt_pinyin": "Shuōmíng yīnggāi gēnjù shùjù pínggū fāng'àn de xiàoguǒ hé chéngběn.",
+      "prompt_meaning": "Jelaskan bahwa hasil dan biaya perlu dinilai berdasarkan data.",
+      "expected_answers": [
+        {
+          "text": "我们需要根据数据评估效果和成本。",
+          "normalized": "我们需要根据数据评估效果和成本",
+          "note": "Respons komunikasi rapat yang tepat."
+        }
+      ],
+      "hint": "我们需要根据数据评估效果和成本。",
+      "pattern_ids": [
+        "p_meeting_evaluate_options"
+      ],
+      "chunk_ids": [
+        "meeting_cost_effect"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
+      "feedback_incorrect": "Gunakan: 我们需要根据数据评估效果和成本。"
+    },
+    {
+      "id": "d_meeting_risk_1",
+      "prompt_hanzi": "你还不知道这个方案有什么风险。怎样说明？",
+      "prompt_pinyin": "Nǐ hái bù zhīdào zhège fāng'àn yǒu shénme fēngxiǎn. Zěnyàng shuōmíng?",
+      "prompt_meaning": "Kamu belum mengetahui risiko rencana ini. Bagaimana menjelaskannya?",
+      "expected_answers": [
+        {
+          "text": "这个方案的风险还不清楚。",
+          "normalized": "这个方案的风险还不清楚",
+          "note": "Respons komunikasi rapat yang tepat."
+        }
+      ],
+      "hint": "这个方案的风险还不清楚。",
+      "pattern_ids": [
+        "p_meeting_prioritize_risk"
+      ],
+      "chunk_ids": [
+        "meeting_risk_assessment"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
+      "feedback_incorrect": "Gunakan: 这个方案的风险还不清楚。"
+    },
+    {
+      "id": "d_meeting_priority_1",
+      "prompt_hanzi": "建议先评估风险，再决定是否采用方案。",
+      "prompt_pinyin": "Jiànyì xiān pínggū fēngxiǎn, zài juédìng shìfǒu cǎiyòng fāng'àn.",
+      "prompt_meaning": "Sarankan penilaian risiko sebelum keputusan.",
+      "expected_answers": [
+        {
+          "text": "我建议先评估风险，再决定是否采用。",
+          "normalized": "我建议先评估风险，再决定是否采用",
+          "note": "Respons komunikasi rapat yang tepat."
+        }
+      ],
+      "hint": "我建议先评估风险，再决定是否采用。",
+      "pattern_ids": [
+        "p_meeting_prioritize_risk"
+      ],
+      "chunk_ids": [
+        "meeting_risk_priority"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
+      "feedback_incorrect": "Gunakan: 我建议先评估风险，再决定是否采用。"
+    },
+    {
+      "id": "d_meeting_owner_1",
+      "prompt_hanzi": "会议需要明确谁负责以及什么时候完成。怎么问？",
+      "prompt_pinyin": "Huìyì xūyào míngquè shéi fùzé yǐjí shénme shíhou wánchéng. Zěnme wèn?",
+      "prompt_meaning": "Rapat perlu memperjelas penanggung jawab dan tenggat. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "请确认负责人和完成期限。",
+          "normalized": "请确认负责人和完成期限",
+          "note": "Respons komunikasi rapat yang tepat."
+        }
+      ],
+      "hint": "请确认负责人和完成期限。",
+      "pattern_ids": [
+        "p_meeting_assign_actions"
+      ],
+      "chunk_ids": [
+        "meeting_owner_deadline"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
+      "feedback_incorrect": "Gunakan: 请确认负责人和完成期限。"
+    },
+    {
+      "id": "d_meeting_record_1",
+      "prompt_hanzi": "你要把会议决定写下来。怎么说？",
+      "prompt_pinyin": "Nǐ yào bǎ huìyì juédìng xiě xiàlái. Zěnme shuō?",
+      "prompt_meaning": "Kamu akan mencatat keputusan rapat. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我会把决定记录下来。",
+          "normalized": "我会把决定记录下来",
+          "note": "Respons komunikasi rapat yang tepat."
+        }
+      ],
+      "hint": "我会把决定记录下来。",
+      "pattern_ids": [
+        "p_meeting_assign_actions"
+      ],
+      "chunk_ids": [
+        "meeting_record_decision"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
+      "feedback_incorrect": "Gunakan: 我会把决定记录下来。"
     }
   ]
 }
