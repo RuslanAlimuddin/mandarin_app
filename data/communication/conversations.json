@@ -3125,6 +3125,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Angka dan harga dalam dialog adalah contoh latihan, bukan penawaran nyata. Pastikan mata uang, satuan harga (per unit atau total), jumlah, metode pembayaran, pajak/biaya lain, dan ketentuan transaksi dikonfirmasi melalui dokumen atau pihak berwenang perusahaan. Pertanyaan tentang pembayaran tunai tidak berarti metode itu otomatis diterima. Jangan menganggap kesepakatan final sebelum kedua pihak menyetujuinya."
+    },
+    {
+      "id": "c_supplier_delivery_schedule",
+      "situation_id": "supplier_delivery_schedule",
+      "title": "Memantau pengiriman dan menyesuaikan jadwal kedatangan",
+      "objective": "Menanyakan status pengiriman, mengonfirmasi perkiraan tiba, memahami alasan keterlambatan, meminta estimasi baru, dan meminta pembaruan jika jadwal berubah.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pemasok"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penerima barang"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你想问什么？",
+          "pinyin": "Nǐ xiǎng wèn shénme?",
+          "meaning": "Apa yang ingin kamu tanyakan?",
+          "audio_text": "你想问什么",
+          "response_input": {
+            "instruction": "Tanyakan dengan sopan apakah barang sudah diantarkan.",
+            "placeholder": "Contoh：请问，货已经送到了吗？",
+            "hints": [
+              "请问，货已经送到了吗？"
+            ],
+            "feedback_incorrect": "Tanyakan statusnya dengan sopan: 请问，货已经送到了吗？",
+            "accepted_answers": [
+              {
+                "hanzi": "请问，货已经送到了吗？",
+                "pinyin": "Qǐngwèn, huò yǐjīng sòng dào le ma?",
+                "meaning": "Permisi, apakah barang sudah diantarkan?",
+                "followup": {
+                  "hanzi": "还没有。",
+                  "pinyin": "Hái méiyǒu.",
+                  "meaning": "Belum."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "货明天到。",
+          "pinyin": "Huò míngtiān dào.",
+          "meaning": "Barang tiba besok.",
+          "audio_text": "货明天到",
+          "response_input": {
+            "instruction": "Pastikan apakah barang benar-benar dijadwalkan tiba besok dengan bentuk pertanyaan.",
+            "placeholder": "Contoh：货明天到吗？",
+            "hints": [
+              "货明天到吗？"
+            ],
+            "feedback_incorrect": "Konfirmasikan jadwal: 货明天到吗？",
+            "accepted_answers": [
+              {
+                "hanzi": "货明天到吗？",
+                "pinyin": "Huò míngtiān dào ma?",
+                "meaning": "Apakah barang tiba besok?",
+                "followup": {
+                  "hanzi": "原来计划是明天到。",
+                  "pinyin": "Yuánlái jìhuà shì míngtiān dào.",
+                  "meaning": "Rencana awalnya tiba besok."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "因为下雨，所以货还没有到。",
+          "pinyin": "Yīnwèi xiàyǔ, suǒyǐ huò hái méiyǒu dào.",
+          "meaning": "Karena hujan, barang masih belum tiba.",
+          "audio_text": "因为下雨所以货还没有到",
+          "response_input": {
+            "instruction": "Minta perkiraan hari kedatangan yang baru. Gunakan bentuk perkiraan, bukan kepastian.",
+            "placeholder": "Contoh：请问，货预计后天到吗？",
+            "hints": [
+              "请问，货预计后天到吗？"
+            ],
+            "feedback_incorrect": "Minta estimasi baru: 请问，货预计后天到吗？",
+            "accepted_answers": [
+              {
+                "hanzi": "请问，货预计后天到吗？",
+                "pinyin": "Qǐngwèn, huò yùjì hòutiān dào ma?",
+                "meaning": "Permisi, apakah barang diperkirakan tiba lusa?",
+                "followup": {
+                  "hanzi": "预计后天到。",
+                  "pinyin": "Yùjì hòutiān dào.",
+                  "meaning": "Diperkirakan tiba lusa."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "预计后天到。",
+          "pinyin": "Yùjì hòutiān dào.",
+          "meaning": "Diperkirakan tiba lusa.",
+          "audio_text": "预计后天到",
+          "response_input": {
+            "instruction": "Minta pemasok memberi tahu jika jadwal berubah lagi.",
+            "placeholder": "Contoh：如果时间改变，请通知我。",
+            "hints": [
+              "如果时间改变，请通知我。"
+            ],
+            "feedback_incorrect": "Minta pembaruan jika jadwal berubah: 如果时间改变，请通知我。",
+            "accepted_answers": [
+              {
+                "hanzi": "如果时间改变，请通知我。",
+                "pinyin": "Rúguǒ shíjiān gǎibiàn, qǐng tōngzhī wǒ.",
+                "meaning": "Jika waktunya berubah, tolong beri tahu saya.",
+                "followup": {
+                  "hanzi": "好的，有改变我会通知你。",
+                  "pinyin": "Hǎo de, yǒu gǎibiàn wǒ huì tōngzhī nǐ.",
+                  "meaning": "Baik, jika ada perubahan saya akan memberi tahu kamu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我会通知你。",
+          "pinyin": "Hǎo de, wǒ huì tōngzhī nǐ.",
+          "meaning": "Baik, saya akan memberi tahu kamu.",
+          "audio_text": "好的我会通知你",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa kamu memahami jadwal perkiraan lusa, bukan kepastian mutlak.",
+            "placeholder": "Contoh：我知道了，预计后天到。",
+            "hints": [
+              "我知道了，预计后天到。"
+            ],
+            "feedback_incorrect": "Ulangi status sebagai perkiraan: 我知道了，预计后天到。",
+            "accepted_answers": [
+              {
+                "hanzi": "我知道了，预计后天到。",
+                "pinyin": "Wǒ zhīdào le, yùjì hòutiān dào.",
+                "meaning": "Saya mengerti, diperkirakan tiba lusa.",
+                "followup": {
+                  "hanzi": "好的。",
+                  "pinyin": "Hǎo de.",
+                  "meaning": "Baik."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_delivery_status",
+        "p_delivery_delay",
+        "p_delivery_reschedule"
+      ],
+      "chunk_ids": [
+        "delivery_ask_status",
+        "delivery_confirm_arrival",
+        "delivery_report_delay",
+        "delivery_explain_weather",
+        "delivery_request_new_date",
+        "delivery_request_update"
+      ],
+      "estimated_duration": 9,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Jadwal besok dan lusa dalam dialog merupakan contoh latihan. Bedakan status sudah dikirim, sedang dalam perjalanan, dan sudah diterima. Gunakan alasan keterlambatan hanya jika dikonfirmasi; jangan mengarang status atau tanggal. 预计 berarti perkiraan, bukan jaminan. Perbarui rencana operasional berdasarkan informasi resmi pemasok atau petugas pengiriman."
     }
   ]
 }
