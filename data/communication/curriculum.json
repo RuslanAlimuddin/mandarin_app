@@ -1200,6 +1200,46 @@
           "c_incident_conflict_alignment"
         ]
       }
+    },
+    {
+      "stage_id": "starter_31",
+      "title": "Berkomunikasi dengan pelanggan saat terjadi gangguan operasional",
+      "objective": "Memberi pembaruan eksternal yang akurat tentang dampak terkonfirmasi, menjelaskan penyebab dan waktu yang belum pasti, mengelola pertanyaan serta permintaan pelanggan, dan mengatur tindak lanjut tanpa janji yang belum disetujui.",
+      "order": 31,
+      "chunk_ids": [
+        "customer_confirm_impact",
+        "customer_cause_unknown",
+        "customer_timeline_unknown",
+        "customer_update_after_confirm",
+        "customer_request_received",
+        "customer_reply_soon"
+      ],
+      "pattern_ids": [
+        "p_customer_report_confirmed_impact",
+        "p_customer_manage_expectations",
+        "p_customer_acknowledge_request"
+      ],
+      "drill_ids": [
+        "d_customer_impact_1",
+        "d_customer_cause_1",
+        "d_customer_timeline_1",
+        "d_customer_update_1",
+        "d_customer_request_1",
+        "d_customer_reply_1"
+      ],
+      "conversation_ids": [
+        "c_external_customer_incident_update"
+      ],
+      "prerequisites": [
+        "starter_30"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_external_customer_incident_update"
+        ]
+      }
     }
   ]
 }
