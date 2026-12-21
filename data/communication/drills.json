@@ -3711,6 +3711,150 @@
       "difficulty": 6,
       "feedback_correct": "Benar. Respons ini memperjelas evaluasi dan tindak lanjut rapat.",
       "feedback_incorrect": "Gunakan: 我会把决定记录下来。"
+    },
+    {
+      "id": "d_performance_target_actual_1",
+      "prompt_hanzi": "本周的生产目标是一千件，实际完成了多少？",
+      "prompt_pinyin": "Běn zhōu de shēngchǎn mùbiāo shì yì qiān jiàn, shíjì wánchéng le duōshao?",
+      "prompt_meaning": "Target produksi minggu ini seribu unit. Berapa hasil aktualnya?",
+      "expected_answers": [
+        {
+          "text": "本周目标是一千件，实际完成了八百五十件。",
+          "normalized": "本周目标是一千件，实际完成了八百五十件",
+          "note": "Menyampaikan laporan operasional secara faktual."
+        }
+      ],
+      "hint": "本周目标是一千件，实际完成了八百五十件。",
+      "pattern_ids": [
+        "p_performance_target_actual"
+      ],
+      "chunk_ids": [
+        "performance_target_actual"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
+      "feedback_incorrect": "Gunakan: 本周目标是一千件，实际完成了八百五十件。"
+    },
+    {
+      "id": "d_performance_gap_1",
+      "prompt_hanzi": "实际产量没有达到目标。怎样报告？",
+      "prompt_pinyin": "Shíjì chǎnliàng méiyǒu dádào mùbiāo. Zěnyàng bàogào?",
+      "prompt_meaning": "Produksi aktual tidak mencapai target. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "实际产量低于目标。",
+          "normalized": "实际产量低于目标",
+          "note": "Menyampaikan laporan operasional secara faktual."
+        }
+      ],
+      "hint": "实际产量低于目标。",
+      "pattern_ids": [
+        "p_performance_gap"
+      ],
+      "chunk_ids": [
+        "performance_below_target"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
+      "feedback_incorrect": "Gunakan: 实际产量低于目标。"
+    },
+    {
+      "id": "d_performance_gap_amount_1",
+      "prompt_hanzi": "目标与实际产量相差一百五十件。怎样说明？",
+      "prompt_pinyin": "Mùbiāo yǔ shíjì chǎnliàng xiāngchà yì bǎi wǔ shí jiàn. Zěnyàng shuōmíng?",
+      "prompt_meaning": "Target dan produksi aktual berbeda seratus lima puluh unit. Bagaimana menjelaskannya?",
+      "expected_answers": [
+        {
+          "text": "差距是一百五十件。",
+          "normalized": "差距是一百五十件",
+          "note": "Menyampaikan laporan operasional secara faktual."
+        }
+      ],
+      "hint": "差距是一百五十件。",
+      "pattern_ids": [
+        "p_performance_gap"
+      ],
+      "chunk_ids": [
+        "performance_gap_amount"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
+      "feedback_incorrect": "Gunakan: 差距是一百五十件。"
+    },
+    {
+      "id": "d_performance_cause_1",
+      "prompt_hanzi": "你还没有确认产量未达标的原因。怎样回答？",
+      "prompt_pinyin": "Nǐ hái méiyǒu quèrèn chǎnliàng wèi dábiāo de yuányīn. Zěnyàng huídá?",
+      "prompt_meaning": "Kamu belum memastikan penyebab produksi tidak mencapai target. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "具体原因还需要分析。",
+          "normalized": "具体原因还需要分析",
+          "note": "Menyampaikan laporan operasional secara faktual."
+        }
+      ],
+      "hint": "具体原因还需要分析。",
+      "pattern_ids": [
+        "p_performance_analysis_action"
+      ],
+      "chunk_ids": [
+        "performance_cause_analysis"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
+      "feedback_incorrect": "Gunakan: 具体原因还需要分析。"
+    },
+    {
+      "id": "d_performance_action_1",
+      "prompt_hanzi": "向经理提出先分析数据，再采取改进措施。",
+      "prompt_pinyin": "Xiàng jīnglǐ tíchū xiān fēnxī shùjù, zài cǎiqǔ gǎijìn cuòshī.",
+      "prompt_meaning": "Usulkan kepada manajer agar data dianalisis terlebih dahulu, lalu diambil tindakan perbaikan.",
+      "expected_answers": [
+        {
+          "text": "我建议先分析数据，再采取改进措施。",
+          "normalized": "我建议先分析数据，再采取改进措施",
+          "note": "Menyampaikan laporan operasional secara faktual."
+        }
+      ],
+      "hint": "我建议先分析数据，再采取改进措施。",
+      "pattern_ids": [
+        "p_performance_analysis_action"
+      ],
+      "chunk_ids": [
+        "performance_recommend_action"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
+      "feedback_incorrect": "Gunakan: 我建议先分析数据，再采取改进措施。"
+    },
+    {
+      "id": "d_performance_followup_1",
+      "prompt_hanzi": "你负责检查改进结果，并向经理汇报。怎么说？",
+      "prompt_pinyin": "Nǐ fùzé jiǎnchá gǎijìn jiéguǒ, bìng xiàng jīnglǐ huìbào. Zěnme shuō?",
+      "prompt_meaning": "Kamu bertanggung jawab memeriksa hasil perbaikan dan melaporkannya kepada manajer. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我会检查结果，并向您报告。",
+          "normalized": "我会检查结果，并向您报告",
+          "note": "Menyampaikan laporan operasional secara faktual."
+        }
+      ],
+      "hint": "我会检查结果，并向您报告。",
+      "pattern_ids": [
+        "p_performance_analysis_action"
+      ],
+      "chunk_ids": [
+        "performance_report_followup"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
+      "feedback_incorrect": "Gunakan: 我会检查结果，并向您报告。"
     }
   ]
 }
