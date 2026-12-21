@@ -1804,6 +1804,162 @@
         "p_task_confirm",
         "p_report_delay"
       ]
+    },
+    {
+      "id": "p_meeting_opinion",
+      "title": "Menyampaikan pendapat dalam rapat",
+      "function": "Menyatakan penilaian pribadi terhadap rencana atau cara kerja secara jelas dan sopan.",
+      "formula": "我觉得 + [rencana/cara] + [penilaian]。",
+      "slots": [
+        {
+          "name": "rencana/cara",
+          "type": "topik rapat",
+          "examples": [
+            "这个计划",
+            "这个办法"
+          ]
+        },
+        {
+          "name": "penilaian",
+          "type": "penilaian",
+          "examples": [
+            "很好",
+            "更好"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我觉得这个计划很好。",
+          "pinyin": "Wǒ juéde zhège jìhuà hěn hǎo.",
+          "meaning": "Menurut saya rencana ini sangat baik."
+        },
+        {
+          "hanzi": "我觉得这个办法更好。",
+          "pinyin": "Wǒ juéde zhège bànfǎ gèng hǎo.",
+          "meaning": "Menurut saya cara ini lebih baik."
+        }
+      ],
+      "common_mistakes": [
+        "我觉得 menandai pendapat pribadi, bukan fakta yang otomatis disepakati.",
+        "Sampaikan pendapat tanpa merendahkan pendapat peserta lain."
+      ],
+      "chunk_ids": [
+        "meeting_opinion",
+        "meeting_compare"
+      ],
+      "drill_ids": [
+        "d_meeting_opinion_1",
+        "d_meeting_compare_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_report_delay",
+        "p_task_goal"
+      ]
+    },
+    {
+      "id": "p_meeting_suggestion_reason",
+      "title": "Mengusulkan langkah dan menjelaskan alasannya",
+      "function": "Memberi usulan tindakan berurutan dan alasan sederhana.",
+      "formula": "我建议 + [tindakan 1]，然后 + [tindakan 2]。；因为 + [alasan]，所以 + [pendapat]。",
+      "slots": [
+        {
+          "name": "tindakan 1",
+          "type": "tindakan pertama",
+          "examples": [
+            "先检查机器"
+          ]
+        },
+        {
+          "name": "tindakan 2",
+          "type": "tindakan berikutnya",
+          "examples": [
+            "记录结果"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我建议先检查机器，然后记录结果。",
+          "pinyin": "Wǒ jiànyì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+          "meaning": "Saya menyarankan memeriksa mesin dahulu, kemudian mencatat hasilnya."
+        },
+        {
+          "hanzi": "因为这个办法更好，所以我支持这个计划。",
+          "pinyin": "Yīnwèi zhège bànfǎ gèng hǎo, suǒyǐ wǒ zhīchí zhège jìhuà.",
+          "meaning": "Karena cara ini lebih baik, saya mendukung rencana ini."
+        }
+      ],
+      "common_mistakes": [
+        "建议 adalah usulan, bukan instruksi yang otomatis berlaku.",
+        "Jangan mengusulkan tindakan teknis di luar kewenangan atau SOP."
+      ],
+      "chunk_ids": [
+        "meeting_suggestion",
+        "meeting_reason"
+      ],
+      "drill_ids": [
+        "d_meeting_suggestion_1",
+        "d_meeting_reason_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_task_confirm",
+        "p_explain_delay"
+      ]
+    },
+    {
+      "id": "p_meeting_agree_confirm",
+      "title": "Menyatakan persetujuan dan mengonfirmasi keputusan",
+      "function": "Menyatakan setuju atau mengulang keputusan rapat untuk memastikan kesepahaman.",
+      "formula": "我同意 + [rencana]。；我们先 + [tindakan 1]，然后 + [tindakan 2]，对吗？",
+      "slots": [
+        {
+          "name": "rencana",
+          "type": "rencana rapat",
+          "examples": [
+            "这个计划"
+          ]
+        },
+        {
+          "name": "tindakan",
+          "type": "urutan tindakan",
+          "examples": [
+            "检查机器",
+            "记录结果"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我同意这个计划。",
+          "pinyin": "Wǒ tóngyì zhège jìhuà.",
+          "meaning": "Saya setuju dengan rencana ini."
+        },
+        {
+          "hanzi": "我们先检查机器，然后记录结果，对吗？",
+          "pinyin": "Wǒmen xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ, duì ma?",
+          "meaning": "Kita periksa mesin dahulu, kemudian mencatat hasilnya, benar?"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan setuju jika rencana belum dipahami.",
+        "Konfirmasi lisan tidak menggantikan instruksi resmi, izin kerja, atau SOP."
+      ],
+      "chunk_ids": [
+        "meeting_agree",
+        "meeting_confirm_decision"
+      ],
+      "drill_ids": [
+        "d_meeting_agree_1",
+        "d_meeting_confirm_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_task_confirm",
+        "p_estimate_and_negotiate"
+      ]
     }
   ]
 }
