@@ -681,6 +681,156 @@
         "laporan",
         "masalah"
       ]
+    },
+    {
+      "id": "safety_warning",
+      "situation_id": "workplace_safety",
+      "function": "memperingatkan orang tentang bahaya",
+      "hanzi": "小心！这里很危险！",
+      "pinyin": "Xiǎoxīn! Zhèlǐ hěn wēixiǎn!",
+      "meaning": "Hati-hati! Di sini sangat berbahaya!",
+      "context": "Peringatan singkat ketika ada bahaya di sekitar. Dalam kejadian nyata, ikuti instruksi keselamatan resmi dan jangan menunda tindakan perlindungan.",
+      "politeness": "tegas",
+      "variants": [
+        {
+          "hanzi": "小心！",
+          "pinyin": "Xiǎoxīn!",
+          "meaning": "Hati-hati!"
+        }
+      ],
+      "pattern_ids": [
+        "p_safety_warning"
+      ],
+      "audio_text": "小心这里很危险",
+      "level_estimate": 2,
+      "tags": [
+        "keselamatan",
+        "peringatan",
+        "bahaya"
+      ]
+    },
+    {
+      "id": "safety_stop_work",
+      "situation_id": "workplace_safety",
+      "function": "meminta pekerjaan segera dihentikan",
+      "hanzi": "请马上停止工作。",
+      "pinyin": "Qǐng mǎshàng tíngzhǐ gōngzuò.",
+      "meaning": "Tolong segera hentikan pekerjaan.",
+      "context": "Ungkapan komunikasi untuk menyampaikan penghentian aktivitas. Penerapan di lapangan harus mengikuti kewenangan dan prosedur penghentian kerja perusahaan.",
+      "politeness": "tegas dan sopan",
+      "variants": [
+        {
+          "hanzi": "马上停止工作！",
+          "pinyin": "Mǎshàng tíngzhǐ gōngzuò!",
+          "meaning": "Segera hentikan pekerjaan!"
+        }
+      ],
+      "pattern_ids": [
+        "p_safety_stop"
+      ],
+      "audio_text": "请马上停止工作",
+      "level_estimate": 3,
+      "tags": [
+        "keselamatan",
+        "hentikan pekerjaan"
+      ]
+    },
+    {
+      "id": "safety_leave",
+      "situation_id": "workplace_safety",
+      "function": "meminta orang meninggalkan area berbahaya",
+      "hanzi": "请马上离开这里。",
+      "pinyin": "Qǐng mǎshàng líkāi zhèlǐ.",
+      "meaning": "Tolong segera tinggalkan tempat ini.",
+      "context": "Gunakan untuk menyampaikan agar orang menjauh dari lokasi yang dinyatakan berbahaya. Arah evakuasi dan titik berkumpul harus mengikuti prosedur lokasi.",
+      "politeness": "tegas dan sopan",
+      "variants": [
+        {
+          "hanzi": "这里很危险，请马上离开。",
+          "pinyin": "Zhèlǐ hěn wēixiǎn, qǐng mǎshàng líkāi.",
+          "meaning": "Di sini berbahaya, tolong segera pergi."
+        }
+      ],
+      "pattern_ids": [
+        "p_safety_stop",
+        "p_safety_warning"
+      ],
+      "audio_text": "请马上离开这里",
+      "level_estimate": 2,
+      "tags": [
+        "keselamatan",
+        "menjauh",
+        "evakuasi"
+      ]
+    },
+    {
+      "id": "safety_fire",
+      "situation_id": "workplace_safety",
+      "function": "melaporkan adanya api",
+      "hanzi": "这里有火！",
+      "pinyin": "Zhèlǐ yǒu huǒ!",
+      "meaning": "Ada api di sini!",
+      "context": "Laporkan api yang terlihat segera melalui jalur darurat resmi. Jangan mendekati atau mencoba memadamkan api kecuali terlatih dan prosedur lokasi mengizinkan.",
+      "politeness": "tegas",
+      "variants": [],
+      "pattern_ids": [
+        "p_safety_report"
+      ],
+      "audio_text": "这里有火",
+      "level_estimate": 3,
+      "tags": [
+        "keselamatan",
+        "api",
+        "laporan darurat"
+      ]
+    },
+    {
+      "id": "safety_injury",
+      "situation_id": "workplace_safety",
+      "function": "melaporkan seseorang terluka",
+      "hanzi": "有人受伤！",
+      "pinyin": "Yǒu rén shòushāng!",
+      "meaning": "Ada orang yang terluka!",
+      "context": "Sampaikan bahwa ada orang terluka dan segera aktifkan prosedur pertolongan darurat lokasi. Jangan memindahkan korban kecuali ada bahaya langsung atau petugas terlatih menginstruksikannya.",
+      "politeness": "tegas",
+      "variants": [],
+      "pattern_ids": [
+        "p_safety_report"
+      ],
+      "audio_text": "有人受伤",
+      "level_estimate": 3,
+      "tags": [
+        "keselamatan",
+        "cedera",
+        "laporan darurat"
+      ]
+    },
+    {
+      "id": "safety_report_manager",
+      "situation_id": "workplace_safety",
+      "function": "meneruskan laporan keselamatan kepada manajer",
+      "hanzi": "请马上报告经理。",
+      "pinyin": "Qǐng mǎshàng bàogào jīnglǐ.",
+      "meaning": "Tolong segera laporkan kepada manajer.",
+      "context": "Ungkapan untuk meneruskan laporan kepada manajer. Jika situasinya darurat, gunakan juga kanal alarm dan petugas tanggap darurat resmi; jangan hanya menunggu manajer.",
+      "politeness": "tegas dan sopan",
+      "variants": [
+        {
+          "hanzi": "我马上报告经理。",
+          "pinyin": "Wǒ mǎshàng bàogào jīnglǐ.",
+          "meaning": "Saya akan segera melapor kepada manajer."
+        }
+      ],
+      "pattern_ids": [
+        "p_safety_report"
+      ],
+      "audio_text": "请马上报告经理",
+      "level_estimate": 3,
+      "tags": [
+        "keselamatan",
+        "pelaporan",
+        "manajer"
+      ]
     }
   ]
 }
