@@ -1120,6 +1120,46 @@
           "c_operational_record_traceability"
         ]
       }
+    },
+    {
+      "stage_id": "starter_29",
+      "title": "Mengelola risiko operasional dan komunikasi eskalasi",
+      "objective": "Menyampaikan kondisi yang berpotensi menimbulkan risiko, menjelaskan dampak yang diketahui dan ketidakpastian, meminta penilaian tingkat urgensi berdasarkan prosedur perusahaan, serta mengeskalasi kepada penanggung jawab tanpa mengambil keputusan di luar kewenangan.",
+      "order": 29,
+      "chunk_ids": [
+        "risk_report_potential",
+        "risk_describe_impact",
+        "risk_state_uncertainty",
+        "risk_urgency_assessment",
+        "risk_escalate_owner",
+        "risk_confirm_next_action"
+      ],
+      "pattern_ids": [
+        "p_risk_report_assessment",
+        "p_risk_explain_impact",
+        "p_risk_escalate_followup"
+      ],
+      "drill_ids": [
+        "d_risk_report_1",
+        "d_risk_impact_1",
+        "d_risk_unknown_1",
+        "d_risk_urgency_1",
+        "d_risk_escalate_1",
+        "d_risk_action_1"
+      ],
+      "conversation_ids": [
+        "c_operational_risk_escalation"
+      ],
+      "prerequisites": [
+        "starter_28"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_operational_risk_escalation"
+        ]
+      }
     }
   ]
 }
