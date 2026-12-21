@@ -1529,6 +1529,132 @@
         "negosiasi tenggat",
         "permintaan"
       ]
+    },
+    {
+      "id": "meeting_opinion",
+      "situation_id": "work_meeting",
+      "function": "menyampaikan pendapat pribadi tentang rencana rapat",
+      "hanzi": "我觉得这个计划很好。",
+      "pinyin": "Wǒ juéde zhège jìhuà hěn hǎo.",
+      "meaning": "Menurut saya rencana ini sangat baik.",
+      "context": "Gunakan saat diminta memberi pendapat; ini bukan fakta yang otomatis disepakati.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_opinion"
+      ],
+      "audio_text": "我觉得这个计划很好",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "rapat",
+        "opinion"
+      ]
+    },
+    {
+      "id": "meeting_compare",
+      "situation_id": "work_meeting",
+      "function": "membandingkan dua cara secara sopan",
+      "hanzi": "我觉得这个办法更好。",
+      "pinyin": "Wǒ juéde zhège bànfǎ gèng hǎo.",
+      "meaning": "Menurut saya cara ini lebih baik.",
+      "context": "Sampaikan sebagai pendapat pribadi, bukan serangan terhadap pendapat orang lain.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_opinion"
+      ],
+      "audio_text": "我觉得这个办法更好",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "rapat",
+        "compare"
+      ]
+    },
+    {
+      "id": "meeting_suggestion",
+      "situation_id": "work_meeting",
+      "function": "mengusulkan urutan langkah",
+      "hanzi": "我建议先检查机器，然后记录结果。",
+      "pinyin": "Wǒ jiànyì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+      "meaning": "Saya menyarankan memeriksa mesin dahulu, kemudian mencatat hasilnya.",
+      "context": "Usulan dibahas dan disetujui; pemeriksaan mesin hanya oleh personel berwenang sesuai SOP.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_suggestion_reason"
+      ],
+      "audio_text": "我建议先检查机器然后记录结果",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "rapat",
+        "suggestion"
+      ]
+    },
+    {
+      "id": "meeting_reason",
+      "situation_id": "work_meeting",
+      "function": "memberi alasan sederhana untuk mendukung pendapat",
+      "hanzi": "因为这个办法更好，所以我支持这个计划。",
+      "pinyin": "Yīnwèi zhège bànfǎ gèng hǎo, suǒyǐ wǒ zhīchí zhège jìhuà.",
+      "meaning": "Karena cara ini lebih baik, saya mendukung rencana ini.",
+      "context": "Jangan menyatakan alasan yang belum dipastikan sebagai fakta.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_suggestion_reason"
+      ],
+      "audio_text": "因为这个办法更好所以我支持这个计划",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "rapat",
+        "reason"
+      ]
+    },
+    {
+      "id": "meeting_agree",
+      "situation_id": "work_meeting",
+      "function": "menyatakan persetujuan atas rencana yang dipahami",
+      "hanzi": "我同意这个计划。",
+      "pinyin": "Wǒ tóngyì zhège jìhuà.",
+      "meaning": "Saya setuju dengan rencana ini.",
+      "context": "Gunakan hanya jika benar-benar memahami dan dapat menyetujui rencana.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_agree_confirm"
+      ],
+      "audio_text": "我同意这个计划",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "rapat",
+        "agree"
+      ]
+    },
+    {
+      "id": "meeting_confirm_decision",
+      "situation_id": "work_meeting",
+      "function": "mengulang keputusan untuk memastikan kesepahaman",
+      "hanzi": "我们先检查机器，然后记录结果，对吗？",
+      "pinyin": "Wǒmen xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ, duì ma?",
+      "meaning": "Kita periksa mesin dahulu, kemudian mencatat hasilnya, benar?",
+      "context": "Ulangi urutan yang dibahas; tetap ikuti SOP dan kewenangan kerja.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_agree_confirm"
+      ],
+      "audio_text": "我们先检查机器然后记录结果对吗",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "rapat",
+        "confirm"
+      ]
     }
   ]
 }
