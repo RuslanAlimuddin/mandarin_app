@@ -1957,8 +1957,8 @@
     },
     {
       "id": "d_delay_status_1",
-      "prompt_hanzi": "经理问今天的任务完成了吗？你还没有完成。怎么回答？",
-      "prompt_pinyin": "Jīnglǐ wèn jīntiān de rènwu wánchéng le ma? Nǐ hái méiyǒu wánchéng. Zěnme huídá?",
+      "prompt_hanzi": "经理问今天的任务完成了吗？你还没完成。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn jīntiān de rènwu wánchéng le ma? Nǐ hái méi wánchéng. Zěnme huídá?",
       "prompt_meaning": "Manajer bertanya apakah tugas hari ini sudah selesai. Kamu belum menyelesaikannya. Bagaimana menjawab?",
       "expected_answers": [
         {
@@ -1986,9 +1986,9 @@
     },
     {
       "id": "d_delay_notice_1",
-      "prompt_hanzi": "你发现今天可能无法完成任务。你想提前告诉经理。怎么说？",
-      "prompt_pinyin": "Nǐ fāxiàn jīntiān kěnéng méi wánchéng rènwu. Nǐ xiǎng tíqián gàosu jīnglǐ. Zěnme shuō?",
-      "prompt_meaning": "Kamu menyadari tugas mungkin tidak selesai hari ini dan ingin memberi tahu manajer lebih awal. Bagaimana mengatakan?",
+      "prompt_hanzi": "今天可能没完成任务。你怎么告诉经理？",
+      "prompt_pinyin": "Jīntiān kěnéng méi wánchéng rènwu. Nǐ zěnme gàosu jīnglǐ?",
+      "prompt_meaning": "Tugas mungkin belum selesai hari ini. Bagaimana memberi tahu manajer?",
       "expected_answers": [
         {
           "text": "我今天可能没完成任务",
@@ -2010,9 +2010,9 @@
     },
     {
       "id": "d_delay_reason_1",
-      "prompt_hanzi": "经理问为什么时间不够。事实是还有两个任务。怎么解释？",
-      "prompt_pinyin": "Jīnglǐ wèn wèishénme shíjiān bú gòu. Shìshí shì hái yǒu liǎng ge rènwu. Zěnme jiěshì?",
-      "prompt_meaning": "Manajer bertanya mengapa waktu tidak cukup. Faktanya masih ada dua tugas. Bagaimana menjelaskan?",
+      "prompt_hanzi": "经理问为什么时间不够。还有两个任务。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn wèishénme shíjiān bú gòu. Hái yǒu liǎng ge rènwu. Zěnme huídá?",
+      "prompt_meaning": "Manajer bertanya mengapa waktu tidak cukup. Masih ada dua tugas. Bagaimana menjawab?",
       "expected_answers": [
         {
           "text": "因为还有两个任务所以时间不够",
@@ -2034,9 +2034,9 @@
     },
     {
       "id": "d_delay_estimate_1",
-      "prompt_hanzi": "你已经检查了剩下的工作，并有合理依据认为明天能完成。怎么报告？",
-      "prompt_pinyin": "Nǐ yǐjīng jiǎnchá le shèngxià de gōngzuò, bìng yǒu hélǐ yījù rènwéi míngtiān néng wánchéng. Zěnme bàogào?",
-      "prompt_meaning": "Kamu sudah memeriksa sisa pekerjaan dan punya dasar yang masuk akal bahwa besok bisa selesai. Bagaimana melaporkan perkiraan?",
+      "prompt_hanzi": "你觉得明天可以完成任务。怎么告诉经理？",
+      "prompt_pinyin": "Nǐ juéde míngtiān kěyǐ wánchéng rènwu. Zěnme gàosu jīnglǐ?",
+      "prompt_meaning": "Kamu menilai tugas bisa diselesaikan besok. Bagaimana memberi tahu manajer?",
       "expected_answers": [
         {
           "text": "我预计明天可以完成",
@@ -2058,9 +2058,9 @@
     },
     {
       "id": "d_delay_uncertain_1",
-      "prompt_hanzi": "你还没有足够的信息来估计完成时间。怎么诚实地回答？",
-      "prompt_pinyin": "Nǐ hái méiyǒu zúgòu de xìnxī lái gūjì wánchéng shíjiān. Zěnme chéngshí de huídá?",
-      "prompt_meaning": "Kamu belum punya cukup informasi untuk memperkirakan waktu penyelesaian. Bagaimana menjawab dengan jujur?",
+      "prompt_hanzi": "你不知道需要多少时间。怎么告诉经理？",
+      "prompt_pinyin": "Nǐ bù zhīdào xūyào duōshao shíjiān. Zěnme gàosu jīnglǐ?",
+      "prompt_meaning": "Kamu belum tahu berapa lama waktu yang dibutuhkan. Bagaimana memberi tahu manajer?",
       "expected_answers": [
         {
           "text": "我还不知道需要多少时间",
@@ -2082,9 +2082,9 @@
     },
     {
       "id": "d_delay_request_1",
-      "prompt_hanzi": "今天无法完成任务，你想礼貌地请求明天完成。怎么问经理？",
-      "prompt_pinyin": "Jīntiān méi bànfǎ wánchéng rènwu, nǐ xiǎng lǐmào de qǐngqiú míngtiān wánchéng. Zěnme wèn jīnglǐ?",
-      "prompt_meaning": "Tugas tidak dapat selesai hari ini. Kamu ingin meminta dengan sopan agar dapat diselesaikan besok. Bagaimana bertanya kepada manajer?",
+      "prompt_hanzi": "今天的任务还没完成。你想明天完成。怎么问经理？",
+      "prompt_pinyin": "Jīntiān de rènwu hái méi wánchéng. Nǐ xiǎng míngtiān wánchéng. Zěnme wèn jīnglǐ?",
+      "prompt_meaning": "Tugas hari ini belum selesai. Kamu ingin menyelesaikannya besok. Bagaimana bertanya kepada manajer?",
       "expected_answers": [
         {
           "text": "请问明天可以完成吗",
