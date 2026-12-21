@@ -1781,6 +1781,132 @@
         "bahan",
         "pengiriman"
       ]
+    },
+    {
+      "id": "spec_confirm_model",
+      "situation_id": "supplier_quality_check",
+      "function": "meminta konfirmasi model barang",
+      "hanzi": "请确认型号。",
+      "pinyin": "Qǐng quèrèn xínghào.",
+      "meaning": "Tolong pastikan model barang.",
+      "context": "Cocokkan model dengan dokumen pesanan sebelum menerima barang.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_confirm_product_spec"
+      ],
+      "audio_text": "请确认型号",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "spesifikasi",
+        "model"
+      ]
+    },
+    {
+      "id": "spec_compare_order",
+      "situation_id": "supplier_quality_check",
+      "function": "menanyakan kesesuaian model dengan pesanan",
+      "hanzi": "这个型号和订单一样吗？",
+      "pinyin": "Zhège xínghào hé dìngdān yíyàng ma?",
+      "meaning": "Apakah model ini sama dengan yang ada di pesanan?",
+      "context": "Gunakan dokumen pesanan sebagai acuan perbandingan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_confirm_product_spec"
+      ],
+      "audio_text": "这个型号和订单一样吗",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "pesanan",
+        "konfirmasi"
+      ]
+    },
+    {
+      "id": "goods_model_mismatch",
+      "situation_id": "supplier_quality_check",
+      "function": "melaporkan model barang yang berbeda",
+      "hanzi": "收到的型号和订单不一样。",
+      "pinyin": "Shōudào de xínghào hé dìngdān bù yíyàng.",
+      "meaning": "Model yang diterima berbeda dari pesanan.",
+      "context": "Laporkan perbedaan yang ditemukan saat pemeriksaan penerimaan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_goods_mismatch"
+      ],
+      "audio_text": "收到的型号和订单不一样",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "ketidaksesuaian",
+        "model"
+      ]
+    },
+    {
+      "id": "goods_size_mismatch",
+      "situation_id": "supplier_quality_check",
+      "function": "melaporkan ukuran yang tidak sesuai persyaratan",
+      "hanzi": "这个尺寸不符合要求。",
+      "pinyin": "Zhège chǐcun bù fúhé yāoqiú.",
+      "meaning": "Ukuran ini tidak sesuai persyaratan.",
+      "context": "Sebutkan ukuran yang diperiksa dan persyaratan pembandingnya.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_goods_mismatch"
+      ],
+      "audio_text": "这个尺寸不符合要求",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "ketidaksesuaian",
+        "ukuran"
+      ]
+    },
+    {
+      "id": "supplier_request_check",
+      "situation_id": "supplier_quality_check",
+      "function": "meminta pemasok memeriksa ketidaksesuaian",
+      "hanzi": "请确认这个问题。",
+      "pinyin": "Qǐng quèrèn zhège wèntí.",
+      "meaning": "Tolong periksa dan pastikan masalah ini.",
+      "context": "Minta pemasok meninjau perbedaan berdasarkan bukti pemeriksaan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_request_supplier_action"
+      ],
+      "audio_text": "请确认这个问题",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "klarifikasi",
+        "tindak-lanjut"
+      ]
+    },
+    {
+      "id": "supplier_request_photo",
+      "situation_id": "supplier_quality_check",
+      "function": "meminta foto sebagai bukti pendukung",
+      "hanzi": "请提供照片。",
+      "pinyin": "Qǐng tígōng zhàopiàn.",
+      "meaning": "Tolong berikan foto.",
+      "context": "Foto membantu dokumentasi, tetapi tidak menggantikan pemeriksaan teknis atau dokumen mutu.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_request_supplier_action"
+      ],
+      "audio_text": "请提供照片",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "dokumentasi",
+        "bukti"
+      ]
     }
   ]
 }
