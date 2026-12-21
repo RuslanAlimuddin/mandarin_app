@@ -266,3 +266,6 @@ for(const word of ['危险','小心','停止','不要','马上','离开','安全
 assert.ok(safetyChunks.find(x=>x.id==='safety_fire').context.includes('Jangan mendekati'),'fire chunk must not encourage untrained intervention');
 assert.ok(safetyChunks.find(x=>x.id==='safety_injury').context.includes('Jangan memindahkan korban'),'injury chunk must not encourage unsafe victim movement');
 assert.ok(safetyPatterns.find(x=>x.id==='p_safety_stop').common_mistakes.some(x=>x.includes('prosedur darurat resmi')),'safety language must remain subordinate to site emergency procedures');
+
+assert.ok(!safetyConversation.turns.flatMap(x=>(x.response_input?.accepted_answers||[]).map(a=>a.followup?.hanzi||'')).join('').match(/指示|应急|急救|联系|现场/),'safety follow-ups must not introduce untaught advanced operational vocabulary');
+assert.ok(safetyConversation.turns[2].response_input.accepted_answers.every(x=>x.followup.hanzi==='我知道了，请马上报告经理。'),'incident follow-up must remain understandable at this learning stage');
