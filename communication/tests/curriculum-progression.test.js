@@ -413,3 +413,28 @@ const performanceWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_wo
 for (const term of ['目标','实际','产量','低于','差距','原因','分析','建议','数据','措施','结果','报告','完成','件','经理','达到','检查']) assert.ok(performanceWords.some(word => word.id === term), 'starter_23 dictionary term missing: ' + term);
 assert.ok(performanceConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)));
 console.log('PASS: starter_23 structured operational performance reporting, gap analysis, recommendations, and follow-up.');
+
+
+
+const crossDeptStage = stage('starter_24');
+assert.ok(crossDeptStage && crossDeptStage.prerequisites.includes('starter_23'), 'starter_24 must follow operational performance reporting');
+assert.equal(crossDeptStage.pattern_ids.length, 3);
+assert.equal(crossDeptStage.chunk_ids.length, 6);
+assert.equal(crossDeptStage.drill_ids.length, 6);
+assert.equal(crossDeptStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(crossDeptStage.completion_criteria.required_conversation_ids.includes('c_cross_department_coordination'));
+const crossDeptConversation = maps.conversations.get('c_cross_department_coordination');
+assert.equal(crossDeptConversation.turns.length, 5, 'cross-department dialogue must cover information mismatch, responsibility, contact, joint plan, and follow-up');
+assert.ok(crossDeptConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('信息不一样')), 'learner must state the information mismatch neutrally');
+assert.ok(crossDeptConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('哪个部门负责')), 'learner must clarify responsibility');
+assert.ok(crossDeptConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('联系仓库') && x.hanzi.includes('采购部门')), 'learner must coordinate with relevant departments');
+assert.ok(crossDeptConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('先确认问题') && x.hanzi.includes('一起安排处理')), 'learner must propose verification before joint handling');
+assert.ok(crossDeptConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('预计完成时间')), 'learner must request a confirmed estimate');
+assert.ok(/jangan menyimpulkan siapa yang salah|bagian yang berwenang|SOP/i.test(crossDeptConversation.safety_note), 'cross-department coordination must preserve authority and procedure boundaries');
+for (const id of crossDeptStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_24 chunk missing: ' + id);
+for (const id of crossDeptStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_24 pattern missing: ' + id);
+for (const id of crossDeptStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_24 drill missing: ' + id);
+const crossDeptWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['部门','生产','仓库','采购','负责','联系','确认','信息','不同','问题','一起','安排','材料','预计','完成']) assert.ok(crossDeptWords.some(word => word.id === term), 'starter_24 dictionary term missing: ' + term);
+assert.ok(crossDeptConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 24 conversation lines need pinyin');
+console.log('PASS: starter_24 cross-department information clarification, responsibility, coordination, and follow-up.');
