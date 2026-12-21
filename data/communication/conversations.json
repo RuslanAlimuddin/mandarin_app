@@ -1974,6 +1974,194 @@
       "estimated_duration": 6,
       "completion_revision": 1,
       "session_revision": 1
+    },
+    {
+      "id": "c_work_task_coordination",
+      "situation_id": "work_coordination",
+      "title": "Memastikan tujuan, prioritas, dan urutan tugas",
+      "objective": "Meminta kejelasan prioritas ketika ada beberapa tugas, mengulang urutan kerja untuk memastikan pemahaman, dan melaporkan kebutuhan waktu tambahan secara jujur.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "今天有两个任务：检查机器和记录结果。",
+          "pinyin": "Jīntiān yǒu liǎng ge rènwu: jiǎnchá jīqì hé jìlù jiéguǒ.",
+          "meaning": "Hari ini ada dua tugas: memeriksa mesin dan mencatat hasil.",
+          "audio_text": "今天有两个任务检查机器和记录结果",
+          "response_input": {
+            "instruction": "Tanyakan tugas mana yang harus dikerjakan lebih dahulu.",
+            "placeholder": "Contoh: 先做哪个任务？",
+            "hints": [
+              "先做哪个任务？",
+              "今天先做什么任务？"
+            ],
+            "feedback_incorrect": "Tanyakan prioritas dengan 先做哪个任务 atau 今天先做什么任务。",
+            "accepted_answers": [
+              {
+                "hanzi": "先做哪个任务？",
+                "pinyin": "Xiān zuò nǎ ge rènwu?",
+                "meaning": "Tugas mana yang dikerjakan lebih dahulu?",
+                "followup": {
+                  "hanzi": "先检查机器，然后记录结果。",
+                  "pinyin": "Xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                  "meaning": "Periksa mesin terlebih dahulu, kemudian catat hasilnya."
+                }
+              },
+              {
+                "hanzi": "今天先做什么任务？",
+                "pinyin": "Jīntiān xiān zuò shénme rènwu?",
+                "meaning": "Hari ini tugas apa yang dikerjakan lebih dahulu?",
+                "followup": {
+                  "hanzi": "先检查机器，然后记录结果。",
+                  "pinyin": "Xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                  "meaning": "Periksa mesin terlebih dahulu, kemudian catat hasilnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "先检查机器，然后记录结果。",
+          "pinyin": "Xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+          "meaning": "Periksa mesin terlebih dahulu, kemudian catat hasilnya.",
+          "audio_text": "先检查机器然后记录结果",
+          "response_input": {
+            "instruction": "Ulangi urutan yang kamu pahami untuk memastikan instruksi benar.",
+            "placeholder": "Contoh: 好的，我先检查机器，然后记录结果。",
+            "hints": [
+              "好的，我先检查机器，然后记录结果。",
+              "我先检查机器，然后记录结果，可以吗？"
+            ],
+            "feedback_incorrect": "Ulangi kedua tindakan dalam urutan yang sama: periksa mesin dahulu, lalu catat hasil.",
+            "accepted_answers": [
+              {
+                "hanzi": "好的，我先检查机器，然后记录结果。",
+                "pinyin": "Hǎo de, wǒ xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                "meaning": "Baik, saya periksa mesin dahulu, lalu mencatat hasilnya.",
+                "followup": {
+                  "hanzi": "对。检查完以后，请记录结果。",
+                  "pinyin": "Duì. Jiǎnchá wán yǐhòu, qǐng jìlù jiéguǒ.",
+                  "meaning": "Betul. Setelah selesai memeriksa, silakan catat hasilnya."
+                }
+              },
+              {
+                "hanzi": "我先检查机器，然后记录结果，可以吗？",
+                "pinyin": "Wǒ xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ, kěyǐ ma?",
+                "meaning": "Saya periksa mesin dahulu, lalu mencatat hasilnya, boleh?",
+                "followup": {
+                  "hanzi": "可以。先检查机器，然后记录结果。",
+                  "pinyin": "Kěyǐ. Xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                  "meaning": "Boleh. Periksa mesin dahulu, kemudian catat hasilnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你明白了吗？",
+          "pinyin": "Nǐ míngbai le ma?",
+          "meaning": "Apakah kamu sudah mengerti?",
+          "audio_text": "你明白了吗",
+          "response_input": {
+            "instruction": "Jawab jujur. Jika belum paham, minta instruksi diulang; jangan berpura-pura mengerti.",
+            "placeholder": "Contoh: 我明白了。 / 我不太明白，请再说一遍。",
+            "hints": [
+              "Sudah paham: 我明白了。",
+              "Belum paham: 我不太明白，请再说一遍。"
+            ],
+            "feedback_incorrect": "Pilih jawaban sesuai pemahamanmu. Meminta pengulangan lebih baik daripada salah menjalankan instruksi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我明白了。",
+                "pinyin": "Wǒ míngbai le.",
+                "meaning": "Saya sudah mengerti.",
+                "followup": {
+                  "hanzi": "好的，请开始。",
+                  "pinyin": "Hǎo de, qǐng kāishǐ.",
+                  "meaning": "Baik, silakan mulai."
+                }
+              },
+              {
+                "hanzi": "我不太明白，请再说一遍。",
+                "pinyin": "Wǒ bú tài míngbai, qǐng zài shuō yí biàn.",
+                "meaning": "Saya kurang paham, tolong ulangi sekali lagi.",
+                "followup": {
+                  "hanzi": "好的，我再说一次：先检查机器，然后记录结果。",
+                  "pinyin": "Hǎo de, wǒ zài shuō yí cì: xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                  "meaning": "Baik, saya ulangi: periksa mesin dahulu, kemudian catat hasilnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "今天能完成这两个任务吗？",
+          "pinyin": "Jīntiān néng wánchéng zhè liǎng ge rènwu ma?",
+          "meaning": "Apakah dua tugas ini bisa diselesaikan hari ini?",
+          "audio_text": "今天能完成这两个任务吗",
+          "response_input": {
+            "instruction": "Jawab sesuai keadaan sebenarnya. Jika waktunya tidak cukup, laporkan bahwa tugas membutuhkan waktu lebih lama.",
+            "placeholder": "Contoh: 可以。 / 这个任务需要更多时间。",
+            "hints": [
+              "Jika bisa diselesaikan: 可以。",
+              "Jika perlu waktu tambahan: 这个任务需要更多时间。"
+            ],
+            "feedback_incorrect": "Jangan menjanjikan penyelesaian jika tidak realistis. Sampaikan kebutuhan waktu dengan jujur.",
+            "accepted_answers": [
+              {
+                "hanzi": "可以。",
+                "pinyin": "Kěyǐ.",
+                "meaning": "Bisa.",
+                "followup": {
+                  "hanzi": "好的，请按刚才说的顺序做。",
+                  "pinyin": "Hǎo de, qǐng àn gāngcái shuō de shùnxù zuò.",
+                  "meaning": "Baik, silakan kerjakan sesuai urutan yang tadi dibicarakan."
+                }
+              },
+              {
+                "hanzi": "这个任务需要更多时间。",
+                "pinyin": "Zhège rènwu xūyào gèng duō shíjiān.",
+                "meaning": "Tugas ini membutuhkan lebih banyak waktu.",
+                "followup": {
+                  "hanzi": "我知道了。请告诉我现在的情况。",
+                  "pinyin": "Wǒ zhīdào le. Qǐng gàosu wǒ xiànzài de qíngkuàng.",
+                  "meaning": "Saya mengerti. Tolong beri tahu saya keadaan saat ini."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_task_goal",
+        "p_task_priority",
+        "p_task_confirm"
+      ],
+      "chunk_ids": [
+        "task_goal_question",
+        "task_priority_question",
+        "task_sequence",
+        "task_confirm_order",
+        "task_need_more_time",
+        "task_request_direction"
+      ],
+      "estimated_duration": 7,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Jika urutan atau tujuan instruksi yang berkaitan dengan keselamatan belum jelas, hentikan bagian pekerjaan yang berisiko dan minta arahan penanggung jawab yang berwenang. Materi bahasa ini tidak menggantikan SOP, izin kerja, atau prosedur keselamatan lokasi."
     }
   ]
 }
