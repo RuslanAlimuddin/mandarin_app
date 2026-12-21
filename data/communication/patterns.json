@@ -1101,6 +1101,113 @@
         "p_safety_warning",
         "p_safety_stop"
       ]
+    },
+    {
+      "id": "p_machine_symptom",
+      "title": "Melaporkan gejala mesin tanpa menebak penyebab",
+      "function": "Menyampaikan gejala yang dapat diamati, seperti bunyi yang tidak normal atau mesin yang rusak.",
+      "formula": "机器 + [gejala]；机器 + 的 + 声音 + 不正常。",
+      "slots": [
+        {
+          "name": "objek",
+          "type": "kata benda",
+          "examples": [
+            "机器"
+          ]
+        },
+        {
+          "name": "gejala",
+          "type": "keadaan yang diamati",
+          "examples": [
+            "坏了",
+            "声音不正常"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "机器坏了。",
+          "pinyin": "Jīqì huài le.",
+          "meaning": "Mesinnya rusak."
+        },
+        {
+          "hanzi": "机器的声音不正常。",
+          "pinyin": "Jīqì de shēngyīn bù zhèngcháng.",
+          "meaning": "Suara mesin tidak normal."
+        }
+      ],
+      "common_mistakes": [
+        "声音不正常 hanya melaporkan bunyi yang tidak biasa; kalimat itu tidak menjelaskan penyebabnya.",
+        "坏了 menyatakan mesin rusak, tetapi tidak berarti pembicara mengetahui bagian yang rusak atau cara memperbaikinya.",
+        "Laporkan gejala yang benar-benar diamati; jangan membuat diagnosis teknis."
+      ],
+      "chunk_ids": [
+        "machine_sound_abnormal",
+        "machine_broken"
+      ],
+      "drill_ids": [
+        "d_machine_sound_1",
+        "d_machine_broken_1",
+        "d_machine_symptom_choice_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_report"
+      ]
+    },
+    {
+      "id": "p_machine_help",
+      "title": "Meminta bantuan dan tidak memperbaiki mesin sendiri",
+      "function": "Menyatakan kebutuhan bantuan dan meneruskan masalah kepada manajer tanpa melakukan perbaikan di luar kewenangan.",
+      "formula": "我需要 + 帮助；请 + 不要 + 自己 + 修理。",
+      "slots": [
+        {
+          "name": "kebutuhan",
+          "type": "kata benda",
+          "examples": [
+            "帮助"
+          ]
+        },
+        {
+          "name": "larangan",
+          "type": "ungkapan",
+          "examples": [
+            "不要自己修理"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我需要帮助。",
+          "pinyin": "Wǒ xūyào bāngzhù.",
+          "meaning": "Saya membutuhkan bantuan."
+        },
+        {
+          "hanzi": "请不要自己修理。",
+          "pinyin": "Qǐng bú yào zìjǐ xiūlǐ.",
+          "meaning": "Tolong jangan memperbaikinya sendiri."
+        }
+      ],
+      "common_mistakes": [
+        "需要 langsung diikuti hal yang dibutuhkan: 我需要帮助。",
+        "不要自己修理 adalah larangan agar tidak memperbaiki sendiri; ikuti prosedur dan kewenangan kerja.",
+        "Kalimat ini tidak menggantikan prosedur isolasi energi, izin kerja, atau pemeriksaan teknisi yang berwenang."
+      ],
+      "chunk_ids": [
+        "machine_need_help",
+        "machine_no_self_repair",
+        "machine_report_manager"
+      ],
+      "drill_ids": [
+        "d_machine_help_1",
+        "d_machine_report_1",
+        "d_machine_no_repair_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_help",
+        "p_work_report"
+      ]
     }
   ]
 }
