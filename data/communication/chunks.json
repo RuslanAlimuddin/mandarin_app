@@ -2803,6 +2803,132 @@
         "keluhan",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "meeting_compare_options",
+      "situation_id": "business_meeting_evaluation",
+      "function": "Memulai perbandingan dua alternatif.",
+      "hanzi": "我想比较一下这两个方案。",
+      "pinyin": "Wǒ xiǎng bǐjiào yíxià zhè liǎng ge fāng'àn.",
+      "meaning": "Saya ingin membandingkan kedua rencana ini。",
+      "context": "Memulai perbandingan dua alternatif.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_evaluate_options"
+      ],
+      "audio_text": "我想比较一下这两个方案",
+      "level_estimate": 6,
+      "tags": [
+        "rapat",
+        "evaluasi",
+        "keputusan"
+      ]
+    },
+    {
+      "id": "meeting_cost_effect",
+      "situation_id": "business_meeting_evaluation",
+      "function": "Gunakan data yang tersedia; jangan mengarang angka.",
+      "hanzi": "我们需要根据数据评估效果和成本。",
+      "pinyin": "Wǒmen xūyào gēnjù shùjù pínggū xiàoguǒ hé chéngběn.",
+      "meaning": "Kita perlu menilai hasil dan biaya berdasarkan data。",
+      "context": "Gunakan data yang tersedia; jangan mengarang angka.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_evaluate_options"
+      ],
+      "audio_text": "我们需要根据数据评估效果和成本",
+      "level_estimate": 6,
+      "tags": [
+        "rapat",
+        "evaluasi",
+        "keputusan"
+      ]
+    },
+    {
+      "id": "meeting_risk_assessment",
+      "situation_id": "business_meeting_evaluation",
+      "function": "Nyatakan ketidakpastian; jangan menganggap risiko sudah aman.",
+      "hanzi": "这个方案的风险还不清楚。",
+      "pinyin": "Zhège fāng'àn de fēngxiǎn hái bù qīngchu.",
+      "meaning": "Risiko rencana ini masih belum jelas。",
+      "context": "Nyatakan ketidakpastian; jangan menganggap risiko sudah aman.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_prioritize_risk"
+      ],
+      "audio_text": "这个方案的风险还不清楚",
+      "level_estimate": 6,
+      "tags": [
+        "rapat",
+        "evaluasi",
+        "keputusan"
+      ]
+    },
+    {
+      "id": "meeting_risk_priority",
+      "situation_id": "business_meeting_evaluation",
+      "function": "Nilai risiko sebelum keputusan final.",
+      "hanzi": "我建议先评估风险，再决定是否采用。",
+      "pinyin": "Wǒ jiànyì xiān pínggū fēngxiǎn, zài juédìng shìfǒu cǎiyòng.",
+      "meaning": "Saya menyarankan agar kita menilai risiko terlebih dahulu, lalu memutuskan apakah akan menggunakannya。",
+      "context": "Nilai risiko sebelum keputusan final.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_prioritize_risk"
+      ],
+      "audio_text": "我建议先评估风险，再决定是否采用",
+      "level_estimate": 6,
+      "tags": [
+        "rapat",
+        "evaluasi",
+        "keputusan"
+      ]
+    },
+    {
+      "id": "meeting_owner_deadline",
+      "situation_id": "business_meeting_evaluation",
+      "function": "Jangan mengasumsikan penunjukan atau tenggat yang belum disepakati.",
+      "hanzi": "请确认负责人和完成期限。",
+      "pinyin": "Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+      "meaning": "Tolong pastikan penanggung jawab dan batas waktu penyelesaiannya。",
+      "context": "Jangan mengasumsikan penunjukan atau tenggat yang belum disepakati.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_assign_actions"
+      ],
+      "audio_text": "请确认负责人和完成期限",
+      "level_estimate": 6,
+      "tags": [
+        "rapat",
+        "evaluasi",
+        "keputusan"
+      ]
+    },
+    {
+      "id": "meeting_record_decision",
+      "situation_id": "business_meeting_evaluation",
+      "function": "Catat keputusan, penanggung jawab, dan tenggat yang disepakati.",
+      "hanzi": "我会把决定记录下来。",
+      "pinyin": "Wǒ huì bǎ juédìng jìlù xiàlái.",
+      "meaning": "Saya akan mencatat keputusan tersebut。",
+      "context": "Catat keputusan, penanggung jawab, dan tenggat yang disepakati.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_meeting_assign_actions"
+      ],
+      "audio_text": "我会把决定记录下来",
+      "level_estimate": 6,
+      "tags": [
+        "rapat",
+        "evaluasi",
+        "keputusan"
+      ]
     }
   ]
 }
