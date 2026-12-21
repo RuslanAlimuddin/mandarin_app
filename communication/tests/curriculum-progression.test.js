@@ -508,3 +508,27 @@ const productionQualityWords = JSON.parse(fs.readFileSync(path.join(root, 'data/
 for (const term of ['检查','结果','符合','要求','发现','质量','问题','再','记录','改进','措施','确认','处理']) assert.ok(productionQualityWords.some(word => word.id === term), 'starter_27 dictionary term missing: ' + term);
 assert.ok(productionQualityConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
 console.log('PASS: starter_27 production quality findings and corrective follow-up.');
+
+
+const auditStage = stage('starter_28');
+assert.ok(auditStage && auditStage.prerequisites.includes('starter_27'), 'starter_28 must follow production quality corrective follow-up');
+assert.equal(auditStage.pattern_ids.length, 3);
+assert.equal(auditStage.chunk_ids.length, 6);
+assert.equal(auditStage.drill_ids.length, 6);
+assert.equal(auditStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(auditStage.completion_criteria.required_conversation_ids.includes('c_operational_record_traceability'));
+const auditConversation = maps.conversations.get('c_operational_record_traceability');
+assert.equal(auditConversation.turns.length, 5, 'audit dialogue must cover record search, identity/version, responsibility/evidence, and controlled revision');
+assert.ok(auditConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('查一下记录')));
+assert.ok(auditConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('文件版本')));
+assert.ok(auditConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('提供相关资料')));
+assert.ok(auditConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('保存原来的记录')));
+assert.ok(auditConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('修改时间') && x.hanzi.includes('负责人')));
+assert.ok(/jangan mengarang|jangan menimpa|catatan historis/i.test(auditConversation.safety_note));
+for (const id of auditStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_28 chunk missing: ' + id);
+for (const id of auditStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_28 pattern missing: ' + id);
+for (const id of auditStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_28 drill missing: ' + id);
+const auditWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['记录','文件','日期','编号','版本','确认','检查','资料','保存','修改','时间','负责','部门','提供','来源','审核','查']) assert.ok(auditWords.some(word => word.id === term), 'starter_28 dictionary term missing: ' + term);
+assert.ok(auditConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 28 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_28 audit records, document identity/version, traceability, supporting evidence, and controlled revision.');
