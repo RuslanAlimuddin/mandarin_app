@@ -920,6 +920,46 @@
           "c_operational_performance_report"
         ]
       }
+    },
+    {
+      "stage_id": "starter_24",
+      "title": "Mengatasi masalah lintas departemen dan mengoordinasikan penyelesaiannya",
+      "objective": "Mengklarifikasi informasi yang berbeda antara produksi, gudang, pembelian, teknisi, dan manajemen; memastikan bagian penanggung jawab; mengoordinasikan verifikasi; serta menyepakati langkah dan pembaruan tindak lanjut tanpa melampaui kewenangan.",
+      "order": 24,
+      "chunk_ids": [
+        "crossdept_info_diff",
+        "crossdept_verify",
+        "crossdept_owner",
+        "crossdept_contact",
+        "crossdept_joint_plan",
+        "crossdept_timeline"
+      ],
+      "pattern_ids": [
+        "p_crossdept_clarify",
+        "p_crossdept_responsibility",
+        "p_crossdept_coordinate"
+      ],
+      "drill_ids": [
+        "d_crossdept_info_1",
+        "d_crossdept_verify_1",
+        "d_crossdept_owner_1",
+        "d_crossdept_contact_1",
+        "d_crossdept_plan_1",
+        "d_crossdept_timeline_1"
+      ],
+      "conversation_ids": [
+        "c_cross_department_coordination"
+      ],
+      "prerequisites": [
+        "starter_23"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_cross_department_coordination"
+        ]
+      }
     }
   ]
 }
