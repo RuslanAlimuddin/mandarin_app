@@ -518,6 +518,46 @@
           "c_work_material_supply"
         ]
       }
+    },
+    {
+      "stage_id": "starter_14",
+      "title": "Memeriksa spesifikasi dan menangani ketidaksesuaian barang",
+      "objective": "Memastikan model dan spesifikasi barang sesuai pesanan, melaporkan perbedaan yang ditemukan, serta meminta klarifikasi dan bukti pendukung dari pemasok tanpa membuat kesimpulan teknis di luar kewenangan.",
+      "order": 14,
+      "chunk_ids": [
+        "spec_confirm_model",
+        "spec_compare_order",
+        "goods_model_mismatch",
+        "goods_size_mismatch",
+        "supplier_request_check",
+        "supplier_request_photo"
+      ],
+      "pattern_ids": [
+        "p_confirm_product_spec",
+        "p_report_goods_mismatch",
+        "p_request_supplier_action"
+      ],
+      "drill_ids": [
+        "d_spec_confirm_1",
+        "d_spec_compare_1",
+        "d_goods_mismatch_1",
+        "d_goods_size_1",
+        "d_supplier_check_1",
+        "d_supplier_photo_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_spec_quality"
+      ],
+      "prerequisites": [
+        "starter_13"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_spec_quality"
+        ]
+      }
     }
   ]
 }
