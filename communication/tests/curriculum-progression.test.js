@@ -390,3 +390,26 @@ const evaluationWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_wor
 for (const term of ['风险','成本','效果','负责人','期限','数据','比较','评估','根据','记录','决定','完成']) assert.ok(evaluationWords.some(word => word.id === term), 'starter_22 dictionary term missing: ' + term);
 assert.ok(evaluationConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)));
 console.log('PASS: starter_22 meeting evaluation, risk prioritization, ownership, deadlines, and decision records.');
+
+const performanceStage = stage('starter_23');
+assert.ok(performanceStage && performanceStage.prerequisites.includes('starter_22'), 'starter_23 must follow meeting evaluation');
+assert.equal(performanceStage.pattern_ids.length, 3);
+assert.equal(performanceStage.chunk_ids.length, 6);
+assert.equal(performanceStage.drill_ids.length, 6);
+assert.equal(performanceStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(performanceStage.completion_criteria.required_conversation_ids.includes('c_operational_performance_report'));
+const performanceConversation = maps.conversations.get('c_operational_performance_report');
+assert.equal(performanceConversation.turns.length, 5, 'performance report dialogue must cover target, gap, cause, recommendation, and follow-up');
+assert.ok(performanceConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('目标') && x.hanzi.includes('实际完成')));
+assert.ok(performanceConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('低于目标') && x.hanzi.includes('差距')));
+assert.ok(performanceConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('原因还需要分析')));
+assert.ok(performanceConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('分析数据') && x.hanzi.includes('改进措施')));
+assert.ok(performanceConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('检查结果') && x.hanzi.includes('报告')));
+assert.ok(/fiktif|contoh/i.test(performanceConversation.safety_note), 'sample operating figures must be identified as fictional');
+for (const id of performanceStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of performanceStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of performanceStage.drill_ids) assert.ok(maps.drills.has(id));
+const performanceWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['目标','实际','产量','低于','差距','原因','分析','建议','数据','措施','结果','报告','完成','件','经理','达到','检查']) assert.ok(performanceWords.some(word => word.id === term), 'starter_23 dictionary term missing: ' + term);
+assert.ok(performanceConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)));
+console.log('PASS: starter_23 structured operational performance reporting, gap analysis, recommendations, and follow-up.');
