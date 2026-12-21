@@ -4237,6 +4237,109 @@
       "prerequisites": [
         "p_incident_verify_facts"
       ]
+    },
+    {
+      "id": "p_customer_report_confirmed_impact",
+      "title": "Menjelaskan dampak yang sudah dikonfirmasi",
+      "function": "Menyampaikan dampak yang telah diketahui kepada pelanggan atau mitra eksternal, sambil membedakannya dari penyebab yang belum dipastikan.",
+      "formula": "目前已经确认，生产受到影响；原因还没有确认。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前已经确认，生产受到影响。",
+          "pinyin": "Mùqián yǐjīng quèrèn, shēngchǎn shòudào yǐngxiǎng.",
+          "meaning": "Saat ini sudah dikonfirmasi bahwa produksi terdampak."
+        },
+        {
+          "hanzi": "原因还没有确认。",
+          "pinyin": "Yuányīn hái méiyǒu quèrèn.",
+          "meaning": "Penyebabnya belum dikonfirmasi."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut penyebab sebagai fakta sebelum ada verifikasi.",
+        "Jelaskan dampak yang diketahui tanpa membesar-besarkan atau mengecilkannya."
+      ],
+      "chunk_ids": [
+        "customer_confirm_impact",
+        "customer_cause_unknown"
+      ],
+      "drill_ids": [
+        "d_customer_impact_1",
+        "d_customer_cause_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": []
+    },
+    {
+      "id": "p_customer_manage_expectations",
+      "title": "Mengelola ekspektasi waktu dan pembaruan",
+      "function": "Menjelaskan bahwa jadwal pemulihan belum pasti dan menyampaikan bahwa pelanggan akan dihubungi setelah informasi dikonfirmasi.",
+      "formula": "恢复时间还没有确定；确认以后，我们会联系您。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "恢复时间还没有确定。",
+          "pinyin": "Huīfù shíjiān hái méiyǒu quèdìng.",
+          "meaning": "Waktu pemulihan belum dapat dipastikan."
+        },
+        {
+          "hanzi": "确认以后，我们会联系您。",
+          "pinyin": "Quèrèn yǐhòu, wǒmen huì liánxì nín.",
+          "meaning": "Setelah dikonfirmasi, kami akan menghubungi Anda."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan memberi tanggal atau jam perkiraan tanpa dasar dan otorisasi.",
+        "Janji untuk menghubungi bukan jaminan bahwa masalah akan selesai pada waktu tertentu."
+      ],
+      "chunk_ids": [
+        "customer_timeline_unknown",
+        "customer_update_after_confirm"
+      ],
+      "drill_ids": [
+        "d_customer_timeline_1",
+        "d_customer_update_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_report_confirmed_impact"
+      ]
+    },
+    {
+      "id": "p_customer_acknowledge_request",
+      "title": "Menerima permintaan dan mengatur jawaban",
+      "function": "Mengakui bahwa permintaan pelanggan sudah diterima dan menjanjikan tindak lanjut komunikasi, bukan hasil teknis yang belum diketahui.",
+      "formula": "我们已经收到您的要求；我们会尽快答复。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们已经收到您的要求。",
+          "pinyin": "Wǒmen yǐjīng shōudào nín de yāoqiú.",
+          "meaning": "Kami sudah menerima permintaan Anda."
+        },
+        {
+          "hanzi": "我们会尽快答复。",
+          "pinyin": "Wǒmen huì jǐnkuài dáfù.",
+          "meaning": "Kami akan memberikan jawaban sesegera mungkin."
+        }
+      ],
+      "common_mistakes": [
+        "Menerima permintaan tidak berarti menyetujui semua tuntutannya.",
+        "Jangan menjanjikan penyelesaian atau kompensasi tanpa persetujuan pihak berwenang."
+      ],
+      "chunk_ids": [
+        "customer_request_received",
+        "customer_reply_soon"
+      ],
+      "drill_ids": [
+        "d_customer_request_1",
+        "d_customer_reply_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_manage_expectations"
+      ]
     }
   ]
 }
