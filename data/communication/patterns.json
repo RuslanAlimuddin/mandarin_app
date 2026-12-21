@@ -2114,6 +2114,157 @@
         "p_estimate_and_negotiate",
         "p_task_confirm"
       ]
+    },
+    {
+      "id": "p_confirm_product_spec",
+      "title": "Memastikan spesifikasi barang",
+      "function": "Menanyakan apakah model, ukuran, atau spesifikasi barang sesuai dengan pesanan atau contoh yang disepakati.",
+      "formula": "请确认 + [规格/型号/尺寸]。；[规格] + 一样吗？",
+      "slots": [
+        {
+          "name": "spesifikasi",
+          "type": "detail barang",
+          "examples": [
+            "规格",
+            "型号",
+            "尺寸"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请确认型号。",
+          "pinyin": "Qǐng quèrèn xínghào.",
+          "meaning": "Tolong pastikan model barang."
+        },
+        {
+          "hanzi": "这个型号和订单一样吗？",
+          "pinyin": "Zhège xínghào hé dìngdān yíyàng ma?",
+          "meaning": "Apakah model ini sama dengan yang ada di pesanan?"
+        }
+      ],
+      "common_mistakes": [
+        "Periksa spesifikasi pada dokumen pesanan atau contoh yang disetujui; jangan hanya mengandalkan ingatan.",
+        "型号 berarti model/tipe barang, sedangkan 规格 mengacu pada spesifikasi."
+      ],
+      "chunk_ids": [
+        "spec_confirm_model",
+        "spec_compare_order"
+      ],
+      "drill_ids": [
+        "d_spec_confirm_1",
+        "d_spec_compare_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_confirm_material_supply",
+        "p_task_confirm"
+      ]
+    },
+    {
+      "id": "p_report_goods_mismatch",
+      "title": "Melaporkan barang yang tidak sesuai",
+      "function": "Menyampaikan perbedaan yang teramati antara barang yang diterima dan spesifikasi pesanan tanpa membuat kesimpulan teknis di luar pemeriksaan.",
+      "formula": "收到的 + [barang] + 和 + [pesanan] + 不一样。；[detail] + 不符合 + [要求]。",
+      "slots": [
+        {
+          "name": "detail",
+          "type": "detail yang berbeda",
+          "examples": [
+            "型号",
+            "尺寸",
+            "颜色"
+          ]
+        },
+        {
+          "name": "acuan",
+          "type": "acuan kesesuaian",
+          "examples": [
+            "订单要求",
+            "标准"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "收到的型号和订单不一样。",
+          "pinyin": "Shōudào de xínghào hé dìngdān bù yíyàng.",
+          "meaning": "Model yang diterima berbeda dari pesanan."
+        },
+        {
+          "hanzi": "这个尺寸不符合要求。",
+          "pinyin": "Zhège chǐcun bù fúhé yāoqiú.",
+          "meaning": "Ukuran ini tidak sesuai persyaratan."
+        }
+      ],
+      "common_mistakes": [
+        "Laporkan perbedaan yang bisa ditunjukkan; jangan langsung menyimpulkan penyebab atau kesalahan pihak tertentu.",
+        "不符合 adalah gabungan 不 + 符合; pastikan perbandingan dilakukan terhadap persyaratan yang benar."
+      ],
+      "chunk_ids": [
+        "goods_model_mismatch",
+        "goods_size_mismatch"
+      ],
+      "drill_ids": [
+        "d_goods_mismatch_1",
+        "d_goods_size_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_check_material_quantity",
+        "p_report_material_shortage"
+      ]
+    },
+    {
+      "id": "p_request_supplier_action",
+      "title": "Meminta klarifikasi dan tindak lanjut pemasok",
+      "function": "Meminta pemasok memeriksa perbedaan, memberikan bukti pendukung, dan mengonfirmasi tindakan koreksi sebelum barang digunakan.",
+      "formula": "请 + [pemasok] + 确认；请提供 + [照片]；请 + [更换/重新确认]。",
+      "slots": [
+        {
+          "name": "tindak lanjut",
+          "type": "permintaan koreksi",
+          "examples": [
+            "确认",
+            "提供照片",
+            "更换"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请确认这个问题。",
+          "pinyin": "Qǐng quèrèn zhège wèntí.",
+          "meaning": "Tolong periksa dan pastikan masalah ini."
+        },
+        {
+          "hanzi": "请提供照片。",
+          "pinyin": "Qǐng tígōng zhàopiàn.",
+          "meaning": "Tolong berikan foto."
+        },
+        {
+          "hanzi": "请更换不符合要求的货物。",
+          "pinyin": "Qǐng gēnghuàn bù fúhé yāoqiú de huòwù.",
+          "meaning": "Tolong ganti barang yang tidak sesuai persyaratan."
+        }
+      ],
+      "common_mistakes": [
+        "Minta klarifikasi dan bukti sebelum menyetujui barang yang meragukan.",
+        "Penggantian harus mengikuti proses pembelian dan persetujuan perusahaan; jangan menganggap permintaan otomatis disetujui."
+      ],
+      "chunk_ids": [
+        "supplier_request_check",
+        "supplier_request_photo"
+      ],
+      "drill_ids": [
+        "d_supplier_check_1",
+        "d_supplier_photo_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_confirm_product_spec",
+        "p_report_goods_mismatch"
+      ]
     }
   ]
 }
