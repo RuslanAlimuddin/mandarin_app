@@ -3668,6 +3668,126 @@
         "audit",
         "riwayat perubahan"
       ]
+    },
+    {
+      "id": "risk_report_potential",
+      "situation_id": "operational_risk_escalation",
+      "function": "melaporkan kondisi yang mungkin berisiko",
+      "hanzi": "这里可能有风险。",
+      "pinyin": "Zhèlǐ kěnéng yǒu fēngxiǎn.",
+      "meaning": "Di sini mungkin ada risiko.",
+      "context": "Laporkan kondisi yang diamati; jangan menyatakan dugaan sebagai fakta.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_risk_report_assessment"
+      ],
+      "audio_text": "这里可能有风险",
+      "level_estimate": 7,
+      "tags": [
+        "risiko operasional",
+        "pelaporan"
+      ]
+    },
+    {
+      "id": "risk_describe_impact",
+      "situation_id": "operational_risk_escalation",
+      "function": "menjelaskan potensi dampak operasional",
+      "hanzi": "这可能影响生产。",
+      "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn.",
+      "meaning": "Ini mungkin berdampak pada produksi.",
+      "context": "Jelaskan dampak yang masuk akal dan bedakan kemungkinan dari dampak yang sudah terjadi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_risk_explain_impact"
+      ],
+      "audio_text": "这可能影响生产",
+      "level_estimate": 7,
+      "tags": [
+        "risiko operasional",
+        "dampak"
+      ]
+    },
+    {
+      "id": "risk_state_uncertainty",
+      "situation_id": "operational_risk_escalation",
+      "function": "menyatakan penyebab belum diketahui",
+      "hanzi": "原因还不清楚。",
+      "pinyin": "Yuányīn hái bù qīngchu.",
+      "meaning": "Penyebabnya masih belum jelas.",
+      "context": "Jangan menebak penyebab sebelum pemeriksaan oleh pihak yang berwenang.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_risk_explain_impact"
+      ],
+      "audio_text": "原因还不清楚",
+      "level_estimate": 7,
+      "tags": [
+        "risiko operasional",
+        "ketidakpastian"
+      ]
+    },
+    {
+      "id": "risk_urgency_assessment",
+      "situation_id": "operational_risk_escalation",
+      "function": "meminta penilaian tingkat urgensi",
+      "hanzi": "请评估一下。",
+      "pinyin": "Qǐng pínggū yíxià.",
+      "meaning": "Tolong lakukan penilaian.",
+      "context": "Penilaian tingkat risiko dan urgensi harus menggunakan prosedur atau matriks resmi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_risk_report_assessment"
+      ],
+      "audio_text": "请评估一下",
+      "level_estimate": 7,
+      "tags": [
+        "risiko operasional",
+        "penilaian"
+      ]
+    },
+    {
+      "id": "risk_escalate_owner",
+      "situation_id": "operational_risk_escalation",
+      "function": "meminta eskalasi kepada penanggung jawab",
+      "hanzi": "请马上通知负责人。",
+      "pinyin": "Qǐng mǎshàng tōngzhī fùzérén.",
+      "meaning": "Tolong segera beri tahu penanggung jawab.",
+      "context": "Gunakan jalur pelaporan perusahaan; kondisi darurat mengikuti prosedur darurat.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_risk_escalate_followup"
+      ],
+      "audio_text": "请马上通知负责人",
+      "level_estimate": 7,
+      "tags": [
+        "risiko operasional",
+        "eskalasi"
+      ]
+    },
+    {
+      "id": "risk_confirm_next_action",
+      "situation_id": "operational_risk_escalation",
+      "function": "memastikan arahan tindak lanjut",
+      "hanzi": "请确认下一步怎么做。",
+      "pinyin": "Qǐng quèrèn xià yí bù zěnme zuò.",
+      "meaning": "Tolong konfirmasikan langkah berikutnya.",
+      "context": "Tunggu arahan pihak berwenang; jangan melakukan tindakan teknis di luar kewenangan.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_risk_escalate_followup"
+      ],
+      "audio_text": "请确认下一步怎么做",
+      "level_estimate": 7,
+      "tags": [
+        "risiko operasional",
+        "tindak lanjut"
+      ]
     }
   ]
 }
