@@ -1143,6 +1143,11 @@
       "prompt_meaning": "Setelah pemeriksaan selesai, bagaimana kamu melaporkannya?",
       "expected_answers": [
         {
+          "text": "检查完了，没有问题",
+          "normalized": "检查完了没有问题",
+          "note": "Pemeriksaan selesai, tidak ada masalah."
+        },
+        {
           "text": "我检查完了",
           "normalized": "我检查完了",
           "note": "Saya sudah selesai memeriksa."
@@ -1153,7 +1158,7 @@
           "note": "Pemeriksaan sudah selesai."
         }
       ],
-      "hint": "Gunakan kata kerja 检查 diikuti 完了 untuk menyatakan tindakan selesai.",
+      "hint": "Gunakan 检查完了 untuk menyatakan pemeriksaan selesai. Jika tidak ada masalah, tambahkan 没有问题。",
       "pattern_ids": [
         "p_work_report"
       ],
