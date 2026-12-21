@@ -4016,6 +4016,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Dengarkan keluhan dan catat fakta yang disampaikan. Permintaan maaf atas ketidaknyamanan tidak otomatis berarti mengakui kesalahan atau tanggung jawab hukum. Periksa catatan dan bukti bersama pihak berwenang sebelum menyimpulkan penyebab, menyetujui kompensasi, mengubah kesepakatan, atau menjanjikan tenggat. Berikan jawaban hanya sesuai hasil pemeriksaan dan kewenangan perusahaan."
+    },
+    {
+      "id": "c_business_meeting_evaluation",
+      "situation_id": "business_meeting_evaluation",
+      "title": "Mengevaluasi alternatif dan menetapkan tindak lanjut rapat",
+      "objective": "Membandingkan alternatif berdasarkan data, mengidentifikasi risiko, menentukan urutan evaluasi, lalu memastikan penanggung jawab, tenggat, dan pencatatan keputusan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pimpinan rapat"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai peserta rapat"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "我们有两个方案，你建议怎么选？",
+          "pinyin": "Wǒmen yǒu liǎng ge fāng'àn, nǐ jiànyì zěnme xuǎn?",
+          "meaning": "Kita memiliki dua rencana. Menurutmu bagaimana memilihnya?",
+          "audio_text": "我们有两个方案，你建议怎么选",
+          "response_input": {
+            "instruction": "Usulkan agar alternatif dibandingkan secara sistematis。",
+            "placeholder": "Contoh：我想比较一下这两个方案。",
+            "hints": [
+              "我想比较一下这两个方案。"
+            ],
+            "feedback_incorrect": "Gunakan: 我想比较一下这两个方案。",
+            "accepted_answers": [
+              {
+                "hanzi": "我想比较一下这两个方案。",
+                "pinyin": "Wǒ xiǎng bǐjiào yíxià zhè liǎng ge fāng'àn.",
+                "meaning": "Saya ingin membandingkan kedua rencana ini。",
+                "followup": {
+                  "hanzi": "我们应该比较哪些方面？",
+                  "pinyin": "Wǒmen yīnggāi bǐjiào nǎxiē fāngmiàn?",
+                  "meaning": "Aspek apa yang sebaiknya kita bandingkan?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "第一个方案成本较低，第二个方案效果更好。",
+          "pinyin": "Dì yī ge fāng'àn chéngběn jiào dī, dì èr ge fāng'àn xiàoguǒ gèng hǎo.",
+          "meaning": "Rencana pertama biayanya lebih rendah, sedangkan hasil rencana kedua lebih baik.",
+          "audio_text": "第一个方案成本较低，第二个方案效果更好",
+          "response_input": {
+            "instruction": "Jelaskan bahwa evaluasi perlu didasarkan pada data。",
+            "placeholder": "Contoh：我们需要根据数据评估效果和成本。",
+            "hints": [
+              "我们需要根据数据评估效果和成本。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们需要根据数据评估效果和成本。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要根据数据评估效果和成本。",
+                "pinyin": "Wǒmen xūyào gēnjù shùjù pínggū xiàoguǒ hé chéngběn.",
+                "meaning": "Kita perlu menilai hasil dan biaya berdasarkan data。",
+                "followup": {
+                  "hanzi": "第二个方案的风险还不清楚。",
+                  "pinyin": "Dì èr ge fāng'àn de fēngxiǎn hái bù qīngchu.",
+                  "meaning": "Risiko rencana kedua masih belum jelas。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "第二个方案的风险还不清楚。",
+          "pinyin": "Dì èr ge fāng'àn de fēngxiǎn hái bù qīngchu.",
+          "meaning": "Risiko rencana kedua masih belum jelas.",
+          "audio_text": "第二个方案的风险还不清楚",
+          "response_input": {
+            "instruction": "Nyatakan ketidakpastian risiko secara jujur。",
+            "placeholder": "Contoh：这个方案的风险还不清楚。",
+            "hints": [
+              "这个方案的风险还不清楚。"
+            ],
+            "feedback_incorrect": "Gunakan: 这个方案的风险还不清楚。",
+            "accepted_answers": [
+              {
+                "hanzi": "这个方案的风险还不清楚。",
+                "pinyin": "Zhège fāng'àn de fēngxiǎn hái bù qīngchu.",
+                "meaning": "Risiko rencana ini masih belum jelas。",
+                "followup": {
+                  "hanzi": "我们下一步应该做什么？",
+                  "pinyin": "Wǒmen xià yí bù yīnggāi zuò shénme?",
+                  "meaning": "Apa yang sebaiknya kita lakukan selanjutnya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们下一步应该做什么？",
+          "pinyin": "Wǒmen xià yí bù yīnggāi zuò shénme?",
+          "meaning": "Apa yang sebaiknya kita lakukan selanjutnya?",
+          "audio_text": "我们下一步应该做什么",
+          "response_input": {
+            "instruction": "Usulkan penilaian risiko sebelum keputusan penggunaan rencana。",
+            "placeholder": "Contoh：我建议先评估风险，再决定是否采用。",
+            "hints": [
+              "我建议先评估风险，再决定是否采用。"
+            ],
+            "feedback_incorrect": "Gunakan: 我建议先评估风险，再决定是否采用。",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先评估风险，再决定是否采用。",
+                "pinyin": "Wǒ jiànyì xiān pínggū fēngxiǎn, zài juédìng shìfǒu cǎiyòng.",
+                "meaning": "Saya menyarankan agar kita menilai risiko terlebih dahulu, lalu memutuskan apakah akan menggunakannya。",
+                "followup": {
+                  "hanzi": "好。请确认负责人和完成期限。",
+                  "pinyin": "Hǎo. Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+                  "meaning": "Baik. Tolong pastikan penanggung jawab dan batas waktu penyelesaian。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好。请确认负责人和完成期限。",
+          "pinyin": "Hǎo. Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+          "meaning": "Baik. Tolong pastikan penanggung jawab dan batas waktu penyelesaian.",
+          "audio_text": "好请确认负责人和完成期限",
+          "response_input": {
+            "instruction": "Pastikan penanggung jawab dan tenggat yang benar-benar disepakati。",
+            "placeholder": "Contoh：请确认负责人和完成期限。",
+            "hints": [
+              "请确认负责人和完成期限。"
+            ],
+            "feedback_incorrect": "Gunakan: 请确认负责人和完成期限。",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认负责人和完成期限。",
+                "pinyin": "Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+                "meaning": "Tolong pastikan penanggung jawab dan batas waktu penyelesaiannya。",
+                "followup": {
+                  "hanzi": "我负责评估，明天下午给结果。请记录。",
+                  "pinyin": "Wǒ fùzé pínggū, míngtiān xiàwǔ gěi jiéguǒ. Qǐng jìlù.",
+                  "meaning": "Saya bertanggung jawab melakukan evaluasi dan akan memberikan hasil besok sore. Tolong catat。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我负责评估，明天下午给结果。请记录。",
+          "pinyin": "Wǒ fùzé pínggū, míngtiān xiàwǔ gěi jiéguǒ. Qǐng jìlù.",
+          "meaning": "Saya bertanggung jawab melakukan evaluasi dan akan memberikan hasil besok sore. Tolong catat.",
+          "audio_text": "我负责评估，明天下午给结果请记录",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa keputusan, penanggung jawab, dan tenggat akan dicatat。",
+            "placeholder": "Contoh：我会把决定记录下来。",
+            "hints": [
+              "我会把决定记录下来。"
+            ],
+            "feedback_incorrect": "Gunakan: 我会把决定记录下来。",
+            "accepted_answers": [
+              {
+                "hanzi": "我会把决定记录下来。",
+                "pinyin": "Wǒ huì bǎ juédìng jìlù xiàlái.",
+                "meaning": "Saya akan mencatat keputusan tersebut。",
+                "followup": {
+                  "hanzi": "谢谢。",
+                  "pinyin": "Xièxie.",
+                  "meaning": "Terima kasih。"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 6,
+      "pattern_ids": [
+        "p_meeting_evaluate_options",
+        "p_meeting_prioritize_risk",
+        "p_meeting_assign_actions"
+      ],
+      "chunk_ids": [
+        "meeting_compare_options",
+        "meeting_cost_effect",
+        "meeting_risk_assessment",
+        "meeting_risk_priority",
+        "meeting_owner_deadline",
+        "meeting_record_decision"
+      ],
+      "estimated_duration": 12,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Gunakan data yang dapat diverifikasi; jangan mengarang biaya, hasil, atau risiko. Jangan menyetujui rencana sebelum risiko penting diperiksa oleh pihak berwenang. Pastikan penanggung jawab dan tenggat benar-benar disepakati. Catatan latihan tidak menggantikan notulen atau sistem tindak lanjut resmi perusahaan."
     }
   ]
 }
