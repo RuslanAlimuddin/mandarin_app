@@ -1454,10 +1454,10 @@
         },
         {
           "speaker": "A",
-          "hanzi": "检查完了吗？",
-          "pinyin": "Jiǎnchá wán le ma?",
-          "meaning": "Apakah pemeriksaannya sudah selesai?",
-          "audio_text": "检查完了吗",
+          "hanzi": "检查完了吗？有没有问题？",
+          "pinyin": "Jiǎnchá wán le ma? Yǒu méiyǒu wèntí?",
+          "meaning": "Apakah pemeriksaannya sudah selesai? Apakah ada masalah?",
+          "audio_text": "检查完了吗有没有问题",
           "response_input": {
             "instruction": "Laporkan dengan jujur apakah pemeriksaan selesai atau apakah peralatan bermasalah.",
             "placeholder": "Contoh: 我检查完了。 / 设备有问题。",
@@ -1468,9 +1468,9 @@
             "feedback_incorrect": "Gunakan 我检查完了 untuk menyatakan selesai, atau 设备有问题 untuk melaporkan masalah.",
             "accepted_answers": [
               {
-                "hanzi": "我检查完了。",
-                "pinyin": "Wǒ jiǎnchá wán le.",
-                "meaning": "Saya sudah selesai memeriksa.",
+                "hanzi": "检查完了，没有问题。",
+                "pinyin": "Jiǎnchá wán le, méiyǒu wèntí.",
+                "meaning": "Pemeriksaan selesai, tidak ada masalah.",
                 "followup": {
                   "hanzi": "好的，谢谢你！",
                   "pinyin": "Hǎo de, xièxie nǐ!",
