@@ -793,6 +793,159 @@
       "prerequisites": [
         "p_basic_greeting"
       ]
+    },
+    {
+      "id": "p_work_instruction",
+      "title": "Memahami dan mengonfirmasi instruksi kerja sederhana",
+      "function": "Memahami instruksi singkat, mengonfirmasi bahwa instruksi dipahami, dan mengikuti urutan tindakan.",
+      "formula": "请 + 先 + kata kerja + objek；先 + tindakan 1，再 + tindakan 2。",
+      "slots": [
+        {
+          "name": "tindakan",
+          "type": "kata kerja",
+          "examples": [
+            "检查"
+          ]
+        },
+        {
+          "name": "objek",
+          "type": "benda/peralatan",
+          "examples": [
+            "设备",
+            "机器"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请先检查设备。",
+          "pinyin": "Qǐng xiān jiǎnchá shèbèi.",
+          "meaning": "Tolong periksa peralatan terlebih dahulu."
+        },
+        {
+          "hanzi": "先检查机器，再告诉我结果。",
+          "pinyin": "Xiān jiǎnchá jīqì, zài gàosu wǒ jiéguǒ.",
+          "meaning": "Periksa mesin terlebih dahulu, lalu beri tahu saya hasilnya."
+        }
+      ],
+      "common_mistakes": [
+        "先 menunjukkan urutan dan biasanya diletakkan sebelum tindakan yang harus dilakukan lebih dahulu.",
+        "再 menunjukkan tindakan berikutnya; jangan menukar urutannya jika urutan kerja penting."
+      ],
+      "chunk_ids": [
+        "work_check_equipment"
+      ],
+      "drill_ids": [
+        "d_work_check_1",
+        "d_work_sequence_1"
+      ],
+      "difficulty": 2,
+      "prerequisites": [
+        "p_help"
+      ]
+    },
+    {
+      "id": "p_work_clarify",
+      "title": "Meminta instruksi diulang atau diperlambat",
+      "function": "Meminta penjelasan ulang secara sopan ketika instruksi belum dipahami.",
+      "formula": "不好意思 + 我不太明白；请再 + kata kerja + 一遍 / 请 + 说 + 慢一点。",
+      "slots": [
+        {
+          "name": "ungkapan pembuka",
+          "type": "ungkapan sopan",
+          "examples": [
+            "不好意思"
+          ]
+        },
+        {
+          "name": "permintaan",
+          "type": "permintaan pengulangan atau tempo",
+          "examples": [
+            "请再说一遍",
+            "请说慢一点"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "不好意思，我不太明白。请再说一遍。",
+          "pinyin": "Bù hǎoyìsi, wǒ bú tài míngbai. Qǐng zài shuō yí biàn.",
+          "meaning": "Maaf, saya kurang paham. Tolong ulangi sekali lagi."
+        },
+        {
+          "hanzi": "请说慢一点。",
+          "pinyin": "Qǐng shuō màn yìdiǎn.",
+          "meaning": "Tolong bicara sedikit lebih pelan."
+        }
+      ],
+      "common_mistakes": [
+        "Meminta pengulangan bukan tanda bahwa instruksi sudah dipahami; jangan menjawab 我明白了 jika belum paham.",
+        "再说一遍 berarti mengulang ucapan satu kali; 慢一点 meminta tempo bicara lebih lambat."
+      ],
+      "chunk_ids": [
+        "work_understand",
+        "work_clarify_repeat",
+        "work_speak_slow"
+      ],
+      "drill_ids": [
+        "d_work_clarify_1",
+        "d_work_slow_1"
+      ],
+      "difficulty": 2,
+      "prerequisites": [
+        "p_help"
+      ]
+    },
+    {
+      "id": "p_work_report",
+      "title": "Melaporkan hasil pemeriksaan sederhana",
+      "function": "Menyampaikan bahwa pemeriksaan selesai atau bahwa peralatan memiliki masalah.",
+      "formula": "[objek] + 有问题；[tindakan] + 完了。",
+      "slots": [
+        {
+          "name": "objek",
+          "type": "benda/peralatan",
+          "examples": [
+            "设备",
+            "机器"
+          ]
+        },
+        {
+          "name": "tindakan",
+          "type": "kata kerja",
+          "examples": [
+            "检查"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我检查完了。",
+          "pinyin": "Wǒ jiǎnchá wán le.",
+          "meaning": "Saya sudah selesai memeriksa."
+        },
+        {
+          "hanzi": "设备有问题。",
+          "pinyin": "Shèbèi yǒu wèntí.",
+          "meaning": "Peralatan bermasalah."
+        }
+      ],
+      "common_mistakes": [
+        "有问题 menyatakan ada masalah; sebutkan objek agar laporan tidak ambigu.",
+        "完了 di sini menandai tindakan sudah selesai, bukan berarti semua masalah telah diperbaiki."
+      ],
+      "chunk_ids": [
+        "work_finish_check",
+        "work_report_problem"
+      ],
+      "drill_ids": [
+        "d_work_finish_1",
+        "d_work_problem_1"
+      ],
+      "difficulty": 2,
+      "prerequisites": [
+        "p_work_instruction"
+      ]
     }
   ]
 }
