@@ -4556,6 +4556,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Skenario ini adalah latihan komunikasi, bukan instruksi operasional. Jangan menyimpulkan siapa yang salah sebelum catatan diperiksa. Pastikan bagian yang berwenang menetapkan penanggung jawab dan tindakan. Perkiraan waktu harus dikonfirmasi oleh bagian pelaksana. Untuk masalah keselamatan, mutu, atau peralatan, ikuti SOP dan kewenangan perusahaan."
+    },
+    {
+      "id": "c_resource_priority_negotiation",
+      "situation_id": "resource_priority_negotiation",
+      "title": "Menegosiasikan prioritas penggunaan sumber daya",
+      "objective": "Menjelaskan kebutuhan dan keterbatasan sumber daya, membandingkan dampak pekerjaan, mengusulkan dasar prioritas, meminta konfirmasi manajer, dan menyampaikan keputusan kepada departemen terkait.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai koordinator"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "生产部门需要设备，仓库需要人员。现在资源不足，怎么办？",
+          "pinyin": "Shēngchǎn bùmén xūyào shèbèi, cāngkù xūyào rényuán. Xiànzài zīyuán bùzú, zěnme bàn?",
+          "meaning": "Bagian produksi membutuhkan peralatan, gudang membutuhkan tenaga kerja. Saat ini sumber daya tidak mencukupi. Apa yang harus dilakukan?",
+          "audio_text": "生产部门需要设备仓库需要人员现在资源不足怎么办",
+          "response_input": {
+            "instruction": "Jelaskan bahwa setiap bagian memiliki kebutuhan sumber daya.",
+            "placeholder": "Contoh：各部门都需要资源。",
+            "hints": [
+              "各部门都需要资源。"
+            ],
+            "feedback_incorrect": "Gunakan: 各部门都需要资源。",
+            "accepted_answers": [
+              {
+                "hanzi": "各部门都需要资源。",
+                "pinyin": "Gè bùmén dōu xūyào zīyuán.",
+                "meaning": "Setiap bagian membutuhkan sumber daya.",
+                "followup": {
+                  "hanzi": "我们应该先安排哪项工作？",
+                  "pinyin": "Wǒmen yīnggāi xiān ānpái nǎ xiàng gōngzuò?",
+                  "meaning": "Pekerjaan mana yang sebaiknya kita atur terlebih dahulu?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们应该先安排哪项工作？",
+          "pinyin": "Wǒmen yīnggāi xiān ānpái nǎ xiàng gōngzuò?",
+          "meaning": "Pekerjaan mana yang sebaiknya kita atur terlebih dahulu?",
+          "audio_text": "我们应该先安排哪项工作",
+          "response_input": {
+            "instruction": "Usulkan agar dampak pekerjaan dibandingkan sebelum menentukan prioritas.",
+            "placeholder": "Contoh：我们需要比较工作的影响。",
+            "hints": [
+              "我们需要比较工作的影响。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们需要比较工作的影响。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要比较工作的影响。",
+                "pinyin": "Wǒmen xūyào bǐjiào gōngzuò de yǐngxiǎng.",
+                "meaning": "Kita perlu membandingkan dampak pekerjaan.",
+                "followup": {
+                  "hanzi": "你有什么建议？",
+                  "pinyin": "Nǐ yǒu shénme jiànyì?",
+                  "meaning": "Apa usulanmu?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你有什么建议？",
+          "pinyin": "Nǐ yǒu shénme jiànyì?",
+          "meaning": "Apa usulanmu?",
+          "audio_text": "你有什么建议",
+          "response_input": {
+            "instruction": "Usulkan proses membandingkan dampak dahulu, lalu mengatur sumber daya.",
+            "placeholder": "Contoh：我建议先比较工作的影响，再安排资源。",
+            "hints": [
+              "我建议先比较工作的影响，再安排资源。"
+            ],
+            "feedback_incorrect": "Gunakan: 我建议先比较工作的影响，再安排资源。",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先比较工作的影响，再安排资源。",
+                "pinyin": "Wǒ jiànyì xiān bǐjiào gōngzuò de yǐngxiǎng, zài ānpái zīyuán.",
+                "meaning": "Saya menyarankan agar kita membandingkan dampak pekerjaan terlebih dahulu, lalu mengatur sumber daya.",
+                "followup": {
+                  "hanzi": "谁来确认最后的安排？",
+                  "pinyin": "Shéi lái quèrèn zuìhòu de ānpái?",
+                  "meaning": "Siapa yang mengonfirmasi pengaturan akhir?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁来确认最后的安排？",
+          "pinyin": "Shéi lái quèrèn zuìhòu de ānpái?",
+          "meaning": "Siapa yang mengonfirmasi pengaturan akhir?",
+          "audio_text": "谁来确认最后的安排",
+          "response_input": {
+            "instruction": "Minta manajer mengonfirmasi alokasi tenaga kerja dan peralatan.",
+            "placeholder": "Contoh：请经理确认人员和设备的安排。",
+            "hints": [
+              "请经理确认人员和设备的安排。"
+            ],
+            "feedback_incorrect": "Gunakan: 请经理确认人员和设备的安排。",
+            "accepted_answers": [
+              {
+                "hanzi": "请经理确认人员和设备的安排。",
+                "pinyin": "Qǐng jīnglǐ quèrèn rényuán hé shèbèi de ānpái.",
+                "meaning": "Mohon manajer mengonfirmasi pengaturan tenaga kerja dan peralatan.",
+                "followup": {
+                  "hanzi": "确认以后，你会做什么？",
+                  "pinyin": "Quèrèn yǐhòu, nǐ huì zuò shénme?",
+                  "meaning": "Setelah dikonfirmasi, apa yang akan kamu lakukan?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "确认以后，你会做什么？",
+          "pinyin": "Quèrèn yǐhòu, nǐ huì zuò shénme?",
+          "meaning": "Setelah dikonfirmasi, apa yang akan kamu lakukan?",
+          "audio_text": "确认以后你会做什么",
+          "response_input": {
+            "instruction": "Sampaikan bahwa kamu akan memberitahukan keputusan yang telah dikonfirmasi kepada semua bagian.",
+            "placeholder": "Contoh：我会通知各部门。",
+            "hints": [
+              "我会通知各部门。"
+            ],
+            "feedback_incorrect": "Gunakan: 我会通知各部门。",
+            "accepted_answers": [
+              {
+                "hanzi": "我会通知各部门。",
+                "pinyin": "Wǒ huì tōngzhī gè bùmén.",
+                "meaning": "Saya akan memberi tahu setiap departemen.",
+                "followup": {
+                  "hanzi": "好，请按确认的安排通知大家。",
+                  "pinyin": "Hǎo, qǐng àn quèrèn de ānpái tōngzhī dàjiā.",
+                  "meaning": "Baik, silakan beri tahu semua orang sesuai pengaturan yang telah dikonfirmasi."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 6,
+      "pattern_ids": [
+        "p_resource_competing_needs",
+        "p_resource_compare_impact",
+        "p_resource_decision_followup"
+      ],
+      "chunk_ids": [
+        "resource_shared_demand",
+        "resource_shortage",
+        "resource_compare_impact",
+        "resource_recommend_basis",
+        "resource_authority",
+        "resource_notify"
+      ],
+      "estimated_duration": 12,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Ini latihan komunikasi, bukan panduan mengalokasikan sumber daya secara nyata. Dasarkan usulan pada data kebutuhan, dampak operasional, dan ketentuan keselamatan. Jangan mengurangi sumber daya keselamatan atau mengubah pengaturan teknis tanpa persetujuan. Keputusan alokasi akhir harus dibuat oleh pejabat berwenang; sampaikan kepada departemen hanya setelah keputusan dikonfirmasi."
     }
   ]
 }
