@@ -1507,6 +1507,150 @@
       "difficulty": 4,
       "feedback_correct": "Tepat. Laporan gejala harus dibedakan dari diagnosis teknis.",
       "feedback_incorrect": "Sampaikan gejala yang diketahui: 机器的声音不正常。"
+    },
+    {
+      "id": "d_progress_in_progress_1",
+      "prompt_hanzi": "你现在正在检查机器，怎么报告？",
+      "prompt_pinyin": "Nǐ xiànzài zhèngzài jiǎnchá jīqì, zěnme bàogào?",
+      "prompt_meaning": "Kamu sedang memeriksa mesin sekarang. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "我正在检查机器",
+          "normalized": "我正在检查机器",
+          "note": "Saya sedang memeriksa mesin."
+        }
+      ],
+      "hint": "Gunakan 我正在检查机器。",
+      "pattern_ids": [
+        "p_work_progress"
+      ],
+      "chunk_ids": [
+        "progress_in_progress"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyampaikan bahwa pemeriksaan masih berlangsung.",
+      "feedback_incorrect": "Coba: 我正在检查机器。"
+    },
+    {
+      "id": "d_progress_completed_1",
+      "prompt_hanzi": "今天的工作已经做完了，怎么报告？",
+      "prompt_pinyin": "Jīntiān de gōngzuò yǐjīng zuò wán le, zěnme bàogào?",
+      "prompt_meaning": "Pekerjaan hari ini sudah selesai. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "今天的工作已经完成了",
+          "normalized": "今天的工作已经完成了",
+          "note": "Pekerjaan hari ini sudah selesai."
+        }
+      ],
+      "hint": "Gunakan 今天的工作已经完成了。",
+      "pattern_ids": [
+        "p_work_progress"
+      ],
+      "chunk_ids": [
+        "progress_completed"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Pastikan pernyataan selesai sesuai kondisi pekerjaan yang sebenarnya.",
+      "feedback_incorrect": "Gunakan 今天的工作已经完成了。"
+    },
+    {
+      "id": "d_progress_not_completed_1",
+      "prompt_hanzi": "机器检查还没做完，怎么报告？",
+      "prompt_pinyin": "Jīqì jiǎnchá hái méi zuò wán, zěnme bàogào?",
+      "prompt_meaning": "Pemeriksaan mesin belum selesai. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "机器检查还没有完成",
+          "normalized": "机器检查还没有完成",
+          "note": "Pemeriksaan mesin belum selesai."
+        }
+      ],
+      "hint": "Gunakan 机器检查还没有完成。",
+      "pattern_ids": [
+        "p_work_progress"
+      ],
+      "chunk_ids": [
+        "progress_not_completed"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Status belum selesai disampaikan secara jujur.",
+      "feedback_incorrect": "Coba: 机器检查还没有完成。"
+    },
+    {
+      "id": "d_progress_quantity_1",
+      "prompt_hanzi": "你想知道今天生产的数量，怎么问？",
+      "prompt_pinyin": "Nǐ xiǎng zhīdào jīntiān shēngchǎn de shùliàng, zěnme wèn?",
+      "prompt_meaning": "Kamu ingin mengetahui jumlah produksi hari ini. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "今天生产了多少",
+          "normalized": "今天生产了多少",
+          "note": "Hari ini sudah memproduksi berapa banyak?"
+        }
+      ],
+      "hint": "Tanyakan dengan 今天生产了多少？",
+      "pattern_ids": [
+        "p_work_quantity"
+      ],
+      "chunk_ids": [
+        "progress_quantity"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Gunakan data dan satuan produksi yang benar saat menerima jawaban.",
+      "feedback_incorrect": "Gunakan 今天生产了多少？"
+    },
+    {
+      "id": "d_progress_record_1",
+      "prompt_hanzi": "你已经记录了结果，怎么报告？",
+      "prompt_pinyin": "Nǐ yǐjīng jìlù le jiéguǒ, zěnme bàogào?",
+      "prompt_meaning": "Kamu sudah mencatat hasilnya. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "我已经记录了结果",
+          "normalized": "我已经记录了结果",
+          "note": "Saya sudah mencatat hasilnya."
+        }
+      ],
+      "hint": "Gunakan 我已经记录了结果。",
+      "pattern_ids": [
+        "p_work_handover"
+      ],
+      "chunk_ids": [
+        "progress_record_result"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Gunakan kalimat ini hanya jika hasil memang sudah dicatat.",
+      "feedback_incorrect": "Coba: 我已经记录了结果。"
+    },
+    {
+      "id": "d_handover_next_shift_1",
+      "prompt_hanzi": "你要请同事把信息告诉下一班，怎么说？",
+      "prompt_pinyin": "Nǐ yào qǐng tóngshì bǎ xìnxī gàosu xià yī bān, zěnme shuō?",
+      "prompt_meaning": "Kamu ingin meminta rekan menyampaikan informasi kepada shift berikutnya. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请告诉下一班的同事",
+          "normalized": "请告诉下一班的同事",
+          "note": "Tolong beri tahu rekan shift berikutnya."
+        }
+      ],
+      "hint": "Gunakan 请告诉下一班的同事。",
+      "pattern_ids": [
+        "p_work_handover"
+      ],
+      "chunk_ids": [
+        "handover_next_shift"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Pastikan informasi penting juga masuk ke catatan serah-terima resmi.",
+      "feedback_incorrect": "Gunakan 请告诉下一班的同事。"
     }
   ]
 }
