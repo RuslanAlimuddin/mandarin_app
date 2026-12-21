@@ -651,3 +651,28 @@ const customerOutcomeWords = JSON.parse(fs.readFileSync(path.join(root, 'data/ap
 for (const term of ["我们","已经","完成","处理","请","您","确认","结果","检查","如果","还有","问题","告诉","记录","意见","继续","改进","满意","对","根据","反馈","没有","其他","结束","感谢","理解","合作","客户","发现","怎么","可以"]) assert.ok(customerOutcomeWords.some(word => word.id === term), 'starter_33 dictionary term missing: ' + term);
 assert.ok(customerOutcome.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 33 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_33 verified outcomes, customer feedback, remaining issues, and conditional closure.');
+
+
+
+const customerReviewStage = stage('starter_34');
+assert.ok(customerReviewStage && customerReviewStage.prerequisites.includes('starter_33'), 'starter_34 must follow customer outcome closure');
+assert.equal(customerReviewStage.pattern_ids.length, 3);
+assert.equal(customerReviewStage.chunk_ids.length, 6);
+assert.equal(customerReviewStage.drill_ids.length, 6);
+assert.equal(customerReviewStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(customerReviewStage.completion_criteria.required_conversation_ids.includes('c_customer_relationship_review'));
+const customerReview = maps.conversations.get('c_customer_relationship_review');
+assert.equal(customerReview.turns.length, 5, 'stage 34 must review feedback, recurrence, cause, improvement plan, and accountability');
+assert.ok(customerReview.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('回顾客户的反馈')));
+assert.ok(customerReview.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('再次出现')));
+assert.ok(customerReview.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('确认问题的原因')));
+assert.ok(customerReview.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('制定改进计划')));
+assert.ok(customerReview.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('负责人') && x.hanzi.includes('完成时间')));
+assert.ok(/jangan menyimpulkan|diverifikasi|persetujuan internal|jangan menjanjikan/i.test(customerReview.safety_note));
+for (const id of customerReviewStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_34 chunk missing: ' + id);
+for (const id of customerReviewStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_34 pattern missing: ' + id);
+for (const id of customerReviewStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_34 drill missing: ' + id);
+const customerReviewWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['客户','反馈','问题','再次','出现','需要','确认','原因','可以','制定','改进','计划','负责人','完成','时间','以后','我们','向','您','更新','进展']) assert.ok(customerReviewWords.some(word => word.id === term), 'starter_34 dictionary term missing: ' + term);
+assert.ok(customerReview.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 34 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_34 customer feedback review, recurrence checks, improvement planning, and accountable follow-up.');
