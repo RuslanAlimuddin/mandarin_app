@@ -2198,9 +2198,9 @@
                 "pinyin": "Gāngcái jīqì tíngzhǐ gōngzuò le.",
                 "meaning": "Tadi mesin berhenti bekerja.",
                 "followup": {
-                  "hanzi": "我知道了。现在生产受影响吗？",
-                  "pinyin": "Wǒ zhīdào le. Xiànzài shēngchǎn shòu yǐngxiǎng ma?",
-                  "meaning": "Saya mengerti. Apakah produksi sekarang terdampak?"
+                  "hanzi": "我知道了。这个问题影响生产吗？",
+                  "pinyin": "Wǒ zhīdào le. Zhège wèntí yǐngxiǎng shēngchǎn ma?",
+                  "meaning": "Saya mengerti. Apakah masalah ini memengaruhi produksi?"
                 }
               }
             ]
@@ -2208,9 +2208,9 @@
         },
         {
           "speaker": "A",
-          "hanzi": "现在生产受影响吗？",
-          "pinyin": "Xiànzài shēngchǎn shòu yǐngxiǎng ma?",
-          "meaning": "Apakah produksi sekarang terdampak?",
+          "hanzi": "这个问题影响生产吗？",
+          "pinyin": "Zhège wèntí yǐngxiǎng shēngchǎn ma?",
+          "meaning": "Apakah masalah ini memengaruhi produksi?",
           "audio_text": "现在生产受影响吗",
           "response_input": {
             "instruction": "Jawab berdasarkan dampak yang memang kamu ketahui.",
@@ -2290,9 +2290,9 @@
                 "pinyin": "Qǐng gàosu wǒ xiànzài zěnme bàn.",
                 "meaning": "Tolong beri tahu saya apa yang harus dilakukan sekarang.",
                 "followup": {
-                  "hanzi": "好的。先等技术人员检查。",
-                  "pinyin": "Hǎo de. Xiān děng jìshù rényuán jiǎnchá.",
-                  "meaning": "Baik. Tunggu teknisi memeriksa terlebih dahulu."
+                  "hanzi": "好的。我会安排检查。",
+                  "pinyin": "Hǎo de. Wǒ huì ānpái jiǎnchá.",
+                  "meaning": "Baik. Saya akan mengatur pemeriksaan."
                 }
               }
             ]
