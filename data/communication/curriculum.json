@@ -600,6 +600,46 @@
           "c_supplier_price_negotiation"
         ]
       }
+    },
+    {
+      "stage_id": "starter_16",
+      "title": "Memantau pengiriman dan menangani perubahan jadwal",
+      "objective": "Menanyakan status pengiriman, mengonfirmasi perkiraan kedatangan, memahami alasan keterlambatan, meminta jadwal baru, dan meminta pemasok memberi tahu jika ada perubahan berikutnya.",
+      "order": 16,
+      "chunk_ids": [
+        "delivery_ask_status",
+        "delivery_confirm_arrival",
+        "delivery_report_delay",
+        "delivery_explain_weather",
+        "delivery_request_new_date",
+        "delivery_request_update"
+      ],
+      "pattern_ids": [
+        "p_delivery_status",
+        "p_delivery_delay",
+        "p_delivery_reschedule"
+      ],
+      "drill_ids": [
+        "d_delivery_status_1",
+        "d_delivery_arrival_1",
+        "d_delivery_delay_1",
+        "d_delivery_reason_1",
+        "d_delivery_new_date_1",
+        "d_delivery_update_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_delivery_schedule"
+      ],
+      "prerequisites": [
+        "starter_15"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_delivery_schedule"
+        ]
+      }
     }
   ]
 }
