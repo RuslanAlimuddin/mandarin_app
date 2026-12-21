@@ -3855,6 +3855,150 @@
       "difficulty": 6,
       "feedback_correct": "Benar. Laporan membedakan fakta, analisis, rekomendasi, dan tindak lanjut.",
       "feedback_incorrect": "Gunakan: 我会检查结果，并向您报告。"
+    },
+    {
+      "id": "d_crossdept_info_1",
+      "prompt_hanzi": "生产部门和仓库收到的信息不一样。怎样说明？",
+      "prompt_pinyin": "Shēngchǎn bùmén hé cāngkù shōudào de xìnxī bù yíyàng. Zěnyàng shuōmíng?",
+      "prompt_meaning": "Bagian produksi dan gudang menerima informasi yang berbeda. Bagaimana menyampaikannya?",
+      "expected_answers": [
+        {
+          "text": "我们收到的信息不一样。",
+          "normalized": "我们收到的信息不一样",
+          "note": "Mengklarifikasi dan mengoordinasikan penyelesaian lintas bagian secara profesional."
+        }
+      ],
+      "hint": "我们收到的信息不一样。",
+      "pattern_ids": [
+        "p_crossdept_clarify"
+      ],
+      "chunk_ids": [
+        "crossdept_info_diff"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
+      "feedback_incorrect": "Gunakan: 我们收到的信息不一样。"
+    },
+    {
+      "id": "d_crossdept_verify_1",
+      "prompt_hanzi": "在采取行动以前，请先确认情况。怎么说？",
+      "prompt_pinyin": "Zài cǎiqǔ xíngdòng yǐqián, qǐng xiān quèrèn qíngkuàng. Zěnme shuō?",
+      "prompt_meaning": "Sebelum mengambil tindakan, minta agar situasi dipastikan terlebih dahulu.",
+      "expected_answers": [
+        {
+          "text": "请先确认情况。",
+          "normalized": "请先确认情况",
+          "note": "Mengklarifikasi dan mengoordinasikan penyelesaian lintas bagian secara profesional."
+        }
+      ],
+      "hint": "请先确认情况。",
+      "pattern_ids": [
+        "p_crossdept_clarify"
+      ],
+      "chunk_ids": [
+        "crossdept_verify"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
+      "feedback_incorrect": "Gunakan: 请先确认情况。"
+    },
+    {
+      "id": "d_crossdept_owner_1",
+      "prompt_hanzi": "你不知道哪个部门负责这件事。怎样询问？",
+      "prompt_pinyin": "Nǐ bù zhīdào nǎ ge bùmén fùzé zhè jiàn shì. Zěnyàng xúnwèn?",
+      "prompt_meaning": "Kamu tidak tahu bagian mana yang bertanggung jawab. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "这件事由哪个部门负责？",
+          "normalized": "这件事由哪个部门负责",
+          "note": "Mengklarifikasi dan mengoordinasikan penyelesaian lintas bagian secara profesional."
+        }
+      ],
+      "hint": "这件事由哪个部门负责？",
+      "pattern_ids": [
+        "p_crossdept_responsibility"
+      ],
+      "chunk_ids": [
+        "crossdept_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
+      "feedback_incorrect": "Gunakan: 这件事由哪个部门负责？"
+    },
+    {
+      "id": "d_crossdept_contact_1",
+      "prompt_hanzi": "你要联系仓库和采购部门核对信息。怎么说？",
+      "prompt_pinyin": "Nǐ yào liánxì cāngkù hé cǎigòu bùmén héduì xìnxī. Zěnme shuō?",
+      "prompt_meaning": "Kamu akan menghubungi gudang dan pembelian untuk mencocokkan informasi. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我会联系仓库和采购部门确认。",
+          "normalized": "我会联系仓库和采购部门确认",
+          "note": "Mengklarifikasi dan mengoordinasikan penyelesaian lintas bagian secara profesional."
+        }
+      ],
+      "hint": "我会联系仓库和采购部门确认。",
+      "pattern_ids": [
+        "p_crossdept_responsibility"
+      ],
+      "chunk_ids": [
+        "crossdept_contact"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
+      "feedback_incorrect": "Gunakan: 我会联系仓库和采购部门确认。"
+    },
+    {
+      "id": "d_crossdept_plan_1",
+      "prompt_hanzi": "先确认问题，然后共同安排处理。怎么说？",
+      "prompt_pinyin": "Xiān quèrèn wèntí, ránhòu gòngtóng ānpái chǔlǐ. Zěnme shuō?",
+      "prompt_meaning": "Pastikan masalahnya dahulu, kemudian atur penanganannya bersama. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们先确认问题，再一起安排处理。",
+          "normalized": "我们先确认问题再一起安排处理",
+          "note": "Mengklarifikasi dan mengoordinasikan penyelesaian lintas bagian secara profesional."
+        }
+      ],
+      "hint": "我们先确认问题，再一起安排处理。",
+      "pattern_ids": [
+        "p_crossdept_coordinate"
+      ],
+      "chunk_ids": [
+        "crossdept_joint_plan"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
+      "feedback_incorrect": "Gunakan: 我们先确认问题，再一起安排处理。"
+    },
+    {
+      "id": "d_crossdept_timeline_1",
+      "prompt_hanzi": "请相关部门告诉你预计完成时间。怎么说？",
+      "prompt_pinyin": "Qǐng xiāngguān bùmén gàosu nǐ yùjì wánchéng shíjiān. Zěnme shuō?",
+      "prompt_meaning": "Minta bagian terkait memberi tahu perkiraan waktu penyelesaian. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请告诉我预计完成时间。",
+          "normalized": "请告诉我预计完成时间",
+          "note": "Mengklarifikasi dan mengoordinasikan penyelesaian lintas bagian secara profesional."
+        }
+      ],
+      "hint": "请告诉我预计完成时间。",
+      "pattern_ids": [
+        "p_crossdept_coordinate"
+      ],
+      "chunk_ids": [
+        "crossdept_timeline"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
+      "feedback_incorrect": "Gunakan: 请告诉我预计完成时间。"
     }
   ]
 }
