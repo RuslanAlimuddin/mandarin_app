@@ -2575,6 +2575,152 @@
       "prerequisites": [
         "p_delivery_delay"
       ]
+    },
+    {
+      "id": "p_receipt_quantity",
+      "title": "Mengonfirmasi barang diterima dan menyebut jumlahnya",
+      "function": "Menanyakan apakah kiriman sudah diterima dan menyebut jumlah aktual yang dihitung.",
+      "formula": "你们收到货了吗？；我们收到 + [数量] + 件。",
+      "slots": [
+        {
+          "name": "jumlah",
+          "type": "jumlah barang yang benar-benar diterima dan dihitung",
+          "examples": [
+            "十件",
+            "十二件"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你们收到货了吗？",
+          "pinyin": "Nǐmen shōudào huò le ma?",
+          "meaning": "Apakah kalian sudah menerima barang?"
+        },
+        {
+          "hanzi": "我们收到十件。",
+          "pinyin": "Wǒmen shōudào shí jiàn.",
+          "meaning": "Kami menerima sepuluh unit."
+        }
+      ],
+      "common_mistakes": [
+        "Sebutkan jumlah yang benar-benar dihitung, bukan jumlah yang tercantum di pesanan.",
+        "收到 berarti sudah menerima; jangan menyamakan barang yang baru dikirim dengan barang yang sudah diterima."
+      ],
+      "chunk_ids": [
+        "receipt_ask_status",
+        "receipt_state_quantity"
+      ],
+      "drill_ids": [
+        "d_receipt_ask_1",
+        "d_receipt_quantity_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_delivery_status"
+      ]
+    },
+    {
+      "id": "p_compare_received_quantity",
+      "title": "Membandingkan jumlah aktual dengan pesanan",
+      "function": "Melaporkan jumlah yang kurang atau lebih dibandingkan jumlah pesanan.",
+      "formula": "订单是 + [数量] + 件。我们少了/多了 + [数量] + 件。",
+      "slots": [
+        {
+          "name": "jumlah pesanan",
+          "type": "jumlah yang tercantum dalam pesanan",
+          "examples": [
+            "十二件"
+          ]
+        },
+        {
+          "name": "selisih",
+          "type": "jumlah kekurangan atau kelebihan yang sudah dihitung",
+          "examples": [
+            "两件"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "订单是十二件。我们少了两件。",
+          "pinyin": "Dìngdān shì shí'èr jiàn. Wǒmen shǎo le liǎng jiàn.",
+          "meaning": "Pesanan berjumlah dua belas unit. Kami kekurangan dua unit."
+        },
+        {
+          "hanzi": "我们多了两件。",
+          "pinyin": "Wǒmen duō le liǎng jiàn.",
+          "meaning": "Kami menerima kelebihan dua unit."
+        }
+      ],
+      "common_mistakes": [
+        "少了 menyatakan kekurangan dan 多了 menyatakan kelebihan; jangan tertukar.",
+        "Hitung dan bandingkan jumlah fisik dengan dokumen pesanan sebelum melaporkan selisih."
+      ],
+      "chunk_ids": [
+        "receipt_report_short",
+        "receipt_report_excess"
+      ],
+      "drill_ids": [
+        "d_receipt_short_1",
+        "d_receipt_excess_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_receipt_quantity"
+      ]
+    },
+    {
+      "id": "p_report_quantity_discrepancy",
+      "title": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut",
+      "function": "Menyatakan bahwa jumlah sudah diperiksa tetapi tidak sesuai, lalu meminta pemasok mengonfirmasi dan menangani masalah.",
+      "formula": "我们已经检查了。数量不对。请确认数量。请处理这个问题。",
+      "slots": [
+        {
+          "name": "hasil pemeriksaan",
+          "type": "status pemeriksaan jumlah",
+          "examples": [
+            "已经检查了",
+            "数量不对"
+          ]
+        },
+        {
+          "name": "tindak lanjut",
+          "type": "permintaan pemeriksaan dan penanganan",
+          "examples": [
+            "请确认数量",
+            "请处理这个问题"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我们已经检查了。数量不对。",
+          "pinyin": "Wǒmen yǐjīng jiǎnchá le. Shùliàng bú duì.",
+          "meaning": "Kami sudah memeriksa. Jumlahnya tidak sesuai."
+        },
+        {
+          "hanzi": "请确认数量。请处理这个问题。",
+          "pinyin": "Qǐng quèrèn shùliàng. Qǐng chǔlǐ zhège wèntí.",
+          "meaning": "Tolong konfirmasi jumlahnya. Tolong tangani masalah ini."
+        }
+      ],
+      "common_mistakes": [
+        "Laporkan hasil pemeriksaan, bukan dugaan tentang penyebab selisih.",
+        "Permintaan penanganan bukan berarti penerima berhak menyetujui penggantian, pengembalian, atau penggunaan barang tanpa prosedur perusahaan."
+      ],
+      "chunk_ids": [
+        "receipt_confirm_checked",
+        "receipt_request_action"
+      ],
+      "drill_ids": [
+        "d_receipt_check_1",
+        "d_receipt_action_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_compare_received_quantity"
+      ]
     }
   ]
 }
