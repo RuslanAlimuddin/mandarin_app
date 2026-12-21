@@ -3135,6 +3135,150 @@
       "difficulty": 4,
       "feedback_correct": "Benar. Barang yang belum dinyatakan layak tidak boleh langsung digunakan.",
       "feedback_incorrect": "Gunakan: 这个东西不能使用。"
+    },
+    {
+      "id": "d_delivery_doc_request_1",
+      "prompt_hanzi": "请供应商把送货单发给你。怎么说？",
+      "prompt_pinyin": "Qǐng gōngyìngshāng bǎ sònghuòdān fā gěi nǐ. Zěnme shuō?",
+      "prompt_meaning": "Minta pemasok mengirim surat jalan kepadamu. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请把送货单发给我。",
+          "normalized": "请把送货单发给我",
+          "note": "Meminta surat jalan dikirim."
+        }
+      ],
+      "hint": "请把送货单发给我。",
+      "pattern_ids": [
+        "p_delivery_doc_request"
+      ],
+      "chunk_ids": [
+        "delivery_doc_request"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu meminta surat jalan dikirim.",
+      "feedback_incorrect": "Gunakan: 请把送货单发给我。"
+    },
+    {
+      "id": "d_delivery_doc_status_1",
+      "prompt_hanzi": "你还没有收到送货单。怎么说？",
+      "prompt_pinyin": "Nǐ hái méiyǒu shōudào sònghuòdān. Zěnme shuō?",
+      "prompt_meaning": "Kamu belum menerima surat jalan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我还没有收到送货单。",
+          "normalized": "我还没有收到送货单",
+          "note": "Menyatakan dokumen belum diterima."
+        }
+      ],
+      "hint": "我还没有收到送货单。",
+      "pattern_ids": [
+        "p_delivery_doc_request"
+      ],
+      "chunk_ids": [
+        "delivery_doc_not_received"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Status dokumen dinyatakan dengan tepat.",
+      "feedback_incorrect": "Gunakan: 我还没有收到送货单。"
+    },
+    {
+      "id": "d_delivery_doc_received_1",
+      "prompt_hanzi": "你已经收到送货单。怎么说？",
+      "prompt_pinyin": "Nǐ yǐjīng shōudào sònghuòdān. Zěnme shuō?",
+      "prompt_meaning": "Kamu sudah menerima surat jalan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我收到了送货单。",
+          "normalized": "我收到了送货单",
+          "note": "Mengonfirmasi penerimaan dokumen."
+        }
+      ],
+      "hint": "我收到了送货单。",
+      "pattern_ids": [
+        "p_delivery_doc_request"
+      ],
+      "chunk_ids": [
+        "delivery_doc_received"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu mengonfirmasi dokumen sudah diterima.",
+      "feedback_incorrect": "Gunakan: 我收到了送货单。"
+    },
+    {
+      "id": "d_delivery_doc_review_1",
+      "prompt_hanzi": "请对方检查送货单上的资料。怎么说？",
+      "prompt_pinyin": "Qǐng duìfāng jiǎnchá sònghuòdān shàng de zīliào. Zěnme shuō?",
+      "prompt_meaning": "Minta pihak lain memeriksa informasi pada surat jalan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请确认送货单上的资料。",
+          "normalized": "请确认送货单上的资料",
+          "note": "Meminta pemeriksaan informasi dokumen."
+        }
+      ],
+      "hint": "请确认送货单上的资料。",
+      "pattern_ids": [
+        "p_delivery_doc_review"
+      ],
+      "chunk_ids": [
+        "delivery_doc_check"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu meminta informasi pada dokumen diperiksa.",
+      "feedback_incorrect": "Gunakan: 请确认送货单上的资料。"
+    },
+    {
+      "id": "d_delivery_doc_incomplete_1",
+      "prompt_hanzi": "你发现资料不完整。怎么说？",
+      "prompt_pinyin": "Nǐ fāxiàn zīliào bù wánzhěng. Zěnme shuō?",
+      "prompt_meaning": "Kamu menemukan informasi belum lengkap. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "资料不完整。请确认。",
+          "normalized": "资料不完整请确认",
+          "note": "Melaporkan informasi belum lengkap dan meminta pemeriksaan."
+        }
+      ],
+      "hint": "资料不完整。请确认。",
+      "pattern_ids": [
+        "p_delivery_doc_review"
+      ],
+      "chunk_ids": [
+        "delivery_doc_incomplete"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Laporkan kekurangan yang ditemukan dan minta pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 资料不完整。请确认。"
+    },
+    {
+      "id": "d_delivery_doc_signoff_1",
+      "prompt_hanzi": "你要在确认以后再签字。怎么说？",
+      "prompt_pinyin": "Nǐ yào zài quèrèn yǐhòu zài qiānzì. Zěnme shuō?",
+      "prompt_meaning": "Kamu akan menandatangani setelah melakukan pemeriksaan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我确认后再签字。",
+          "normalized": "我确认后再签字",
+          "note": "Menyatakan tanda tangan setelah pemeriksaan."
+        }
+      ],
+      "hint": "我确认后再签字。",
+      "pattern_ids": [
+        "p_delivery_doc_signoff"
+      ],
+      "chunk_ids": [
+        "delivery_doc_sign_after_check"
+      ],
+      "response_type": "text",
+      "difficulty": 5,
+      "feedback_correct": "Benar. Pemeriksaan dilakukan sebelum tanda tangan.",
+      "feedback_incorrect": "Gunakan: 我确认后再签字。"
     }
   ]
 }
