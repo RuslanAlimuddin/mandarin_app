@@ -1241,6 +1241,150 @@
         "koordinasi",
         "prioritas"
       ]
+    },
+    {
+      "id": "change_machine_stopped",
+      "situation_id": "work_condition_change",
+      "function": "melaporkan mesin yang baru saja berhenti bekerja",
+      "hanzi": "刚才机器停止工作了。",
+      "pinyin": "Gāngcái jīqì tíngzhǐ gōngzuò le.",
+      "meaning": "Tadi mesin berhenti bekerja.",
+      "context": "Gunakan jika kamu benar-benar melihat atau mengetahui mesin berhenti. Jangan menebak penyebabnya atau mencoba menyalakannya kembali tanpa wewenang.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "机器刚才停止工作了。",
+          "pinyin": "Jīqì gāngcái tíngzhǐ gōngzuò le.",
+          "meaning": "Mesin tadi berhenti bekerja."
+        }
+      ],
+      "pattern_ids": [
+        "p_report_change"
+      ],
+      "audio_text": "刚才机器停止工作了",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "perubahan kondisi",
+        "laporan"
+      ]
+    },
+    {
+      "id": "change_condition_now",
+      "situation_id": "work_condition_change",
+      "function": "menyampaikan kondisi yang berubah",
+      "hanzi": "现在情况变了。",
+      "pinyin": "Xiànzài qíngkuàng biàn le.",
+      "meaning": "Sekarang kondisinya berubah.",
+      "context": "Gunakan sebagai pembuka laporan perubahan kondisi, lalu jelaskan fakta yang kamu ketahui.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_change"
+      ],
+      "audio_text": "现在情况变了",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "perubahan kondisi",
+        "laporan"
+      ]
+    },
+    {
+      "id": "change_production_impact",
+      "situation_id": "work_condition_change",
+      "function": "menyampaikan dampak masalah terhadap produksi",
+      "hanzi": "这个问题影响生产。",
+      "pinyin": "Zhège wèntí yǐngxiǎng shēngchǎn.",
+      "meaning": "Masalah ini memengaruhi produksi.",
+      "context": "Sampaikan hanya jika dampak terhadap produksi memang diketahui atau terlihat; jangan membuat perkiraan jumlah produksi.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_impact"
+      ],
+      "audio_text": "这个问题影响生产",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "dampak",
+        "produksi"
+      ]
+    },
+    {
+      "id": "change_work_impact",
+      "situation_id": "work_condition_change",
+      "function": "menyampaikan dampak masalah terhadap pekerjaan",
+      "hanzi": "这个问题影响工作。",
+      "pinyin": "Zhège wèntí yǐngxiǎng gōngzuò.",
+      "meaning": "Masalah ini memengaruhi pekerjaan.",
+      "context": "Gunakan untuk menyampaikan dampak operasional yang diketahui, tanpa menyimpulkan hal yang belum diperiksa.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_impact"
+      ],
+      "audio_text": "这个问题影响工作",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "dampak",
+        "laporan"
+      ]
+    },
+    {
+      "id": "change_cause_unknown",
+      "situation_id": "work_condition_change",
+      "function": "menyatakan penyebab belum diketahui",
+      "hanzi": "我不知道原因。",
+      "pinyin": "Wǒ bù zhīdào yuányīn.",
+      "meaning": "Saya tidak tahu penyebabnya.",
+      "context": "Jawaban yang tepat jika penyebab belum diperiksa atau belum dikonfirmasi. Jangan menebak diagnosis teknis.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "现在我不知道原因。",
+          "pinyin": "Xiànzài wǒ bù zhīdào yuányīn.",
+          "meaning": "Sekarang saya belum tahu penyebabnya."
+        }
+      ],
+      "pattern_ids": [
+        "p_report_unknown_cause"
+      ],
+      "audio_text": "我不知道原因",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "penyebab",
+        "kejujuran laporan"
+      ]
+    },
+    {
+      "id": "change_request_direction",
+      "situation_id": "work_condition_change",
+      "function": "meminta arahan tentang tindakan berikutnya",
+      "hanzi": "请告诉我现在怎么办。",
+      "pinyin": "Qǐng gàosu wǒ xiànzài zěnme bàn.",
+      "meaning": "Tolong beri tahu saya apa yang harus dilakukan sekarang.",
+      "context": "Minta arahan penanggung jawab ketika kondisi berubah dan tindakan selanjutnya belum jelas.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "现在怎么办？",
+          "pinyin": "Xiànzài zěnme bàn?",
+          "meaning": "Sekarang bagaimana?"
+        }
+      ],
+      "pattern_ids": [
+        "p_report_unknown_cause"
+      ],
+      "audio_text": "请告诉我现在怎么办",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "meminta arahan",
+        "laporan"
+      ]
     }
   ]
 }
