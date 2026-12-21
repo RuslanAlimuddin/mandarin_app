@@ -3279,6 +3279,150 @@
       "difficulty": 5,
       "feedback_correct": "Benar. Pemeriksaan dilakukan sebelum tanda tangan.",
       "feedback_incorrect": "Gunakan: 我确认后再签字。"
+    },
+    {
+      "id": "d_invoice_request_1",
+      "prompt_hanzi": "请供应商把发票发给你。怎么说？",
+      "prompt_pinyin": "Qǐng gōngyìngshāng bǎ fāpiào fā gěi nǐ. Zěnme shuō?",
+      "prompt_meaning": "Minta pemasok mengirim faktur kepadamu. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请把发票发给我。",
+          "normalized": "请把发票发给我",
+          "note": "Meminta faktur dikirim."
+        }
+      ],
+      "hint": "请把发票发给我。",
+      "pattern_ids": [
+        "p_invoice_request_status"
+      ],
+      "chunk_ids": [
+        "invoice_request"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu meminta pemasok mengirim faktur.",
+      "feedback_incorrect": "Gunakan: 请把发票发给我。"
+    },
+    {
+      "id": "d_invoice_status_1",
+      "prompt_hanzi": "你还没有收到发票。怎么说？",
+      "prompt_pinyin": "Nǐ hái méiyǒu shōudào fāpiào. Zěnme shuō?",
+      "prompt_meaning": "Kamu belum menerima faktur. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我还没有收到发票。",
+          "normalized": "我还没有收到发票",
+          "note": "Menyatakan faktur belum diterima."
+        }
+      ],
+      "hint": "我还没有收到发票。",
+      "pattern_ids": [
+        "p_invoice_request_status"
+      ],
+      "chunk_ids": [
+        "invoice_not_received"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Status penerimaan dinyatakan dengan tepat.",
+      "feedback_incorrect": "Gunakan: 我还没有收到发票。"
+    },
+    {
+      "id": "d_invoice_received_1",
+      "prompt_hanzi": "你已经收到发票。怎么说？",
+      "prompt_pinyin": "Nǐ yǐjīng shōudào fāpiào. Zěnme shuō?",
+      "prompt_meaning": "Kamu sudah menerima faktur. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我收到了发票。",
+          "normalized": "我收到了发票",
+          "note": "Mengonfirmasi faktur sudah diterima."
+        }
+      ],
+      "hint": "我收到了发票。",
+      "pattern_ids": [
+        "p_invoice_request_status"
+      ],
+      "chunk_ids": [
+        "invoice_received"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu mengonfirmasi faktur telah diterima.",
+      "feedback_incorrect": "Gunakan: 我收到了发票。"
+    },
+    {
+      "id": "d_invoice_amount_1",
+      "prompt_hanzi": "询问发票上的金额是否正确。怎么说？",
+      "prompt_pinyin": "Xúnwèn fāpiào shàng de jīn'é shìfǒu zhèngquè. Zěnme shuō?",
+      "prompt_meaning": "Tanyakan apakah nominal pada faktur sudah benar. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "发票上的金额对吗？",
+          "normalized": "发票上的金额对吗",
+          "note": "Menanyakan kesesuaian nominal."
+        }
+      ],
+      "hint": "发票上的金额对吗？",
+      "pattern_ids": [
+        "p_invoice_amount_review"
+      ],
+      "chunk_ids": [
+        "invoice_amount_check"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu menanyakan kesesuaian nominal faktur.",
+      "feedback_incorrect": "Gunakan: 发票上的金额对吗？"
+    },
+    {
+      "id": "d_invoice_mismatch_1",
+      "prompt_hanzi": "你发现发票金额不对，请对方检查。怎么说？",
+      "prompt_pinyin": "Nǐ fāxiàn fāpiào jīn'é bú duì, qǐng duìfāng jiǎnchá. Zěnme shuō?",
+      "prompt_meaning": "Kamu menemukan nominal faktur tidak sesuai dan meminta pihak lain memeriksanya. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "金额不对，请确认。",
+          "normalized": "金额不对请确认",
+          "note": "Melaporkan ketidaksesuaian nominal dan meminta konfirmasi."
+        }
+      ],
+      "hint": "金额不对。请确认。",
+      "pattern_ids": [
+        "p_invoice_amount_review"
+      ],
+      "chunk_ids": [
+        "invoice_amount_mismatch"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu melaporkan ketidaksesuaian tanpa mengubah nominal sendiri.",
+      "feedback_incorrect": "Gunakan: 金额不对，请确认。"
+    },
+    {
+      "id": "d_payment_schedule_1",
+      "prompt_hanzi": "付款时间还没有确定。确认以后再告诉对方。怎么说？",
+      "prompt_pinyin": "Fùkuǎn shíjiān hái méiyǒu quèdìng. Quèrèn yǐhòu zài gàosu duìfāng. Zěnme shuō?",
+      "prompt_meaning": "Waktu pembayaran belum ditentukan. Beri tahu pihak lain setelah dikonfirmasi. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "付款时间还没有确认。确认后告诉你。",
+          "normalized": "付款时间还没有确认确认后告诉你",
+          "note": "Menyampaikan jadwal pembayaran belum dikonfirmasi."
+        }
+      ],
+      "hint": "付款时间还没有确认。确认后告诉你。",
+      "pattern_ids": [
+        "p_payment_schedule_status"
+      ],
+      "chunk_ids": [
+        "payment_schedule_pending"
+      ],
+      "response_type": "text",
+      "difficulty": 5,
+      "feedback_correct": "Benar. Kamu tidak menjanjikan jadwal sebelum dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 付款时间还没有确认。确认后告诉你。"
     }
   ]
 }
