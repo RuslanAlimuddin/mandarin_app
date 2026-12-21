@@ -960,6 +960,46 @@
           "c_cross_department_coordination"
         ]
       }
+    },
+    {
+      "stage_id": "starter_25",
+      "title": "Mengelola konflik prioritas dan negosiasi sumber daya antarbagian",
+      "objective": "Menjelaskan kebutuhan yang bersaing dan keterbatasan tenaga kerja atau peralatan; membandingkan dampak pekerjaan; mengusulkan dasar prioritas; meminta konfirmasi manajer; dan menyampaikan alokasi yang telah disetujui.",
+      "order": 25,
+      "chunk_ids": [
+        "resource_shared_demand",
+        "resource_shortage",
+        "resource_compare_impact",
+        "resource_recommend_basis",
+        "resource_authority",
+        "resource_notify"
+      ],
+      "pattern_ids": [
+        "p_resource_competing_needs",
+        "p_resource_compare_impact",
+        "p_resource_decision_followup"
+      ],
+      "drill_ids": [
+        "d_resource_demand_1",
+        "d_resource_shortage_1",
+        "d_resource_compare_1",
+        "d_resource_recommend_1",
+        "d_resource_authority_1",
+        "d_resource_notify_1"
+      ],
+      "conversation_ids": [
+        "c_resource_priority_negotiation"
+      ],
+      "prerequisites": [
+        "starter_24"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_resource_priority_negotiation"
+        ]
+      }
     }
   ]
 }
