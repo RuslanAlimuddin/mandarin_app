@@ -3584,6 +3584,150 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Laporkan kondisi yang benar-benar terlihat; jangan menebak penyebab atau pihak yang bertanggung jawab. Dokumentasikan kemasan dan barang sesuai aturan perusahaan. Foto merupakan bukti pendukung, bukan pengganti pemeriksaan fisik. Pisahkan atau tahan barang yang rusak sesuai prosedur penerimaan dan jangan gunakan atau perbaiki sebelum petugas berwenang menyatakan langkah berikutnya."
+    },
+    {
+      "id": "c_supplier_delivery_document",
+      "situation_id": "supplier_delivery_document",
+      "title": "Meminta dan memeriksa surat jalan dari pemasok",
+      "objective": "Meminta surat jalan yang belum diterima, mengonfirmasi dokumen sudah diterima, memeriksa informasi, melaporkan informasi yang belum lengkap, dan menunda tanda tangan sampai pemeriksaan serta kewenangan dipastikan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pemasok"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penerima dokumen"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你收到送货单了吗？",
+          "pinyin": "Nǐ shōudào sònghuòdān le ma?",
+          "meaning": "Apakah kamu sudah menerima surat jalan?",
+          "audio_text": "你收到送货单了吗",
+          "response_input": {
+            "instruction": "Jawab bahwa surat jalan belum diterima dan minta pemasok mengirimkannya.",
+            "placeholder": "Contoh：我还没有收到送货单。请把送货单发给我。",
+            "hints": [
+              "我还没有收到送货单。请把送货单发给我。"
+            ],
+            "feedback_incorrect": "Nyatakan belum menerima dokumen dan minta dikirim: 我还没有收到送货单。请把送货单发给我。",
+            "accepted_answers": [
+              {
+                "hanzi": "我还没有收到送货单。请把送货单发给我。",
+                "pinyin": "Wǒ hái méiyǒu shōudào sònghuòdān. Qǐng bǎ sònghuòdān fā gěi wǒ.",
+                "meaning": "Saya belum menerima surat jalan. Tolong kirimkan surat jalan kepada saya.",
+                "followup": {
+                  "hanzi": "好的，我现在发给你。",
+                  "pinyin": "Hǎo de, wǒ xiànzài fā gěi nǐ.",
+                  "meaning": "Baik, saya kirimkan sekarang."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我现在发给你。",
+          "pinyin": "Hǎo de, wǒ xiànzài fā gěi nǐ.",
+          "meaning": "Baik, saya kirimkan sekarang.",
+          "audio_text": "好的我现在发给你",
+          "response_input": {
+            "instruction": "Jawab bahwa surat jalan sudah diterima.",
+            "placeholder": "Contoh：我收到了送货单。谢谢。",
+            "hints": [
+              "我收到了送货单。谢谢。"
+            ],
+            "feedback_incorrect": "Konfirmasikan dokumen sudah diterima: 我收到了送货单。谢谢。",
+            "accepted_answers": [
+              {
+                "hanzi": "我收到了送货单。谢谢。",
+                "pinyin": "Wǒ shōudào le sònghuòdān. Xièxie.",
+                "meaning": "Saya sudah menerima surat jalan. Terima kasih.",
+                "followup": {
+                  "hanzi": "请确认送货单上的资料。",
+                  "pinyin": "Qǐng quèrèn sònghuòdān shàng de zīliào.",
+                  "meaning": "Tolong periksa informasi pada surat jalan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请确认送货单上的资料。",
+          "pinyin": "Qǐng quèrèn sònghuòdān shàng de zīliào.",
+          "meaning": "Tolong periksa informasi pada surat jalan.",
+          "audio_text": "请确认送货单上的资料",
+          "response_input": {
+            "instruction": "Laporkan bahwa informasi pada dokumen belum lengkap dan minta pemeriksaan.",
+            "placeholder": "Contoh：资料不完整。请确认。",
+            "hints": [
+              "资料不完整。请确认。"
+            ],
+            "feedback_incorrect": "Laporkan informasi yang belum lengkap: 资料不完整。请确认。",
+            "accepted_answers": [
+              {
+                "hanzi": "资料不完整。请确认。",
+                "pinyin": "Zīliào bù wánzhěng. Qǐng quèrèn.",
+                "meaning": "Informasinya belum lengkap. Tolong periksa.",
+                "followup": {
+                  "hanzi": "好的，我会再确认。",
+                  "pinyin": "Hǎo de, wǒ huì zài quèrèn.",
+                  "meaning": "Baik, saya akan memeriksa kembali."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我会再确认。",
+          "pinyin": "Hǎo de, wǒ huì zài quèrèn.",
+          "meaning": "Baik, saya akan memeriksa kembali.",
+          "audio_text": "好的我会再确认",
+          "response_input": {
+            "instruction": "Tegaskan bahwa kamu baru akan menandatangani setelah pemeriksaan selesai.",
+            "placeholder": "Contoh：我确认后再签字。",
+            "hints": [
+              "我确认后再签字。"
+            ],
+            "feedback_incorrect": "Nyatakan urutan pemeriksaan dan tanda tangan: 我确认后再签字。",
+            "accepted_answers": [
+              {
+                "hanzi": "我确认后再签字。",
+                "pinyin": "Wǒ quèrèn hòu zài qiānzì.",
+                "meaning": "Saya akan menandatangani setelah memeriksanya.",
+                "followup": {
+                  "hanzi": "好的，请按规定办理。",
+                  "pinyin": "Hǎo de, qǐng àn guīdìng bànlǐ.",
+                  "meaning": "Baik, silakan lakukan sesuai ketentuan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_delivery_doc_request",
+        "p_delivery_doc_review",
+        "p_delivery_doc_signoff"
+      ],
+      "chunk_ids": [
+        "delivery_doc_request",
+        "delivery_doc_not_received",
+        "delivery_doc_received",
+        "delivery_doc_check",
+        "delivery_doc_incomplete",
+        "delivery_doc_sign_after_check"
+      ],
+      "estimated_duration": 9,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Periksa surat jalan dengan dokumen pesanan, catatan penerimaan, dan prosedur perusahaan. Jangan mengarang atau mengubah informasi dokumen. Jangan menandatangani dokumen kosong, belum lengkap, atau belum diverifikasi. Tanda tangan hanya boleh dilakukan oleh orang yang berwenang setelah pemeriksaan sesuai prosedur; latihan bahasa ini bukan persetujuan penerimaan barang atau pemberian kewenangan."
     }
   ]
 }
