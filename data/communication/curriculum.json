@@ -1360,6 +1360,46 @@
           "c_customer_relationship_review"
         ]
       }
+    },
+    {
+      "stage_id": "starter_35",
+      "title": "Mempresentasikan evaluasi layanan dan mempertanggungjawabkan rekomendasi kepada manajemen",
+      "objective": "Menyajikan hasil layanan berdasarkan data yang dapat ditelusuri, membandingkan hasil antarperiode secara sebanding, menjelaskan kesenjangan dan penyebab yang belum terverifikasi, lalu mengajukan rekomendasi serta meminta keputusan manajemen.",
+      "order": 35,
+      "chunk_ids": [
+        "management_report_evidence",
+        "management_compare_period",
+        "management_state_gap",
+        "management_state_unknown",
+        "management_recommend_action",
+        "management_request_decision"
+      ],
+      "pattern_ids": [
+        "p_management_evidence_summary",
+        "p_management_explain_gap",
+        "p_management_recommend_decision"
+      ],
+      "drill_ids": [
+        "d_management_evidence_1",
+        "d_management_compare_1",
+        "d_management_gap_1",
+        "d_management_unknown_1",
+        "d_management_recommend_1",
+        "d_management_decision_1"
+      ],
+      "conversation_ids": [
+        "c_management_service_evaluation"
+      ],
+      "prerequisites": [
+        "starter_34"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_management_service_evaluation"
+        ]
+      }
     }
   ]
 }
