@@ -2929,6 +2929,133 @@
         "evaluasi",
         "keputusan"
       ]
+    },
+    {
+      "id": "performance_target_actual",
+      "situation_id": "operational_performance_report",
+      "function": "melaporkan target dan hasil aktual untuk satu periode",
+      "hanzi": "本周目标是一千件，实际完成了八百五十件。",
+      "pinyin": "Běn zhōu mùbiāo shì yì qiān jiàn, shíjì wánchéng le bā bǎi wǔ shí jiàn.",
+      "meaning": "Target minggu ini adalah seribu unit, sedangkan hasil aktualnya delapan ratus lima puluh unit.",
+      "context": "Angka hanya contoh latihan. Dalam laporan nyata, gunakan periode, satuan, dan angka yang cocok dengan catatan resmi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_performance_target_actual"
+      ],
+      "audio_text": "本周目标是一千件实际完成了八百五十件",
+      "level_estimate": 6,
+      "tags": [
+        "laporan",
+        "target",
+        "hasil aktual",
+        "produksi"
+      ]
+    },
+    {
+      "id": "performance_below_target",
+      "situation_id": "operational_performance_report",
+      "function": "menyatakan bahwa hasil aktual berada di bawah target",
+      "hanzi": "实际产量低于目标。",
+      "pinyin": "Shíjì chǎnliàng dīyú mùbiāo.",
+      "meaning": "Produksi aktual berada di bawah target.",
+      "context": "Gunakan setelah hasil aktual dibandingkan dengan target pada periode dan satuan yang sama.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_performance_gap"
+      ],
+      "audio_text": "实际产量低于目标",
+      "level_estimate": 6,
+      "tags": [
+        "laporan",
+        "produksi",
+        "kesenjangan"
+      ]
+    },
+    {
+      "id": "performance_gap_amount",
+      "situation_id": "operational_performance_report",
+      "function": "menyebutkan besar selisih hasil terhadap target",
+      "hanzi": "差距是一百五十件。",
+      "pinyin": "Chājù shì yì bǎi wǔ shí jiàn.",
+      "meaning": "Selisihnya adalah seratus lima puluh unit.",
+      "context": "Angka adalah contoh. Pastikan selisih dihitung dengan benar dari data yang sebanding.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_performance_gap"
+      ],
+      "audio_text": "差距是一百五十件",
+      "level_estimate": 6,
+      "tags": [
+        "laporan",
+        "selisih",
+        "kuantitas"
+      ]
+    },
+    {
+      "id": "performance_cause_analysis",
+      "situation_id": "operational_performance_report",
+      "function": "menyatakan bahwa penyebab spesifik masih perlu dianalisis",
+      "hanzi": "具体原因还需要分析。",
+      "pinyin": "Jùtǐ yuányīn hái xūyào fēnxī.",
+      "meaning": "Penyebab spesifiknya masih perlu dianalisis.",
+      "context": "Gunakan bila data belum cukup untuk memastikan penyebab; jangan menebak atau menyalahkan pihak tertentu.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_performance_analysis_action"
+      ],
+      "audio_text": "具体原因还需要分析",
+      "level_estimate": 6,
+      "tags": [
+        "laporan",
+        "analisis",
+        "penyebab"
+      ]
+    },
+    {
+      "id": "performance_recommend_action",
+      "situation_id": "operational_performance_report",
+      "function": "mengusulkan analisis data dan tindakan perbaikan",
+      "hanzi": "我建议先分析数据，再采取改进措施。",
+      "pinyin": "Wǒ jiànyì xiān fēnxī shùjù, zài cǎiqǔ gǎijìn cuòshī.",
+      "meaning": "Saya menyarankan agar kita menganalisis data terlebih dahulu, kemudian mengambil langkah perbaikan.",
+      "context": "Ini adalah rekomendasi untuk dipertimbangkan, bukan instruksi teknis atau persetujuan untuk mengubah prosedur kerja.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_performance_analysis_action"
+      ],
+      "audio_text": "我建议先分析数据再采取改进措施",
+      "level_estimate": 6,
+      "tags": [
+        "laporan",
+        "rekomendasi",
+        "perbaikan"
+      ]
+    },
+    {
+      "id": "performance_report_followup",
+      "situation_id": "operational_performance_report",
+      "function": "menyatakan akan memeriksa hasil tindak lanjut dan melaporkannya",
+      "hanzi": "我会检查结果，并向您报告。",
+      "pinyin": "Wǒ huì jiǎnchá jiéguǒ, bìng xiàng nín bàogào.",
+      "meaning": "Saya akan memeriksa hasilnya dan melaporkannya kepada Anda.",
+      "context": "Gunakan untuk menyatakan tindak lanjut yang memang menjadi tanggung jawab pembicara; jangan menyatakan hasil sudah tercapai sebelum diverifikasi.",
+      "politeness": "sopan-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_performance_analysis_action"
+      ],
+      "audio_text": "我会检查结果并向您报告",
+      "level_estimate": 6,
+      "tags": [
+        "laporan",
+        "tindak lanjut",
+        "manajemen"
+      ]
     }
   ]
 }
