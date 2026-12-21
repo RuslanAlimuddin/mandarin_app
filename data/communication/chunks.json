@@ -3056,6 +3056,132 @@
         "tindak lanjut",
         "manajemen"
       ]
+    },
+    {
+      "id": "crossdept_info_diff",
+      "situation_id": "cross_department_coordination",
+      "function": "menyampaikan bahwa informasi antarbagian belum sama",
+      "hanzi": "我们收到的信息不一样。",
+      "pinyin": "Wǒmen shōudào de xìnxī bù yíyàng.",
+      "meaning": "Informasi yang kami terima tidak sama.",
+      "context": "Jelaskan perbedaan informasi tanpa menyalahkan bagian lain.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crossdept_clarify"
+      ],
+      "audio_text": "我们收到的信息不一样",
+      "level_estimate": 6,
+      "tags": [
+        "koordinasi",
+        "lintas departemen",
+        "komunikasi kerja"
+      ]
+    },
+    {
+      "id": "crossdept_verify",
+      "situation_id": "cross_department_coordination",
+      "function": "meminta verifikasi sebelum mengambil kesimpulan",
+      "hanzi": "请先确认情况。",
+      "pinyin": "Qǐng xiān quèrèn qíngkuàng.",
+      "meaning": "Tolong pastikan situasinya terlebih dahulu.",
+      "context": "Periksa catatan dari bagian terkait sebelum menyimpulkan.",
+      "politeness": "sopan-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crossdept_clarify"
+      ],
+      "audio_text": "请先确认情况",
+      "level_estimate": 6,
+      "tags": [
+        "koordinasi",
+        "lintas departemen",
+        "komunikasi kerja"
+      ]
+    },
+    {
+      "id": "crossdept_owner",
+      "situation_id": "cross_department_coordination",
+      "function": "menanyakan bagian yang bertanggung jawab",
+      "hanzi": "这件事由哪个部门负责？",
+      "pinyin": "Zhè jiàn shì yóu nǎ ge bùmén fùzé?",
+      "meaning": "Bagian mana yang bertanggung jawab atas hal ini?",
+      "context": "Gunakan untuk mengklarifikasi penanggung jawab, bukan menyalahkan.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crossdept_responsibility"
+      ],
+      "audio_text": "这件事由哪个部门负责",
+      "level_estimate": 6,
+      "tags": [
+        "koordinasi",
+        "lintas departemen",
+        "komunikasi kerja"
+      ]
+    },
+    {
+      "id": "crossdept_contact",
+      "situation_id": "cross_department_coordination",
+      "function": "menyampaikan rencana menghubungi bagian terkait",
+      "hanzi": "我会联系仓库和采购部门确认。",
+      "pinyin": "Wǒ huì liánxì cāngkù hé cǎigòu bùmén quèrèn.",
+      "meaning": "Saya akan menghubungi bagian gudang dan pembelian untuk memastikan.",
+      "context": "Hubungi pihak terkait untuk memeriksa informasi; jangan menganggap kontak berarti keputusan sudah dibuat.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crossdept_responsibility"
+      ],
+      "audio_text": "我会联系仓库和采购部门确认",
+      "level_estimate": 6,
+      "tags": [
+        "koordinasi",
+        "lintas departemen",
+        "komunikasi kerja"
+      ]
+    },
+    {
+      "id": "crossdept_joint_plan",
+      "situation_id": "cross_department_coordination",
+      "function": "mengusulkan urutan koordinasi bersama",
+      "hanzi": "我们先确认问题，再一起安排处理。",
+      "pinyin": "Wǒmen xiān quèrèn wèntí, zài yìqǐ ānpái chǔlǐ.",
+      "meaning": "Kita pastikan masalahnya terlebih dahulu, lalu bersama-sama mengatur penanganannya.",
+      "context": "Langkah bersama harus disepakati oleh bagian yang berwenang.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crossdept_coordinate"
+      ],
+      "audio_text": "我们先确认问题再一起安排处理",
+      "level_estimate": 6,
+      "tags": [
+        "koordinasi",
+        "lintas departemen",
+        "komunikasi kerja"
+      ]
+    },
+    {
+      "id": "crossdept_timeline",
+      "situation_id": "cross_department_coordination",
+      "function": "meminta perkiraan waktu penyelesaian",
+      "hanzi": "请告诉我预计完成时间。",
+      "pinyin": "Qǐng gàosu wǒ yùjì wánchéng shíjiān.",
+      "meaning": "Tolong beri tahu saya perkiraan waktu penyelesaiannya.",
+      "context": "Minta estimasi dari bagian pelaksana; jangan membuat tenggat sendiri.",
+      "politeness": "sopan-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crossdept_coordinate"
+      ],
+      "audio_text": "请告诉我预计完成时间",
+      "level_estimate": 6,
+      "tags": [
+        "koordinasi",
+        "lintas departemen",
+        "komunikasi kerja"
+      ]
     }
   ]
 }
