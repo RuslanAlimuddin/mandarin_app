@@ -243,3 +243,26 @@ assert.equal(workplaceConversation.turns[2].hanzi,'检查完了吗？有没有�
 assert.ok(workplaceConversation.turns[2].response_input.accepted_answers.some(x=>x.hanzi==='检查完了，没有问题。'),'learner must be able to report a completed check with no problem found');
 
 assert.ok(!drills.items.find(x=>x.id==='d_work_check_1').prompt_hanzi.includes('主管'),'beginner workplace drill must not introduce an untaught HSK 5 job title');
+
+const safetyStage=JSON.parse(read('../../data/communication/curriculum.json')).stages.find(x=>x.stage_id==='starter_06');
+const safetyPatterns=JSON.parse(read('../../data/communication/patterns.json')).items;
+const safetyChunks=JSON.parse(read('../../data/communication/chunks.json')).items;
+const safetyWords=JSON.parse(read('../../data/app_words.json'));
+const safetyConversation=conversations.items.find(x=>x.id==='c_workplace_safety_basic');
+assert.ok(safetyStage,'starter_06 safety stage must exist');
+assert.deepEqual(safetyStage.prerequisites,['starter_05'],'safety stage must follow foundational workplace communication');
+assert.equal(safetyStage.drill_ids.length,6,'safety stage must provide six focused drills');
+assert.equal(safetyStage.completion_criteria.minimum_drills_completed,6,'all six safety drills must be required');
+for(const id of safetyStage.pattern_ids)assert.ok(safetyPatterns.some(x=>x.id===id),'missing safety pattern '+id);
+for(const id of safetyStage.chunk_ids)assert.ok(safetyChunks.some(x=>x.id===id),'missing safety chunk '+id);
+for(const id of safetyStage.drill_ids)assert.ok(drills.items.some(x=>x.id===id),'missing safety drill '+id);
+assert.ok(safetyConversation,'safety conversation must exist');
+assert.equal(safetyConversation.support_level,3,'safety dialogue must be marked as higher than basic workplace instructions');
+assert.equal(safetyConversation.turns.length,4,'safety dialogue must cover warning, stop/leave, incident report and escalation');
+assert.equal(safetyConversation.turns[1].response_input.accepted_answers.length,2,'safety response must acknowledge stop/leave instruction');
+assert.equal(safetyConversation.turns[2].response_input.accepted_answers.length,2,'safety report must distinguish fire and injury');
+for(const turn of safetyConversation.turns.filter(x=>x.response_input))assert.ok(turn.response_input.accepted_answers.every(x=>x.followup?.hanzi),'every accepted safety response must have a contextual follow-up');
+for(const word of ['危险','小心','停止','不要','马上','离开','安全','事故','受伤','火','报告','经理','工作','这里'])assert.ok(safetyWords.some(x=>x.simplified===word),'safety content must use dictionary word '+word);
+assert.ok(safetyChunks.find(x=>x.id==='safety_fire').context.includes('Jangan mendekati'),'fire chunk must not encourage untrained intervention');
+assert.ok(safetyChunks.find(x=>x.id==='safety_injury').context.includes('Jangan memindahkan korban'),'injury chunk must not encourage unsafe victim movement');
+assert.ok(safetyPatterns.find(x=>x.id==='p_safety_stop').common_mistakes.some(x=>x.includes('prosedur darurat resmi')),'safety language must remain subordinate to site emergency procedures');
