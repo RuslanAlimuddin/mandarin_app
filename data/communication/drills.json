@@ -4863,6 +4863,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
       "feedback_incorrect": "Gunakan: 请确认负责人。"
+    },
+    {
+      "id": "d_customer_impact_1",
+      "prompt_hanzi": "目前已经确认什么？",
+      "prompt_pinyin": "Mùqián yǐjīng quèrèn shénme?",
+      "prompt_meaning": "Apa yang sudah dikonfirmasi saat ini?",
+      "expected_answers": [
+        {
+          "text": "目前已经确认，生产受到影响。",
+          "normalized": "目前已经确认，生产受到影响",
+          "note": "Sampaikan dampak yang sudah dikonfirmasi."
+        }
+      ],
+      "hint": "目前已经确认，生产受到影响。",
+      "pattern_ids": [
+        "p_customer_report_confirmed_impact"
+      ],
+      "chunk_ids": [
+        "customer_confirm_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
+      "feedback_incorrect": "Gunakan: 目前已经确认，生产受到影响。"
+    },
+    {
+      "id": "d_customer_cause_1",
+      "prompt_hanzi": "原因已经确认了吗？",
+      "prompt_pinyin": "Yuányīn yǐjīng quèrèn le ma?",
+      "prompt_meaning": "Apakah penyebabnya sudah dikonfirmasi?",
+      "expected_answers": [
+        {
+          "text": "原因还没有确认。",
+          "normalized": "原因还没有确认",
+          "note": "Jangan berspekulasi tentang penyebab."
+        }
+      ],
+      "hint": "原因还没有确认。",
+      "pattern_ids": [
+        "p_customer_report_confirmed_impact"
+      ],
+      "chunk_ids": [
+        "customer_cause_unknown"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
+      "feedback_incorrect": "Gunakan: 原因还没有确认。"
+    },
+    {
+      "id": "d_customer_timeline_1",
+      "prompt_hanzi": "恢复时间确定了吗？",
+      "prompt_pinyin": "Huīfù shíjiān quèdìng le ma?",
+      "prompt_meaning": "Apakah waktu pemulihan sudah ditentukan?",
+      "expected_answers": [
+        {
+          "text": "恢复时间还没有确定。",
+          "normalized": "恢复时间还没有确定",
+          "note": "Jelaskan bahwa waktu pemulihan belum pasti."
+        }
+      ],
+      "hint": "恢复时间还没有确定。",
+      "pattern_ids": [
+        "p_customer_manage_expectations"
+      ],
+      "chunk_ids": [
+        "customer_timeline_unknown"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
+      "feedback_incorrect": "Gunakan: 恢复时间还没有确定。"
+    },
+    {
+      "id": "d_customer_update_1",
+      "prompt_hanzi": "确认时间以后，怎样通知客户？",
+      "prompt_pinyin": "Quèrèn shíjiān yǐhòu, zěnyàng tōngzhī kèhù?",
+      "prompt_meaning": "Setelah waktunya dikonfirmasi, bagaimana memberi tahu pelanggan?",
+      "expected_answers": [
+        {
+          "text": "确认以后，我们会联系您。",
+          "normalized": "确认以后，我们会联系您",
+          "note": "Sampaikan bahwa pelanggan akan dihubungi setelah konfirmasi."
+        }
+      ],
+      "hint": "确认以后，我们会联系您。",
+      "pattern_ids": [
+        "p_customer_manage_expectations"
+      ],
+      "chunk_ids": [
+        "customer_update_after_confirm"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
+      "feedback_incorrect": "Gunakan: 确认以后，我们会联系您。"
+    },
+    {
+      "id": "d_customer_request_1",
+      "prompt_hanzi": "客户提出要求，我们先确认什么？",
+      "prompt_pinyin": "Kèhù tíchū yāoqiú, wǒmen xiān quèrèn shénme?",
+      "prompt_meaning": "Pelanggan menyampaikan permintaan. Apa yang kita konfirmasi terlebih dahulu?",
+      "expected_answers": [
+        {
+          "text": "我们已经收到您的要求。",
+          "normalized": "我们已经收到您的要求",
+          "note": "Akui bahwa permintaan telah diterima."
+        }
+      ],
+      "hint": "我们已经收到您的要求。",
+      "pattern_ids": [
+        "p_customer_acknowledge_request"
+      ],
+      "chunk_ids": [
+        "customer_request_received"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
+      "feedback_incorrect": "Gunakan: 我们已经收到您的要求。"
+    },
+    {
+      "id": "d_customer_reply_1",
+      "prompt_hanzi": "客户等待答复，怎样说明下一步？",
+      "prompt_pinyin": "Kèhù děngdài dáfù, zěnyàng shuōmíng xià yí bù?",
+      "prompt_meaning": "Pelanggan menunggu jawaban. Bagaimana menjelaskan tindak lanjut?",
+      "expected_answers": [
+        {
+          "text": "我们会尽快答复。",
+          "normalized": "我们会尽快答复",
+          "note": "Janjikan jawaban sesegera mungkin tanpa menjanjikan hasil."
+        }
+      ],
+      "hint": "我们会尽快答复。",
+      "pattern_ids": [
+        "p_customer_acknowledge_request"
+      ],
+      "chunk_ids": [
+        "customer_reply_soon"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
+      "feedback_incorrect": "Gunakan: 我们会尽快答复。"
     }
   ]
 }
