@@ -3423,6 +3423,150 @@
       "difficulty": 5,
       "feedback_correct": "Benar. Kamu tidak menjanjikan jadwal sebelum dikonfirmasi.",
       "feedback_incorrect": "Gunakan: 付款时间还没有确认。确认后告诉你。"
+    },
+    {
+      "id": "d_complaint_apology_1",
+      "prompt_hanzi": "对方说这次合作让他很不方便。你怎样礼貌地表达歉意？",
+      "prompt_pinyin": "Duìfāng shuō zhè cì hézuò ràng tā hěn bù fāngbiàn. Nǐ zěnyàng lǐmào de biǎodá qiànyì?",
+      "prompt_meaning": "Mitra mengatakan kerja sama kali ini membuatnya tidak nyaman. Bagaimana menyampaikan permintaan maaf dengan sopan?",
+      "expected_answers": [
+        {
+          "text": "很抱歉给你带来不便。",
+          "normalized": "很抱歉给你带来不便",
+          "note": "Mengakui ketidaknyamanan tanpa menyimpulkan penyebab atau tanggung jawab."
+        }
+      ],
+      "hint": "Gunakan 很抱歉给你带来不便。",
+      "pattern_ids": [
+        "p_complaint_acknowledge"
+      ],
+      "chunk_ids": [
+        "complaint_apology"
+      ],
+      "response_type": "text",
+      "difficulty": 5,
+      "feedback_correct": "Tepat. Kamu mengakui ketidaknyamanan dengan sopan tanpa mengarang penyebab.",
+      "feedback_incorrect": "Gunakan: 很抱歉给你带来不便。"
+    },
+    {
+      "id": "d_complaint_empathy_1",
+      "prompt_hanzi": "对方表达不满。你怎样表示理解？",
+      "prompt_pinyin": "Duìfāng biǎodá bùmǎn. Nǐ zěnyàng biǎoshì lǐjiě?",
+      "prompt_meaning": "Mitra menyampaikan ketidakpuasan. Bagaimana menunjukkan pemahaman?",
+      "expected_answers": [
+        {
+          "text": "我理解你的感受。",
+          "normalized": "我理解你的感受",
+          "note": "Menunjukkan empati terhadap perasaan mitra."
+        }
+      ],
+      "hint": "我理解你的感受。",
+      "pattern_ids": [
+        "p_complaint_acknowledge"
+      ],
+      "chunk_ids": [
+        "complaint_empathy"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Respons mengakui perasaan mitra.",
+      "feedback_incorrect": "Gunakan: 我理解你的感受。"
+    },
+    {
+      "id": "d_complaint_details_1",
+      "prompt_hanzi": "你还不清楚对方投诉的具体内容。请对方说明。",
+      "prompt_pinyin": "Nǐ hái bù qīngchu duìfāng tóusù de jùtǐ nèiróng. Qǐng duìfāng shuōmíng.",
+      "prompt_meaning": "Kamu belum memahami rincian keluhan. Minta mitra menjelaskannya.",
+      "expected_answers": [
+        {
+          "text": "请告诉我具体情况。",
+          "normalized": "请告诉我具体情况",
+          "note": "Meminta penjelasan spesifik sebelum menyimpulkan."
+        }
+      ],
+      "hint": "请告诉我具体情况。",
+      "pattern_ids": [
+        "p_complaint_clarify"
+      ],
+      "chunk_ids": [
+        "complaint_details"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Tepat. Kamu meminta fakta yang lebih rinci.",
+      "feedback_incorrect": "Gunakan: 请告诉我具体情况。"
+    },
+    {
+      "id": "d_complaint_action_1",
+      "prompt_hanzi": "了解对方的投诉后，询问他希望怎样处理。",
+      "prompt_pinyin": "Liǎojiě duìfāng de tóusù hòu, xúnwèn tā xīwàng zěnyàng chǔlǐ.",
+      "prompt_meaning": "Setelah mendengar keluhan, tanyakan penanganan yang diharapkan mitra.",
+      "expected_answers": [
+        {
+          "text": "你希望我们怎么处理？",
+          "normalized": "你希望我们怎么处理",
+          "note": "Menggali harapan mitra tanpa langsung menyetujuinya."
+        }
+      ],
+      "hint": "你希望我们怎么处理？",
+      "pattern_ids": [
+        "p_complaint_clarify"
+      ],
+      "chunk_ids": [
+        "complaint_preferred_action"
+      ],
+      "response_type": "text",
+      "difficulty": 5,
+      "feedback_correct": "Benar. Kamu mengklarifikasi harapan mitra.",
+      "feedback_incorrect": "Gunakan: 你希望我们怎么处理？"
+    },
+    {
+      "id": "d_complaint_check_1",
+      "prompt_hanzi": "你需要先核实情况，不能马上下结论。怎么说？",
+      "prompt_pinyin": "Nǐ xūyào xiān héshí qíngkuàng, bùnéng mǎshàng xià jiélùn. Zěnme shuō?",
+      "prompt_meaning": "Kamu perlu memeriksa situasi terlebih dahulu dan belum dapat menyimpulkan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我会先了解情况。",
+          "normalized": "我会先了解情况",
+          "note": "Menyampaikan langkah pemeriksaan terlebih dahulu."
+        }
+      ],
+      "hint": "我会先了解情况。",
+      "pattern_ids": [
+        "p_complaint_followup"
+      ],
+      "chunk_ids": [
+        "complaint_check_situation"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Tepat. Kamu tidak menyatakan kesimpulan sebelum memeriksa.",
+      "feedback_incorrect": "Gunakan: 我会先了解情况。"
+    },
+    {
+      "id": "d_complaint_followup_1",
+      "prompt_hanzi": "情况确认以后，再给对方答复。怎么说？",
+      "prompt_pinyin": "Qíngkuàng quèrèn yǐhòu, zài gěi duìfāng dáfù. Zěnme shuō?",
+      "prompt_meaning": "Berikan jawaban kepada mitra setelah situasi dikonfirmasi. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "确认后给你答复。",
+          "normalized": "确认后给你答复",
+          "note": "Jawaban diberikan setelah fakta dikonfirmasi."
+        }
+      ],
+      "hint": "确认后给你答复。",
+      "pattern_ids": [
+        "p_complaint_followup"
+      ],
+      "chunk_ids": [
+        "complaint_confirm_followup"
+      ],
+      "response_type": "text",
+      "difficulty": 5,
+      "feedback_correct": "Benar. Kamu menunda jawaban sampai informasi dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 确认后给你答复。"
     }
   ]
 }
