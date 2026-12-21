@@ -4575,6 +4575,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Jangan menghapus jejak versi sebelumnya.",
       "feedback_incorrect": "Gunakan: 修改以后，请保存原来的记录。"
+    },
+    {
+      "id": "d_risk_report_1",
+      "prompt_hanzi": "发现一个可能的问题，怎样报告？",
+      "prompt_pinyin": "Fāxiàn yí ge kěnéng de wèntí, zěnyàng bàogào?",
+      "prompt_meaning": "Menemukan kemungkinan masalah, bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "这里可能有风险。",
+          "normalized": "这里可能有风险",
+          "note": "Laporkan potensi risiko tanpa mengklaim penyebab."
+        }
+      ],
+      "hint": "这里可能有风险。",
+      "pattern_ids": [
+        "p_risk_report_assessment"
+      ],
+      "chunk_ids": [
+        "risk_report_potential"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan bahwa ada potensi risiko.",
+      "feedback_incorrect": "Gunakan: 这里可能有风险。"
+    },
+    {
+      "id": "d_risk_impact_1",
+      "prompt_hanzi": "这个情况可能带来什么影响？",
+      "prompt_pinyin": "Zhège qíngkuàng kěnéng dàilái shénme yǐngxiǎng?",
+      "prompt_meaning": "Apa dampak yang mungkin ditimbulkan kondisi ini?",
+      "expected_answers": [
+        {
+          "text": "这可能影响生产。",
+          "normalized": "这可能影响生产",
+          "note": "Jelaskan potensi dampak pada produksi."
+        }
+      ],
+      "hint": "这可能影响生产。",
+      "pattern_ids": [
+        "p_risk_explain_impact"
+      ],
+      "chunk_ids": [
+        "risk_describe_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan ungkapan kemungkinan, bukan kepastian.",
+      "feedback_incorrect": "Gunakan: 这可能影响生产。"
+    },
+    {
+      "id": "d_risk_unknown_1",
+      "prompt_hanzi": "还不知道问题为什么发生，怎样说明？",
+      "prompt_pinyin": "Hái bù zhīdào wèntí wèishénme fāshēng, zěnyàng shuōmíng?",
+      "prompt_meaning": "Penyebab masalah belum diketahui. Bagaimana menjelaskannya?",
+      "expected_answers": [
+        {
+          "text": "原因还不清楚。",
+          "normalized": "原因还不清楚",
+          "note": "Nyatakan ketidakpastian secara jujur."
+        }
+      ],
+      "hint": "原因还不清楚。",
+      "pattern_ids": [
+        "p_risk_explain_impact"
+      ],
+      "chunk_ids": [
+        "risk_state_uncertainty"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Jangan menebak penyebab.",
+      "feedback_incorrect": "Gunakan: 原因还不清楚。"
+    },
+    {
+      "id": "d_risk_urgency_1",
+      "prompt_hanzi": "需要判断风险程度，怎样请求？",
+      "prompt_pinyin": "Xūyào pànduàn fēngxiǎn chéngdù, zěnyàng qǐngqiú?",
+      "prompt_meaning": "Perlu menilai tingkat risiko. Bagaimana memintanya?",
+      "expected_answers": [
+        {
+          "text": "请评估一下。",
+          "normalized": "请评估一下",
+          "note": "Minta penilaian sesuai prosedur resmi."
+        }
+      ],
+      "hint": "请评估一下。",
+      "pattern_ids": [
+        "p_risk_report_assessment"
+      ],
+      "chunk_ids": [
+        "risk_urgency_assessment"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Penilaian harus dilakukan dengan prosedur yang berlaku.",
+      "feedback_incorrect": "Gunakan: 请评估一下。"
+    },
+    {
+      "id": "d_risk_escalate_1",
+      "prompt_hanzi": "需要让负责的人知道，怎样说？",
+      "prompt_pinyin": "Xūyào ràng fùzé de rén zhīdào, zěnyàng shuō?",
+      "prompt_meaning": "Penanggung jawab perlu diberi tahu. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请马上通知负责人。",
+          "normalized": "请马上通知负责人",
+          "note": "Minta eskalasi kepada penanggung jawab."
+        }
+      ],
+      "hint": "请马上通知负责人。",
+      "pattern_ids": [
+        "p_risk_escalate_followup"
+      ],
+      "chunk_ids": [
+        "risk_escalate_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Sampaikan melalui jalur eskalasi.",
+      "feedback_incorrect": "Gunakan: 请马上通知负责人。"
+    },
+    {
+      "id": "d_risk_action_1",
+      "prompt_hanzi": "报告以后，需要确认什么？",
+      "prompt_pinyin": "Bàogào yǐhòu, xūyào quèrèn shénme?",
+      "prompt_meaning": "Setelah melapor, apa yang perlu dikonfirmasi?",
+      "expected_answers": [
+        {
+          "text": "请确认下一步怎么做。",
+          "normalized": "请确认下一步怎么做",
+          "note": "Minta arahan tindak lanjut dari pihak berwenang."
+        }
+      ],
+      "hint": "请确认下一步怎么做。",
+      "pattern_ids": [
+        "p_risk_escalate_followup"
+      ],
+      "chunk_ids": [
+        "risk_confirm_next_action"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Pastikan arahan berikutnya jelas.",
+      "feedback_incorrect": "Gunakan: 请确认下一步怎么做。"
     }
   ]
 }
