@@ -299,3 +299,28 @@ for (const id of damageStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_
 for (const id of damageStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_18 pattern missing: ' + id);
 for (const id of damageStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_18 drill missing: ' + id);
 console.log('PASS: starter_18 physical damage reporting, photo evidence, inspection request, and hold-before-use safeguards.');
+
+const documentStage = stage('starter_19');
+assert.ok(documentStage && documentStage.prerequisites.includes('starter_18'), 'starter_19 must follow damaged-goods receipt handling');
+assert.equal(documentStage.pattern_ids.length, 3);
+assert.equal(documentStage.chunk_ids.length, 6);
+assert.equal(documentStage.drill_ids.length, 6);
+assert.equal(documentStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(documentStage.completion_criteria.required_conversation_ids.includes('c_supplier_delivery_document'));
+const documentConversation = maps.conversations.get('c_supplier_delivery_document');
+assert.equal(documentConversation.turns.length, 4, 'delivery-document dialogue must cover request, receipt, review, and conditional signature');
+assert.ok(documentConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('还没有收到送货单') && x.hanzi.includes('发给我')), 'learner must request a delivery note that has not been received');
+assert.ok(documentConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('收到了送货单')), 'learner must confirm actual document receipt');
+assert.ok(documentConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('资料不完整') && x.hanzi.includes('确认')), 'learner must report incomplete document information');
+assert.ok(documentConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('确认后再签字')), 'learner must condition signature on prior verification');
+assert.ok(documentConversation.safety_note && /jangan menandatangani dokumen kosong|orang yang berwenang|belum diverifikasi/i.test(documentConversation.safety_note), 'signature must be limited to authorized signers after verification');
+for (const id of documentStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_19 chunk missing: ' + id);
+for (const id of documentStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_19 pattern missing: ' + id);
+for (const id of documentStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_19 drill missing: ' + id);
+const appWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+assert.ok(appWords.some(word => word.id === '送货单' && word.meanings_id.includes('surat jalan; dokumen pengiriman barang')), 'delivery-note terminology must exist in the app dictionary');
+assert.ok(appWords.some(word => word.id === '资料'), 'stage 19 document vocabulary must be available in the app dictionary');
+assert.ok(appWords.some(word => word.id === '确认'), 'stage 19 verification vocabulary must be available in the app dictionary');
+assert.ok(appWords.some(word => word.id === '签字'), 'stage 19 signature vocabulary must be available in the app dictionary');
+assert.ok(documentConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 19 conversation lines need pinyin');
+console.log('PASS: starter_19 delivery-note request, actual receipt, document review, incomplete-information reporting, and authorized conditional signature.');
