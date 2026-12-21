@@ -1537,6 +1537,155 @@
       "estimated_duration": 5,
       "completion_revision": 1,
       "session_revision": 1
+    },
+    {
+      "id": "c_workplace_safety_basic",
+      "situation_id": "workplace_safety",
+      "title": "Mengenali bahaya dan menyampaikan laporan keselamatan",
+      "objective": "Memahami peringatan bahaya, merespons instruksi penghentian dan menjauh dari area berbahaya, serta melaporkan api atau orang yang terluka.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Rekan kerja atau petugas keselamatan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "小心！这里很危险！",
+          "pinyin": "Xiǎoxīn! Zhèlǐ hěn wēixiǎn!",
+          "meaning": "Hati-hati! Di sini sangat berbahaya!",
+          "audio_text": "小心这里很危险",
+          "response_options": [
+            {
+              "hanzi": "我知道了！",
+              "pinyin": "Wǒ zhīdào le!",
+              "meaning": "Saya mengerti!"
+            },
+            {
+              "hanzi": "好的！",
+              "pinyin": "Hǎo de!",
+              "meaning": "Baik!"
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请马上停止工作，离开这里。",
+          "pinyin": "Qǐng mǎshàng tíngzhǐ gōngzuò, líkāi zhèlǐ.",
+          "meaning": "Tolong segera hentikan pekerjaan dan tinggalkan tempat ini.",
+          "audio_text": "请马上停止工作离开这里",
+          "response_input": {
+            "instruction": "Respons dengan mengonfirmasi bahwa kamu memahami instruksi penghentian dan menjauh.",
+            "placeholder": "Contoh: 好的，我马上离开这里。",
+            "hints": [
+              "好的，我马上离开这里。",
+              "我知道了，我马上离开。"
+            ],
+            "feedback_incorrect": "Gunakan respons yang menunjukkan kamu memahami instruksi dan segera menjauh.",
+            "accepted_answers": [
+              {
+                "hanzi": "好的，我马上离开这里。",
+                "pinyin": "Hǎo de, wǒ mǎshàng líkāi zhèlǐ.",
+                "meaning": "Baik, saya segera meninggalkan tempat ini.",
+                "followup": {
+                  "hanzi": "注意安全！",
+                  "pinyin": "Zhùyì ānquán!",
+                  "meaning": "Perhatikan keselamatan!"
+                }
+              },
+              {
+                "hanzi": "我知道了，我马上离开。",
+                "pinyin": "Wǒ zhīdào le, wǒ mǎshàng líkāi.",
+                "meaning": "Saya mengerti, saya segera pergi.",
+                "followup": {
+                  "hanzi": "好，请按现场指示行动。",
+                  "pinyin": "Hǎo, qǐng àn xiànchǎng zhǐshì xíngdòng.",
+                  "meaning": "Baik, ikuti petunjuk di lokasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你看到什么情况？",
+          "pinyin": "Nǐ kàndào shénme qíngkuàng?",
+          "meaning": "Kondisi apa yang kamu lihat?",
+          "audio_text": "你看到什么情况",
+          "response_input": {
+            "instruction": "Laporkan hanya hal yang benar-benar kamu lihat atau ketahui.",
+            "placeholder": "Contoh: 这里有火！ / 有人受伤！",
+            "hints": [
+              "Jika melihat api: 这里有火！",
+              "Jika melihat orang terluka: 有人受伤！"
+            ],
+            "feedback_incorrect": "Sebutkan fakta yang kamu ketahui: 这里有火 atau 有人受伤。",
+            "accepted_answers": [
+              {
+                "hanzi": "这里有火！",
+                "pinyin": "Zhèlǐ yǒu huǒ!",
+                "meaning": "Ada api di sini!",
+                "followup": {
+                  "hanzi": "我知道了，请马上报告经理和现场应急人员。",
+                  "pinyin": "Wǒ zhīdào le, qǐng mǎshàng bàogào jīnglǐ hé xiànchǎng yìngjí rényuán.",
+                  "meaning": "Saya mengerti. Segera laporkan kepada manajer dan petugas tanggap darurat di lokasi."
+                }
+              },
+              {
+                "hanzi": "有人受伤！",
+                "pinyin": "Yǒu rén shòushāng!",
+                "meaning": "Ada orang yang terluka!",
+                "followup": {
+                  "hanzi": "我知道了，请马上联系现场急救人员。",
+                  "pinyin": "Wǒ zhīdào le, qǐng mǎshàng liánxì xiànchǎng jíjiù rényuán.",
+                  "meaning": "Saya mengerti. Segera hubungi petugas pertolongan pertama di lokasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请马上报告经理。",
+          "pinyin": "Qǐng mǎshàng bàogào jīnglǐ.",
+          "meaning": "Tolong segera laporkan kepada manajer.",
+          "audio_text": "请马上报告经理",
+          "response_options": [
+            {
+              "hanzi": "好的，我马上报告。",
+              "pinyin": "Hǎo de, wǒ mǎshàng bàogào.",
+              "meaning": "Baik, saya segera melapor."
+            },
+            {
+              "hanzi": "我知道了。",
+              "pinyin": "Wǒ zhīdào le.",
+              "meaning": "Saya mengerti."
+            }
+          ]
+        }
+      ],
+      "support_level": 3,
+      "pattern_ids": [
+        "p_safety_warning",
+        "p_safety_stop",
+        "p_safety_report"
+      ],
+      "chunk_ids": [
+        "safety_warning",
+        "safety_stop_work",
+        "safety_leave",
+        "safety_fire",
+        "safety_injury",
+        "safety_report_manager"
+      ],
+      "estimated_duration": 5,
+      "completion_revision": 1,
+      "session_revision": 1
     }
   ]
 }
