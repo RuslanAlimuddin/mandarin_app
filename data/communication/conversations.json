@@ -2472,6 +2472,173 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Laporkan keterlambatan sedini mungkin dan hanya sampaikan alasan yang benar-benar diketahui. Jangan mengubah prioritas sendiri atau menjanjikan tenggat yang tidak realistis. Tenggat baru berlaku setelah disetujui penanggung jawab; jika pekerjaan berkaitan dengan keselamatan, SOP dan instruksi lokasi tetap menjadi acuan."
+    },
+    {
+      "id": "c_work_meeting_opinions",
+      "situation_id": "work_meeting",
+      "title": "Menyampaikan pendapat dan mengonfirmasi keputusan rapat",
+      "objective": "Memberi pendapat sederhana, mengusulkan langkah dengan alasan, menyatakan persetujuan, dan memastikan keputusan rapat dipahami.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer atau pemimpin rapat"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "今天开会，我们讨论工作计划。你觉得这个计划怎么样？",
+          "pinyin": "Jīntiān kāihuì, wǒmen tǎolùn gōngzuò jìhuà. Nǐ juéde zhège jìhuà zěnmeyàng?",
+          "meaning": "Hari ini kita rapat untuk membahas rencana kerja. Bagaimana pendapatmu?",
+          "audio_text": "今天开会我们讨论工作计划你觉得这个计划怎么样",
+          "response_input": {
+            "instruction": "Sampaikan pendapat pribadi dengan sopan.",
+            "placeholder": "Contoh: 我觉得这个计划很好。",
+            "hints": [
+              "我觉得这个计划很好。",
+              "我觉得这个办法更好。"
+            ],
+            "feedback_incorrect": "Gunakan 我觉得 untuk menandai pendapat pribadi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我觉得这个计划很好。",
+                "pinyin": "Wǒ juéde zhège jìhuà hěn hǎo.",
+                "meaning": "Menurut saya rencana ini sangat baik.",
+                "followup": {
+                  "hanzi": "为什么你觉得这个计划很好？",
+                  "pinyin": "Wèishénme nǐ juéde zhège jìhuà hěn hǎo?",
+                  "meaning": "Mengapa menurutmu rencana ini sangat baik?"
+                }
+              },
+              {
+                "hanzi": "我觉得这个办法更好。",
+                "pinyin": "Wǒ juéde zhège bànfǎ gèng hǎo.",
+                "meaning": "Menurut saya cara ini lebih baik.",
+                "followup": {
+                  "hanzi": "为什么你觉得这个办法更好？",
+                  "pinyin": "Wèishénme nǐ juéde zhège bànfǎ gèng hǎo?",
+                  "meaning": "Mengapa menurutmu cara ini lebih baik?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "为什么你觉得这个办法更好？",
+          "pinyin": "Wèishénme nǐ juéde zhège bànfǎ gèng hǎo?",
+          "meaning": "Mengapa menurutmu cara ini lebih baik?",
+          "audio_text": "为什么你觉得这个办法更好",
+          "response_input": {
+            "instruction": "Jelaskan alasan atau usulkan urutan langkah. Jangan menyampaikan usulan sebagai instruksi resmi.",
+            "placeholder": "Contoh: 我建议先检查机器，然后记录结果。",
+            "hints": [
+              "我建议先检查机器，然后记录结果。"
+            ],
+            "feedback_incorrect": "Gunakan 我建议 untuk menyampaikan usulan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先检查机器，然后记录结果。",
+                "pinyin": "Wǒ jiànyì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                "meaning": "Saya menyarankan memeriksa mesin dahulu, kemudian mencatat hasilnya.",
+                "followup": {
+                  "hanzi": "大家同意这个计划吗？",
+                  "pinyin": "Dàjiā tóngyì zhège jìhuà ma?",
+                  "meaning": "Apakah semua orang setuju dengan rencana ini?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "大家同意这个计划吗？",
+          "pinyin": "Dàjiā tóngyì zhège jìhuà ma?",
+          "meaning": "Apakah semua orang setuju dengan rencana ini?",
+          "audio_text": "大家同意这个计划吗",
+          "response_input": {
+            "instruction": "Jika memahami dan setuju, nyatakan persetujuan. Jika belum jelas, minta penjelasan; jangan berpura-pura setuju.",
+            "placeholder": "Contoh: 我同意这个计划。",
+            "hints": [
+              "我同意这个计划。",
+              "我不太明白，请再说一遍。"
+            ],
+            "feedback_incorrect": "Nyatakan setuju hanya jika kamu memahami rencana.",
+            "accepted_answers": [
+              {
+                "hanzi": "我同意这个计划。",
+                "pinyin": "Wǒ tóngyì zhège jìhuà.",
+                "meaning": "Saya setuju dengan rencana ini.",
+                "followup": {
+                  "hanzi": "好的，我们先检查机器，然后记录结果。",
+                  "pinyin": "Hǎo de, wǒmen xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                  "meaning": "Baik, kita periksa mesin dahulu, kemudian mencatat hasilnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们先检查机器，然后记录结果。你明白了吗？",
+          "pinyin": "Wǒmen xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ. Nǐ míngbai le ma?",
+          "meaning": "Kita periksa mesin dahulu, kemudian mencatat hasilnya. Apakah kamu mengerti?",
+          "audio_text": "我们先检查机器然后记录结果你明白了吗",
+          "response_input": {
+            "instruction": "Konfirmasikan pemahaman. Jika belum paham, minta pengulangan.",
+            "placeholder": "Contoh: 我明白了。",
+            "hints": [
+              "我明白了。",
+              "我不太明白，请再说一遍。"
+            ],
+            "feedback_incorrect": "Jawab jujur; jangan berpura-pura paham.",
+            "accepted_answers": [
+              {
+                "hanzi": "我明白了。",
+                "pinyin": "Wǒ míngbai le.",
+                "meaning": "Saya sudah mengerti.",
+                "followup": {
+                  "hanzi": "好的，会议结束。",
+                  "pinyin": "Hǎo de, huìyì jiéshù.",
+                  "meaning": "Baik, rapat selesai."
+                }
+              },
+              {
+                "hanzi": "我不太明白，请再说一遍。",
+                "pinyin": "Wǒ bú tài míngbai, qǐng zài shuō yí biàn.",
+                "meaning": "Saya kurang paham, tolong ulangi sekali lagi.",
+                "followup": {
+                  "hanzi": "好的，我再说一次。",
+                  "pinyin": "Hǎo de, wǒ zài shuō yí cì.",
+                  "meaning": "Baik, saya ulangi sekali lagi."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_meeting_opinion",
+        "p_meeting_suggestion_reason",
+        "p_meeting_agree_confirm"
+      ],
+      "chunk_ids": [
+        "meeting_opinion",
+        "meeting_compare",
+        "meeting_suggestion",
+        "meeting_reason",
+        "meeting_agree",
+        "meeting_confirm_decision"
+      ],
+      "estimated_duration": 8,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Dialog ini hanya latihan bahasa. Usulan pemeriksaan mesin hanya boleh dijalankan oleh personel berwenang sesuai SOP. Jika keputusan rapat belum jelas atau bertentangan dengan prosedur keselamatan, minta klarifikasi sebelum bertindak."
     }
   ]
 }
