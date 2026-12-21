@@ -188,3 +188,14 @@ assert.equal(foodConversation.turns[4].response_options[0].hanzi,'再见！','di
 assert.equal(foodConversation.completion_revision,2,'food dialogue revision must invalidate earlier completion evidence');
 assert.equal(foodConversation.session_revision,2,'food dialogue revision must invalidate stale in-progress sessions');
 
+
+
+const firstMeeting=conversations.items.find(x=>x.id==='c_first_meeting');
+const languageTurn=firstMeeting.turns.find(x=>(x.expected_user_response_ids||[]).includes('d_language_1'));
+assert.ok(languageTurn,'first meeting must include a question about languages the learner can speak');
+assert.equal(languageTurn.hanzi,'你会说哪些语言？','language question must match the existing beginner language drill');
+assert.ok(firstMeeting.pattern_ids.includes('p_language'),'first meeting must reference the language ability pattern');
+assert.ok(firstMeeting.chunk_ids.includes('intro_language'),'first meeting must reference the language introduction chunk');
+assert.equal(firstMeeting.completion_revision,4,'expanded first meeting must invalidate earlier completion evidence');
+assert.equal(firstMeeting.session_revision,2,'expanded first meeting must invalidate stale in-progress sessions');
+
