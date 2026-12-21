@@ -1370,6 +1370,154 @@
         "p_work_report",
         "p_work_progress"
       ]
+    },
+    {
+      "id": "p_task_goal",
+      "title": "Menanyakan tujuan suatu tugas",
+      "function": "Meminta penjelasan tentang hasil yang harus dicapai dari suatu tugas.",
+      "formula": "[tugas] + 的 + 目标 + 是什么？",
+      "slots": [
+        {
+          "name": "tugas",
+          "type": "kata benda",
+          "examples": [
+            "这个任务",
+            "今天的工作"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个任务的目标是什么？",
+          "pinyin": "Zhège rènwu de mùbiāo shì shénme?",
+          "meaning": "Apa tujuan tugas ini?"
+        },
+        {
+          "hanzi": "今天的工作目标是什么？",
+          "pinyin": "Jīntiān de gōngzuò mùbiāo shì shénme?",
+          "meaning": "Apa tujuan pekerjaan hari ini?"
+        }
+      ],
+      "common_mistakes": [
+        "目标 menanyakan hasil atau sasaran yang ingin dicapai; jangan menyamakannya dengan urutan pekerjaan.",
+        "Jika tujuan belum jelas, tanyakan sebelum menganggap tugas sudah dipahami."
+      ],
+      "chunk_ids": [
+        "task_goal_question"
+      ],
+      "drill_ids": [
+        "d_task_goal_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_instruction"
+      ]
+    },
+    {
+      "id": "p_task_priority",
+      "title": "Menanyakan tugas yang harus dikerjakan lebih dahulu",
+      "function": "Memastikan prioritas ketika ada lebih dari satu tugas.",
+      "formula": "[waktu] + 先 + 做 + 什么任务？；[dua tugas]，先做哪个？",
+      "slots": [
+        {
+          "name": "waktu",
+          "type": "keterangan waktu",
+          "examples": [
+            "今天",
+            "现在"
+          ]
+        },
+        {
+          "name": "tugas",
+          "type": "kata benda",
+          "examples": [
+            "任务",
+            "工作"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "今天先做什么任务？",
+          "pinyin": "Jīntiān xiān zuò shénme rènwu?",
+          "meaning": "Hari ini tugas apa yang dikerjakan lebih dahulu?"
+        },
+        {
+          "hanzi": "这两个任务，先做哪个？",
+          "pinyin": "Zhè liǎng ge rènwu, xiān zuò nǎ ge?",
+          "meaning": "Dari dua tugas ini, yang mana dikerjakan lebih dahulu?"
+        }
+      ],
+      "common_mistakes": [
+        "先 menunjukkan urutan waktu, bukan berarti tugas lain boleh diabaikan.",
+        "Jika prioritas belum diberikan, tanyakan kepada penanggung jawab; jangan menebak urutan tugas yang berdampak pada keselamatan."
+      ],
+      "chunk_ids": [
+        "task_priority_question",
+        "task_request_direction"
+      ],
+      "drill_ids": [
+        "d_task_priority_1",
+        "d_task_direction_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_instruction"
+      ]
+    },
+    {
+      "id": "p_task_confirm",
+      "title": "Mengonfirmasi urutan dan menyampaikan kebutuhan waktu",
+      "function": "Mengulang urutan kerja untuk memastikan kesepahaman dan melaporkan jika tugas memerlukan waktu tambahan.",
+      "formula": "先 + tindakan 1，然后 + tindakan 2；[tugas] + 需要 + 更多时间。",
+      "slots": [
+        {
+          "name": "tindakan 1",
+          "type": "kata kerja dan objek",
+          "examples": [
+            "检查机器"
+          ]
+        },
+        {
+          "name": "tindakan 2",
+          "type": "kata kerja dan objek",
+          "examples": [
+            "记录结果"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我先检查机器，然后记录结果，可以吗？",
+          "pinyin": "Wǒ xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ, kěyǐ ma?",
+          "meaning": "Saya periksa mesin terlebih dahulu, lalu mencatat hasilnya, boleh?"
+        },
+        {
+          "hanzi": "这个任务需要更多时间。",
+          "pinyin": "Zhège rènwu xūyào gèng duō shíjiān.",
+          "meaning": "Tugas ini membutuhkan lebih banyak waktu."
+        }
+      ],
+      "common_mistakes": [
+        "然后 menandai tindakan berikutnya; pertahankan urutan yang telah disepakati.",
+        "需要更多时间 menyampaikan kebutuhan waktu, bukan alasan untuk menyatakan pekerjaan selesai.",
+        "Konfirmasi bahasa tidak menggantikan izin kerja, penilaian risiko, atau prosedur keselamatan."
+      ],
+      "chunk_ids": [
+        "task_sequence",
+        "task_confirm_order",
+        "task_need_more_time"
+      ],
+      "drill_ids": [
+        "d_task_sequence_1",
+        "d_task_confirm_1",
+        "d_task_time_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_progress",
+        "p_work_handover"
+      ]
     }
   ]
 }
