@@ -367,3 +367,26 @@ const complaintWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_word
 for (const term of ['抱歉','理解','具体','情况','处理','确认','联系','投诉','不满','合作']) assert.ok(complaintWords.some(word => word.id === term), 'starter_21 dictionary term missing: ' + term);
 assert.ok(complaintConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 21 conversation lines need pinyin');
 console.log('PASS: starter_21 professional complaint response, empathy, fact clarification, and authorized follow-up.');
+
+const evaluationStage = stage('starter_22');
+assert.ok(evaluationStage && evaluationStage.prerequisites.includes('starter_21'), 'starter_22 must follow complaint handling');
+assert.equal(evaluationStage.pattern_ids.length, 3);
+assert.equal(evaluationStage.chunk_ids.length, 6);
+assert.equal(evaluationStage.drill_ids.length, 6);
+assert.equal(evaluationStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(evaluationStage.completion_criteria.required_conversation_ids.includes('c_business_meeting_evaluation'));
+const evaluationConversation = maps.conversations.get('c_business_meeting_evaluation');
+assert.equal(evaluationConversation.turns.length, 6);
+assert.ok(evaluationConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('比较一下')));
+assert.ok(evaluationConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('根据数据')));
+assert.ok(evaluationConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('评估风险')));
+assert.ok(evaluationConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('负责人') && x.hanzi.includes('完成期限')));
+assert.ok(evaluationConversation.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('记录下来')));
+assert.ok(/data yang dapat diverifikasi|risiko penting diperiksa/i.test(evaluationConversation.safety_note));
+for (const id of evaluationStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of evaluationStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of evaluationStage.drill_ids) assert.ok(maps.drills.has(id));
+const evaluationWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['风险','成本','效果','负责人','期限','数据','比较','评估','根据','记录','决定','完成']) assert.ok(evaluationWords.some(word => word.id === term), 'starter_22 dictionary term missing: ' + term);
+assert.ok(evaluationConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)));
+console.log('PASS: starter_22 meeting evaluation, risk prioritization, ownership, deadlines, and decision records.');
