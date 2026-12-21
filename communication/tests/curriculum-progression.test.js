@@ -698,6 +698,6 @@ for (const id of managementEvaluationStage.chunk_ids) assert.ok(maps.chunks.has(
 for (const id of managementEvaluationStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_35 pattern missing: ' + id);
 for (const id of managementEvaluationStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_35 drill missing: ' + id);
 const managementWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
-for (const term of ['根据','数据','实际','结果','达到','目标','与','上个月','相比','问题','减少','我们','建议','继续','执行','这','项','措施','这部分','还','没有','完成','需要','分析','目前','不能','确认','全部','原因','请','管理','层','计划','和','负责人','以后','会','记录']) assert.ok(managementWords.some(word => word.id === term), 'starter_35 dictionary term missing: ' + term);
+for (const term of ['根据','数据','实际','结果','达到','目标','与','上个月','相比','问题','减少','我们','建议','继续','执行','这','项','措施','这部分','还','没有','完成','需要','分析','目前','不','能','确认','全部','原因','请','管理','层','计划','和','负责人','以后','会','记录']) assert.ok(managementWords.some(word => word.id === term), 'starter_35 dictionary term missing: ' + term);
 assert.ok(managementEvaluation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 35 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_35 evidence-based management presentation, gaps, recommendations, and decisions.');
