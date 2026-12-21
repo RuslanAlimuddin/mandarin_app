@@ -2181,6 +2181,132 @@
         "pemberitahuan",
         "perubahan jadwal"
       ]
+    },
+    {
+      "id": "receipt_ask_status",
+      "situation_id": "supplier_receipt_quantity",
+      "function": "menanyakan apakah pemasok atau penerima sudah menerima barang",
+      "hanzi": "你们收到货了吗？",
+      "pinyin": "Nǐmen shōudào huò le ma?",
+      "meaning": "Apakah kalian sudah menerima barang?",
+      "context": "Gunakan untuk memastikan status penerimaan, bukan hanya status barang dikirim.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_receipt_quantity"
+      ],
+      "audio_text": "你们收到货了吗",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "penerimaan barang",
+        "status"
+      ]
+    },
+    {
+      "id": "receipt_state_quantity",
+      "situation_id": "supplier_receipt_quantity",
+      "function": "menyebut jumlah aktual barang yang diterima",
+      "hanzi": "我们收到十件。",
+      "pinyin": "Wǒmen shōudào shí jiàn.",
+      "meaning": "Kami menerima sepuluh unit.",
+      "context": "Ganti angka dengan hasil hitung aktual. 件 adalah satuan umum untuk menghitung barang tertentu.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_receipt_quantity"
+      ],
+      "audio_text": "我们收到十件",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "jumlah aktual",
+        "penerimaan"
+      ]
+    },
+    {
+      "id": "receipt_report_short",
+      "situation_id": "supplier_receipt_quantity",
+      "function": "melaporkan jumlah barang yang kurang dari pesanan",
+      "hanzi": "我们少了两件。",
+      "pinyin": "Wǒmen shǎo le liǎng jiàn.",
+      "meaning": "Kami kekurangan dua unit.",
+      "context": "Gunakan hanya setelah jumlah fisik dibandingkan dengan jumlah pada dokumen pesanan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_compare_received_quantity"
+      ],
+      "audio_text": "我们少了两件",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "kekurangan",
+        "selisih jumlah"
+      ]
+    },
+    {
+      "id": "receipt_report_excess",
+      "situation_id": "supplier_receipt_quantity",
+      "function": "melaporkan jumlah barang yang melebihi pesanan",
+      "hanzi": "我们多了两件。",
+      "pinyin": "Wǒmen duō le liǎng jiàn.",
+      "meaning": "Kami menerima kelebihan dua unit.",
+      "context": "Laporkan kelebihan sebagai selisih yang perlu dikonfirmasi; jangan otomatis menerima atau menggunakan barang tambahan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_compare_received_quantity"
+      ],
+      "audio_text": "我们多了两件",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "kelebihan",
+        "selisih jumlah"
+      ]
+    },
+    {
+      "id": "receipt_confirm_checked",
+      "situation_id": "supplier_receipt_quantity",
+      "function": "menyatakan bahwa jumlah barang sudah diperiksa",
+      "hanzi": "我们已经检查了。",
+      "pinyin": "Wǒmen yǐjīng jiǎnchá le.",
+      "meaning": "Kami sudah memeriksa.",
+      "context": "Gunakan setelah pemeriksaan fisik dan pencocokan dengan dokumen penerimaan atau pesanan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_quantity_discrepancy"
+      ],
+      "audio_text": "我们已经检查了",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "pemeriksaan",
+        "verifikasi"
+      ]
+    },
+    {
+      "id": "receipt_request_action",
+      "situation_id": "supplier_receipt_quantity",
+      "function": "meminta pemasok mengonfirmasi jumlah dan menangani selisih",
+      "hanzi": "请确认数量。请处理这个问题。",
+      "pinyin": "Qǐng quèrèn shùliàng. Qǐng chǔlǐ zhège wèntí.",
+      "meaning": "Tolong konfirmasi jumlahnya. Tolong tangani masalah ini.",
+      "context": "Minta konfirmasi dan tindak lanjut sesuai perjanjian serta prosedur perusahaan. Jangan menjanjikan pengiriman pengganti atau pengembalian sebelum disetujui pihak berwenang.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_report_quantity_discrepancy"
+      ],
+      "audio_text": "请确认数量请处理这个问题",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "konfirmasi",
+        "tindak lanjut"
+      ]
     }
   ]
 }
