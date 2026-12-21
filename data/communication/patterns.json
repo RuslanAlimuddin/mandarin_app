@@ -3352,6 +3352,156 @@
       "prerequisites": [
         "p_meeting_prioritize_risk"
       ]
+    },
+    {
+      "id": "p_performance_target_actual",
+      "title": "Melaporkan target dan hasil aktual",
+      "function": "Menyampaikan target periode dan hasil yang benar-benar tercapai dengan angka serta satuan yang jelas.",
+      "formula": "[periode] + 目标是 + [jumlah]，实际完成了 + [jumlah]。",
+      "slots": [
+        {
+          "name": "periode",
+          "type": "rentang pelaporan",
+          "examples": [
+            "本周"
+          ]
+        },
+        {
+          "name": "jumlah",
+          "type": "angka dan satuan dari laporan resmi",
+          "examples": [
+            "一千件",
+            "八百五十件"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "本周目标是一千件，实际完成了八百五十件。",
+          "pinyin": "Běn zhōu mùbiāo shì yì qiān jiàn, shíjì wánchéng le bā bǎi wǔ shí jiàn.",
+          "meaning": "Target minggu ini adalah seribu unit, sedangkan hasil aktualnya delapan ratus lima puluh unit."
+        }
+      ],
+      "common_mistakes": [
+        "Pisahkan target dari hasil aktual; jangan menyajikan target sebagai hasil.",
+        "Gunakan angka, periode, dan satuan dari laporan resmi, bukan perkiraan."
+      ],
+      "chunk_ids": [
+        "performance_target_actual"
+      ],
+      "drill_ids": [
+        "d_performance_target_actual_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_work_progress",
+        "p_work_quantity"
+      ]
+    },
+    {
+      "id": "p_performance_gap",
+      "title": "Menjelaskan kesenjangan hasil terhadap target",
+      "function": "Menyampaikan apakah hasil berada di bawah target dan menjelaskan besarnya selisih secara faktual.",
+      "formula": "实际 + [指标] + 低于 + 目标；差距是 + [数量]。",
+      "slots": [
+        {
+          "name": "indikator",
+          "type": "hasil yang dibandingkan dengan target",
+          "examples": [
+            "产量"
+          ]
+        },
+        {
+          "name": "selisih",
+          "type": "angka dan satuan yang dihitung dari data",
+          "examples": [
+            "一百五十件"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "实际产量低于目标，差距是一百五十件。",
+          "pinyin": "Shíjì chǎnliàng dīyú mùbiāo, chājù shì yì bǎi wǔ shí jiàn.",
+          "meaning": "Produksi aktual berada di bawah target, dengan selisih seratus lima puluh unit."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut selisih tanpa membandingkan periode dan satuan yang sama.",
+        "Jangan menyimpulkan penyebab hanya dari adanya kesenjangan."
+      ],
+      "chunk_ids": [
+        "performance_below_target",
+        "performance_gap_amount"
+      ],
+      "drill_ids": [
+        "d_performance_gap_1",
+        "d_performance_gap_amount_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_performance_target_actual"
+      ]
+    },
+    {
+      "id": "p_performance_analysis_action",
+      "title": "Menganalisis penyebab dan mengusulkan tindak lanjut",
+      "function": "Membedakan penyebab yang sudah diketahui dari hal yang masih perlu dianalisis, lalu menyampaikan rekomendasi dan rencana pelaporan hasil.",
+      "formula": "具体原因还需要分析；我建议先分析数据，再采取改进措施；我会检查结果，并向您报告。",
+      "slots": [
+        {
+          "name": "penyebab",
+          "type": "penyebab yang sudah diverifikasi atau masih perlu dianalisis",
+          "examples": [
+            "具体原因"
+          ]
+        },
+        {
+          "name": "tindak lanjut",
+          "type": "analisis dan tindakan perbaikan yang diusulkan",
+          "examples": [
+            "分析数据",
+            "改进措施"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "具体原因还需要分析。",
+          "pinyin": "Jùtǐ yuányīn hái xūyào fēnxī.",
+          "meaning": "Penyebab spesifiknya masih perlu dianalisis."
+        },
+        {
+          "hanzi": "我建议先分析数据，再采取改进措施。",
+          "pinyin": "Wǒ jiànyì xiān fēnxī shùjù, zài cǎiqǔ gǎijìn cuòshī.",
+          "meaning": "Saya menyarankan agar kita menganalisis data terlebih dahulu, kemudian mengambil langkah perbaikan."
+        },
+        {
+          "hanzi": "我会检查结果，并向您报告。",
+          "pinyin": "Wǒ huì jiǎnchá jiéguǒ, bìng xiàng nín bàogào.",
+          "meaning": "Saya akan memeriksa hasilnya dan melaporkannya kepada Anda."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan dugaan sebagai penyebab yang sudah terbukti.",
+        "Sampaikan rekomendasi sebagai usulan sampai disetujui pihak berwenang.",
+        "Jangan mengklaim tindak lanjut selesai sebelum hasil diperiksa."
+      ],
+      "chunk_ids": [
+        "performance_cause_analysis",
+        "performance_recommend_action",
+        "performance_report_followup"
+      ],
+      "drill_ids": [
+        "d_performance_cause_1",
+        "d_performance_action_1",
+        "d_performance_followup_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_performance_gap",
+        "p_meeting_prioritize_risk"
+      ]
     }
   ]
 }
