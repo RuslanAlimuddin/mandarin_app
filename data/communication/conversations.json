@@ -5,7 +5,7 @@
       "id": "c_first_meeting",
       "situation_id": "introduction",
       "title": "Berkenalan pertama kali",
-      "objective": "Menyapa, menanyakan dan menyebut nama serta kebangsaan, merespons perkenalan, lalu berpamitan.",
+      "objective": "Menyapa, memperkenalkan nama dan kebangsaan, menyebutkan bahasa yang dikuasai, merespons perkenalan, lalu berpamitan.",
       "roles": [
         {
           "id": "A",
@@ -45,6 +45,16 @@
           "audio_text": "你是哪国人",
           "expected_user_response_ids": [
             "d_country_1"
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你会说哪些语言？",
+          "pinyin": "Nǐ huì shuō nǎxiē yǔyán?",
+          "meaning": "Bahasa apa saja yang bisa kamu gunakan?",
+          "audio_text": "你会说哪些语言",
+          "expected_user_response_ids": [
+            "d_language_1"
           ]
         },
         {
@@ -93,7 +103,8 @@
         "p_name",
         "p_identity",
         "p_thanks",
-        "p_farewell"
+        "p_farewell",
+        "p_language"
       ],
       "chunk_ids": [
         "greet_hello",
@@ -102,11 +113,12 @@
         "intro_country",
         "greet_thanks",
         "thanks_response",
-        "farewell_goodbye"
+        "farewell_goodbye",
+        "intro_language"
       ],
-      "estimated_duration": 3,
-      "completion_revision": 3,
-      "session_revision": 1
+      "estimated_duration": 4,
+      "completion_revision": 4,
+      "session_revision": 2
     },
     {
       "id": "c_order_drink",
