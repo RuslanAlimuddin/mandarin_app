@@ -2882,10 +2882,10 @@
         },
         {
           "speaker": "A",
-          "hanzi": "你能提供照片吗？",
-          "pinyin": "Nǐ néng tígōng zhàopiàn ma?",
-          "meaning": "Bisakah kamu memberikan foto?",
-          "audio_text": "你能提供照片吗",
+          "hanzi": "我们会检查这个问题。你需要什么？",
+          "pinyin": "Wǒmen huì jiǎnchá zhège wèntí. Nǐ xūyào shénme?",
+          "meaning": "Kami akan memeriksa masalah ini. Apa yang kamu perlukan?",
+          "audio_text": "我们会检查这个问题你需要什么",
           "response_input": {
             "instruction": "Minta pemasok memberikan foto untuk dokumentasi. Jangan menyatakan foto sebagai pengganti pemeriksaan resmi.",
             "placeholder": "Contoh：请提供照片。",
