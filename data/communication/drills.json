@@ -2991,6 +2991,150 @@
       "difficulty": 4,
       "feedback_correct": "Benar. Permintaan ini meminta konfirmasi dan penanganan selisih.",
       "feedback_incorrect": "Gunakan: 请确认数量。请处理这个问题。"
+    },
+    {
+      "id": "d_damage_box_1",
+      "prompt_hanzi": "箱子坏了。怎么说？",
+      "prompt_pinyin": "Xiāngzi huài le. Zěnme shuō?",
+      "prompt_meaning": "Kardusnya rusak. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "箱子坏了。",
+          "normalized": "箱子坏了",
+          "note": "Melaporkan kerusakan kemasan."
+        }
+      ],
+      "hint": "箱子坏了。",
+      "pattern_ids": [
+        "p_damage_describe"
+      ],
+      "chunk_ids": [
+        "damage_report_box"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyebut kondisi kemasan yang terlihat.",
+      "feedback_incorrect": "Gunakan: 箱子坏了。"
+    },
+    {
+      "id": "d_damage_goods_1",
+      "prompt_hanzi": "里面的东西坏了。怎么说？",
+      "prompt_pinyin": "Lǐmiàn de dōngxi huài le. Zěnme shuō?",
+      "prompt_meaning": "Barang di dalamnya rusak. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "里面的东西坏了。",
+          "normalized": "里面的东西坏了",
+          "note": "Melaporkan kerusakan barang di dalam."
+        }
+      ],
+      "hint": "里面的东西坏了。",
+      "pattern_ids": [
+        "p_damage_describe"
+      ],
+      "chunk_ids": [
+        "damage_report_goods"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Bedakan kerusakan barang dari kerusakan kemasan.",
+      "feedback_incorrect": "Gunakan: 里面的东西坏了。"
+    },
+    {
+      "id": "d_damage_photo_1",
+      "prompt_hanzi": "我已经拍照了。怎么说？",
+      "prompt_pinyin": "Wǒ yǐjīng pāizhào le. Zěnme shuō?",
+      "prompt_meaning": "Saya sudah mengambil foto. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我已经拍照了。",
+          "normalized": "我已经拍照了",
+          "note": "Menyatakan dokumentasi foto telah dilakukan."
+        }
+      ],
+      "hint": "我已经拍照了。",
+      "pattern_ids": [
+        "p_damage_document"
+      ],
+      "chunk_ids": [
+        "damage_photo_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyatakan foto sudah diambil.",
+      "feedback_incorrect": "Gunakan: 我已经拍照了。"
+    },
+    {
+      "id": "d_damage_review_1",
+      "prompt_hanzi": "你想请对方看照片。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng qǐng duìfāng kàn zhàopiàn. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin meminta pihak lain melihat foto. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请看照片。",
+          "normalized": "请看照片",
+          "note": "Meminta pihak lain melihat bukti foto."
+        }
+      ],
+      "hint": "请看照片。",
+      "pattern_ids": [
+        "p_damage_document"
+      ],
+      "chunk_ids": [
+        "damage_request_review"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Foto dapat membantu pemeriksaan awal.",
+      "feedback_incorrect": "Gunakan: 请看照片。"
+    },
+    {
+      "id": "d_damage_action_1",
+      "prompt_hanzi": "你想请对方确认怎么处理。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng qǐng duìfāng quèrèn zěnme bàn. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin meminta pihak lain mengonfirmasi cara penanganan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请确认怎么处理。",
+          "normalized": "请确认怎么处理",
+          "note": "Meminta keputusan tindak lanjut."
+        }
+      ],
+      "hint": "请确认怎么处理。",
+      "pattern_ids": [
+        "p_damage_request_action"
+      ],
+      "chunk_ids": [
+        "damage_ask_disposition"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu meminta konfirmasi penanganan.",
+      "feedback_incorrect": "Gunakan: 请确认怎么处理。"
+    },
+    {
+      "id": "d_damage_hold_1",
+      "prompt_hanzi": "这个东西不能使用。怎么说？",
+      "prompt_pinyin": "Zhège dōngxi bù néng shǐyòng. Zěnme shuō?",
+      "prompt_meaning": "Barang ini tidak dapat digunakan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "这个东西不能使用。",
+          "normalized": "这个东西不能使用",
+          "note": "Menyatakan barang belum dapat digunakan."
+        }
+      ],
+      "hint": "这个东西不能使用。",
+      "pattern_ids": [
+        "p_damage_request_action"
+      ],
+      "chunk_ids": [
+        "damage_confirm_hold"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Barang yang belum dinyatakan layak tidak boleh langsung digunakan.",
+      "feedback_incorrect": "Gunakan: 这个东西不能使用。"
     }
   ]
 }
