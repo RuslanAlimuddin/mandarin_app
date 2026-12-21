@@ -4719,6 +4719,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Pastikan arahan berikutnya jelas.",
       "feedback_incorrect": "Gunakan: 请确认下一步怎么做。"
+    },
+    {
+      "id": "d_incident_accounts_1",
+      "prompt_hanzi": "发生事件以后，怎样听取双方意见？",
+      "prompt_pinyin": "Fāshēng shìjiàn yǐhòu, zěnyàng tīngqǔ shuāngfāng yìjiàn?",
+      "prompt_meaning": "Setelah insiden terjadi, bagaimana mendengarkan keterangan kedua pihak?",
+      "expected_answers": [
+        {
+          "text": "请双方分别说明情况。",
+          "normalized": "请双方分别说明情况",
+          "note": "Minta kedua pihak menjelaskan situasi masing-masing."
+        }
+      ],
+      "hint": "请双方分别说明情况。",
+      "pattern_ids": [
+        "p_incident_neutral_accounts"
+      ],
+      "chunk_ids": [
+        "incident_hear_both"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
+      "feedback_incorrect": "Gunakan: 请双方分别说明情况。"
+    },
+    {
+      "id": "d_incident_accounts_2",
+      "prompt_hanzi": "双方的说法不一样，先做什么？",
+      "prompt_pinyin": "Shuāngfāng de shuōfǎ bù yíyàng, xiān zuò shénme?",
+      "prompt_meaning": "Keterangan kedua pihak berbeda. Apa yang dilakukan lebih dahulu?",
+      "expected_answers": [
+        {
+          "text": "先听双方的说法。",
+          "normalized": "先听双方的说法",
+          "note": "Dengarkan keterangan kedua pihak terlebih dahulu."
+        }
+      ],
+      "hint": "先听双方的说法。",
+      "pattern_ids": [
+        "p_incident_neutral_accounts"
+      ],
+      "chunk_ids": [
+        "incident_separate_accounts"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
+      "feedback_incorrect": "Gunakan: 先听双方的说法。"
+    },
+    {
+      "id": "d_incident_facts_1",
+      "prompt_hanzi": "信息还没有核实，怎样说明目前的状态？",
+      "prompt_pinyin": "Xìnxī hái méiyǒu héshí, zěnyàng shuōmíng mùqián de zhuàngtài?",
+      "prompt_meaning": "Informasi belum diverifikasi. Bagaimana menjelaskan status saat ini?",
+      "expected_answers": [
+        {
+          "text": "目前还没有确认事实。",
+          "normalized": "目前还没有确认事实",
+          "note": "Nyatakan bahwa fakta belum dikonfirmasi."
+        }
+      ],
+      "hint": "目前还没有确认事实。",
+      "pattern_ids": [
+        "p_incident_verify_facts"
+      ],
+      "chunk_ids": [
+        "incident_fact_status"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
+      "feedback_incorrect": "Gunakan: 目前还没有确认事实。"
+    },
+    {
+      "id": "d_incident_verify_1",
+      "prompt_hanzi": "为了避免误会，下一步应该做什么？",
+      "prompt_pinyin": "Wèile bìmiǎn wùhuì, xià yí bù yīnggāi zuò shénme?",
+      "prompt_meaning": "Untuk menghindari kesalahpahaman, apa langkah berikutnya?",
+      "expected_answers": [
+        {
+          "text": "我们先核实相关信息。",
+          "normalized": "我们先核实相关信息",
+          "note": "Verifikasi informasi yang terkait terlebih dahulu."
+        }
+      ],
+      "hint": "我们先核实相关信息。",
+      "pattern_ids": [
+        "p_incident_verify_facts"
+      ],
+      "chunk_ids": [
+        "incident_verify_information"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
+      "feedback_incorrect": "Gunakan: 我们先核实相关信息。"
+    },
+    {
+      "id": "d_incident_update_1",
+      "prompt_hanzi": "核实以后，怎样向相关部门传达信息？",
+      "prompt_pinyin": "Héshí yǐhòu, zěnyàng xiàng xiāngguān bùmén chuándá xìnxī?",
+      "prompt_meaning": "Setelah verifikasi, bagaimana menyampaikan informasi kepada departemen terkait?",
+      "expected_answers": [
+        {
+          "text": "请统一说明已经确认的情况。",
+          "normalized": "请统一说明已经确认的情况",
+          "note": "Sampaikan secara konsisten situasi yang sudah dikonfirmasi."
+        }
+      ],
+      "hint": "请统一说明已经确认的情况。",
+      "pattern_ids": [
+        "p_incident_unified_update"
+      ],
+      "chunk_ids": [
+        "incident_unified_update"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
+      "feedback_incorrect": "Gunakan: 请统一说明已经确认的情况。"
+    },
+    {
+      "id": "d_incident_owner_1",
+      "prompt_hanzi": "谁负责后续沟通，需要确认什么？",
+      "prompt_pinyin": "Shéi fùzé hòuxù gōutōng, xūyào quèrèn shénme?",
+      "prompt_meaning": "Siapa yang bertanggung jawab atas komunikasi lanjutan? Apa yang perlu dipastikan?",
+      "expected_answers": [
+        {
+          "text": "请确认负责人。",
+          "normalized": "请确认负责人",
+          "note": "Pastikan penanggung jawab komunikasi."
+        }
+      ],
+      "hint": "请确认负责人。",
+      "pattern_ids": [
+        "p_incident_unified_update"
+      ],
+      "chunk_ids": [
+        "incident_confirm_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Gunakan informasi yang netral dan dapat diverifikasi.",
+      "feedback_incorrect": "Gunakan: 请确认负责人。"
     }
   ]
 }
