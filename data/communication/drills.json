@@ -2703,6 +2703,150 @@
       "difficulty": 4,
       "feedback_correct": "Benar. Jumlah dan harga satuan disebutkan secara terpisah dan jelas.",
       "feedback_incorrect": "Gunakan: 我们确认，数量是十个，价格是九十块钱一个。"
+    },
+    {
+      "id": "d_delivery_status_1",
+      "prompt_hanzi": "你想问货已经送到了吗。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng wèn huò yǐjīng sòng dào le ma. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin menanyakan apakah barang sudah diantarkan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请问，货已经送到了吗？",
+          "normalized": "请问货已经送到了吗",
+          "note": "Menanyakan status kedatangan dengan sopan."
+        }
+      ],
+      "hint": "请问，货已经送到了吗？",
+      "pattern_ids": [
+        "p_delivery_status"
+      ],
+      "chunk_ids": [
+        "delivery_ask_status"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Pertanyaan ini menanyakan apakah barang sudah tiba.",
+      "feedback_incorrect": "Gunakan: 请问，货已经送到了吗？"
+    },
+    {
+      "id": "d_delivery_arrival_1",
+      "prompt_hanzi": "你想确认货明天到吗。怎么问？",
+      "prompt_pinyin": "Nǐ xiǎng quèrèn huò míngtiān dào ma. Zěnme wèn?",
+      "prompt_meaning": "Kamu ingin memastikan apakah barang tiba besok. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "货明天到吗？",
+          "normalized": "货明天到吗",
+          "note": "Memastikan jadwal kedatangan."
+        }
+      ],
+      "hint": "货明天到吗？",
+      "pattern_ids": [
+        "p_delivery_status"
+      ],
+      "chunk_ids": [
+        "delivery_confirm_arrival"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu meminta konfirmasi jadwal, bukan menyatakan kepastian.",
+      "feedback_incorrect": "Gunakan: 货明天到吗？"
+    },
+    {
+      "id": "d_delivery_delay_1",
+      "prompt_hanzi": "货还没有到。怎么说？",
+      "prompt_pinyin": "Huò hái méiyǒu dào. Zěnme shuō?",
+      "prompt_meaning": "Barang masih belum tiba. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "货还没有到。",
+          "normalized": "货还没有到",
+          "note": "Melaporkan barang belum tiba."
+        }
+      ],
+      "hint": "货还没有到。",
+      "pattern_ids": [
+        "p_delivery_delay"
+      ],
+      "chunk_ids": [
+        "delivery_report_delay"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyampaikan status tanpa menebak penyebab.",
+      "feedback_incorrect": "Gunakan: 货还没有到。"
+    },
+    {
+      "id": "d_delivery_reason_1",
+      "prompt_hanzi": "因为下雨，所以货还没有到。怎么说？",
+      "prompt_pinyin": "Yīnwèi xiàyǔ, suǒyǐ huò hái méiyǒu dào. Zěnme shuō?",
+      "prompt_meaning": "Karena hujan, barang masih belum tiba. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "因为下雨，所以货还没有到。",
+          "normalized": "因为下雨所以货还没有到",
+          "note": "Menghubungkan alasan dan akibat."
+        }
+      ],
+      "hint": "因为下雨，所以货还没有到。",
+      "pattern_ids": [
+        "p_delivery_delay"
+      ],
+      "chunk_ids": [
+        "delivery_explain_weather"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Karena dan akibat tersusun jelas.",
+      "feedback_incorrect": "Gunakan: 因为下雨，所以货还没有到。"
+    },
+    {
+      "id": "d_delivery_new_date_1",
+      "prompt_hanzi": "你想问货预计后天到吗。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng wèn huò yùjì hòutiān dào ma. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin menanyakan apakah barang diperkirakan tiba lusa. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "请问，货预计后天到吗？",
+          "normalized": "请问货预计后天到吗",
+          "note": "Meminta perkiraan hari kedatangan baru."
+        }
+      ],
+      "hint": "请问，货预计后天到吗？",
+      "pattern_ids": [
+        "p_delivery_reschedule"
+      ],
+      "chunk_ids": [
+        "delivery_request_new_date"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. 预计 menandakan perkiraan, bukan jaminan.",
+      "feedback_incorrect": "Gunakan: 请问，货预计后天到吗？"
+    },
+    {
+      "id": "d_delivery_update_1",
+      "prompt_hanzi": "如果时间改变，请通知我。怎么说？",
+      "prompt_pinyin": "Rúguǒ shíjiān gǎibiàn, qǐng tōngzhī wǒ. Zěnme shuō?",
+      "prompt_meaning": "Jika waktunya berubah, tolong beri tahu saya. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "如果时间改变，请通知我。",
+          "normalized": "如果时间改变请通知我",
+          "note": "Meminta pemberitahuan jika jadwal berubah."
+        }
+      ],
+      "hint": "如果时间改变，请通知我。",
+      "pattern_ids": [
+        "p_delivery_reschedule"
+      ],
+      "chunk_ids": [
+        "delivery_request_update"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu meminta pembaruan jika jadwal berubah lagi.",
+      "feedback_incorrect": "Gunakan: 如果时间改变，请通知我。"
     }
   ]
 }
