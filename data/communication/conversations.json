@@ -2317,6 +2317,172 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Jika mesin atau kondisi kerja berubah dan berpotensi membahayakan, hentikan pekerjaan yang berisiko sesuai SOP, beri tahu penanggung jawab, dan tunggu pemeriksaan personel berwenang. Jangan mendiagnosis atau memperbaiki sendiri. Dialog ini hanya latihan bahasa dan tidak menggantikan prosedur keselamatan lokasi."
+    },
+    {
+      "id": "c_work_delay_reporting",
+      "situation_id": "work_delay_reporting",
+      "title": "Melaporkan keterlambatan dan meminta penyesuaian tenggat",
+      "objective": "Menyampaikan status tugas yang belum selesai, menjelaskan alasan faktual, memberi perkiraan waktu secara jujur atau menyatakan ketidakpastian, lalu meminta persetujuan atas tenggat baru.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "今天的任务完成了吗？",
+          "pinyin": "Jīntiān de rènwu wánchéng le ma?",
+          "meaning": "Apakah tugas hari ini sudah selesai?",
+          "audio_text": "今天的任务完成了吗",
+          "response_input": {
+            "instruction": "Jawab sesuai status pekerjaan yang sebenarnya. Jangan menyatakan selesai jika belum.",
+            "placeholder": "Contoh: 今天的任务还没完成。",
+            "hints": [
+              "今天的任务还没完成。",
+              "我今天可能没完成任务。"
+            ],
+            "feedback_incorrect": "Sampaikan status sebenarnya secara langsung.",
+            "accepted_answers": [
+              {
+                "hanzi": "今天的任务还没完成。",
+                "pinyin": "Jīntiān de rènwu hái méi wánchéng.",
+                "meaning": "Tugas hari ini masih belum selesai.",
+                "followup": {
+                  "hanzi": "为什么还没完成？",
+                  "pinyin": "Wèishénme hái méi wánchéng?",
+                  "meaning": "Mengapa masih belum selesai?"
+                }
+              },
+              {
+                "hanzi": "我今天可能没完成任务。",
+                "pinyin": "Wǒ jīntiān kěnéng méi wánchéng rènwu.",
+                "meaning": "Hari ini mungkin saya belum menyelesaikan tugas.",
+                "followup": {
+                  "hanzi": "为什么可能不能完成？",
+                  "pinyin": "Wèishénme kěnéng méi wánchéng?",
+                  "meaning": "Mengapa mungkin tidak bisa selesai?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "为什么还没完成？",
+          "pinyin": "Wèishénme hái méi wánchéng?",
+          "meaning": "Mengapa masih belum selesai?",
+          "audio_text": "为什么还没完成",
+          "response_input": {
+            "instruction": "Jelaskan alasan yang benar-benar kamu ketahui. Jangan membuat alasan yang tidak benar.",
+            "placeholder": "Contoh: 因为还有两个任务，所以时间不够。",
+            "hints": [
+              "因为还有两个任务，所以时间不够。"
+            ],
+            "feedback_incorrect": "Hubungkan alasan yang faktual dengan dampaknya menggunakan 因为……所以……",
+            "accepted_answers": [
+              {
+                "hanzi": "因为还有两个任务，所以时间不够。",
+                "pinyin": "Yīnwèi hái yǒu liǎng ge rènwu, suǒyǐ shíjiān bú gòu.",
+                "meaning": "Karena masih ada dua tugas, waktu tidak cukup.",
+                "followup": {
+                  "hanzi": "你预计什么时候可以完成？",
+                  "pinyin": "Nǐ yùjì shénme shíhou kěyǐ wánchéng?",
+                  "meaning": "Kapan kamu memperkirakan bisa menyelesaikannya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你预计什么时候可以完成？",
+          "pinyin": "Nǐ yùjì shénme shíhou kěyǐ wánchéng?",
+          "meaning": "Kapan kamu memperkirakan bisa menyelesaikannya?",
+          "audio_text": "你预计什么时候可以完成",
+          "response_input": {
+            "instruction": "Berikan perkiraan hanya jika sudah punya dasar. Jika belum, katakan bahwa kamu belum tahu berapa lama waktu yang dibutuhkan.",
+            "placeholder": "Contoh: 我预计明天可以完成。 / 我还不知道需要多少时间。",
+            "hints": [
+              "我预计明天可以完成。",
+              "我还不知道需要多少时间。"
+            ],
+            "feedback_incorrect": "Jangan menjanjikan waktu tanpa dasar. Sampaikan perkiraan yang realistis atau akui bahwa belum bisa memperkirakan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我预计明天可以完成。",
+                "pinyin": "Wǒ yùjì míngtiān kěyǐ wánchéng.",
+                "meaning": "Saya memperkirakan bisa menyelesaikannya besok.",
+                "followup": {
+                  "hanzi": "好的。你希望怎么安排？",
+                  "pinyin": "Hǎo de. Nǐ xīwàng zěnme ānpái?",
+                  "meaning": "Baik. Bagaimana kamu ingin mengaturnya?"
+                }
+              },
+              {
+                "hanzi": "我还不知道需要多少时间。",
+                "pinyin": "Wǒ hái bù zhīdào xūyào duōshao shíjiān.",
+                "meaning": "Saya masih belum tahu membutuhkan waktu berapa lama.",
+                "followup": {
+                  "hanzi": "请先确认时间，再告诉我。",
+                  "pinyin": "Qǐng xiān quèrèn shíjiān, zài gàosu wǒ.",
+                  "meaning": "Tolong pastikan waktunya dahulu, lalu beri tahu saya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你希望怎么安排？",
+          "pinyin": "Nǐ xīwàng zěnme ānpái?",
+          "meaning": "Bagaimana kamu ingin mengaturnya?",
+          "audio_text": "你希望怎么安排",
+          "response_input": {
+            "instruction": "Ajukan permintaan penyesuaian tenggat kepada manajer. Ingat bahwa perubahan hanya berlaku setelah disetujui.",
+            "placeholder": "Contoh: 请问明天可以完成吗？",
+            "hints": [
+              "请问明天可以完成吗？"
+            ],
+            "feedback_incorrect": "Minta persetujuan dengan sopan: 请问明天可以完成吗？",
+            "accepted_answers": [
+              {
+                "hanzi": "请问明天可以完成吗？",
+                "pinyin": "Qǐngwèn míngtiān kěyǐ wánchéng ma?",
+                "meaning": "Permisi, apakah boleh diselesaikan besok?",
+                "followup": {
+                  "hanzi": "好的，明天完成。",
+                  "pinyin": "Hǎo de, míngtiān wánchéng.",
+                  "meaning": "Baik, selesaikan besok."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_report_delay",
+        "p_explain_delay",
+        "p_estimate_and_negotiate"
+      ],
+      "chunk_ids": [
+        "delay_early_notice",
+        "delay_incomplete",
+        "delay_explain_reason",
+        "delay_estimate",
+        "delay_uncertain",
+        "delay_request_extension"
+      ],
+      "estimated_duration": 7,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Laporkan keterlambatan sedini mungkin dan hanya sampaikan alasan yang benar-benar diketahui. Jangan mengubah prioritas sendiri atau menjanjikan tenggat yang tidak realistis. Tenggat baru berlaku setelah disetujui penanggung jawab; jika pekerjaan berkaitan dengan keselamatan, SOP dan instruksi lokasi tetap menjadi acuan."
     }
   ]
 }
