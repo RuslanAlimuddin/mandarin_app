@@ -4143,6 +4143,150 @@
       "difficulty": 6,
       "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
       "feedback_incorrect": "Gunakan: 我会通知各部门。"
+    },
+    {
+      "id": "d_plan_change_1",
+      "prompt_hanzi": "经理说：计划有变化。你怎样回应并确认？",
+      "prompt_pinyin": "Jīnglǐ shuō: Jìhuà yǒu biànhuà. Nǐ zěnyàng huíyìng bìng quèrèn?",
+      "prompt_meaning": "Manajer berkata rencana berubah. Bagaimana meminta konfirmasi?",
+      "expected_answers": [
+        {
+          "text": "请确认调整后的工作顺序。",
+          "normalized": "请确认调整后的工作顺序",
+          "note": "Mengomunikasikan perubahan dan memastikan rencana kerja yang telah dikonfirmasi."
+        }
+      ],
+      "hint": "请确认调整后的工作顺序。",
+      "pattern_ids": [
+        "p_plan_change_confirm"
+      ],
+      "chunk_ids": [
+        "plan_confirm_sequence"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 请确认调整后的工作顺序。"
+    },
+    {
+      "id": "d_plan_adjust_1",
+      "prompt_hanzi": "生产计划需要改变。怎样说明？",
+      "prompt_pinyin": "Shēngchǎn jìhuà xūyào gǎibiàn. Zěnyàng shuōmíng?",
+      "prompt_meaning": "Rencana produksi perlu berubah. Bagaimana menyampaikannya?",
+      "expected_answers": [
+        {
+          "text": "生产计划需要调整。",
+          "normalized": "生产计划需要调整",
+          "note": "Mengomunikasikan perubahan dan memastikan rencana kerja yang telah dikonfirmasi."
+        }
+      ],
+      "hint": "生产计划需要调整。",
+      "pattern_ids": [
+        "p_plan_change_confirm"
+      ],
+      "chunk_ids": [
+        "plan_production_adjust"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 生产计划需要调整。"
+    },
+    {
+      "id": "d_plan_sequence_1",
+      "prompt_hanzi": "调整以后，需要确认什么？",
+      "prompt_pinyin": "Tiáozhěng yǐhòu, xūyào quèrèn shénme?",
+      "prompt_meaning": "Setelah penyesuaian, apa yang perlu dikonfirmasi?",
+      "expected_answers": [
+        {
+          "text": "请确认调整后的工作顺序。",
+          "normalized": "请确认调整后的工作顺序",
+          "note": "Mengomunikasikan perubahan dan memastikan rencana kerja yang telah dikonfirmasi."
+        }
+      ],
+      "hint": "请确认调整后的工作顺序。",
+      "pattern_ids": [
+        "p_plan_sequence_adjust"
+      ],
+      "chunk_ids": [
+        "plan_confirm_sequence"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 请确认调整后的工作顺序。"
+    },
+    {
+      "id": "d_plan_repeat_1",
+      "prompt_hanzi": "先检查设备，再开始生产。请重复工作顺序。",
+      "prompt_pinyin": "Xiān jiǎnchá shèbèi, zài kāishǐ shēngchǎn. Qǐng chóngfù gōngzuò shùnxù.",
+      "prompt_meaning": "Periksa peralatan dahulu, lalu mulai produksi. Ulangi urutan kerja.",
+      "expected_answers": [
+        {
+          "text": "先完成设备检查，再开始生产。",
+          "normalized": "先完成设备检查再开始生产",
+          "note": "Mengomunikasikan perubahan dan memastikan rencana kerja yang telah dikonfirmasi."
+        }
+      ],
+      "hint": "先完成设备检查，再开始生产。",
+      "pattern_ids": [
+        "p_plan_sequence_adjust"
+      ],
+      "chunk_ids": [
+        "plan_repeat_sequence"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 先完成设备检查，再开始生产。"
+    },
+    {
+      "id": "d_plan_execute_1",
+      "prompt_hanzi": "计划已经确认。你会怎样执行？",
+      "prompt_pinyin": "Jìhuà yǐjīng quèrèn. Nǐ huì zěnyàng zhíxíng?",
+      "prompt_meaning": "Rencana sudah dikonfirmasi. Bagaimana melaksanakannya?",
+      "expected_answers": [
+        {
+          "text": "我会按照确认的计划执行。",
+          "normalized": "我会按照确认的计划执行",
+          "note": "Mengomunikasikan perubahan dan memastikan rencana kerja yang telah dikonfirmasi."
+        }
+      ],
+      "hint": "我会按照确认的计划执行。",
+      "pattern_ids": [
+        "p_plan_communicate_execute"
+      ],
+      "chunk_ids": [
+        "plan_execute_confirmed"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 我会按照确认的计划执行。"
+    },
+    {
+      "id": "d_plan_notify_1",
+      "prompt_hanzi": "计划改变以后，还要通知各部门并确认什么？",
+      "prompt_pinyin": "Jìhuà gǎibiàn yǐhòu, hái yào tōngzhī gè bùmén bìng quèrèn shénme?",
+      "prompt_meaning": "Setelah rencana berubah, apa yang perlu dikonfirmasi dan diberitahukan?",
+      "expected_answers": [
+        {
+          "text": "我会通知各部门，并确认开始时间。",
+          "normalized": "我会通知各部门并确认开始时间",
+          "note": "Mengomunikasikan perubahan dan memastikan rencana kerja yang telah dikonfirmasi."
+        }
+      ],
+      "hint": "我会通知各部门，并确认开始时间。",
+      "pattern_ids": [
+        "p_plan_communicate_execute"
+      ],
+      "chunk_ids": [
+        "plan_notify_departments"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 我会通知各部门，并确认开始时间。"
     }
   ]
 }
