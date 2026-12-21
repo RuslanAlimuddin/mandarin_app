@@ -1707,9 +1707,9 @@
     },
     {
       "id": "d_task_sequence_1",
-      "prompt_hanzi": "经理安排先检查机器，再记录结果。",
-      "prompt_pinyin": "Jīnglǐ ānpái xiān jiǎnchá jīqì, zài jìlù jiéguǒ.",
-      "prompt_meaning": "Manajer mengatur agar mesin diperiksa dahulu, lalu hasil dicatat. Bagaimana mengulang urutannya?",
+      "prompt_hanzi": "经理说先检查机器，再记录结果。你怎么复述顺序？",
+      "prompt_pinyin": "Jīnglǐ shuō xiān jiǎnchá jīqì, zài jìlù jiéguǒ. Nǐ zěnme fùshù shùnxù?",
+      "prompt_meaning": "Manajer mengatakan agar mesin diperiksa dahulu, lalu hasil dicatat. Bagaimana mengulang urutannya?",
       "expected_answers": [
         {
           "text": "先检查机器然后记录结果",
