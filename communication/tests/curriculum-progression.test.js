@@ -486,3 +486,25 @@ const planChangeWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_wor
 for (const term of ['计划','变化','生产','调整','确认','顺序','工作','完成','设备','检查','开始','目前','安排','可能','影响','部门','通知','按照','执行','时间']) assert.ok(planChangeWords.some(word => word.id === term), 'starter_26 dictionary term missing: ' + term);
 assert.ok(planChangeConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
 console.log('PASS: starter_26 operational plan changes, revised sequence, confirmed execution, and cross-department notification.');
+
+const productionQualityStage = stage('starter_27');
+assert.ok(productionQualityStage && productionQualityStage.prerequisites.includes('starter_26'));
+assert.equal(productionQualityStage.pattern_ids.length, 3);
+assert.equal(productionQualityStage.chunk_ids.length, 6);
+assert.equal(productionQualityStage.drill_ids.length, 6);
+assert.ok(productionQualityStage.completion_criteria.required_conversation_ids.includes('c_production_quality_corrective'));
+const productionQualityConversation = maps.conversations.get('c_production_quality_corrective');
+assert.equal(productionQualityConversation.turns.length, 5);
+assert.ok(productionQualityConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('不符合要求')));
+assert.ok(productionQualityConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('质量问题')));
+assert.ok(productionQualityConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('记录检查结果')));
+assert.ok(productionQualityConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('改进措施')));
+assert.ok(productionQualityConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('处理结果')));
+assert.ok(/personel berwenang|SOP perusahaan|jangan menyatakan masalah selesai/i.test(productionQualityConversation.safety_note));
+for (const id of productionQualityStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_27 chunk missing: ' + id);
+for (const id of productionQualityStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_27 pattern missing: ' + id);
+for (const id of productionQualityStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_27 drill missing: ' + id);
+const productionQualityWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['检查','结果','符合','要求','发现','质量','问题','再','记录','改进','措施','确认','处理']) assert.ok(productionQualityWords.some(word => word.id === term), 'starter_27 dictionary term missing: ' + term);
+assert.ok(productionQualityConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+console.log('PASS: starter_27 production quality findings and corrective follow-up.');
