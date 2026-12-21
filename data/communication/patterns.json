@@ -3112,6 +3112,141 @@
       "prerequisites": [
         "p_invoice_amount_review"
       ]
+    },
+    {
+      "id": "p_complaint_acknowledge",
+      "title": "Mengakui keluhan secara profesional",
+      "function": "Menanggapi ketidakpuasan dengan sopan, mengakui dampak yang dirasakan, dan menunjukkan empati tanpa menyimpulkan kesalahan yang belum diperiksa.",
+      "formula": "很抱歉给你带来不便。；我理解你的感受。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "很抱歉给你带来不便。",
+          "pinyin": "Hěn bàoqiàn gěi nǐ dàilái bùbiàn.",
+          "meaning": "Mohon maaf atas ketidaknyamanan yang kamu alami."
+        },
+        {
+          "hanzi": "我理解你的感受。",
+          "pinyin": "Wǒ lǐjiě nǐ de gǎnshòu.",
+          "meaning": "Saya memahami perasaanmu."
+        }
+      ],
+      "common_mistakes": [
+        "Tunjukkan empati tanpa langsung menyatakan perusahaan bersalah jika fakta belum diperiksa.",
+        "Jangan menyalahkan pelanggan atau pemasok ketika mereka menyampaikan keluhan."
+      ],
+      "chunk_ids": [
+        "complaint_apology",
+        "complaint_empathy"
+      ],
+      "drill_ids": [
+        "d_complaint_apology_1",
+        "d_complaint_empathy_1"
+      ],
+      "difficulty": 5,
+      "prerequisites": [
+        "p_payment_schedule_status"
+      ]
+    },
+    {
+      "id": "p_complaint_clarify",
+      "title": "Meminta rincian keluhan dan harapan penyelesaian",
+      "function": "Meminta penjelasan spesifik dan mengetahui bentuk penanganan yang diharapkan oleh mitra.",
+      "formula": "请告诉我具体情况。；你希望我们怎么处理？",
+      "slots": [
+        {
+          "name": "rincian keluhan",
+          "type": "fakta dan keadaan yang dijelaskan oleh mitra",
+          "examples": [
+            "具体情况"
+          ]
+        },
+        {
+          "name": "harapan penanganan",
+          "type": "bentuk tindak lanjut yang diharapkan",
+          "examples": [
+            "怎么处理"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请告诉我具体情况。",
+          "pinyin": "Qǐng gàosu wǒ jùtǐ qíngkuàng.",
+          "meaning": "Tolong jelaskan situasinya secara rinci."
+        },
+        {
+          "hanzi": "你希望我们怎么处理？",
+          "pinyin": "Nǐ xīwàng wǒmen zěnme chǔlǐ?",
+          "meaning": "Bagaimana kamu berharap kami menanganinya?"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengasumsikan inti keluhan sebelum mendengar rinciannya.",
+        "Permintaan solusi dari mitra bukan berarti kita boleh langsung menyetujui kompensasi atau perubahan kontrak."
+      ],
+      "chunk_ids": [
+        "complaint_details",
+        "complaint_preferred_action"
+      ],
+      "drill_ids": [
+        "d_complaint_details_1",
+        "d_complaint_action_1"
+      ],
+      "difficulty": 5,
+      "prerequisites": [
+        "p_complaint_acknowledge"
+      ]
+    },
+    {
+      "id": "p_complaint_followup",
+      "title": "Menyampaikan pemeriksaan dan tindak lanjut keluhan",
+      "function": "Menjelaskan bahwa situasi akan diperiksa dan hasil akan disampaikan setelah fakta dikonfirmasi, tanpa menjanjikan tenggat yang belum disetujui.",
+      "formula": "我会先了解情况。；确认后给你答复。",
+      "slots": [
+        {
+          "name": "langkah pemeriksaan",
+          "type": "pemeriksaan fakta sebelum mengambil keputusan",
+          "examples": [
+            "先了解情况"
+          ]
+        },
+        {
+          "name": "tindak lanjut",
+          "type": "jawaban setelah informasi dikonfirmasi",
+          "examples": [
+            "确认后给你答复"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我会先了解情况。",
+          "pinyin": "Wǒ huì xiān liǎojiě qíngkuàng.",
+          "meaning": "Saya akan memahami dan memeriksa situasinya terlebih dahulu."
+        },
+        {
+          "hanzi": "确认后给你答复。",
+          "pinyin": "Quèrèn hòu gěi nǐ dáfù.",
+          "meaning": "Saya akan memberikan jawaban setelah dikonfirmasi."
+        }
+      ],
+      "common_mistakes": [
+        "Bedakan rencana memeriksa dengan hasil pemeriksaan yang sudah selesai.",
+        "Jangan menjanjikan waktu penyelesaian, kompensasi, atau hasil tertentu tanpa persetujuan pihak berwenang."
+      ],
+      "chunk_ids": [
+        "complaint_check_situation",
+        "complaint_confirm_followup"
+      ],
+      "drill_ids": [
+        "d_complaint_check_1",
+        "d_complaint_followup_1"
+      ],
+      "difficulty": 5,
+      "prerequisites": [
+        "p_complaint_clarify"
+      ]
     }
   ]
 }
