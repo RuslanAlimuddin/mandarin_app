@@ -6465,6 +6465,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan ini untuk komunikasi profesional, bukan laporan kinerja nyata. Gunakan angka, periode, definisi indikator, dan bukti dari catatan resmi; contoh kalimat hanya pola bahasa. Jangan menyatakan target tercapai atau masalah berkurang tanpa data yang sebanding. Pisahkan fakta, interpretasi, dan penyebab yang belum terverifikasi. Rekomendasi bukan keputusan; biaya, risiko, sumber daya, rencana, dan penanggung jawab harus dikonfirmasi oleh pihak berwenang."
+    },
+    {
+      "id": "c_management_critical_review",
+      "situation_id": "management_critical_review",
+      "title": "Menjawab pertanyaan kritis dan menegosiasikan keputusan manajemen",
+      "objective": "Menghadapi pertanyaan tentang bukti, memeriksa keterbatasan data, menanggapi keberatan biaya, menegosiasikan konsekuensi sumber daya, menolak jaminan yang tidak berdasar, dan meminta keputusan uji coba yang terukur.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penyaji rekomendasi"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你们为什么认为这个办法有效？有什么依据？",
+          "pinyin": "Nǐmen wèishénme rènwéi zhège bànfǎ yǒuxiào? Yǒu shénme yījù?",
+          "meaning": "Mengapa kalian menganggap cara ini efektif? Apa dasarnya?",
+          "audio_text": "你们为什么认为这个办法有效有什么依据",
+          "response_input": {
+            "instruction": "Jelaskan dasar bukti dan gunakan tingkat kepastian yang wajar.",
+            "placeholder": "Contoh：根据现有资料，我们可以说明这项措施有一定效果。",
+            "hints": [
+              "根据现有资料，我们可以说明这项措施有一定效果。"
+            ],
+            "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia.",
+            "accepted_answers": [
+              {
+                "hanzi": "根据现有资料，我们可以说明这项措施有一定效果。",
+                "pinyin": "Gēnjù xiànyǒu zīliào, wǒmen kěyǐ shuōmíng zhè xiàng cuòshī yǒu yídìng xiàoguǒ.",
+                "meaning": "Berdasarkan informasi yang tersedia, kami dapat menjelaskan bahwa tindakan ini memiliki efek tertentu.",
+                "followup": {
+                  "hanzi": "不过，样本还不够，需要进一步核实。",
+                  "pinyin": "Búguò, yàngběn hái bú gòu, xūyào jìnyíbù héshí.",
+                  "meaning": "Namun, sampelnya belum cukup dan perlu diverifikasi lebih lanjut."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这些资料可靠吗？样本够不够？",
+          "pinyin": "Zhèxiē zīliào kěkào ma? Yàngběn gòu bú gòu?",
+          "meaning": "Apakah informasi ini dapat dipercaya? Apakah sampelnya cukup?",
+          "audio_text": "这些资料可靠吗样本够不够",
+          "response_input": {
+            "instruction": "Akui keterbatasan sampel dan jelaskan perlunya verifikasi.",
+            "placeholder": "Contoh：不过，样本还不够，需要进一步核实。",
+            "hints": [
+              "不过，样本还不够，需要进一步核实。"
+            ],
+            "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia.",
+            "accepted_answers": [
+              {
+                "hanzi": "不过，样本还不够，需要进一步核实。",
+                "pinyin": "Búguò, yàngběn hái bú gòu, xūyào jìnyíbù héshí.",
+                "meaning": "Namun, sampelnya belum cukup dan perlu diverifikasi lebih lanjut.",
+                "followup": {
+                  "hanzi": "我们会先核实资料的来源和范围。",
+                  "pinyin": "Wǒmen huì xiān héshí zīliào de láiyuán hé fànwéi.",
+                  "meaning": "Kami akan memverifikasi sumber dan cakupan informasi terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我担心这个方案会增加成本。",
+          "pinyin": "Wǒ dānxīn zhège fāng'àn huì zēngjiā chéngběn.",
+          "meaning": "Saya khawatir rencana ini akan menambah biaya.",
+          "audio_text": "我担心这个方案会增加成本",
+          "response_input": {
+            "instruction": "Akui keberatan sebelum menawarkan evaluasi atau pilihan.",
+            "placeholder": "Contoh：我理解您对成本的担心。",
+            "hints": [
+              "我理解您对成本的担心。"
+            ],
+            "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia.",
+            "accepted_answers": [
+              {
+                "hanzi": "我理解您对成本的担心。",
+                "pinyin": "Wǒ lǐjiě nín duì chéngběn de dānxīn.",
+                "meaning": "Saya memahami kekhawatiran Anda mengenai biaya.",
+                "followup": {
+                  "hanzi": "我们可以先试行一个月，再根据结果决定。",
+                  "pinyin": "Wǒmen kěyǐ xiān shìxíng yí ge yuè, zài gēnjù jiéguǒ juédìng.",
+                  "meaning": "Kita dapat mengujicobakannya selama satu bulan, lalu memutuskan berdasarkan hasil."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果我不能增加人员，你们怎么办？",
+          "pinyin": "Rúguǒ wǒ bù néng zēngjiā rényuán, nǐmen zěnme bàn?",
+          "meaning": "Jika saya tidak dapat menambah personel, apa yang akan kalian lakukan?",
+          "audio_text": "如果我不能增加人员你们怎么办",
+          "response_input": {
+            "instruction": "Jelaskan kompromi realistis antara jumlah personel, waktu, dan target.",
+            "placeholder": "Contoh：如果人员没有增加，我们需要调整时间或目标。",
+            "hints": [
+              "如果人员没有增加，我们需要调整时间或目标。"
+            ],
+            "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia.",
+            "accepted_answers": [
+              {
+                "hanzi": "如果人员没有增加，我们需要调整时间或目标。",
+                "pinyin": "Rúguǒ rényuán méiyǒu zēngjiā, wǒmen xūyào tiáozhěng shíjiān huò mùbiāo.",
+                "meaning": "Jika jumlah personel tidak bertambah, kita perlu menyesuaikan waktu atau target.",
+                "followup": {
+                  "hanzi": "请确认我们先执行哪一个方案。",
+                  "pinyin": "Qǐng quèrèn wǒmen xiān zhíxíng nǎ yí ge fāng'àn.",
+                  "meaning": "Mohon konfirmasikan rencana mana yang harus kita jalankan terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们能保证下个月达到目标吗？",
+          "pinyin": "Nǐmen néng bǎozhèng xià ge yuè dádào mùbiāo ma?",
+          "meaning": "Bisakah kalian menjamin target tercapai bulan depan?",
+          "audio_text": "你们能保证下个月达到目标吗",
+          "response_input": {
+            "instruction": "Nyatakan batas kepastian dan hindari janji tanpa dasar.",
+            "placeholder": "Contoh：目前我们还不能保证这个结果。",
+            "hints": [
+              "目前我们还不能保证这个结果。"
+            ],
+            "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia.",
+            "accepted_answers": [
+              {
+                "hanzi": "目前我们还不能保证这个结果。",
+                "pinyin": "Mùqián wǒmen hái bù néng bǎozhèng zhège jiéguǒ.",
+                "meaning": "Saat ini kami belum dapat menjamin hasil tersebut.",
+                "followup": {
+                  "hanzi": "我们需要先确认条件，再作出合理的预计。",
+                  "pinyin": "Wǒmen xūyào xiān quèrèn tiáojiàn, zài zuòchū hélǐ de yùjì.",
+                  "meaning": "Kami perlu memastikan kondisinya terlebih dahulu, lalu membuat perkiraan yang wajar."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那么，你们建议我现在批准什么？",
+          "pinyin": "Nàme, nǐmen jiànyì wǒ xiànzài pīzhǔn shénme?",
+          "meaning": "Kalau begitu, apa yang kalian sarankan untuk saya setujui sekarang?",
+          "audio_text": "那么你们建议我现在批准什么",
+          "response_input": {
+            "instruction": "Ajukan langkah terbatas yang dapat dievaluasi dan minta keputusan resmi.",
+            "placeholder": "Contoh：我们建议先试行一个月，再根据结果决定。",
+            "hints": [
+              "我们建议先试行一个月，再根据结果决定。"
+            ],
+            "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们建议先试行一个月，再根据结果决定。",
+                "pinyin": "Wǒmen jiànyì xiān shìxíng yí ge yuè, zài gēnjù jiéguǒ juédìng.",
+                "meaning": "Kami menyarankan uji coba selama satu bulan terlebih dahulu, lalu memutuskan berdasarkan hasil.",
+                "followup": {
+                  "hanzi": "请您确认试行范围、负责人和评估时间。",
+                  "pinyin": "Qǐng nín quèrèn shìxíng fànwéi, fùzérén hé pínggū shíjiān.",
+                  "meaning": "Mohon konfirmasikan cakupan uji coba, penanggung jawab, dan waktu evaluasi."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 8,
+      "pattern_ids": [
+        "p_management_defend_evidence",
+        "p_management_respond_objection",
+        "p_management_negotiate_tradeoff"
+      ],
+      "chunk_ids": [
+        "management_answer_challenge",
+        "management_verify_evidence",
+        "management_acknowledge_objection",
+        "management_tradeoff_resources",
+        "management_limit_commitment",
+        "management_negotiate_trial"
+      ],
+      "estimated_duration": 25,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan komunikasi profesional, bukan dasar keputusan operasional nyata. Gunakan bukti dan catatan resmi; jangan menyatakan data cukup atau hasil pasti tanpa verifikasi. Tanggapi keberatan dengan hormat, jelaskan kompromi antara sumber daya, waktu, biaya, dan target. Uji coba harus memiliki cakupan, durasi, ukuran evaluasi, dan penanggung jawab yang disetujui. Jangan menjanjikan penambahan personel, anggaran, hasil, atau tenggat tanpa kewenangan; keputusan akhir berada pada manajemen."
     }
   ]
 }
