@@ -216,3 +216,25 @@ assert.equal(semanticValidator.validateNameResponse({drill:friendIntroduction,an
 assert.notEqual(semanticValidator.validateNameResponse({drill:friendIntroduction,answer:'这是我的朋友。她是莉娜。'}).status,'correct','friend introduction must not accept an untrained sentence structure');
 assert.equal(conversations.items.find(x=>x.id==='c_extended_introduction').completion_revision,3,'friend name flexibility must invalidate previous completion evidence');
 assert.equal(conversations.items.find(x=>x.id==='c_extended_introduction').session_revision,3,'friend name flexibility must invalidate stale in-progress sessions');
+
+const workplaceStage=JSON.parse(read('../../data/communication/curriculum.json')).stages.find(x=>x.stage_id==='starter_05');
+const workplacePatterns=JSON.parse(read('../../data/communication/patterns.json')).items;
+const workplaceChunks=JSON.parse(read('../../data/communication/chunks.json')).items;
+const workplaceConversation=conversations.items.find(x=>x.id==='c_work_instruction_basic');
+const workplaceWords=JSON.parse(read('../../data/app_words.json'));
+assert.ok(workplaceStage,'starter_05 workplace stage must exist');
+assert.deepEqual(workplaceStage.prerequisites,['starter_04'],'workplace content must follow the four beginner foundation stages');
+assert.equal(workplaceStage.drill_ids.length,6,'workplace stage must provide six focused drills');
+assert.equal(workplaceStage.completion_criteria.minimum_drills_completed,6,'all focused drills must be required for this small stage');
+for(const id of workplaceStage.pattern_ids)assert.ok(workplacePatterns.some(x=>x.id===id),'missing workplace pattern '+id);
+for(const id of workplaceStage.chunk_ids)assert.ok(workplaceChunks.some(x=>x.id===id),'missing workplace chunk '+id);
+for(const id of workplaceStage.drill_ids)assert.ok(drills.items.some(x=>x.id===id),'missing workplace drill '+id);
+assert.ok(workplaceConversation,'workplace conversation must exist');
+assert.equal(workplaceConversation.support_level,2,'workplace conversation must be identified as a step beyond beginner guided exchanges');
+assert.equal(workplaceConversation.turns.length,4,'workplace conversation must include instruction, clarification, reporting and closing');
+assert.equal(workplaceConversation.turns[1].response_input.accepted_answers.length,3,'learner must be able to confirm or request clarification in distinct ways');
+assert.equal(workplaceConversation.turns[2].response_input.accepted_answers.length,3,'learner must be able to report completion or equipment problems');
+assert.ok(workplaceConversation.turns[1].response_input.accepted_answers.every(x=>x.followup?.hanzi),'every workplace instruction response must receive a relevant reply');
+assert.ok(workplaceConversation.turns[2].response_input.accepted_answers.every(x=>x.followup?.hanzi),'every workplace report must receive a relevant reply');
+for(const word of ['设备','检查','明白','问题','经理','机器','说','慢','再','遍','先'])assert.ok(workplaceWords.some(x=>x.simplified===word),'workplace curriculum uses dictionary word '+word);
+assert.ok(workplaceConversation.objective.includes('meminta pengulangan'),'workplace objective must include clarification as a communication skill');
