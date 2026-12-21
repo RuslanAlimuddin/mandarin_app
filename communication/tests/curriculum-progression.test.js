@@ -235,3 +235,23 @@ for (const id of negotiationStage.chunk_ids) assert.ok(maps.chunks.has(id), 'sta
 for (const id of negotiationStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_15 pattern missing: ' + id);
 for (const id of negotiationStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_15 drill missing: ' + id);
 console.log('PASS: starter_15 supplier pricing, quantity-based negotiation, explicit agreement, payment-method clarification, and final term confirmation.');
+
+
+const deliveryStage = stage('starter_16');
+assert.ok(deliveryStage && deliveryStage.prerequisites.includes('starter_15'), 'starter_16 must follow supplier price agreement');
+assert.equal(deliveryStage.pattern_ids.length, 3);
+assert.equal(deliveryStage.chunk_ids.length, 6);
+assert.equal(deliveryStage.drill_ids.length, 6);
+assert.equal(deliveryStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(deliveryStage.completion_criteria.required_conversation_ids.includes('c_supplier_delivery_schedule'));
+const deliveryConversation = maps.conversations.get('c_supplier_delivery_schedule');
+assert.equal(deliveryConversation.turns.length, 5, 'delivery practice must cover status, revised estimate, and update request');
+assert.ok(deliveryConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('已经送到了吗')), 'learner must ask about actual delivery status');
+assert.ok(deliveryConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('预计后天到吗')), 'learner must request a revised estimate');
+assert.ok(deliveryConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('时间改变') && x.hanzi.includes('通知我')), 'learner must request updates if schedule changes');
+assert.ok(deliveryConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('预计后天到')), 'learner must understand that the new date is an estimate');
+assert.ok(deliveryConversation.safety_note && /perkiraan|bukan jaminan|jangan mengarang/i.test(deliveryConversation.safety_note), 'delivery status and estimated dates must not be presented as guaranteed facts');
+for (const id of deliveryStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_16 chunk missing: ' + id);
+for (const id of deliveryStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_16 pattern missing: ' + id);
+for (const id of deliveryStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_16 drill missing: ' + id);
+console.log('PASS: starter_16 delivery status, delay explanation, revised arrival estimate, and schedule updates.');
