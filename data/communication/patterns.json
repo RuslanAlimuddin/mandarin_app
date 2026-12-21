@@ -2721,6 +2721,143 @@
       "prerequisites": [
         "p_compare_received_quantity"
       ]
+    },
+    {
+      "id": "p_damage_describe",
+      "title": "Menjelaskan kerusakan yang terlihat",
+      "function": "Melaporkan kondisi fisik kemasan atau barang yang diterima berdasarkan pengamatan, tanpa menebak penyebabnya.",
+      "formula": "箱子 + 坏了。；里面的东西 + 坏了。",
+      "slots": [
+        {
+          "name": "bagian yang rusak",
+          "type": "kemasan atau barang yang benar-benar diperiksa",
+          "examples": [
+            "箱子",
+            "里面的东西"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "箱子坏了。",
+          "pinyin": "Xiāngzi huài le.",
+          "meaning": "Kardusnya rusak."
+        },
+        {
+          "hanzi": "里面的东西坏了。",
+          "pinyin": "Lǐmiàn de dōngxi huài le.",
+          "meaning": "Barang di dalamnya rusak."
+        }
+      ],
+      "common_mistakes": [
+        "坏了 menyatakan kondisi rusak; jangan mengarang penyebab atau menyimpulkan siapa yang bertanggung jawab.",
+        "Bedakan kerusakan kemasan luar dari kerusakan barang di dalamnya."
+      ],
+      "chunk_ids": [
+        "damage_report_box",
+        "damage_report_goods"
+      ],
+      "drill_ids": [
+        "d_damage_box_1",
+        "d_damage_goods_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_receipt_quantity"
+      ]
+    },
+    {
+      "id": "p_damage_document",
+      "title": "Mendokumentasikan dan menunjukkan bukti kerusakan",
+      "function": "Menyatakan bahwa foto telah diambil dan meminta pihak terkait melihat bukti visual.",
+      "formula": "我已经拍照了。；请看照片。",
+      "slots": [
+        {
+          "name": "bukti",
+          "type": "foto kondisi barang atau kemasan",
+          "examples": [
+            "照片"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我已经拍照了。",
+          "pinyin": "Wǒ yǐjīng pāizhào le.",
+          "meaning": "Saya sudah mengambil foto."
+        },
+        {
+          "hanzi": "请看照片。",
+          "pinyin": "Qǐng kàn zhàopiàn.",
+          "meaning": "Silakan lihat fotonya."
+        }
+      ],
+      "common_mistakes": [
+        "Foto membantu dokumentasi, tetapi tidak menggantikan pemeriksaan fisik dan prosedur penerimaan.",
+        "Ambil foto yang jelas dan sesuai aturan dokumentasi perusahaan."
+      ],
+      "chunk_ids": [
+        "damage_photo_evidence",
+        "damage_request_review"
+      ],
+      "drill_ids": [
+        "d_damage_photo_1",
+        "d_damage_review_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_damage_describe"
+      ]
+    },
+    {
+      "id": "p_damage_request_action",
+      "title": "Meminta pemeriksaan dan keputusan tindak lanjut",
+      "function": "Meminta pemasok mengonfirmasi kondisi dan menjelaskan penanganan berikutnya tanpa menjanjikan penggantian atau perbaikan sendiri.",
+      "formula": "请确认怎么处理。；这个东西不能使用。",
+      "slots": [
+        {
+          "name": "tindak lanjut",
+          "type": "konfirmasi penanganan oleh pihak berwenang",
+          "examples": [
+            "请确认怎么处理"
+          ]
+        },
+        {
+          "name": "pembatasan penggunaan",
+          "type": "status barang yang belum layak digunakan",
+          "examples": [
+            "不能使用"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请确认怎么处理。",
+          "pinyin": "Qǐng quèrèn zěnme bàn.",
+          "meaning": "Tolong konfirmasikan bagaimana menanganinya."
+        },
+        {
+          "hanzi": "这个东西不能使用。",
+          "pinyin": "Zhège dōngxi bù néng shǐyòng.",
+          "meaning": "Barang ini tidak dapat digunakan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan barang aman atau layak digunakan sebelum pemeriksaan dan persetujuan sesuai prosedur.",
+        "Meminta konfirmasi penanganan tidak sama dengan menyetujui perbaikan atau penggantian."
+      ],
+      "chunk_ids": [
+        "damage_ask_disposition",
+        "damage_confirm_hold"
+      ],
+      "drill_ids": [
+        "d_damage_action_1",
+        "d_damage_hold_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_damage_document"
+      ]
     }
   ]
 }
