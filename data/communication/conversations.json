@@ -5582,6 +5582,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Ini latihan komunikasi, bukan prosedur komando insiden atau penanganan teknis. Jangan menyalahkan pihak tertentu sebelum bukti diperiksa; pisahkan pengamatan, keterangan, dan fakta terverifikasi. Gunakan catatan resmi dan jalur komunikasi perusahaan; jangan mengubah bukti atau menyebarkan informasi yang belum dikonfirmasi. Pembaruan bersama harus menyebutkan ketidakpastian secara jujur. Tindakan keselamatan dan penanganan insiden tetap mengikuti SOP serta keputusan personel berwenang."
+    },
+    {
+      "id": "c_external_customer_incident_update",
+      "situation_id": "external_customer_incident_update",
+      "title": "Memberi kabar kepada pelanggan saat gangguan operasional",
+      "objective": "Menjelaskan dampak yang telah dikonfirmasi, menyatakan penyebab dan waktu pemulihan yang belum pasti, mengelola harapan pelanggan, menerima permintaan, dan mengatur jawaban lanjutan tanpa membuat janji di luar kewenangan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pelanggan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penghubung perusahaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "目前生产情况怎么样？",
+          "pinyin": "Mùqián shēngchǎn qíngkuàng zěnmeyàng?",
+          "meaning": "Bagaimana kondisi produksi saat ini?",
+          "audio_text": "目前生产情况怎么样",
+          "response_input": {
+            "instruction": "Jelaskan dampak yang telah dikonfirmasi, tanpa menambahkan angka atau detail yang tidak tersedia.",
+            "placeholder": "Contoh：目前已经确认，生产受到影响。",
+            "hints": [
+              "目前已经确认，生产受到影响。"
+            ],
+            "feedback_incorrect": "Gunakan: 目前已经确认，生产受到影响。",
+            "accepted_answers": [
+              {
+                "hanzi": "目前已经确认，生产受到影响。",
+                "pinyin": "Mùqián yǐjīng quèrèn, shēngchǎn shòudào yǐngxiǎng.",
+                "meaning": "Saat ini sudah dikonfirmasi bahwa produksi terdampak.",
+                "followup": {
+                  "hanzi": "原因还没有确认。",
+                  "pinyin": "Yuányīn hái méiyǒu quèrèn.",
+                  "meaning": "Penyebabnya belum dikonfirmasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "问题的原因是什么？",
+          "pinyin": "Wèntí de yuányīn shì shénme?",
+          "meaning": "Apa penyebab masalahnya?",
+          "audio_text": "问题的原因是什么",
+          "response_input": {
+            "instruction": "Nyatakan bahwa penyebab belum dikonfirmasi; jangan berspekulasi.",
+            "placeholder": "Contoh：原因还没有确认。",
+            "hints": [
+              "原因还没有确认。"
+            ],
+            "feedback_incorrect": "Gunakan: 原因还没有确认。",
+            "accepted_answers": [
+              {
+                "hanzi": "原因还没有确认。",
+                "pinyin": "Yuányīn hái méiyǒu quèrèn.",
+                "meaning": "Penyebabnya belum dikonfirmasi.",
+                "followup": {
+                  "hanzi": "我们还在确认相关信息。",
+                  "pinyin": "Wǒmen hái zài quèrèn xiāngguān xìnxī.",
+                  "meaning": "Kami masih memeriksa informasi yang terkait."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "什么时候可以恢复正常？",
+          "pinyin": "Shénme shíhou kěyǐ huīfù zhèngcháng?",
+          "meaning": "Kapan kondisi dapat kembali normal?",
+          "audio_text": "什么时候可以恢复正常",
+          "response_input": {
+            "instruction": "Jelaskan bahwa waktu pemulihan belum ditentukan dan pelanggan akan dihubungi setelah ada konfirmasi.",
+            "placeholder": "Contoh：恢复时间还没有确定。",
+            "hints": [
+              "恢复时间还没有确定。"
+            ],
+            "feedback_incorrect": "Gunakan: 恢复时间还没有确定。",
+            "accepted_answers": [
+              {
+                "hanzi": "恢复时间还没有确定。",
+                "pinyin": "Huīfù shíjiān hái méiyǒu quèdìng.",
+                "meaning": "Waktu pemulihan belum dapat dipastikan.",
+                "followup": {
+                  "hanzi": "确认以后，我们会联系您。",
+                  "pinyin": "Quèrèn yǐhòu, wǒmen huì liánxì nín.",
+                  "meaning": "Setelah dikonfirmasi, kami akan menghubungi Anda."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请尽快告诉我处理结果。",
+          "pinyin": "Qǐng jǐnkuài gàosu wǒ chǔlǐ jiéguǒ.",
+          "meaning": "Mohon segera beri tahu saya hasil penanganannya.",
+          "audio_text": "请尽快告诉我处理结果",
+          "response_input": {
+            "instruction": "Akui permintaan pelanggan telah diterima, tetapi jangan mengklaim hasil sudah tersedia.",
+            "placeholder": "Contoh：我们已经收到您的要求。",
+            "hints": [
+              "我们已经收到您的要求。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们已经收到您的要求。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们已经收到您的要求。",
+                "pinyin": "Wǒmen yǐjīng shōudào nín de yāoqiú.",
+                "meaning": "Kami sudah menerima permintaan Anda.",
+                "followup": {
+                  "hanzi": "我们会尽快答复。",
+                  "pinyin": "Wǒmen huì jǐnkuài dáfù.",
+                  "meaning": "Kami akan memberikan jawaban sesegera mungkin."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果有新的消息，请通知我。",
+          "pinyin": "Rúguǒ yǒu xīn de xiāoxi, qǐng tōngzhī wǒ.",
+          "meaning": "Jika ada kabar baru, mohon beri tahu saya.",
+          "audio_text": "如果有新的消息，请通知我",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa perusahaan akan menghubungi pelanggan setelah informasi diperiksa.",
+            "placeholder": "Contoh：确认以后，我们会联系您。",
+            "hints": [
+              "确认以后，我们会联系您。"
+            ],
+            "feedback_incorrect": "Gunakan: 确认以后，我们会联系您。",
+            "accepted_answers": [
+              {
+                "hanzi": "确认以后，我们会联系您。",
+                "pinyin": "Quèrèn yǐhòu, wǒmen huì liánxì nín.",
+                "meaning": "Setelah dikonfirmasi, kami akan menghubungi Anda.",
+                "followup": {
+                  "hanzi": "我们会尽快答复。",
+                  "pinyin": "Wǒmen huì jǐnkuài dáfù.",
+                  "meaning": "Kami akan memberikan jawaban sesegera mungkin."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_customer_report_confirmed_impact",
+        "p_customer_manage_expectations",
+        "p_customer_acknowledge_request"
+      ],
+      "chunk_ids": [
+        "customer_confirm_impact",
+        "customer_cause_unknown",
+        "customer_timeline_unknown",
+        "customer_update_after_confirm",
+        "customer_request_received",
+        "customer_reply_soon"
+      ],
+      "estimated_duration": 18,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan ini mengajarkan komunikasi pelanggan, bukan penetapan status operasional atau janji pemulihan. Sampaikan hanya dampak dan perkembangan yang telah diverifikasi serta disetujui untuk dibagikan. Jangan menebak penyebab, waktu pemulihan, kompensasi, atau hasil penanganan. Penerimaan permintaan tidak berarti persetujuan. Pastikan penanggung jawab, saluran, dan waktu pembaruan mengikuti kewenangan serta prosedur perusahaan."
     }
   ]
 }
