@@ -277,3 +277,25 @@ for (const id of receiptStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter
 for (const id of receiptStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_17 pattern missing: ' + id);
 for (const id of receiptStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_17 drill missing: ' + id);
 console.log('PASS: starter_17 received quantity, shortage/excess distinction, inspection, and supplier follow-up.');
+
+
+const damageStage = stage('starter_18');
+assert.ok(damageStage && damageStage.prerequisites.includes('starter_17'), 'starter_18 must follow receipt quantity verification');
+assert.equal(damageStage.pattern_ids.length, 3);
+assert.equal(damageStage.chunk_ids.length, 6);
+assert.equal(damageStage.drill_ids.length, 6);
+assert.equal(damageStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(damageStage.completion_criteria.required_conversation_ids.includes('c_supplier_damaged_goods'));
+const damageConversation = maps.conversations.get('c_supplier_damaged_goods');
+assert.equal(damageConversation.turns.length, 4, 'damage dialogue must cover observation, photo evidence, review, and hold status');
+assert.ok(damageConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('箱子坏了')), 'learner must report visible packaging damage');
+assert.ok(damageConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('里面的东西坏了') && x.hanzi.includes('拍照')), 'learner must report item damage and photo documentation');
+assert.ok(damageConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('请看照片') && x.hanzi.includes('确认怎么处理')), 'learner must request photo review and handling confirmation');
+assert.ok(damageConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('不能使用')), 'learner must state that damaged goods are not to be used before clearance');
+assert.ok(damageConversation.safety_note && /jangan menebak penyebab|bukan pengganti pemeriksaan fisik|jangan gunakan/i.test(damageConversation.safety_note), 'damage reports must distinguish observation, evidence, and authorized disposition');
+assert.ok(maps.drills.get('d_damage_photo_1').expected_answers[0].text.includes('拍照'), 'photo evidence drill must cover documentation');
+assert.ok(maps.drills.get('d_damage_action_1').expected_answers[0].text.includes('确认怎么处理'), 'damage follow-up drill must request authorized handling');
+for (const id of damageStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_18 chunk missing: ' + id);
+for (const id of damageStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_18 pattern missing: ' + id);
+for (const id of damageStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_18 drill missing: ' + id);
+console.log('PASS: starter_18 physical damage reporting, photo evidence, inspection request, and hold-before-use safeguards.');
