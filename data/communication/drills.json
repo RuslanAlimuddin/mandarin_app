@@ -5151,6 +5151,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Pastikan kesepakatan jelas sebelum mengatur pelaksanaan.",
       "feedback_incorrect": "Gunakan: 双方同意以后，我们再安排处理。"
+    },
+    {
+      "id": "d_customer_result_1",
+      "prompt_hanzi": "处理完成以后，应该请客户做什么？",
+      "prompt_pinyin": "Chǔlǐ wánchéng yǐhòu, yīnggāi qǐng kèhù zuò shénme?",
+      "prompt_meaning": "Setelah penanganan selesai, apa yang perlu diminta kepada pelanggan?",
+      "expected_answers": [
+        {
+          "text": "请您确认处理结果。",
+          "normalized": "请您确认处理结果",
+          "note": "Minta pelanggan mengonfirmasi hasil yang sudah tersedia."
+        }
+      ],
+      "hint": "请您确认处理结果。",
+      "pattern_ids": [
+        "p_customer_verify_outcome"
+      ],
+      "chunk_ids": [
+        "customer_confirm_result"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Minta pelanggan mengonfirmasi hasil yang sudah tersedia.",
+      "feedback_incorrect": "Gunakan: 请您确认处理结果。"
+    },
+    {
+      "id": "d_customer_review_1",
+      "prompt_hanzi": "怎样请客户检查处理结果？",
+      "prompt_pinyin": "Zěnyàng qǐng kèhù jiǎnchá chǔlǐ jiéguǒ?",
+      "prompt_meaning": "Bagaimana meminta pelanggan memeriksa hasil penanganan?",
+      "expected_answers": [
+        {
+          "text": "请您检查结果。",
+          "normalized": "请您检查结果",
+          "note": "Pelanggan perlu mendapat kesempatan memeriksa hasil."
+        }
+      ],
+      "hint": "请您检查结果。",
+      "pattern_ids": [
+        "p_customer_verify_outcome"
+      ],
+      "chunk_ids": [
+        "customer_review_outcome"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Pelanggan perlu mendapat kesempatan memeriksa hasil.",
+      "feedback_incorrect": "Gunakan: 请您检查结果。"
+    },
+    {
+      "id": "d_customer_remaining_1",
+      "prompt_hanzi": "如果客户发现还有问题，应该怎么说？",
+      "prompt_pinyin": "Rúguǒ kèhù fāxiàn hái yǒu wèntí, yīnggāi zěnme shuō?",
+      "prompt_meaning": "Jika pelanggan menemukan masalah yang masih tersisa, bagaimana menanggapinya?",
+      "expected_answers": [
+        {
+          "text": "如果还有问题，请告诉我们。",
+          "normalized": "如果还有问题请告诉我们",
+          "note": "Buka jalur pelaporan dan jangan menutup masalah yang belum selesai."
+        }
+      ],
+      "hint": "如果还有问题，请告诉我们。",
+      "pattern_ids": [
+        "p_customer_collect_feedback"
+      ],
+      "chunk_ids": [
+        "customer_report_remaining"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Buka jalur pelaporan dan jangan menutup masalah yang belum selesai.",
+      "feedback_incorrect": "Gunakan: 如果还有问题，请告诉我们。"
+    },
+    {
+      "id": "d_customer_feedback_1",
+      "prompt_hanzi": "怎样说明我们会保存客户的意见？",
+      "prompt_pinyin": "Zěnyàng shuōmíng wǒmen huì bǎocún kèhù de yìjiàn?",
+      "prompt_meaning": "Bagaimana menjelaskan bahwa kita akan mencatat masukan pelanggan?",
+      "expected_answers": [
+        {
+          "text": "我们会记录您的意见。",
+          "normalized": "我们会记录您的意见",
+          "note": "Catat masukan pelanggan secara akurat."
+        }
+      ],
+      "hint": "我们会记录您的意见。",
+      "pattern_ids": [
+        "p_customer_collect_feedback"
+      ],
+      "chunk_ids": [
+        "customer_record_feedback"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Catat masukan pelanggan secara akurat.",
+      "feedback_incorrect": "Gunakan: 我们会记录您的意见。"
+    },
+    {
+      "id": "d_customer_satisfaction_1",
+      "prompt_hanzi": "怎样礼貌地询问客户是否满意？",
+      "prompt_pinyin": "Zěnyàng lǐmào de xúnwèn kèhù shìfǒu mǎnyì?",
+      "prompt_meaning": "Bagaimana menanyakan kepuasan pelanggan dengan sopan?",
+      "expected_answers": [
+        {
+          "text": "您对处理结果满意吗？",
+          "normalized": "您对处理结果满意吗",
+          "note": "Tanyakan kepuasan secara netral tanpa menekan pelanggan."
+        }
+      ],
+      "hint": "您对处理结果满意吗？",
+      "pattern_ids": [
+        "p_customer_close_followup"
+      ],
+      "chunk_ids": [
+        "customer_confirm_satisfaction"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tanyakan kepuasan secara netral tanpa menekan pelanggan.",
+      "feedback_incorrect": "Gunakan: 您对处理结果满意吗？"
+    },
+    {
+      "id": "d_customer_close_1",
+      "prompt_hanzi": "确认没有其他问题以后，怎样结束处理？",
+      "prompt_pinyin": "Quèrèn méiyǒu qítā wèntí yǐhòu, zěnyàng jiéshù chǔlǐ?",
+      "prompt_meaning": "Setelah memastikan tidak ada masalah lain, bagaimana menutup penanganan?",
+      "expected_answers": [
+        {
+          "text": "如果没有其他问题，我们就结束处理。",
+          "normalized": "如果没有其他问题我们就结束处理",
+          "note": "Penutupan hanya dilakukan setelah hasil diperiksa dan isu tersisa ditangani."
+        }
+      ],
+      "hint": "如果没有其他问题，我们就结束处理。",
+      "pattern_ids": [
+        "p_customer_close_followup"
+      ],
+      "chunk_ids": [
+        "customer_close_followup"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Penutupan hanya dilakukan setelah hasil diperiksa dan isu tersisa ditangani.",
+      "feedback_incorrect": "Gunakan: 如果没有其他问题，我们就结束处理。"
     }
   ]
 }
