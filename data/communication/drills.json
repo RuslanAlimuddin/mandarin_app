@@ -2847,6 +2847,150 @@
       "difficulty": 4,
       "feedback_correct": "Benar. Kamu meminta pembaruan jika jadwal berubah lagi.",
       "feedback_incorrect": "Gunakan: 如果时间改变，请通知我。"
+    },
+    {
+      "id": "d_receipt_ask_1",
+      "prompt_hanzi": "你想问对方收到货了吗。怎么问？",
+      "prompt_pinyin": "Nǐ xiǎng wèn duìfāng shōudào huò le ma. Zěnme wèn?",
+      "prompt_meaning": "Kamu ingin menanyakan apakah pihak lain sudah menerima barang. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "你们收到货了吗？",
+          "normalized": "你们收到货了吗",
+          "note": "Memastikan status penerimaan barang."
+        }
+      ],
+      "hint": "你们收到货了吗？",
+      "pattern_ids": [
+        "p_receipt_quantity"
+      ],
+      "chunk_ids": [
+        "receipt_ask_status"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Pertanyaan ini memastikan barang sudah diterima.",
+      "feedback_incorrect": "Gunakan: 你们收到货了吗？"
+    },
+    {
+      "id": "d_receipt_quantity_1",
+      "prompt_hanzi": "我们收到十件。怎么说？",
+      "prompt_pinyin": "Wǒmen shōudào shí jiàn. Zěnme shuō?",
+      "prompt_meaning": "Kami menerima sepuluh unit. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们收到十件。",
+          "normalized": "我们收到十件",
+          "note": "Menyebut jumlah aktual yang diterima."
+        }
+      ],
+      "hint": "我们收到十件。",
+      "pattern_ids": [
+        "p_receipt_quantity"
+      ],
+      "chunk_ids": [
+        "receipt_state_quantity"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Jumlah yang disebut harus sesuai hasil hitung.",
+      "feedback_incorrect": "Gunakan: 我们收到十件。"
+    },
+    {
+      "id": "d_receipt_short_1",
+      "prompt_hanzi": "订单是十二件。我们少了两件。怎么说？",
+      "prompt_pinyin": "Dìngdān shì shí'èr jiàn. Wǒmen shǎo le liǎng jiàn. Zěnme shuō?",
+      "prompt_meaning": "Pesanan dua belas unit, tetapi kami kekurangan dua unit. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "我们少了两件。",
+          "normalized": "我们少了两件",
+          "note": "Melaporkan kekurangan dua unit."
+        }
+      ],
+      "hint": "我们少了两件。",
+      "pattern_ids": [
+        "p_compare_received_quantity"
+      ],
+      "chunk_ids": [
+        "receipt_report_short"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. 少了 menyatakan kekurangan.",
+      "feedback_incorrect": "Gunakan: 我们少了两件。"
+    },
+    {
+      "id": "d_receipt_excess_1",
+      "prompt_hanzi": "我们多了两件。怎么说？",
+      "prompt_pinyin": "Wǒmen duō le liǎng jiàn. Zěnme shuō?",
+      "prompt_meaning": "Kami menerima kelebihan dua unit. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "我们多了两件。",
+          "normalized": "我们多了两件",
+          "note": "Melaporkan kelebihan dua unit."
+        }
+      ],
+      "hint": "我们多了两件。",
+      "pattern_ids": [
+        "p_compare_received_quantity"
+      ],
+      "chunk_ids": [
+        "receipt_report_excess"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. 多了 menyatakan kelebihan.",
+      "feedback_incorrect": "Gunakan: 我们多了两件。"
+    },
+    {
+      "id": "d_receipt_check_1",
+      "prompt_hanzi": "我们已经检查了。怎么说？",
+      "prompt_pinyin": "Wǒmen yǐjīng jiǎnchá le. Zěnme shuō?",
+      "prompt_meaning": "Kami sudah memeriksa. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们已经检查了。",
+          "normalized": "我们已经检查了",
+          "note": "Menyatakan pemeriksaan telah dilakukan."
+        }
+      ],
+      "hint": "我们已经检查了。",
+      "pattern_ids": [
+        "p_report_quantity_discrepancy"
+      ],
+      "chunk_ids": [
+        "receipt_confirm_checked"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyatakan pemeriksaan sudah dilakukan.",
+      "feedback_incorrect": "Gunakan: 我们已经检查了。"
+    },
+    {
+      "id": "d_receipt_action_1",
+      "prompt_hanzi": "你想请对方确认数量并处理问题。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng qǐng duìfāng quèrèn shùliàng bìng chǔlǐ wèntí. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin meminta pihak lain mengonfirmasi jumlah dan menangani masalah. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请确认数量。请处理这个问题。",
+          "normalized": "请确认数量请处理这个问题",
+          "note": "Meminta konfirmasi dan tindak lanjut."
+        }
+      ],
+      "hint": "请确认数量。请处理这个问题。",
+      "pattern_ids": [
+        "p_report_quantity_discrepancy"
+      ],
+      "chunk_ids": [
+        "receipt_request_action"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Permintaan ini meminta konfirmasi dan penanganan selisih.",
+      "feedback_incorrect": "Gunakan: 请确认数量。请处理这个问题。"
     }
   ]
 }
