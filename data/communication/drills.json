@@ -1358,6 +1358,155 @@
       "difficulty": 3,
       "feedback_correct": "Benar. Dalam keadaan darurat, jangan hanya mengandalkan laporan kepada manajer; ikuti sistem tanggap darurat resmi.",
       "feedback_incorrect": "Coba: 请马上报告经理。"
+    },
+    {
+      "id": "d_machine_sound_1",
+      "prompt_hanzi": "机器的声音不正常，你怎么报告？",
+      "prompt_pinyin": "Jīqì de shēngyīn bù zhèngcháng, nǐ zěnme bàogào?",
+      "prompt_meaning": "Suara mesin tidak normal. Bagaimana kamu melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "机器的声音不正常",
+          "normalized": "机器的声音不正常",
+          "note": "Suara mesin tidak normal."
+        }
+      ],
+      "hint": "Laporkan gejala yang terdengar: 机器的声音不正常。",
+      "pattern_ids": [
+        "p_machine_symptom"
+      ],
+      "chunk_ids": [
+        "machine_sound_abnormal"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu melaporkan gejala yang terdengar tanpa menebak penyebabnya.",
+      "feedback_incorrect": "Gunakan 机器的声音不正常。"
+    },
+    {
+      "id": "d_machine_broken_1",
+      "prompt_hanzi": "机器坏了，你怎么报告？",
+      "prompt_pinyin": "Jīqì huài le, nǐ zěnme bàogào?",
+      "prompt_meaning": "Mesin rusak. Bagaimana kamu melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "机器坏了",
+          "normalized": "机器坏了",
+          "note": "Mesinnya rusak."
+        }
+      ],
+      "hint": "Gunakan 机器坏了。",
+      "pattern_ids": [
+        "p_machine_symptom"
+      ],
+      "chunk_ids": [
+        "machine_broken"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Sampaikan kondisi yang diketahui, bukan dugaan penyebab kerusakan.",
+      "feedback_incorrect": "Coba: 机器坏了。"
+    },
+    {
+      "id": "d_machine_help_1",
+      "prompt_hanzi": "你需要别人的帮助，怎么说？",
+      "prompt_pinyin": "Nǐ xūyào biérén de bāngzhù, zěnme shuō?",
+      "prompt_meaning": "Kamu membutuhkan bantuan orang lain. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我需要帮助",
+          "normalized": "我需要帮助",
+          "note": "Saya membutuhkan bantuan."
+        },
+        {
+          "text": "请帮助我",
+          "normalized": "请帮助我",
+          "note": "Tolong bantu saya."
+        }
+      ],
+      "hint": "Nyatakan kebutuhan dengan 我需要帮助。",
+      "pattern_ids": [
+        "p_machine_help"
+      ],
+      "chunk_ids": [
+        "machine_need_help"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Permintaan bantuan disampaikan dengan jelas.",
+      "feedback_incorrect": "Gunakan 我需要帮助。"
+    },
+    {
+      "id": "d_machine_report_1",
+      "prompt_hanzi": "你要请别人告诉经理，怎么说？",
+      "prompt_pinyin": "Nǐ yào qǐng biérén gàosu jīnglǐ, zěnme shuō?",
+      "prompt_meaning": "Kamu ingin meminta orang lain memberi tahu manajer. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请告诉经理",
+          "normalized": "请告诉经理",
+          "note": "Tolong beri tahu manajer."
+        }
+      ],
+      "hint": "Gunakan 请告诉经理。",
+      "pattern_ids": [
+        "p_machine_help"
+      ],
+      "chunk_ids": [
+        "machine_report_manager"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Pastikan laporan diteruskan melalui jalur kerja yang benar.",
+      "feedback_incorrect": "Coba: 请告诉经理。"
+    },
+    {
+      "id": "d_machine_no_repair_1",
+      "prompt_hanzi": "为了安全，你要提醒同事不要自己修理，怎么说？",
+      "prompt_pinyin": "Wèile ānquán, nǐ yào tíxǐng tóngshì bú yào zìjǐ xiūlǐ, zěnme shuō?",
+      "prompt_meaning": "Demi keselamatan, kamu perlu mengingatkan rekan agar tidak memperbaiki sendiri. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请不要自己修理",
+          "normalized": "请不要自己修理",
+          "note": "Tolong jangan memperbaikinya sendiri."
+        }
+      ],
+      "hint": "Gunakan 请不要自己修理。",
+      "pattern_ids": [
+        "p_machine_help"
+      ],
+      "chunk_ids": [
+        "machine_no_self_repair"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Perbaikan hanya boleh dilakukan personel yang terlatih dan berwenang sesuai prosedur lokasi.",
+      "feedback_incorrect": "Gunakan 请不要自己修理。"
+    },
+    {
+      "id": "d_machine_symptom_choice_1",
+      "prompt_hanzi": "你只听到机器声音不正常，还不知道原因。你应该怎么报告？",
+      "prompt_pinyin": "Nǐ zhǐ tīngdào jīqì shēngyīn bù zhèngcháng, hái bù zhīdào yuányīn. Nǐ yīnggāi zěnme bàogào?",
+      "prompt_meaning": "Kamu hanya mendengar suara mesin tidak normal dan belum tahu penyebabnya. Bagaimana seharusnya melapor?",
+      "expected_answers": [
+        {
+          "text": "机器的声音不正常",
+          "normalized": "机器的声音不正常",
+          "note": "Suara mesin tidak normal."
+        }
+      ],
+      "hint": "Laporkan apa yang kamu dengar, jangan mengarang penyebab.",
+      "pattern_ids": [
+        "p_machine_symptom"
+      ],
+      "chunk_ids": [
+        "machine_sound_abnormal"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Tepat. Laporan gejala harus dibedakan dari diagnosis teknis.",
+      "feedback_incorrect": "Sampaikan gejala yang diketahui: 机器的声音不正常。"
     }
   ]
 }
