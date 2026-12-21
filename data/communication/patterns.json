@@ -4134,6 +4134,109 @@
       "prerequisites": [
         "p_risk_explain_impact"
       ]
+    },
+    {
+      "id": "p_incident_neutral_accounts",
+      "title": "Mengumpulkan keterangan secara netral",
+      "function": "Meminta kedua pihak menjelaskan keterangan masing-masing tanpa menyalahkan atau langsung memilih satu versi.",
+      "formula": "请双方分别说明情况；先听双方的说法。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请双方分别说明情况。",
+          "pinyin": "Qǐng shuāngfāng fēnbié shuōmíng qíngkuàng.",
+          "meaning": "Mohon kedua pihak menjelaskan situasi masing-masing."
+        },
+        {
+          "hanzi": "先听双方的说法。",
+          "pinyin": "Xiān tīng shuāngfāng de shuōfǎ.",
+          "meaning": "Dengarkan keterangan kedua pihak terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Keterangan yang berbeda belum membuktikan siapa yang salah.",
+        "Gunakan pertanyaan netral; jangan mengubah dugaan menjadi fakta."
+      ],
+      "chunk_ids": [
+        "incident_hear_both",
+        "incident_separate_accounts"
+      ],
+      "drill_ids": [
+        "d_incident_accounts_1",
+        "d_incident_accounts_2"
+      ],
+      "difficulty": 7,
+      "prerequisites": []
+    },
+    {
+      "id": "p_incident_verify_facts",
+      "title": "Memisahkan fakta dan informasi yang belum terverifikasi",
+      "function": "Menyatakan status informasi saat ini, membedakan fakta terkonfirmasi dari keterangan yang masih perlu diperiksa, dan meminta verifikasi.",
+      "formula": "目前还没有确认事实；我们先核实相关信息。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前还没有确认事实。",
+          "pinyin": "Mùqián hái méiyǒu quèrèn shìshí.",
+          "meaning": "Saat ini fakta-faktanya belum dikonfirmasi."
+        },
+        {
+          "hanzi": "我们先核实相关信息。",
+          "pinyin": "Wǒmen xiān héshí xiāngguān xìnxī.",
+          "meaning": "Mari kita verifikasi informasi yang terkait terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut versi salah satu pihak sebagai fakta sebelum diverifikasi.",
+        "Catat hal yang diketahui dan yang belum diketahui secara terpisah."
+      ],
+      "chunk_ids": [
+        "incident_fact_status",
+        "incident_verify_information"
+      ],
+      "drill_ids": [
+        "d_incident_facts_1",
+        "d_incident_verify_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_incident_neutral_accounts"
+      ]
+    },
+    {
+      "id": "p_incident_unified_update",
+      "title": "Menyampaikan pembaruan yang konsisten",
+      "function": "Menyusun pemberitahuan netral berdasarkan informasi terverifikasi dan memastikan penanggung jawab komunikasi tindak lanjut.",
+      "formula": "请统一说明已经确认的情况；请确认负责人。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请统一说明已经确认的情况。",
+          "pinyin": "Qǐng tǒngyī shuōmíng yǐjīng quèrèn de qíngkuàng.",
+          "meaning": "Mohon sampaikan secara konsisten situasi yang sudah dikonfirmasi."
+        },
+        {
+          "hanzi": "请确认负责人。",
+          "pinyin": "Qǐng quèrèn fùzérén.",
+          "meaning": "Mohon pastikan siapa penanggung jawabnya."
+        }
+      ],
+      "common_mistakes": [
+        "Pembaruan bersama tidak boleh menghapus perbedaan fakta yang belum selesai diperiksa.",
+        "Jangan menyampaikan perkiraan sebagai keputusan atau hasil final."
+      ],
+      "chunk_ids": [
+        "incident_unified_update",
+        "incident_confirm_owner"
+      ],
+      "drill_ids": [
+        "d_incident_update_1",
+        "d_incident_owner_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_incident_verify_facts"
+      ]
     }
   ]
 }
