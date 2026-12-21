@@ -278,6 +278,46 @@
           "c_machine_problem_basic"
         ]
       }
+    },
+    {
+      "stage_id": "starter_08",
+      "title": "Melaporkan progres kerja dan serah-terima antarshift",
+      "objective": "Melaporkan pekerjaan yang sedang berlangsung atau sudah selesai, menyatakan pekerjaan yang belum selesai, menanyakan jumlah produksi, mencatat hasil, dan meneruskan informasi penting kepada rekan shift berikutnya.",
+      "order": 8,
+      "chunk_ids": [
+        "progress_in_progress",
+        "progress_completed",
+        "progress_not_completed",
+        "progress_quantity",
+        "progress_record_result",
+        "handover_next_shift"
+      ],
+      "pattern_ids": [
+        "p_work_progress",
+        "p_work_quantity",
+        "p_work_handover"
+      ],
+      "drill_ids": [
+        "d_progress_in_progress_1",
+        "d_progress_completed_1",
+        "d_progress_not_completed_1",
+        "d_progress_quantity_1",
+        "d_progress_record_1",
+        "d_handover_next_shift_1"
+      ],
+      "conversation_ids": [
+        "c_shift_handover_basic"
+      ],
+      "prerequisites": [
+        "starter_07"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_shift_handover_basic"
+        ]
+      }
     }
   ]
 }
