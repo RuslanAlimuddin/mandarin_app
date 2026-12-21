@@ -3440,6 +3440,150 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Contoh angka hanya untuk latihan. Cocokkan jumlah fisik dengan pesanan, surat jalan, dan prosedur penerimaan perusahaan; catat selisih serta bukti yang diperlukan. Kekurangan atau kelebihan harus dilaporkan kepada pihak berwenang. Jangan otomatis menyetujui penggunaan, pengembalian, atau penggantian barang sebelum pemeriksaan dan persetujuan sesuai prosedur."
+    },
+    {
+      "id": "c_supplier_damaged_goods",
+      "situation_id": "supplier_damaged_goods",
+      "title": "Melaporkan kerusakan barang kepada pemasok",
+      "objective": "Melaporkan kerusakan kemasan atau barang, menunjukkan foto, meminta pemeriksaan dan konfirmasi penanganan, serta menahan penggunaan barang yang belum dinyatakan layak.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pemasok"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penerima barang"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "货收到了吗？",
+          "pinyin": "Huò shōudào le ma?",
+          "meaning": "Apakah barang sudah diterima?",
+          "audio_text": "货收到了吗",
+          "response_input": {
+            "instruction": "Jawab bahwa barang sudah diterima, tetapi kemasannya rusak.",
+            "placeholder": "Contoh：收到了。箱子坏了。",
+            "hints": [
+              "收到了。箱子坏了。"
+            ],
+            "feedback_incorrect": "Sampaikan penerimaan dan kondisi kemasan: 收到了。箱子坏了。",
+            "accepted_answers": [
+              {
+                "hanzi": "收到了。箱子坏了。",
+                "pinyin": "Shōudào le. Xiāngzi huài le.",
+                "meaning": "Sudah diterima. Kardusnya rusak.",
+                "followup": {
+                  "hanzi": "里面的东西也坏了吗？",
+                  "pinyin": "Lǐmiàn de dōngxi yě huài le ma?",
+                  "meaning": "Apakah barang di dalamnya juga rusak?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "里面的东西也坏了吗？",
+          "pinyin": "Lǐmiàn de dōngxi yě huài le ma?",
+          "meaning": "Apakah barang di dalamnya juga rusak?",
+          "audio_text": "里面的东西也坏了吗",
+          "response_input": {
+            "instruction": "Laporkan bahwa barang di dalam juga rusak dan kamu sudah mengambil foto.",
+            "placeholder": "Contoh：里面的东西坏了。我已经拍照了。",
+            "hints": [
+              "里面的东西坏了。我已经拍照了。"
+            ],
+            "feedback_incorrect": "Jelaskan kondisi barang dan dokumentasi: 里面的东西坏了。我已经拍照了。",
+            "accepted_answers": [
+              {
+                "hanzi": "里面的东西坏了。我已经拍照了。",
+                "pinyin": "Lǐmiàn de dōngxi huài le. Wǒ yǐjīng pāizhào le.",
+                "meaning": "Barang di dalamnya rusak. Saya sudah mengambil foto.",
+                "followup": {
+                  "hanzi": "请把照片发给我。",
+                  "pinyin": "Qǐng bǎ zhàopiàn fā gěi wǒ.",
+                  "meaning": "Tolong kirimkan foto kepada saya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请把照片发给我。",
+          "pinyin": "Qǐng bǎ zhàopiàn fā gěi wǒ.",
+          "meaning": "Tolong kirimkan foto kepada saya.",
+          "audio_text": "请把照片发给我",
+          "response_input": {
+            "instruction": "Minta pemasok melihat foto dan mengonfirmasi cara penanganan.",
+            "placeholder": "Contoh：请看照片。请确认怎么处理。",
+            "hints": [
+              "请看照片。请确认怎么处理。"
+            ],
+            "feedback_incorrect": "Minta pemeriksaan bukti dan konfirmasi: 请看照片。请确认怎么处理。",
+            "accepted_answers": [
+              {
+                "hanzi": "请看照片。请确认怎么处理。",
+                "pinyin": "Qǐng kàn zhàopiàn. Qǐng quèrèn zěnme bàn.",
+                "meaning": "Silakan lihat fotonya. Tolong konfirmasikan bagaimana menanganinya.",
+                "followup": {
+                  "hanzi": "好的，我会检查。",
+                  "pinyin": "Hǎo de, wǒ huì jiǎnchá.",
+                  "meaning": "Baik, saya akan memeriksanya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我会检查。",
+          "pinyin": "Hǎo de, wǒ huì jiǎnchá.",
+          "meaning": "Baik, saya akan memeriksanya.",
+          "audio_text": "好的我会检查",
+          "response_input": {
+            "instruction": "Tegaskan bahwa barang belum dapat digunakan sampai ada pemeriksaan dan keputusan resmi.",
+            "placeholder": "Contoh：这个东西不能使用。",
+            "hints": [
+              "这个东西不能使用。"
+            ],
+            "feedback_incorrect": "Sampaikan pembatasan penggunaan: 这个东西不能使用。",
+            "accepted_answers": [
+              {
+                "hanzi": "这个东西不能使用。",
+                "pinyin": "Zhège dōngxi bù néng shǐyòng.",
+                "meaning": "Barang ini tidak dapat digunakan.",
+                "followup": {
+                  "hanzi": "好的，我们确认后告诉你。",
+                  "pinyin": "Hǎo de, wǒmen quèrèn hòu gàosu nǐ.",
+                  "meaning": "Baik, setelah kami mengonfirmasi, kami akan memberi tahu kamu."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_damage_describe",
+        "p_damage_document",
+        "p_damage_request_action"
+      ],
+      "chunk_ids": [
+        "damage_report_box",
+        "damage_report_goods",
+        "damage_photo_evidence",
+        "damage_request_review",
+        "damage_ask_disposition",
+        "damage_confirm_hold"
+      ],
+      "estimated_duration": 9,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Laporkan kondisi yang benar-benar terlihat; jangan menebak penyebab atau pihak yang bertanggung jawab. Dokumentasikan kemasan dan barang sesuai aturan perusahaan. Foto merupakan bukti pendukung, bukan pengganti pemeriksaan fisik. Pisahkan atau tahan barang yang rusak sesuai prosedur penerimaan dan jangan gunakan atau perbaiki sebelum petugas berwenang menyatakan langkah berikutnya."
     }
   ]
 }
