@@ -1164,7 +1164,7 @@
       "id": "c_order_food",
       "situation_id": "food",
       "title": "Memesan makanan sederhana",
-      "objective": "Menyatakan makanan yang ingin dimakan dan merespons penjual dalam percakapan singkat.",
+      "objective": "Memesan makanan, menyebutkan pilihan tambahan atau menolak dengan sopan, lalu menutup percakapan dengan wajar.",
       "roles": [
         {
           "id": "A",
@@ -1252,10 +1252,61 @@
         },
         {
           "speaker": "A",
-          "hanzi": "好的，请慢用！",
-          "pinyin": "Hǎo de, qǐng màn yòng!",
-          "meaning": "Baik, silakan dinikmati!",
-          "audio_text": "好的，请慢用",
+          "hanzi": "好的。还要别的吗？",
+          "pinyin": "Hǎo de. Hái yào bié de ma?",
+          "meaning": "Baik. Apakah ingin yang lain juga?",
+          "audio_text": "好的，还要别的吗",
+          "response_options": [
+            {
+              "hanzi": "不用了，谢谢。",
+              "pinyin": "Bú yòng le, xièxie.",
+              "meaning": "Tidak, terima kasih."
+            },
+            {
+              "hanzi": "还要饺子。",
+              "pinyin": "Hái yào jiǎozi.",
+              "meaning": "Saya juga ingin pangsit."
+            }
+          ],
+          "response_by_previous_answer": {
+            "我想吃米饭": {
+              "hanzi": "好的，米饭。还要别的吗？",
+              "pinyin": "Hǎo de, mǐfàn. Hái yào bié de ma?",
+              "meaning": "Baik, nasi. Apakah ingin yang lain juga?",
+              "audio_text": "好的，米饭。还要别的吗"
+            },
+            "我想吃面包": {
+              "hanzi": "好的，面包。还要别的吗？",
+              "pinyin": "Hǎo de, miànbāo. Hái yào bié de ma?",
+              "meaning": "Baik, roti. Apakah ingin yang lain juga?",
+              "audio_text": "好的，面包。还要别的吗"
+            },
+            "我想吃苹果": {
+              "hanzi": "好的，苹果。还要别的吗？",
+              "pinyin": "Hǎo de, píngguǒ. Hái yào bié de ma?",
+              "meaning": "Baik, apel. Apakah ingin yang lain juga?",
+              "audio_text": "好的，苹果。还要别的吗"
+            },
+            "我想吃面条": {
+              "hanzi": "好的，面条。还要别的吗？",
+              "pinyin": "Hǎo de, miàntiáo. Hái yào bié de ma?",
+              "meaning": "Baik, mi. Apakah ingin yang lain juga?",
+              "audio_text": "好的，面条。还要别的吗"
+            },
+            "我想吃饺子": {
+              "hanzi": "好的，饺子。还要别的吗？",
+              "pinyin": "Hǎo de, jiǎozi. Hái yào bié de ma?",
+              "meaning": "Baik, pangsit. Apakah ingin yang lain juga?",
+              "audio_text": "好的，饺子。还要别的吗"
+            }
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，请稍等！",
+          "pinyin": "Hǎo de, qǐng shāo děng!",
+          "meaning": "Baik, silakan tunggu sebentar!",
+          "audio_text": "好的，请稍等",
           "response_options": [
             {
               "hanzi": "谢谢！",
@@ -1264,37 +1315,33 @@
             }
           ],
           "response_by_previous_answer": {
-            "我想吃米饭": {
-              "hanzi": "好的，米饭，请稍等！",
-              "pinyin": "Hǎo de, mǐfàn, qǐng shāo děng!",
-              "meaning": "Baik, nasi. Silakan tunggu sebentar.",
-              "audio_text": "好的，米饭，请稍等"
+            "不用了谢谢": {
+              "hanzi": "好的，请稍等！",
+              "pinyin": "Hǎo de, qǐng shāo děng!",
+              "meaning": "Baik, silakan tunggu sebentar!",
+              "audio_text": "好的，请稍等"
             },
-            "我想吃面包": {
-              "hanzi": "好的，面包，请稍等！",
-              "pinyin": "Hǎo de, miànbāo, qǐng shāo děng!",
-              "meaning": "Baik, roti. Silakan tunggu sebentar.",
-              "audio_text": "好的，面包，请稍等"
-            },
-            "我想吃苹果": {
-              "hanzi": "好的，苹果，请稍等！",
-              "pinyin": "Hǎo de, píngguǒ, qǐng shāo děng!",
-              "meaning": "Baik, apel. Silakan tunggu sebentar.",
-              "audio_text": "好的，苹果，请稍等"
-            },
-            "我想吃面条": {
-              "hanzi": "好的，面条，请稍等！",
-              "pinyin": "Hǎo de, miàntiáo, qǐng shāo děng!",
-              "meaning": "Baik, mi. Silakan tunggu sebentar.",
-              "audio_text": "好的，面条，请稍等"
-            },
-            "我想吃饺子": {
-              "hanzi": "好的，饺子，请稍等！",
-              "pinyin": "Hǎo de, jiǎozi, qǐng shāo děng!",
-              "meaning": "Baik, pangsit. Silakan tunggu sebentar.",
-              "audio_text": "好的，饺子，请稍等"
+            "还要饺子": {
+              "hanzi": "好的，再来一份饺子，请稍等！",
+              "pinyin": "Hǎo de, zài lái yí fèn jiǎozi, qǐng shāo děng!",
+              "meaning": "Baik, tambah satu porsi pangsit. Silakan tunggu sebentar!",
+              "audio_text": "好的，再来一份饺子，请稍等"
             }
           }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "meaning": "Sama-sama!",
+          "audio_text": "不客气",
+          "response_options": [
+            {
+              "hanzi": "再见！",
+              "pinyin": "Zàijiàn!",
+              "meaning": "Sampai jumpa!"
+            }
+          ]
         }
       ],
       "support_level": 1,
@@ -1304,9 +1351,9 @@
       "chunk_ids": [
         "want_food"
       ],
-      "estimated_duration": 2,
-      "completion_revision": 1,
-      "session_revision": 1
+      "estimated_duration": 4,
+      "completion_revision": 2,
+      "session_revision": 2
     }
   ]
 }
