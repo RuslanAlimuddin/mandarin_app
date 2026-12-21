@@ -463,3 +463,26 @@ const resourceWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words
 for (const term of ['资源','人员','设备','不足','影响','比较','工作','建议','安排','经理','确认','通知','部门']) assert.ok(resourceWords.some(word => word.id === term), 'starter_25 dictionary term missing: ' + term);
 assert.ok(resourceConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 25 conversation lines need pinyin');
 console.log('PASS: starter_25 competing resource needs, impact-based priority, approval, and notification.');
+
+const planChangeStage = stage('starter_26');
+assert.ok(planChangeStage && planChangeStage.prerequisites.includes('starter_25'), 'starter_26 must follow resource coordination');
+assert.equal(planChangeStage.pattern_ids.length, 3);
+assert.equal(planChangeStage.chunk_ids.length, 6);
+assert.equal(planChangeStage.drill_ids.length, 6);
+assert.equal(planChangeStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(planChangeStage.completion_criteria.required_conversation_ids.includes('c_operational_plan_change'));
+const planChangeConversation = maps.conversations.get('c_operational_plan_change');
+assert.equal(planChangeConversation.turns.length, 5);
+assert.ok(planChangeConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('调整后的工作顺序')));
+assert.ok(planChangeConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('先完成设备检查') && x.hanzi.includes('再开始生产')));
+assert.ok(planChangeConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('通知各部门')));
+assert.ok(planChangeConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('确认的计划执行')));
+assert.ok(planChangeConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('确认开始时间')));
+assert.ok(/pihak yang berwenang|SOP lokasi kerja|jangan melewati pemeriksaan/i.test(planChangeConversation.safety_note));
+for (const id of planChangeStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_26 chunk missing: ' + id);
+for (const id of planChangeStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_26 pattern missing: ' + id);
+for (const id of planChangeStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_26 drill missing: ' + id);
+const planChangeWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['计划','变化','生产','调整','确认','顺序','工作','完成','设备','检查','开始','目前','安排','可能','影响','部门','通知','按照','执行','时间']) assert.ok(planChangeWords.some(word => word.id === term), 'starter_26 dictionary term missing: ' + term);
+assert.ok(planChangeConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+console.log('PASS: starter_26 operational plan changes, revised sequence, confirmed execution, and cross-department notification.');
