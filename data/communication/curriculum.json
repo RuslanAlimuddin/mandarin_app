@@ -240,6 +240,44 @@
           "c_workplace_safety_basic"
         ]
       }
+    },
+    {
+      "stage_id": "starter_07",
+      "title": "Melaporkan gejala mesin dan meminta bantuan teknis",
+      "objective": "Menjelaskan gejala mesin yang terlihat atau terdengar, menyatakan bahwa mesin rusak atau bunyinya tidak normal, meminta bantuan, dan meneruskan laporan tanpa mendiagnosis atau mencoba memperbaiki mesin sendiri.",
+      "order": 7,
+      "chunk_ids": [
+        "machine_sound_abnormal",
+        "machine_broken",
+        "machine_need_help",
+        "machine_report_manager",
+        "machine_no_self_repair"
+      ],
+      "pattern_ids": [
+        "p_machine_symptom",
+        "p_machine_help"
+      ],
+      "drill_ids": [
+        "d_machine_sound_1",
+        "d_machine_broken_1",
+        "d_machine_help_1",
+        "d_machine_report_1",
+        "d_machine_no_repair_1",
+        "d_machine_symptom_choice_1"
+      ],
+      "conversation_ids": [
+        "c_machine_problem_basic"
+      ],
+      "prerequisites": [
+        "starter_06"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_machine_problem_basic"
+        ]
+      }
     }
   ]
 }
