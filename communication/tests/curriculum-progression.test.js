@@ -137,3 +137,24 @@ assert.ok(changeConversation.turns[2].response_input.accepted_answers.some(x => 
 assert.ok(changeConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('请告诉我现在怎么办')), 'learner must request next-step direction');
 assert.ok(changeConversation.safety_note && /SOP|prosedur keselamatan/i.test(changeConversation.safety_note), 'condition changes must defer to site safety procedures');
 console.log('PASS: starter_10 observed changes, operational impact, unknown causes, and safe escalation.');
+
+
+const delayStage = stage('starter_11');
+assert.ok(delayStage && delayStage.prerequisites.includes('starter_10'), 'starter_11 must follow condition-change reporting');
+assert.equal(delayStage.pattern_ids.length, 3);
+assert.equal(delayStage.chunk_ids.length, 6);
+assert.equal(delayStage.drill_ids.length, 6);
+assert.equal(delayStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(delayStage.completion_criteria.required_conversation_ids.includes('c_work_delay_reporting'));
+const delayConversation = maps.conversations.get('c_work_delay_reporting');
+assert.equal(delayConversation.turns.length, 4, 'delay reporting must be a multi-turn dialogue');
+assert.ok(delayConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('还没完成')), 'learner must report unfinished work honestly');
+assert.ok(delayConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('因为') && x.hanzi.includes('所以')), 'learner must explain a factual reason');
+assert.ok(delayConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('预计明天')) &&
+  delayConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('不知道需要多少时间')), 'learner must estimate only when justified or state uncertainty');
+assert.ok(delayConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('请问明天可以完成吗')), 'learner must request approval for a revised deadline');
+assert.ok(delayConversation.safety_note && /disetujui|SOP/i.test(delayConversation.safety_note), 'new deadlines and safety procedures must be respected');
+for (const id of delayStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_11 chunk missing: ' + id);
+for (const id of delayStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_11 pattern missing: ' + id);
+for (const id of delayStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_11 drill missing: ' + id);
+console.log('PASS: starter_11 honest delay reporting, factual reasons, grounded estimates, uncertainty, and deadline approval.');
