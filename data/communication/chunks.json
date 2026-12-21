@@ -2307,6 +2307,132 @@
         "konfirmasi",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "damage_report_box",
+      "situation_id": "supplier_damaged_goods",
+      "function": "melaporkan kemasan luar yang rusak",
+      "hanzi": "箱子坏了。",
+      "pinyin": "Xiāngzi huài le.",
+      "meaning": "Kardusnya rusak.",
+      "context": "Laporkan kondisi kemasan yang terlihat saat penerimaan. Jangan menyimpulkan penyebab kerusakan tanpa bukti.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_damage_describe"
+      ],
+      "audio_text": "箱子坏了",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "kerusakan",
+        "kemasan"
+      ]
+    },
+    {
+      "id": "damage_report_goods",
+      "situation_id": "supplier_damaged_goods",
+      "function": "melaporkan barang di dalam kemasan yang rusak",
+      "hanzi": "里面的东西坏了。",
+      "pinyin": "Lǐmiàn de dōngxi huài le.",
+      "meaning": "Barang di dalamnya rusak.",
+      "context": "Gunakan hanya jika kondisi barang di dalam memang sudah diperiksa dan kerusakan terlihat.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_damage_describe"
+      ],
+      "audio_text": "里面的东西坏了",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "kerusakan",
+        "barang"
+      ]
+    },
+    {
+      "id": "damage_photo_evidence",
+      "situation_id": "supplier_damaged_goods",
+      "function": "menyatakan foto bukti kerusakan sudah diambil",
+      "hanzi": "我已经拍照了。",
+      "pinyin": "Wǒ yǐjīng pāizhào le.",
+      "meaning": "Saya sudah mengambil foto.",
+      "context": "Foto kondisi kemasan dan barang sesuai kebutuhan serta aturan dokumentasi perusahaan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_damage_document"
+      ],
+      "audio_text": "我已经拍照了",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "foto",
+        "bukti"
+      ]
+    },
+    {
+      "id": "damage_request_review",
+      "situation_id": "supplier_damaged_goods",
+      "function": "meminta pemasok melihat bukti foto",
+      "hanzi": "请看照片。",
+      "pinyin": "Qǐng kàn zhàopiàn.",
+      "meaning": "Silakan lihat fotonya.",
+      "context": "Foto adalah bukti pendukung awal; pemasok atau petugas berwenang tetap perlu memeriksa sesuai prosedur.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_damage_document"
+      ],
+      "audio_text": "请看照片",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "foto",
+        "pemeriksaan"
+      ]
+    },
+    {
+      "id": "damage_ask_disposition",
+      "situation_id": "supplier_damaged_goods",
+      "function": "meminta konfirmasi cara penanganan kerusakan",
+      "hanzi": "请确认怎么处理。",
+      "pinyin": "Qǐng quèrèn zěnme bàn.",
+      "meaning": "Tolong konfirmasikan bagaimana menanganinya.",
+      "context": "Minta keputusan resmi mengenai pemeriksaan, perbaikan, penggantian, atau langkah lain sesuai kontrak dan prosedur perusahaan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_damage_request_action"
+      ],
+      "audio_text": "请确认怎么处理",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "konfirmasi",
+        "tindak lanjut"
+      ]
+    },
+    {
+      "id": "damage_confirm_hold",
+      "situation_id": "supplier_damaged_goods",
+      "function": "menyatakan barang yang rusak belum dapat digunakan",
+      "hanzi": "这个东西不能使用。",
+      "pinyin": "Zhège dōngxi bù néng shǐyòng.",
+      "meaning": "Barang ini tidak dapat digunakan.",
+      "context": "Pisahkan atau tahan barang sesuai prosedur perusahaan sampai petugas berwenang menyatakan statusnya. Jangan melakukan perbaikan sendiri tanpa izin.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_damage_request_action"
+      ],
+      "audio_text": "这个东西不能使用",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "karantina barang",
+        "keselamatan"
+      ]
     }
   ]
 }
