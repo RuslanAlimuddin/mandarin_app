@@ -760,6 +760,46 @@
           "c_supplier_delivery_document"
         ]
       }
+    },
+    {
+      "stage_id": "starter_20",
+      "title": "Memeriksa faktur dan mengonfirmasi pembayaran",
+      "objective": "Mengonfirmasi faktur diterima, memeriksa kesesuaian nominal dengan dokumen dan persetujuan resmi, melaporkan nominal yang tidak sesuai, serta menyampaikan status dan jadwal pembayaran tanpa menjanjikan hal yang belum disetujui.",
+      "order": 20,
+      "chunk_ids": [
+        "invoice_request",
+        "invoice_not_received",
+        "invoice_received",
+        "invoice_amount_check",
+        "invoice_amount_mismatch",
+        "payment_schedule_pending"
+      ],
+      "pattern_ids": [
+        "p_invoice_request_status",
+        "p_invoice_amount_review",
+        "p_payment_schedule_status"
+      ],
+      "drill_ids": [
+        "d_invoice_request_1",
+        "d_invoice_status_1",
+        "d_invoice_received_1",
+        "d_invoice_amount_1",
+        "d_invoice_mismatch_1",
+        "d_payment_schedule_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_invoice_payment"
+      ],
+      "prerequisites": [
+        "starter_19"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_invoice_payment"
+        ]
+      }
     }
   ]
 }
