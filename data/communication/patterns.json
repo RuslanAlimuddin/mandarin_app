@@ -3502,6 +3502,111 @@
         "p_performance_gap",
         "p_meeting_prioritize_risk"
       ]
+    },
+    {
+      "id": "p_crossdept_clarify",
+      "title": "Mengklarifikasi perbedaan informasi antarbagian",
+      "function": "Menyampaikan bahwa informasi dari beberapa bagian belum sama dan meminta verifikasi bersama.",
+      "formula": "我们收到的信息不一样；请先确认情况。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们收到的信息不一样。",
+          "pinyin": "Wǒmen shōudào de xìnxī bù yíyàng.",
+          "meaning": "Informasi yang kami terima tidak sama."
+        },
+        {
+          "hanzi": "请先确认情况。",
+          "pinyin": "Qǐng xiān quèrèn qíngkuàng.",
+          "meaning": "Tolong pastikan situasinya terlebih dahulu。"
+        }
+      ],
+      "common_mistakes": [
+        "Jelaskan perbedaan informasi secara netral; jangan langsung menyalahkan bagian tertentu.",
+        "Pastikan informasi berasal dari periode dan catatan yang sebanding."
+      ],
+      "chunk_ids": [
+        "crossdept_info_diff",
+        "crossdept_verify"
+      ],
+      "drill_ids": [
+        "d_crossdept_info_1",
+        "d_crossdept_verify_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_performance_target_actual"
+      ]
+    },
+    {
+      "id": "p_crossdept_responsibility",
+      "title": "Menentukan bagian yang bertanggung jawab dan menghubungi pihak terkait",
+      "function": "Menanyakan bagian penanggung jawab dan mengoordinasikan pemeriksaan informasi kepada pihak terkait.",
+      "formula": "这件事由哪个部门负责？；我会联系……确认。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "这件事由哪个部门负责？",
+          "pinyin": "Zhè jiàn shì yóu nǎ ge bùmén fùzé?",
+          "meaning": "Bagian mana yang bertanggung jawab atas hal ini?"
+        },
+        {
+          "hanzi": "我会联系仓库和采购部门确认。",
+          "pinyin": "Wǒ huì liánxì cāngkù hé cǎigòu bùmén quèrèn.",
+          "meaning": "Saya akan menghubungi bagian gudang dan pembelian untuk memastikan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap diri sendiri sebagai pemilik keputusan hanya karena menghubungi bagian lain.",
+        "Pastikan siapa yang berwenang menetapkan tindakan."
+      ],
+      "chunk_ids": [
+        "crossdept_owner",
+        "crossdept_contact"
+      ],
+      "drill_ids": [
+        "d_crossdept_owner_1",
+        "d_crossdept_contact_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_crossdept_clarify"
+      ]
+    },
+    {
+      "id": "p_crossdept_coordinate",
+      "title": "Menyepakati langkah bersama dan pembaruan tindak lanjut",
+      "function": "Mengusulkan urutan koordinasi dan meminta tiap bagian menyampaikan waktu serta hasil pemeriksaan.",
+      "formula": "我们先……，再一起……；请告诉我……",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们先确认问题，再一起安排处理。",
+          "pinyin": "Wǒmen xiān quèrèn wèntí, zài yìqǐ ānpái chǔlǐ.",
+          "meaning": "Kita pastikan masalahnya terlebih dahulu, lalu bersama-sama mengatur penanganannya."
+        },
+        {
+          "hanzi": "请告诉我预计完成时间。",
+          "pinyin": "Qǐng gàosu wǒ yùjì wánchéng shíjiān.",
+          "meaning": "Tolong beri tahu saya perkiraan waktu penyelesaiannya."
+        }
+      ],
+      "common_mistakes": [
+        "Bedakan rencana koordinasi dari keputusan yang sudah disetujui.",
+        "Waktu penyelesaian harus berupa perkiraan yang dikonfirmasi bagian terkait."
+      ],
+      "chunk_ids": [
+        "crossdept_joint_plan",
+        "crossdept_timeline"
+      ],
+      "drill_ids": [
+        "d_crossdept_plan_1",
+        "d_crossdept_timeline_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_crossdept_responsibility"
+      ]
     }
   ]
 }
