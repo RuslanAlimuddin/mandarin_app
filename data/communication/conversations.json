@@ -1814,6 +1814,166 @@
       "estimated_duration": 5,
       "completion_revision": 1,
       "session_revision": 1
+    },
+    {
+      "id": "c_shift_handover_basic",
+      "situation_id": "work_handover",
+      "title": "Melaporkan progres dan serah-terima pekerjaan",
+      "objective": "Menyampaikan status pekerjaan, memastikan hasil dicatat, dan meneruskan informasi kepada rekan shift berikutnya.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Rekan shift berikutnya atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "今天的工作怎么样？",
+          "pinyin": "Jīntiān de gōngzuò zěnmeyàng?",
+          "meaning": "Bagaimana pekerjaan hari ini?",
+          "audio_text": "今天的工作怎么样",
+          "response_input": {
+            "instruction": "Sampaikan status pekerjaan yang benar. Pilih apakah masih berlangsung, sudah selesai, atau belum selesai.",
+            "placeholder": "Contoh: 我正在检查机器。 / 今天的工作已经完成了。 / 机器检查还没有完成。",
+            "hints": [
+              "Masih berlangsung: 我正在检查机器。",
+              "Sudah selesai: 今天的工作已经完成了。",
+              "Belum selesai: 机器检查还没有完成。"
+            ],
+            "feedback_incorrect": "Pilih ungkapan yang sesuai dengan keadaan sebenarnya: 我正在检查机器 / 今天的工作已经完成了 / 机器检查还没有完成。",
+            "accepted_answers": [
+              {
+                "hanzi": "我正在检查机器。",
+                "pinyin": "Wǒ zhèngzài jiǎnchá jīqì.",
+                "meaning": "Saya sedang memeriksa mesin.",
+                "followup": {
+                  "hanzi": "好的，检查结果记录了吗？",
+                  "pinyin": "Hǎo de, jiǎnchá jiéguǒ jìlù le ma?",
+                  "meaning": "Baik, hasil pemeriksaan sudah dicatat?"
+                }
+              },
+              {
+                "hanzi": "今天的工作已经完成了。",
+                "pinyin": "Jīntiān de gōngzuò yǐjīng wánchéng le.",
+                "meaning": "Pekerjaan hari ini sudah selesai.",
+                "followup": {
+                  "hanzi": "好的，结果记录了吗？",
+                  "pinyin": "Hǎo de, jiéguǒ jìlù le ma?",
+                  "meaning": "Baik, hasilnya sudah dicatat?"
+                }
+              },
+              {
+                "hanzi": "机器检查还没有完成。",
+                "pinyin": "Jīqì jiǎnchá hái méiyǒu wánchéng.",
+                "meaning": "Pemeriksaan mesin belum selesai.",
+                "followup": {
+                  "hanzi": "知道了，请告诉下一班的同事。",
+                  "pinyin": "Zhīdào le, qǐng gàosu xià yī bān de tóngshì.",
+                  "meaning": "Mengerti, tolong beri tahu rekan shift berikutnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "检查结果记录了吗？",
+          "pinyin": "Jiǎnchá jiéguǒ jìlù le ma?",
+          "meaning": "Hasil pemeriksaan sudah dicatat?",
+          "audio_text": "检查结果记录了吗",
+          "response_input": {
+            "instruction": "Jawab sesuai keadaan pencatatan. Jangan menyatakan sudah jika belum dicatat.",
+            "placeholder": "Contoh: 我已经记录了结果。 / 还没有。",
+            "hints": [
+              "Sudah: 我已经记录了结果。",
+              "Belum: 还没有。"
+            ],
+            "feedback_incorrect": "Gunakan 我已经记录了结果 jika sudah, atau 还没有 jika belum.",
+            "accepted_answers": [
+              {
+                "hanzi": "我已经记录了结果。",
+                "pinyin": "Wǒ yǐjīng jìlù le jiéguǒ.",
+                "meaning": "Saya sudah mencatat hasilnya.",
+                "followup": {
+                  "hanzi": "好的，请告诉下一班的同事。",
+                  "pinyin": "Hǎo de, qǐng gàosu xià yī bān de tóngshì.",
+                  "meaning": "Baik, tolong beri tahu rekan shift berikutnya."
+                }
+              },
+              {
+                "hanzi": "还没有。",
+                "pinyin": "Hái méiyǒu.",
+                "meaning": "Belum.",
+                "followup": {
+                  "hanzi": "请先记录结果，然后告诉下一班的同事。",
+                  "pinyin": "Qǐng xiān jìlù jiéguǒ, ránhòu gàosu xià yī bān de tóngshì.",
+                  "meaning": "Tolong catat hasilnya terlebih dahulu, lalu beri tahu rekan shift berikutnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "今天生产了多少？",
+          "pinyin": "Jīntiān shēngchǎn le duōshao?",
+          "meaning": "Hari ini sudah memproduksi berapa banyak?",
+          "audio_text": "今天生产了多少",
+          "response_options": [
+            {
+              "hanzi": "我不知道。",
+              "pinyin": "Wǒ bù zhīdào.",
+              "meaning": "Saya tidak tahu."
+            },
+            {
+              "hanzi": "我先看记录。",
+              "pinyin": "Wǒ xiān kàn jìlù.",
+              "meaning": "Saya lihat catatannya terlebih dahulu."
+            }
+          ]
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请告诉下一班的同事。",
+          "pinyin": "Qǐng gàosu xià yī bān de tóngshì.",
+          "meaning": "Tolong beri tahu rekan shift berikutnya.",
+          "audio_text": "请告诉下一班的同事",
+          "response_options": [
+            {
+              "hanzi": "好的，我已经告诉下一班的同事了。",
+              "pinyin": "Hǎo de, wǒ yǐjīng gàosu xià yī bān de tóngshì le.",
+              "meaning": "Baik, saya sudah memberi tahu rekan shift berikutnya."
+            },
+            {
+              "hanzi": "好的。",
+              "pinyin": "Hǎo de.",
+              "meaning": "Baik."
+            }
+          ]
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_work_progress",
+        "p_work_quantity",
+        "p_work_handover"
+      ],
+      "chunk_ids": [
+        "progress_in_progress",
+        "progress_completed",
+        "progress_not_completed",
+        "progress_quantity",
+        "progress_record_result",
+        "handover_next_shift"
+      ],
+      "estimated_duration": 6,
+      "completion_revision": 1,
+      "session_revision": 1
     }
   ]
 }
