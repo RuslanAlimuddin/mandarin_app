@@ -602,3 +602,28 @@ const customerWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words
 for (const term of ['客户','生产','影响','目前','已经','确认','原因','没有','相关','信息','恢复','时间','确定','以后','联系','您','收到','要求','尽快','答复','问题','正常','告诉','处理','结果','如果','消息','通知']) assert.ok(customerWords.some(word => word.id === term), 'starter_31 dictionary term missing: ' + term);
 assert.ok(customerIncident.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 31 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_31 external customer updates, uncertainty, expectation management, and request follow-up.');
+
+
+const customerResolutionStage = stage('starter_32');
+assert.ok(customerResolutionStage && customerResolutionStage.prerequisites.includes('starter_31'), 'starter_32 must follow external customer incident updates');
+assert.equal(customerResolutionStage.pattern_ids.length, 3);
+assert.equal(customerResolutionStage.chunk_ids.length, 6);
+assert.equal(customerResolutionStage.drill_ids.length, 6);
+assert.equal(customerResolutionStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(customerResolutionStage.completion_criteria.required_conversation_ids.includes('c_customer_resolution_agreement'));
+const customerResolution = maps.conversations.get('c_customer_resolution_agreement');
+assert.equal(customerResolution.turns.length, 6, 'customer resolution must cover needs, options, priority, terms, internal approval, and mutual agreement');
+assert.ok(customerResolution.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('了解您的需要')));
+assert.ok(customerResolution.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('提供两个方案')));
+assert.ok(customerResolution.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('选择方案')));
+assert.ok(customerResolution.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('费用和条件')));
+assert.ok(customerResolution.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('经理批准')));
+assert.ok(customerResolution.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('双方同意') && x.hanzi.includes('安排处理')));
+assert.ok(/jangan mengarang biaya|persetujuan internal|kedua pihak menyepakati/i.test(customerResolution.safety_note));
+for (const id of customerResolutionStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_32 chunk missing: ' + id);
+for (const id of customerResolutionStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_32 pattern missing: ' + id);
+for (const id of customerResolutionStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_32 drill missing: ' + id);
+const customerResolutionWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['客户','处理','结果','意见','解决','方案','提供','我们','可以','先','需要','选择','费用','条件','确认','经理','批准','以后','安排','双方','同意','时间','问题','如果','开始','想','还有']) assert.ok(customerResolutionWords.some(word => word.id === term), 'starter_32 dictionary term missing: ' + term);
+assert.ok(customerResolution.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 32 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_32 customer needs, resolution options, terms, approval, and mutual agreement.');
