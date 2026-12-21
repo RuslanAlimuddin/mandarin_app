@@ -158,3 +158,23 @@ for (const id of delayStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_1
 for (const id of delayStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_11 pattern missing: ' + id);
 for (const id of delayStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_11 drill missing: ' + id);
 console.log('PASS: starter_11 honest delay reporting, factual reasons, grounded estimates, uncertainty, and deadline approval.');
+
+
+const meetingStage = stage('starter_12');
+assert.ok(meetingStage && meetingStage.prerequisites.includes('starter_11'), 'starter_12 must follow delay reporting');
+assert.equal(meetingStage.pattern_ids.length, 3);
+assert.equal(meetingStage.chunk_ids.length, 6);
+assert.equal(meetingStage.drill_ids.length, 6);
+assert.equal(meetingStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(meetingStage.completion_criteria.required_conversation_ids.includes('c_work_meeting_opinions'));
+const meetingConversation = maps.conversations.get('c_work_meeting_opinions');
+assert.equal(meetingConversation.turns.length, 4, 'meeting practice must be a multi-turn dialogue');
+assert.ok(meetingConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('我觉得')), 'learner must express a personal opinion');
+assert.ok(meetingConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('我建议')), 'learner must make a suggestion');
+assert.ok(meetingConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('我同意')), 'learner must express agreement');
+assert.ok(meetingConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('我明白了')) && meetingConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('请再说一遍')), 'learner must confirm understanding or ask for repetition');
+assert.ok(meetingConversation.safety_note && /SOP|prosedur keselamatan/i.test(meetingConversation.safety_note), 'meeting decisions must respect authority and safety procedures');
+for (const id of meetingStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_12 chunk missing: ' + id);
+for (const id of meetingStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_12 pattern missing: ' + id);
+for (const id of meetingStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_12 drill missing: ' + id);
+console.log('PASS: starter_12 opinions, reasoned suggestions, agreement, and decision confirmation.');
