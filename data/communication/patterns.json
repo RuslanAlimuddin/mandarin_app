@@ -1960,6 +1960,160 @@
         "p_task_confirm",
         "p_estimate_and_negotiate"
       ]
+    },
+    {
+      "id": "p_check_material_quantity",
+      "title": "Menanyakan jumlah bahan yang tersedia",
+      "function": "Menanyakan jumlah bahan yang masih tersedia tanpa mengarang angka.",
+      "formula": "[材料] + 还有 + 多少？；我还不知道 + [jumlah]。",
+      "slots": [
+        {
+          "name": "bahan",
+          "type": "nama bahan",
+          "examples": [
+            "材料"
+          ]
+        },
+        {
+          "name": "jumlah",
+          "type": "jumlah yang tersedia",
+          "examples": [
+            "多少"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "材料还有多少？",
+          "pinyin": "Cáiliào hái yǒu duōshao?",
+          "meaning": "Masih ada berapa banyak bahan?"
+        },
+        {
+          "hanzi": "我还不知道材料还有多少。",
+          "pinyin": "Wǒ hái bù zhīdào cáiliào hái yǒu duōshao.",
+          "meaning": "Saya masih belum tahu berapa banyak bahan yang tersisa."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengarang angka persediaan; periksa catatan atau kondisi aktual terlebih dahulu.",
+        "多少 menanyakan jumlah; jawaban angka harus sesuai satuan bahan yang digunakan di tempat kerja."
+      ],
+      "chunk_ids": [
+        "material_stock_question",
+        "material_stock_unknown"
+      ],
+      "drill_ids": [
+        "d_material_quantity_1",
+        "d_material_unknown_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_quantity",
+        "p_report_unknown_cause"
+      ]
+    },
+    {
+      "id": "p_report_material_shortage",
+      "title": "Melaporkan kekurangan bahan dan kebutuhan produksi",
+      "function": "Menyatakan bahwa bahan tidak cukup dan menjelaskan bahwa bahan tambahan masih diperlukan.",
+      "formula": "[材料] + 不够；[工作/生产] + 还需要 + [材料]。",
+      "slots": [
+        {
+          "name": "kondisi bahan",
+          "type": "keterangan kecukupan",
+          "examples": [
+            "不够",
+            "缺少"
+          ]
+        },
+        {
+          "name": "kebutuhan",
+          "type": "bahan yang diperlukan",
+          "examples": [
+            "一些材料"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这些材料不够。",
+          "pinyin": "Zhèxiē cáiliào bú gòu.",
+          "meaning": "Bahan-bahan ini tidak cukup."
+        },
+        {
+          "hanzi": "我们还需要一些材料。",
+          "pinyin": "Wǒmen hái xūyào yìxiē cáiliào.",
+          "meaning": "Kami masih membutuhkan sejumlah bahan."
+        }
+      ],
+      "common_mistakes": [
+        "Sampaikan kekurangan berdasarkan pemeriksaan atau catatan, bukan dugaan.",
+        "Jangan menyamakan bahan yang belum tiba dengan bahan yang tidak pernah dipesan."
+      ],
+      "chunk_ids": [
+        "material_shortage",
+        "material_need_more"
+      ],
+      "drill_ids": [
+        "d_material_shortage_1",
+        "d_material_need_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_report_impact",
+        "p_work_quantity"
+      ]
+    },
+    {
+      "id": "p_confirm_material_supply",
+      "title": "Mengonfirmasi status pesanan dan kedatangan bahan",
+      "function": "Menanyakan apakah pesanan sudah dikonfirmasi dan meminta kepastian waktu kedatangan bahan.",
+      "formula": "[订单] + 已经 + 确认 + 了吗？；请确认 + [材料] + 什么时候 + 到。",
+      "slots": [
+        {
+          "name": "pesanan",
+          "type": "status pesanan",
+          "examples": [
+            "订单"
+          ]
+        },
+        {
+          "name": "waktu kedatangan",
+          "type": "waktu yang perlu dipastikan",
+          "examples": [
+            "什么时候到"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "订单已经确认了吗？",
+          "pinyin": "Dìngdān yǐjīng quèrèn le ma?",
+          "meaning": "Apakah pesanan sudah dikonfirmasi?"
+        },
+        {
+          "hanzi": "请确认材料什么时候到。",
+          "pinyin": "Qǐng quèrèn cáiliào shénme shíhou dào.",
+          "meaning": "Tolong pastikan kapan bahan tiba."
+        }
+      ],
+      "common_mistakes": [
+        "Menanyakan status pesanan tidak berarti pesanan sudah disetujui atau dikirim.",
+        "Minta kepastian waktu dari pihak yang bertanggung jawab; jangan mengarang tanggal kedatangan."
+      ],
+      "chunk_ids": [
+        "material_order_status",
+        "material_confirm_arrival"
+      ],
+      "drill_ids": [
+        "d_material_order_1",
+        "d_material_arrival_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_estimate_and_negotiate",
+        "p_task_confirm"
+      ]
     }
   ]
 }
