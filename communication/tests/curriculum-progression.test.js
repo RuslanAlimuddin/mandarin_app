@@ -438,3 +438,28 @@ const crossDeptWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_word
 for (const term of ['部门','生产','仓库','采购','负责','联系','确认','信息','不同','问题','一起','安排','材料','预计','完成']) assert.ok(crossDeptWords.some(word => word.id === term), 'starter_24 dictionary term missing: ' + term);
 assert.ok(crossDeptConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 24 conversation lines need pinyin');
 console.log('PASS: starter_24 cross-department information clarification, responsibility, coordination, and follow-up.');
+
+
+
+const resourceStage = stage('starter_25');
+assert.ok(resourceStage && resourceStage.prerequisites.includes('starter_24'), 'starter_25 must follow cross-department coordination');
+assert.equal(resourceStage.pattern_ids.length, 3);
+assert.equal(resourceStage.chunk_ids.length, 6);
+assert.equal(resourceStage.drill_ids.length, 6);
+assert.equal(resourceStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(resourceStage.completion_criteria.required_conversation_ids.includes('c_resource_priority_negotiation'));
+const resourceConversation = maps.conversations.get('c_resource_priority_negotiation');
+assert.equal(resourceConversation.turns.length, 5, 'resource negotiation must cover competing needs, impact, recommendation, approval, and notification');
+assert.ok(resourceConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('各部门都需要资源')), 'learner must acknowledge competing needs');
+assert.ok(resourceConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('比较工作的影响')), 'learner must compare operational impact');
+assert.ok(resourceConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('再安排资源')), 'learner must propose a reasoned allocation process');
+assert.ok(resourceConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('请经理确认')), 'final allocation must require manager confirmation');
+assert.ok(resourceConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('通知各部门')), 'learner must notify departments after confirmation');
+assert.ok(/keputusan alokasi akhir harus dibuat oleh pejabat berwenang|persetujuan/i.test(resourceConversation.safety_note), 'resource allocation must preserve authority boundaries');
+for (const id of resourceStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_25 chunk missing: ' + id);
+for (const id of resourceStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_25 pattern missing: ' + id);
+for (const id of resourceStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_25 drill missing: ' + id);
+const resourceWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['资源','人员','设备','不足','影响','比较','工作','建议','安排','经理','确认','通知','部门']) assert.ok(resourceWords.some(word => word.id === term), 'starter_25 dictionary term missing: ' + term);
+assert.ok(resourceConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 25 conversation lines need pinyin');
+console.log('PASS: starter_25 competing resource needs, impact-based priority, approval, and notification.');
