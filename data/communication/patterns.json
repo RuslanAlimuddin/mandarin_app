@@ -2265,6 +2265,163 @@
         "p_confirm_product_spec",
         "p_report_goods_mismatch"
       ]
+    },
+    {
+      "id": "p_supplier_price",
+      "title": "Menanyakan harga barang kepada pemasok",
+      "function": "Menanyakan harga barang dengan sopan dan memahami penyebutan harga per unit.",
+      "formula": "请问 + [barang] + 多少钱？；[harga] + 块钱 + 一个。",
+      "slots": [
+        {
+          "name": "barang",
+          "type": "barang yang ditanyakan",
+          "examples": [
+            "这个东西"
+          ]
+        },
+        {
+          "name": "harga",
+          "type": "harga dalam yuan",
+          "examples": [
+            "一百",
+            "九十"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请问，这个东西多少钱？",
+          "pinyin": "Qǐngwèn, zhège dōngxi duōshao qián?",
+          "meaning": "Permisi, berapa harga barang ini?"
+        },
+        {
+          "hanzi": "这个东西一百块钱一个。",
+          "pinyin": "Zhège dōngxi yì bǎi kuài qián yí ge.",
+          "meaning": "Barang ini harganya 100 yuan per buah."
+        }
+      ],
+      "common_mistakes": [
+        "一个 di sini menunjukkan harga per unit, bukan harga seluruh pesanan.",
+        "Pastikan mata uang dan satuan harga jelas sebelum membandingkan penawaran."
+      ],
+      "chunk_ids": [
+        "supplier_ask_price"
+      ],
+      "drill_ids": [
+        "d_supplier_price_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_confirm_product_spec"
+      ]
+    },
+    {
+      "id": "p_negotiate_quantity_price",
+      "title": "Meminta harga lebih baik berdasarkan jumlah pembelian",
+      "function": "Meminta penyesuaian harga secara sopan dengan menyebut jumlah pembelian, lalu memahami tawaran balik pemasok.",
+      "formula": "如果 + [jumlah pembelian]，价格可以 + 便宜一点 + 吗？；[harga satuan]，可以吗？",
+      "slots": [
+        {
+          "name": "jumlah pembelian",
+          "type": "jumlah unit yang akan dibeli",
+          "examples": [
+            "买十个"
+          ]
+        },
+        {
+          "name": "harga satuan",
+          "type": "harga per unit yang ditawarkan",
+          "examples": [
+            "九十块钱一个"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "如果买十个，价格可以便宜一点吗？",
+          "pinyin": "Rúguǒ mǎi shí ge, jiàgé kěyǐ piányi yìdiǎn ma?",
+          "meaning": "Jika membeli sepuluh buah, apakah harganya bisa sedikit lebih murah?"
+        },
+        {
+          "hanzi": "九十块钱一个，可以吗？",
+          "pinyin": "Jiǔshí kuài qián yí ge, kěyǐ ma?",
+          "meaning": "Sembilan puluh yuan per buah, apakah bisa?"
+        }
+      ],
+      "common_mistakes": [
+        "便宜一点 adalah permintaan penurunan harga; jangan menganggap pemasok pasti menyetujuinya.",
+        "Bedakan harga per unit dari total harga pesanan."
+      ],
+      "chunk_ids": [
+        "supplier_request_discount",
+        "supplier_counteroffer_price"
+      ],
+      "drill_ids": [
+        "d_supplier_discount_1",
+        "d_supplier_counteroffer_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_supplier_price"
+      ]
+    },
+    {
+      "id": "p_confirm_business_terms",
+      "title": "Menyatakan persetujuan dan mengonfirmasi ketentuan transaksi",
+      "function": "Menyatakan setuju hanya setelah penawaran jelas, menanyakan cara pembayaran, dan mengulang jumlah serta harga satuan untuk mencegah salah paham.",
+      "formula": "我们同意 + [价格]；可以用 + [支付方式] + 支付吗？；请确认 + [数量和价格]。",
+      "slots": [
+        {
+          "name": "支付方式",
+          "type": "metode pembayaran yang perlu disepakati",
+          "examples": [
+            "现金"
+          ]
+        },
+        {
+          "name": "数量和价格",
+          "type": "jumlah dan harga satuan yang telah disepakati",
+          "examples": [
+            "数量是十个，价格是九十块钱一个"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "可以，我们同意这个价格。",
+          "pinyin": "Kěyǐ, wǒmen tóngyì zhège jiàgé.",
+          "meaning": "Bisa, kami setuju dengan harga ini."
+        },
+        {
+          "hanzi": "可以用现金支付吗？",
+          "pinyin": "Kěyǐ yòng xiànjīn zhīfù ma?",
+          "meaning": "Apakah bisa membayar dengan uang tunai?"
+        },
+        {
+          "hanzi": "我们确认，数量是十个，价格是九十块钱一个。",
+          "pinyin": "Wǒmen quèrèn, shùliàng shì shí ge, jiàgé shì jiǔshí kuài qián yí ge.",
+          "meaning": "Kami mengonfirmasi jumlahnya sepuluh buah dan harganya 90 yuan per buah."
+        }
+      ],
+      "common_mistakes": [
+        "同意 menyatakan persetujuan; jangan menggunakannya sebelum harga dan ketentuan dipahami.",
+        "现金 hanya contoh metode pembayaran. Metode nyata harus mengikuti kesepakatan dan aturan perusahaan.",
+        "Konfirmasi harga satuan tidak sama dengan konfirmasi total nilai pesanan."
+      ],
+      "chunk_ids": [
+        "supplier_accept_price",
+        "supplier_ask_payment",
+        "supplier_confirm_terms"
+      ],
+      "drill_ids": [
+        "d_supplier_agree_1",
+        "d_supplier_payment_1",
+        "d_supplier_confirm_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_negotiate_quantity_price"
+      ]
     }
   ]
 }
