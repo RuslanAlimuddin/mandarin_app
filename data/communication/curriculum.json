@@ -1280,6 +1280,46 @@
           "c_customer_resolution_agreement"
         ]
       }
+    },
+    {
+      "stage_id": "starter_33",
+      "title": "Memverifikasi hasil penyelesaian dan menutup tindak lanjut pelanggan",
+      "objective": "Memastikan tindakan penyelesaian benar-benar selesai dan hasilnya dapat diperiksa, meminta konfirmasi serta umpan balik pelanggan, menangani masalah yang masih tersisa, mencatat hasil, dan menutup tindak lanjut hanya setelah syarat penutupan terpenuhi.",
+      "order": 33,
+      "chunk_ids": [
+        "customer_confirm_result",
+        "customer_review_outcome",
+        "customer_report_remaining",
+        "customer_record_feedback",
+        "customer_confirm_satisfaction",
+        "customer_close_followup"
+      ],
+      "pattern_ids": [
+        "p_customer_verify_outcome",
+        "p_customer_collect_feedback",
+        "p_customer_close_followup"
+      ],
+      "drill_ids": [
+        "d_customer_result_1",
+        "d_customer_review_1",
+        "d_customer_remaining_1",
+        "d_customer_feedback_1",
+        "d_customer_satisfaction_1",
+        "d_customer_close_1"
+      ],
+      "conversation_ids": [
+        "c_customer_outcome_followup"
+      ],
+      "prerequisites": [
+        "starter_32"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_customer_outcome_followup"
+        ]
+      }
     }
   ]
 }
