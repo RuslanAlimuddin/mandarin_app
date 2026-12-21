@@ -3712,6 +3712,111 @@
       "prerequisites": [
         "p_resource_compare_impact"
       ]
+    },
+    {
+      "id": "p_plan_change_confirm",
+      "title": "Mengonfirmasi perubahan rencana kerja",
+      "function": "Mengidentifikasi perubahan rencana produksi dan meminta konfirmasi atas susunan kerja yang diperbarui.",
+      "formula": "计划有变化；生产计划需要调整。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "计划有变化。",
+          "pinyin": "Jìhuà yǒu biànhuà.",
+          "meaning": "Rencana mengalami perubahan."
+        },
+        {
+          "hanzi": "生产计划需要调整。",
+          "pinyin": "Shēngchǎn jìhuà xūyào tiáozhěng.",
+          "meaning": "Rencana produksi perlu disesuaikan."
+        }
+      ],
+      "common_mistakes": [
+        "Pastikan perubahan berasal dari pihak berwenang.",
+        "Jangan menganggap rencana sementara sebagai keputusan final."
+      ],
+      "chunk_ids": [
+        "plan_change_notice",
+        "plan_production_adjust"
+      ],
+      "drill_ids": [
+        "d_plan_change_1",
+        "d_plan_adjust_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_resource_decision_followup"
+      ]
+    },
+    {
+      "id": "p_plan_sequence_adjust",
+      "title": "Mengonfirmasi dan mengulang urutan pekerjaan",
+      "function": "Meminta urutan kerja yang diperbarui lalu mengulang urutan tersebut untuk memastikan tidak terjadi salah paham.",
+      "formula": "请确认调整后的工作顺序；先……再……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请确认调整后的工作顺序。",
+          "pinyin": "Qǐng quèrèn tiáozhěng hòu de gōngzuò shùnxù.",
+          "meaning": "Tolong konfirmasikan urutan kerja setelah penyesuaian."
+        },
+        {
+          "hanzi": "先完成设备检查，再开始生产。",
+          "pinyin": "Xiān wánchéng shèbèi jiǎnchá, zài kāishǐ shēngchǎn.",
+          "meaning": "Selesaikan pemeriksaan peralatan terlebih dahulu, lalu mulai produksi."
+        }
+      ],
+      "common_mistakes": [
+        "Ulangi urutan sesuai instruksi yang dikonfirmasi.",
+        "Jangan mengubah urutan teknis atau pemeriksaan keselamatan atas inisiatif sendiri."
+      ],
+      "chunk_ids": [
+        "plan_confirm_sequence",
+        "plan_repeat_sequence"
+      ],
+      "drill_ids": [
+        "d_plan_sequence_1",
+        "d_plan_repeat_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_task_confirm"
+      ]
+    },
+    {
+      "id": "p_plan_communicate_execute",
+      "title": "Menjalankan dan menyampaikan rencana yang disetujui",
+      "function": "Menyatakan bahwa pekerjaan akan mengikuti rencana yang telah dikonfirmasi dan memberi tahu departemen terkait serta memastikan waktu mulai.",
+      "formula": "我会按照确认的计划执行；我会通知各部门，并确认开始时间。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我会按照确认的计划执行。",
+          "pinyin": "Wǒ huì ànzhào quèrèn de jìhuà zhíxíng.",
+          "meaning": "Saya akan menjalankan rencana sesuai keputusan yang telah dikonfirmasi."
+        },
+        {
+          "hanzi": "我会通知各部门，并确认开始时间。",
+          "pinyin": "Wǒ huì tōngzhī gè bùmén, bìng quèrèn kāishǐ shíjiān.",
+          "meaning": "Saya akan memberi tahu semua departemen dan mengonfirmasi waktu mulai."
+        }
+      ],
+      "common_mistakes": [
+        "Sampaikan hanya jadwal yang sudah dikonfirmasi.",
+        "Bedakan rencana yang disetujui dari perkiraan atau usulan."
+      ],
+      "chunk_ids": [
+        "plan_execute_confirmed",
+        "plan_notify_departments"
+      ],
+      "drill_ids": [
+        "d_plan_execute_1",
+        "d_plan_notify_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_crossdept_coordinate"
+      ]
     }
   ]
 }
