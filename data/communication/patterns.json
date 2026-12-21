@@ -2858,6 +2858,131 @@
       "prerequisites": [
         "p_damage_document"
       ]
+    },
+    {
+      "id": "p_delivery_doc_request",
+      "title": "Meminta dan mengonfirmasi penerimaan surat jalan",
+      "function": "Meminta pemasok mengirim surat jalan dan menyatakan apakah dokumen sudah diterima.",
+      "formula": "请把 + dokumen + 发给我。；我还没有收到 + dokumen。",
+      "slots": [
+        {
+          "name": "dokumen",
+          "type": "dokumen pengiriman",
+          "examples": [
+            "送货单"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请把送货单发给我。",
+          "pinyin": "Qǐng bǎ sònghuòdān fā gěi wǒ.",
+          "meaning": "Tolong kirimkan surat jalan kepada saya."
+        },
+        {
+          "hanzi": "我还没有收到送货单。",
+          "pinyin": "Wǒ hái méiyǒu shōudào sònghuòdān.",
+          "meaning": "Saya belum menerima surat jalan."
+        }
+      ],
+      "common_mistakes": [
+        "Bedakan belum menerima dokumen dengan dokumen sudah diterima tetapi belum diperiksa.",
+        "Jangan menyatakan dokumen diterima jika belum benar-benar diterima."
+      ],
+      "chunk_ids": [
+        "delivery_doc_request",
+        "delivery_doc_not_received",
+        "delivery_doc_received"
+      ],
+      "drill_ids": [
+        "d_delivery_doc_request_1",
+        "d_delivery_doc_status_1",
+        "d_delivery_doc_received_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_damage_request_action"
+      ]
+    },
+    {
+      "id": "p_delivery_doc_review",
+      "title": "Memeriksa informasi pada surat jalan",
+      "function": "Meminta pemeriksaan informasi dokumen dan melaporkan informasi yang belum lengkap atau tidak sesuai.",
+      "formula": "请确认 + dokumen/资料。；资料 + 不完整 / 不对。",
+      "slots": [
+        {
+          "name": "dokumen atau informasi",
+          "type": "dokumen dan informasi yang diperiksa",
+          "examples": [
+            "送货单",
+            "资料"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请确认送货单上的资料。",
+          "pinyin": "Qǐng quèrèn sònghuòdān shàng de zīliào.",
+          "meaning": "Tolong periksa informasi pada surat jalan."
+        },
+        {
+          "hanzi": "资料不完整。请确认。",
+          "pinyin": "Zīliào bù wánzhěng. Qǐng quèrèn.",
+          "meaning": "Informasinya belum lengkap. Tolong periksa."
+        }
+      ],
+      "common_mistakes": [
+        "Pastikan informasi dibandingkan dengan dokumen dan catatan resmi yang relevan.",
+        "Jangan mengarang nomor, tanggal, atau isi dokumen yang belum diperiksa."
+      ],
+      "chunk_ids": [
+        "delivery_doc_check",
+        "delivery_doc_incomplete"
+      ],
+      "drill_ids": [
+        "d_delivery_doc_review_1",
+        "d_delivery_doc_incomplete_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_delivery_doc_request"
+      ]
+    },
+    {
+      "id": "p_delivery_doc_signoff",
+      "title": "Menunda tanda tangan sampai pemeriksaan selesai",
+      "function": "Menyatakan bahwa tanda tangan dilakukan setelah informasi dokumen diperiksa dan penandatangan memang berwenang.",
+      "formula": "确认后 + 再 + 签字。",
+      "slots": [
+        {
+          "name": "syarat sebelum tanda tangan",
+          "type": "pemeriksaan dokumen",
+          "examples": [
+            "确认后"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我确认后再签字。",
+          "pinyin": "Wǒ quèrèn hòu zài qiānzì.",
+          "meaning": "Saya akan menandatangani setelah memeriksanya."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menandatangani dokumen kosong atau yang belum diperiksa.",
+        "Kalimat latihan ini tidak memberi kewenangan untuk menandatangani dokumen perusahaan; ikuti prosedur dan otorisasi perusahaan."
+      ],
+      "chunk_ids": [
+        "delivery_doc_sign_after_check"
+      ],
+      "drill_ids": [
+        "d_delivery_doc_signoff_1"
+      ],
+      "difficulty": 5,
+      "prerequisites": [
+        "p_delivery_doc_review"
+      ]
     }
   ]
 }
