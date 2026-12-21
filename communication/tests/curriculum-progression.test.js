@@ -567,7 +567,7 @@ assert.ok(incidentStage.completion_criteria.required_conversation_ids.includes('
 const incidentConversation = maps.conversations.get('c_incident_conflict_alignment');
 assert.equal(incidentConversation.turns.length, 5, 'incident dialogue must cover neutral accounts, unconfirmed facts, verification, unified update, and communication ownership');
 assert.ok(incidentConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('双方分别说明')));
-assert.ok(incidentConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('还没有确认事实')));
+assert.ok(incidentConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('还不能确认事实')));
 assert.ok(incidentConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('核实相关信息')));
 assert.ok(incidentConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('统一说明已经确认')));
 assert.ok(incidentConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('确认负责人')));
