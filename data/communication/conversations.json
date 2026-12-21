@@ -5069,6 +5069,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Ini latihan bahasa, bukan prosedur pengendalian mutu. Laporkan hanya temuan yang benar-benar diamati dan tercatat; jangan menebak akar penyebab atau mengubah catatan. Pemeriksaan ulang, keputusan penerimaan/penolakan, dan tindakan korektif harus dilakukan atau disetujui personel berwenang sesuai standar mutu dan SOP perusahaan. Jangan menyatakan masalah selesai sebelum hasil tindakan diverifikasi."
+    },
+    {
+      "id": "c_operational_record_traceability",
+      "situation_id": "operational_record_traceability",
+      "title": "Menelusuri catatan dan riwayat dokumen operasional",
+      "objective": "Menemukan catatan pemeriksaan, memastikan identitas dan versinya, menelusuri pihak yang mengisi dan memeriksa, meminta bukti pendukung, serta menjaga riwayat perubahan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Auditor internal"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai koordinator operasional"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "请找一下上个月的检查记录。",
+          "pinyin": "Qǐng zhǎo yíxià shàng ge yuè de jiǎnchá jìlù.",
+          "meaning": "Tolong cari catatan pemeriksaan bulan lalu.",
+          "audio_text": "请找一下上个月的检查记录",
+          "response_input": {
+            "instruction": "Sampaikan bahwa kamu akan mencari catatan terlebih dahulu.",
+            "placeholder": "Contoh：我先查一下记录。",
+            "hints": [
+              "我先查一下记录。"
+            ],
+            "feedback_incorrect": "Gunakan: 我先查一下记录。",
+            "accepted_answers": [
+              {
+                "hanzi": "我先查一下记录。",
+                "pinyin": "Wǒ xiān chá yíxià jìlù.",
+                "meaning": "Saya akan mencari catatan terlebih dahulu.",
+                "followup": {
+                  "hanzi": "请告诉我记录编号和日期。",
+                  "pinyin": "Qǐng gàosu wǒ jìlù biānhào hé rìqī.",
+                  "meaning": "Tolong beri tahu saya nomor dan tanggal catatan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "记录编号是 A-208，日期是十二月十日。",
+          "pinyin": "Jìlù biānhào shì A-208, rìqī shì shí'èr yuè shí rì.",
+          "meaning": "Nomor catatannya A-208, tanggal 10 Desember.",
+          "audio_text": "记录编号是A208日期是十二月十日",
+          "response_input": {
+            "instruction": "Minta konfirmasi versi dokumen yang digunakan.",
+            "placeholder": "Contoh：请确认文件版本。",
+            "hints": [
+              "请确认文件版本。"
+            ],
+            "feedback_incorrect": "Gunakan: 请确认文件版本。",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认文件版本。",
+                "pinyin": "Qǐng quèrèn wénjiàn bǎnběn.",
+                "meaning": "Tolong konfirmasikan versi dokumen.",
+                "followup": {
+                  "hanzi": "请确认谁填写、谁检查。",
+                  "pinyin": "Qǐng quèrèn shéi tiánxiě, shéi jiǎnchá.",
+                  "meaning": "Tolong pastikan siapa yang mengisi dan siapa yang memeriksa."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这份记录由李明填写，王强检查。",
+          "pinyin": "Zhè fèn jìlù yóu Lǐ Míng tiánxiě, Wáng Qiáng jiǎnchá.",
+          "meaning": "Catatan ini diisi Li Ming dan diperiksa Wang Qiang.",
+          "audio_text": "这份记录由李明填写王强检查",
+          "response_input": {
+            "instruction": "Minta dokumen atau bukti pendukung yang terkait.",
+            "placeholder": "Contoh：请提供相关资料。",
+            "hints": [
+              "请提供相关资料。"
+            ],
+            "feedback_incorrect": "Gunakan: 请提供相关资料。",
+            "accepted_answers": [
+              {
+                "hanzi": "请提供相关资料。",
+                "pinyin": "Qǐng tígōng xiāngguān zīliào.",
+                "meaning": "Tolong berikan dokumen atau informasi pendukung yang terkait.",
+                "followup": {
+                  "hanzi": "请确认记录来源。",
+                  "pinyin": "Qǐng quèrèn jìlù láiyuán.",
+                  "meaning": "Tolong konfirmasikan sumber catatan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "资料已经找到，但是记录需要修改。",
+          "pinyin": "Zīliào yǐjīng zhǎodào, dànshì jìlù xūyào xiūgǎi.",
+          "meaning": "Dokumen pendukung sudah ditemukan, tetapi catatan perlu diubah.",
+          "audio_text": "资料已经找到但是记录需要修改",
+          "response_input": {
+            "instruction": "Pastikan catatan asli tetap disimpan setelah perubahan.",
+            "placeholder": "Contoh：修改以后，请保存原来的记录。",
+            "hints": [
+              "修改以后，请保存原来的记录。"
+            ],
+            "feedback_incorrect": "Gunakan: 修改以后，请保存原来的记录。",
+            "accepted_answers": [
+              {
+                "hanzi": "修改以后，请保存原来的记录。",
+                "pinyin": "Xiūgǎi yǐhòu, qǐng bǎocún yuánlái de jìlù.",
+                "meaning": "Setelah perubahan, mohon simpan catatan yang asli.",
+                "followup": {
+                  "hanzi": "请记录修改时间和负责人。",
+                  "pinyin": "Qǐng jìlù xiūgǎi shíjiān hé fùzérén.",
+                  "meaning": "Tolong catat waktu perubahan dan penanggung jawabnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，修改以后会保留原来的记录。",
+          "pinyin": "Hǎo de, xiūgǎi yǐhòu huì bǎoliú yuánlái de jìlù.",
+          "meaning": "Baik, setelah perubahan catatan asli akan tetap disimpan.",
+          "audio_text": "好的修改以后会保留原来的记录",
+          "response_input": {
+            "instruction": "Minta agar waktu perubahan dan penanggung jawab dicatat.",
+            "placeholder": "Contoh：请记录修改时间和负责人。",
+            "hints": [
+              "请记录修改时间和负责人。"
+            ],
+            "feedback_incorrect": "Gunakan: 请记录修改时间和负责人。",
+            "accepted_answers": [
+              {
+                "hanzi": "请记录修改时间和负责人。",
+                "pinyin": "Qǐng jìlù xiūgǎi shíjiān hé fùzérén.",
+                "meaning": "Tolong catat waktu perubahan dan penanggung jawabnya.",
+                "followup": {
+                  "hanzi": "谢谢，请按规定保存这些资料。",
+                  "pinyin": "Xièxie, qǐng àn guīdìng bǎocún zhèxiē zīliào.",
+                  "meaning": "Terima kasih, simpan dokumen ini sesuai ketentuan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_audit_identify_record",
+        "p_audit_trace_source",
+        "p_audit_control_revision"
+      ],
+      "chunk_ids": [
+        "audit_find_record",
+        "audit_confirm_number_date",
+        "audit_confirm_version",
+        "audit_trace_responsible",
+        "audit_request_evidence",
+        "audit_preserve_revision"
+      ],
+      "estimated_duration": 15,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Ini latihan komunikasi audit, bukan pengganti kebijakan pengendalian dokumen perusahaan. Gunakan sumber resmi dan bukti yang dapat diperiksa; jangan mengarang nomor, tanggal, penanggung jawab, atau isi catatan. Jangan menimpa, menghapus, atau mengubah catatan historis tanpa prosedur dan otorisasi. Catat perubahan, pemeriksa, dan status persetujuan secara terpisah; keberadaan dokumen tidak otomatis berarti dokumen telah disetujui."
     }
   ]
 }
