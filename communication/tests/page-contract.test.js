@@ -206,3 +206,13 @@ assert.equal(extendedIntroduction.roles.find(x=>x.id==='B').label,'Kamu (sedang 
 assert.equal(extendedIntroduction.turns.find(x=>(x.expected_user_response_ids||[]).includes('d_introduce_person_1')).hanzi,'这是谁？','friend introduction must continue to use the existing beginner drill prompt');
 assert.equal(extendedIntroduction.completion_revision,2,'clarified dialogue context must invalidate earlier completion evidence');
 assert.equal(extendedIntroduction.session_revision,2,'clarified dialogue context must invalidate stale in-progress sessions');
+
+
+const friendIntroduction=drills.items.find(x=>x.id==='d_introduce_person_1');
+assert.equal(friendIntroduction.validation.type,'name_slot','friend introduction must validate a learner-supplied name rather than only two fixed examples');
+assert.deepEqual(friendIntroduction.validation.prefixes,['这是我的朋友她叫','这是我的朋友他叫'],'friend introduction must preserve the correct gendered pronoun patterns');
+assert.equal(semanticValidator.validateNameResponse({drill:friendIntroduction,answer:'这是我的朋友。她叫莉娜。'}).status,'correct','learner must be able to introduce a friend using a different Chinese name');
+assert.equal(semanticValidator.validateNameResponse({drill:friendIntroduction,answer:'这是我的朋友。他叫大卫。'}).status,'correct','the masculine friend-introduction pattern must remain valid');
+assert.notEqual(semanticValidator.validateNameResponse({drill:friendIntroduction,answer:'这是我的朋友。她是莉娜。'}).status,'correct','friend introduction must not accept an untrained sentence structure');
+assert.equal(conversations.items.find(x=>x.id==='c_extended_introduction').completion_revision,3,'friend name flexibility must invalidate previous completion evidence');
+assert.equal(conversations.items.find(x=>x.id==='c_extended_introduction').session_revision,3,'friend name flexibility must invalidate stale in-progress sessions');
