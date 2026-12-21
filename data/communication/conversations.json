@@ -1603,9 +1603,9 @@
                 "pinyin": "Wǒ zhīdào le, wǒ mǎshàng líkāi.",
                 "meaning": "Saya mengerti, saya segera pergi.",
                 "followup": {
-                  "hanzi": "好，请按现场指示行动。",
-                  "pinyin": "Hǎo, qǐng àn xiànchǎng zhǐshì xíngdòng.",
-                  "meaning": "Baik, ikuti petunjuk di lokasi."
+                  "hanzi": "好，请马上离开。",
+                  "pinyin": "Hǎo, qǐng mǎshàng líkāi.",
+                  "meaning": "Baik, segera pergi."
                 }
               }
             ]
@@ -1631,9 +1631,9 @@
                 "pinyin": "Zhèlǐ yǒu huǒ!",
                 "meaning": "Ada api di sini!",
                 "followup": {
-                  "hanzi": "我知道了，请马上报告经理和现场应急人员。",
-                  "pinyin": "Wǒ zhīdào le, qǐng mǎshàng bàogào jīnglǐ hé xiànchǎng yìngjí rényuán.",
-                  "meaning": "Saya mengerti. Segera laporkan kepada manajer dan petugas tanggap darurat di lokasi."
+                  "hanzi": "我知道了，请马上报告经理。",
+                  "pinyin": "Wǒ zhīdào le, qǐng mǎshàng bàogào jīnglǐ.",
+                  "meaning": "Saya mengerti. Tolong segera laporkan kepada manajer."
                 }
               },
               {
@@ -1641,9 +1641,9 @@
                 "pinyin": "Yǒu rén shòushāng!",
                 "meaning": "Ada orang yang terluka!",
                 "followup": {
-                  "hanzi": "我知道了，请马上联系现场急救人员。",
-                  "pinyin": "Wǒ zhīdào le, qǐng mǎshàng liánxì xiànchǎng jíjiù rényuán.",
-                  "meaning": "Saya mengerti. Segera hubungi petugas pertolongan pertama di lokasi."
+                  "hanzi": "我知道了，请马上报告经理。",
+                  "pinyin": "Wǒ zhīdào le, qǐng mǎshàng bàogào jīnglǐ.",
+                  "meaning": "Saya mengerti. Tolong segera laporkan kepada manajer."
                 }
               }
             ]
