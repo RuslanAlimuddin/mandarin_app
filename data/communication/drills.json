@@ -5295,6 +5295,150 @@
       "difficulty": 7,
       "feedback_correct": "Penutupan hanya dilakukan setelah hasil diperiksa dan isu tersisa ditangani.",
       "feedback_incorrect": "Gunakan: 如果没有其他问题，我们就结束处理。"
+    },
+    {
+      "id": "d_customer_review_trend_1",
+      "prompt_hanzi": "怎样说明需要回顾客户的反馈？",
+      "prompt_pinyin": "Zěnyàng shuōmíng xūyào huígù kèhù de fǎnkuì?",
+      "prompt_meaning": "Bagaimana menyampaikan bahwa umpan balik pelanggan perlu ditinjau?",
+      "expected_answers": [
+        {
+          "text": "我们需要回顾客户的反馈。",
+          "normalized": "我们需要回顾客户的反馈",
+          "note": "Tinjau masukan berdasarkan catatan yang tersedia."
+        }
+      ],
+      "hint": "我们需要回顾客户的反馈。",
+      "pattern_ids": [
+        "p_customer_review_trends"
+      ],
+      "chunk_ids": [
+        "customer_review_feedback"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tepat. Gunakan umpan balik yang tercatat.",
+      "feedback_incorrect": "Gunakan: 我们需要回顾客户的反馈。"
+    },
+    {
+      "id": "d_customer_repeat_issue_1",
+      "prompt_hanzi": "怎样确认同一个问题有没有再次发生？",
+      "prompt_pinyin": "Zěnyàng quèrèn tóng yí ge wèntí yǒu méiyǒu zàicì fāshēng?",
+      "prompt_meaning": "Bagaimana memastikan apakah masalah yang sama terjadi lagi?",
+      "expected_answers": [
+        {
+          "text": "问题是否再次出现？",
+          "normalized": "问题是否再次出现",
+          "note": "Periksa apakah masalah yang sama muncul kembali."
+        }
+      ],
+      "hint": "问题是否再次出现？",
+      "pattern_ids": [
+        "p_customer_review_trends"
+      ],
+      "chunk_ids": [
+        "customer_identify_repeat"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Pertanyaan ini memeriksa masalah berulang.",
+      "feedback_incorrect": "Gunakan: 问题是否再次出现？"
+    },
+    {
+      "id": "d_customer_cause_review_1",
+      "prompt_hanzi": "原因还没有确认时，应该怎么说明？",
+      "prompt_pinyin": "Yuányīn hái méiyǒu quèrèn shí, yīnggāi zěnme shuōmíng?",
+      "prompt_meaning": "Bagaimana menyampaikan bahwa penyebab belum dipastikan?",
+      "expected_answers": [
+        {
+          "text": "我们还需要确认问题的原因。",
+          "normalized": "我们还需要确认问题的原因",
+          "note": "Jangan menyatakan dugaan sebagai penyebab pasti."
+        }
+      ],
+      "hint": "我们还需要确认问题的原因。",
+      "pattern_ids": [
+        "p_customer_plan_improvement"
+      ],
+      "chunk_ids": [
+        "customer_confirm_cause"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tepat. Penyebab masih perlu diverifikasi.",
+      "feedback_incorrect": "Gunakan: 我们还需要确认问题的原因。"
+    },
+    {
+      "id": "d_customer_improvement_plan_1",
+      "prompt_hanzi": "怎样提出制定改进计划？",
+      "prompt_pinyin": "Zěnyàng tíchū zhìdìng gǎijìn jìhuà?",
+      "prompt_meaning": "Bagaimana mengusulkan penyusunan rencana perbaikan?",
+      "expected_answers": [
+        {
+          "text": "我们可以制定改进计划。",
+          "normalized": "我们可以制定改进计划",
+          "note": "Rencana perbaikan disusun berdasarkan temuan."
+        }
+      ],
+      "hint": "我们可以制定改进计划。",
+      "pattern_ids": [
+        "p_customer_plan_improvement"
+      ],
+      "chunk_ids": [
+        "customer_propose_improvement"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Usulkan rencana berbasis temuan.",
+      "feedback_incorrect": "Gunakan: 我们可以制定改进计划。"
+    },
+    {
+      "id": "d_customer_owner_1",
+      "prompt_hanzi": "怎样请对方确认谁负责这项工作？",
+      "prompt_pinyin": "Zěnyàng qǐng duìfāng quèrèn shéi fùzé zhè xiàng gōngzuò?",
+      "prompt_meaning": "Bagaimana meminta pihak terkait memastikan siapa penanggung jawab pekerjaan?",
+      "expected_answers": [
+        {
+          "text": "请确认负责人。",
+          "normalized": "请确认负责人",
+          "note": "Penanggung jawab harus dikonfirmasi oleh pihak terkait."
+        }
+      ],
+      "hint": "请确认负责人。",
+      "pattern_ids": [
+        "p_customer_assign_review"
+      ],
+      "chunk_ids": [
+        "customer_assign_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Tepat. Pastikan penanggung jawab disepakati.",
+      "feedback_incorrect": "Gunakan: 请确认负责人。"
+    },
+    {
+      "id": "d_customer_review_time_1",
+      "prompt_hanzi": "怎样请对方确认完成工作的时间？",
+      "prompt_pinyin": "Zěnyàng qǐng duìfāng quèrèn wánchéng gōngzuò de shíjiān?",
+      "prompt_meaning": "Bagaimana meminta pihak terkait memastikan waktu penyelesaian pekerjaan?",
+      "expected_answers": [
+        {
+          "text": "请确认完成时间。",
+          "normalized": "请确认完成时间",
+          "note": "Gunakan waktu yang telah disepakati pelaksana."
+        }
+      ],
+      "hint": "请确认完成时间。",
+      "pattern_ids": [
+        "p_customer_assign_review"
+      ],
+      "chunk_ids": [
+        "customer_set_review_time"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Waktu harus dikonfirmasi.",
+      "feedback_incorrect": "Gunakan: 请确认完成时间。"
     }
   ]
 }
