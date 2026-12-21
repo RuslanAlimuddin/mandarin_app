@@ -173,3 +173,18 @@ assert.equal(locationConversation.turns[3].hanzi,'谢谢你！','the dialogue mu
 assert.equal(locationConversation.completion_revision,2,'dialogue revision must invalidate earlier completion evidence');
 assert.equal(locationConversation.session_revision,2,'dialogue session revision must invalidate stale in-progress sessions');
 
+
+
+const foodFollowup=foodConversation.turns[2];
+assert.equal(foodConversation.turns.length,5,'food dialogue must include a follow-up offer and a natural closing');
+assert.equal(foodFollowup.response_options.length,2,'learner must be able to decline or add another food');
+assert.deepEqual(foodFollowup.response_options.map(x=>x.hanzi),['不用了，谢谢。','还要饺子。'],'food follow-up must offer a polite decline and a simple additional order');
+const foodSellerFollowup=foodConversation.turns[3];
+assert.ok(foodSellerFollowup.response_by_previous_answer,'seller response must adapt to whether the learner declines or adds dumplings');
+assert.ok(foodSellerFollowup.response_by_previous_answer['不用了谢谢']?.hanzi,'polite decline must receive a coherent seller response');
+assert.ok(foodSellerFollowup.response_by_previous_answer['还要饺子']?.hanzi.includes('饺子'),'additional dumpling order must be acknowledged by the seller');
+assert.equal(foodSellerFollowup.response_options[0].hanzi,'谢谢！','learner must be able to thank the seller after the order is confirmed');
+assert.equal(foodConversation.turns[4].response_options[0].hanzi,'再见！','dialogue must provide a natural farewell after the seller responds');
+assert.equal(foodConversation.completion_revision,2,'food dialogue revision must invalidate earlier completion evidence');
+assert.equal(foodConversation.session_revision,2,'food dialogue revision must invalidate stale in-progress sessions');
+
