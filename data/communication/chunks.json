@@ -2055,6 +2055,132 @@
         "jumlah",
         "harga"
       ]
+    },
+    {
+      "id": "delivery_ask_status",
+      "situation_id": "supplier_delivery_schedule",
+      "function": "menanyakan apakah barang sudah dikirim atau tiba",
+      "hanzi": "请问，货已经送到了吗？",
+      "pinyin": "Qǐngwèn, huò yǐjīng sòng dào le ma?",
+      "meaning": "Permisi, apakah barang sudah diantarkan?",
+      "context": "Tanyakan status barang kepada pemasok atau petugas pengiriman. Bedakan status sudah dikirim dengan sudah diterima di lokasi.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_status"
+      ],
+      "audio_text": "请问货已经送到了吗",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "pengiriman",
+        "status"
+      ]
+    },
+    {
+      "id": "delivery_confirm_arrival",
+      "situation_id": "supplier_delivery_schedule",
+      "function": "memastikan apakah barang tiba besok",
+      "hanzi": "货明天到吗？",
+      "pinyin": "Huò míngtiān dào ma?",
+      "meaning": "Apakah barang tiba besok?",
+      "context": "Pastikan hari kedatangan berdasarkan informasi terbaru dari pemasok, bukan perkiraan pribadi.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_status"
+      ],
+      "audio_text": "货明天到吗",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "pengiriman",
+        "jadwal"
+      ]
+    },
+    {
+      "id": "delivery_report_delay",
+      "situation_id": "supplier_delivery_schedule",
+      "function": "menyatakan bahwa barang belum tiba",
+      "hanzi": "货还没有到。",
+      "pinyin": "Huò hái méiyǒu dào.",
+      "meaning": "Barang masih belum tiba.",
+      "context": "Gunakan untuk melaporkan status yang diketahui saat ini. Jangan menyimpulkan penyebab keterlambatan tanpa informasi.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_delay"
+      ],
+      "audio_text": "货还没有到",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "keterlambatan",
+        "status"
+      ]
+    },
+    {
+      "id": "delivery_explain_weather",
+      "situation_id": "supplier_delivery_schedule",
+      "function": "menjelaskan keterlambatan karena hujan",
+      "hanzi": "因为下雨，所以货还没有到。",
+      "pinyin": "Yīnwèi xiàyǔ, suǒyǐ huò hái méiyǒu dào.",
+      "meaning": "Karena hujan, barang masih belum tiba.",
+      "context": "Contoh alasan ini hanya boleh digunakan jika hujan memang menjadi alasan yang dikonfirmasi oleh pihak pengiriman.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_delay"
+      ],
+      "audio_text": "因为下雨所以货还没有到",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "alasan",
+        "keterlambatan"
+      ]
+    },
+    {
+      "id": "delivery_request_new_date",
+      "situation_id": "supplier_delivery_schedule",
+      "function": "meminta konfirmasi perkiraan hari kedatangan yang baru",
+      "hanzi": "请问，货预计后天到吗？",
+      "pinyin": "Qǐngwèn, huò yùjì hòutiān dào ma?",
+      "meaning": "Permisi, apakah barang diperkirakan tiba lusa?",
+      "context": "预计 menunjukkan perkiraan. Catat sebagai estimasi sampai pemasok memberikan konfirmasi yang lebih pasti.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_reschedule"
+      ],
+      "audio_text": "请问货预计后天到吗",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "jadwal baru",
+        "perkiraan"
+      ]
+    },
+    {
+      "id": "delivery_request_update",
+      "situation_id": "supplier_delivery_schedule",
+      "function": "meminta pemberitahuan jika jadwal pengiriman berubah",
+      "hanzi": "如果时间改变，请通知我。",
+      "pinyin": "Rúguǒ shíjiān gǎibiàn, qǐng tōngzhī wǒ.",
+      "meaning": "Jika waktunya berubah, tolong beri tahu saya.",
+      "context": "Minta pemasok memberi pembaruan apabila jadwal berubah lagi agar penerima dapat menyesuaikan rencana kerja.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_reschedule"
+      ],
+      "audio_text": "如果时间改变请通知我",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "pemberitahuan",
+        "perubahan jadwal"
+      ]
     }
   ]
 }
