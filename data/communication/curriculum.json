@@ -200,6 +200,46 @@
           "c_work_instruction_basic"
         ]
       }
+    },
+    {
+      "stage_id": "starter_06",
+      "title": "Keselamatan kerja dasar: peringatan dan pelaporan",
+      "objective": "Mengenali peringatan bahaya, memahami instruksi untuk menghentikan pekerjaan dan menjauh, serta melaporkan api atau orang yang terluka dengan bahasa Mandarin sederhana.",
+      "order": 6,
+      "chunk_ids": [
+        "safety_warning",
+        "safety_stop_work",
+        "safety_leave",
+        "safety_fire",
+        "safety_injury",
+        "safety_report_manager"
+      ],
+      "pattern_ids": [
+        "p_safety_warning",
+        "p_safety_stop",
+        "p_safety_report"
+      ],
+      "drill_ids": [
+        "d_safety_warning_1",
+        "d_safety_stop_1",
+        "d_safety_leave_1",
+        "d_safety_fire_1",
+        "d_safety_injury_1",
+        "d_safety_report_1"
+      ],
+      "conversation_ids": [
+        "c_workplace_safety_basic"
+      ],
+      "prerequisites": [
+        "starter_05"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_workplace_safety_basic"
+        ]
+      }
     }
   ]
 }
