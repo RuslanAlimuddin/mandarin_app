@@ -323,3 +323,25 @@ assert.ok(appWords.some(word => word.id === '确认'), 'stage 19 verification vo
 assert.ok(appWords.some(word => word.id === '签字'), 'stage 19 signature vocabulary must be available in the app dictionary');
 assert.ok(documentConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 19 conversation lines need pinyin');
 console.log('PASS: starter_19 delivery-note request, actual receipt, document review, incomplete-information reporting, and authorized conditional signature.');
+
+const invoiceStage = stage('starter_20');
+assert.ok(invoiceStage && invoiceStage.prerequisites.includes('starter_19'), 'starter_20 must follow delivery-document handling');
+assert.equal(invoiceStage.pattern_ids.length, 3);
+assert.equal(invoiceStage.chunk_ids.length, 6);
+assert.equal(invoiceStage.drill_ids.length, 6);
+assert.equal(invoiceStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(invoiceStage.completion_criteria.required_conversation_ids.includes('c_supplier_invoice_payment'));
+const invoiceConversation = maps.conversations.get('c_supplier_invoice_payment');
+assert.equal(invoiceConversation.turns.length, 4, 'invoice dialogue must cover request, receipt, amount mismatch, and payment schedule');
+assert.ok(invoiceConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('还没有收到发票') && x.hanzi.includes('发给我')), 'learner must request an invoice not yet received');
+assert.ok(invoiceConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('收到了发票')), 'learner must confirm actual invoice receipt');
+assert.ok(invoiceConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('金额不对') && x.hanzi.includes('请确认')), 'learner must report invoice amount mismatch');
+assert.ok(invoiceConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('付款时间还没有确认')), 'learner must not promise an unconfirmed payment date');
+assert.ok(invoiceConversation.safety_note && /jangan mengubah nominal|tanpa persetujuan pihak berwenang/i.test(invoiceConversation.safety_note), 'invoice and payment safeguards must be explicit');
+for (const id of invoiceStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_20 chunk missing: ' + id);
+for (const id of invoiceStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_20 pattern missing: ' + id);
+for (const id of invoiceStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_20 drill missing: ' + id);
+const invoiceWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['发票','金额','付款','确认']) assert.ok(invoiceWords.some(word => word.id === term), 'starter_20 dictionary term missing: ' + term);
+assert.ok(invoiceConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 20 conversation lines need pinyin');
+console.log('PASS: starter_20 invoice receipt, amount review, discrepancy reporting, and unconfirmed payment schedule safeguards.');
