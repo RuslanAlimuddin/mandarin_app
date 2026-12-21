@@ -3161,9 +3161,9 @@
                 "pinyin": "Qǐngwèn, huò yǐjīng sòng dào le ma?",
                 "meaning": "Permisi, apakah barang sudah diantarkan?",
                 "followup": {
-                  "hanzi": "还没有。",
-                  "pinyin": "Hái méiyǒu.",
-                  "meaning": "Belum."
+                  "hanzi": "还没有，原计划今天到。",
+                  "pinyin": "Hái méiyǒu, yuánlái jìhuà jīntiān dào.",
+                  "meaning": "Belum, rencana awalnya tiba hari ini。"
                 }
               }
             ]
@@ -3171,26 +3171,26 @@
         },
         {
           "speaker": "A",
-          "hanzi": "货明天到。",
-          "pinyin": "Huò míngtiān dào.",
-          "meaning": "Barang tiba besok.",
-          "audio_text": "货明天到",
+          "hanzi": "今天还没有到。你想问新的时间吗？",
+          "pinyin": "Jīntiān hái méiyǒu dào. Nǐ xiǎng wèn xīn de shíjiān ma?",
+          "meaning": "Hari ini barang masih belum tiba. Apakah kamu ingin menanyakan waktu yang baru?",
+          "audio_text": "今天还没有到你想问新的时间吗",
           "response_input": {
-            "instruction": "Pastikan apakah barang benar-benar dijadwalkan tiba besok dengan bentuk pertanyaan.",
+            "instruction": "Tanyakan apakah barang akan tiba besok.",
             "placeholder": "Contoh：货明天到吗？",
             "hints": [
               "货明天到吗？"
             ],
-            "feedback_incorrect": "Konfirmasikan jadwal: 货明天到吗？",
+            "feedback_incorrect": "Tanyakan jadwal berikutnya: 货明天到吗？",
             "accepted_answers": [
               {
                 "hanzi": "货明天到吗？",
                 "pinyin": "Huò míngtiān dào ma?",
                 "meaning": "Apakah barang tiba besok?",
                 "followup": {
-                  "hanzi": "原来计划是明天到。",
-                  "pinyin": "Yuánlái jìhuà shì míngtiān dào.",
-                  "meaning": "Rencana awalnya tiba besok."
+                  "hanzi": "现在还不能确认。",
+                  "pinyin": "Xiànzài hái bù néng quèrèn.",
+                  "meaning": "Sekarang masih belum bisa dipastikan."
                 }
               }
             ]
