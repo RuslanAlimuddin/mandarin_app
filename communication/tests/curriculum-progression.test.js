@@ -103,3 +103,20 @@ for (const answer of ['我住在泗水', '我住在万隆', '我会说英语', '
   assert.ok(present, 'starter_04 must include curated variation: ' + answer);
 }
 console.log('PASS: curriculum links, mandatory core drills/conversations, gratitude, help/location practice, buying-item parity, and extended-introduction variants.');
+
+
+const coordination = stage('starter_09');
+assert.ok(coordination && coordination.prerequisites.includes('starter_08'), 'starter_09 must follow shift-handover practice');
+assert.equal(coordination.drill_ids.length, 6, 'starter_09 must contain six core drills');
+assert.equal(coordination.completion_criteria.minimum_drills_completed, 6, 'all six coordination drills must be mandatory');
+assert.ok(coordination.completion_criteria.required_conversation_ids.includes('c_work_task_coordination'));
+const taskConversation = maps.conversations.get('c_work_task_coordination');
+assert.equal(taskConversation.turns.length, 4, 'task coordination must be a multi-turn adaptive dialogue');
+assert.ok(taskConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi === '先做哪个任务？'), 'learner must ask which task comes first');
+assert.ok(taskConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('先检查机器，然后记录结果')), 'learner must confirm task sequence');
+assert.ok(taskConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('我不太明白')), 'learner must be able to request repetition');
+assert.ok(taskConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi === '这个任务需要更多时间。'), 'learner must report a realistic time constraint');
+assert.ok(taskConversation.safety_note && /SOP|prosedur keselamatan/i.test(taskConversation.safety_note), 'unclear safety-critical work must defer to site procedures');
+for (const id of ['task_goal_question','task_priority_question','task_sequence','task_confirm_order','task_need_more_time','task_request_direction']) assert.ok(maps.chunks.has(id) || coordination.chunk_ids.includes(id));
+for (const id of ['d_task_goal_1','d_task_priority_1','d_task_sequence_1','d_task_confirm_1','d_task_time_1','d_task_direction_1']) assert.ok(maps.drills.has(id) || coordination.drill_ids.includes(id));
+console.log('PASS: starter_09 task goals, priority clarification, sequence confirmation, adaptive dialogue, and safety guardrail.');
