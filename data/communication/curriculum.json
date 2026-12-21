@@ -478,6 +478,46 @@
           "c_work_meeting_opinions"
         ]
       }
+    },
+    {
+      "stage_id": "starter_13",
+      "title": "Melaporkan persediaan dan mengoordinasikan kebutuhan bahan",
+      "objective": "Menanyakan jumlah bahan yang tersedia, menyatakan ketidakpastian jika data belum diperiksa, melaporkan kekurangan yang terverifikasi, menyampaikan kebutuhan tambahan, dan mengonfirmasi status pesanan serta waktu kedatangan bahan.",
+      "order": 13,
+      "chunk_ids": [
+        "material_stock_question",
+        "material_stock_unknown",
+        "material_shortage",
+        "material_need_more",
+        "material_order_status",
+        "material_confirm_arrival"
+      ],
+      "pattern_ids": [
+        "p_check_material_quantity",
+        "p_report_material_shortage",
+        "p_confirm_material_supply"
+      ],
+      "drill_ids": [
+        "d_material_quantity_1",
+        "d_material_unknown_1",
+        "d_material_shortage_1",
+        "d_material_need_1",
+        "d_material_order_1",
+        "d_material_arrival_1"
+      ],
+      "conversation_ids": [
+        "c_work_material_supply"
+      ],
+      "prerequisites": [
+        "starter_12"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_work_material_supply"
+        ]
+      }
     }
   ]
 }
