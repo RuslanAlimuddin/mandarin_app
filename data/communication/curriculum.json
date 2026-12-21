@@ -398,6 +398,46 @@
           "c_work_condition_change"
         ]
       }
+    },
+    {
+      "stage_id": "starter_11",
+      "title": "Melaporkan keterlambatan dan menegosiasikan tenggat",
+      "objective": "Melaporkan pekerjaan yang belum selesai, menjelaskan alasan berdasarkan fakta, memberi perkiraan waktu secara realistis atau menyatakan ketidakpastian, dan meminta persetujuan penyesuaian tenggat.",
+      "order": 11,
+      "chunk_ids": [
+        "delay_early_notice",
+        "delay_incomplete",
+        "delay_explain_reason",
+        "delay_estimate",
+        "delay_uncertain",
+        "delay_request_extension"
+      ],
+      "pattern_ids": [
+        "p_report_delay",
+        "p_explain_delay",
+        "p_estimate_and_negotiate"
+      ],
+      "drill_ids": [
+        "d_delay_status_1",
+        "d_delay_notice_1",
+        "d_delay_reason_1",
+        "d_delay_estimate_1",
+        "d_delay_uncertain_1",
+        "d_delay_request_1"
+      ],
+      "conversation_ids": [
+        "c_work_delay_reporting"
+      ],
+      "prerequisites": [
+        "starter_10"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_work_delay_reporting"
+        ]
+      }
     }
   ]
 }
