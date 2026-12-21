@@ -831,6 +831,122 @@
         "pelaporan",
         "manajer"
       ]
+    },
+    {
+      "id": "machine_sound_abnormal",
+      "situation_id": "machine_problem",
+      "function": "melaporkan bunyi mesin yang tidak normal",
+      "hanzi": "机器的声音不正常。",
+      "pinyin": "Jīqì de shēngyīn bù zhèngcháng.",
+      "meaning": "Suara mesin tidak normal.",
+      "context": "Gunakan hanya jika kamu benar-benar mendengar bunyi yang tidak biasa. Ini laporan gejala, bukan diagnosis penyebab atau izin untuk mengoperasikan mesin.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_machine_symptom"
+      ],
+      "audio_text": "机器的声音不正常",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "mesin",
+        "laporan gejala"
+      ]
+    },
+    {
+      "id": "machine_broken",
+      "situation_id": "machine_problem",
+      "function": "melaporkan bahwa mesin rusak",
+      "hanzi": "机器坏了。",
+      "pinyin": "Jīqì huài le.",
+      "meaning": "Mesinnya rusak.",
+      "context": "Sampaikan jika mesin memang menunjukkan kerusakan atau tidak dapat berfungsi. Jangan menebak komponen atau penyebab kerusakan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_machine_symptom"
+      ],
+      "audio_text": "机器坏了",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "mesin",
+        "kerusakan"
+      ]
+    },
+    {
+      "id": "machine_need_help",
+      "situation_id": "machine_problem",
+      "function": "menyatakan membutuhkan bantuan",
+      "hanzi": "我需要帮助。",
+      "pinyin": "Wǒ xūyào bāngzhù.",
+      "meaning": "Saya membutuhkan bantuan.",
+      "context": "Gunakan untuk meminta bantuan dari rekan atau penanggung jawab saat menemukan masalah mesin.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "请帮助我。",
+          "pinyin": "Qǐng bāngzhù wǒ.",
+          "meaning": "Tolong bantu saya."
+        }
+      ],
+      "pattern_ids": [
+        "p_machine_help"
+      ],
+      "audio_text": "我需要帮助",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "meminta bantuan"
+      ]
+    },
+    {
+      "id": "machine_report_manager",
+      "situation_id": "machine_problem",
+      "function": "meminta masalah diteruskan kepada manajer",
+      "hanzi": "请告诉经理。",
+      "pinyin": "Qǐng gàosu jīnglǐ.",
+      "meaning": "Tolong beri tahu manajer.",
+      "context": "Gunakan untuk memastikan masalah diteruskan kepada penanggung jawab. Ikuti juga jalur pelaporan teknis resmi perusahaan.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "我会告诉经理。",
+          "pinyin": "Wǒ huì gàosu jīnglǐ.",
+          "meaning": "Saya akan memberi tahu manajer."
+        }
+      ],
+      "pattern_ids": [
+        "p_machine_help"
+      ],
+      "audio_text": "请告诉经理",
+      "level_estimate": 2,
+      "tags": [
+        "kerja",
+        "pelaporan",
+        "manajer"
+      ]
+    },
+    {
+      "id": "machine_no_self_repair",
+      "situation_id": "machine_problem",
+      "function": "mengingatkan agar tidak memperbaiki mesin sendiri",
+      "hanzi": "请不要自己修理。",
+      "pinyin": "Qǐng bú yào zìjǐ xiūlǐ.",
+      "meaning": "Tolong jangan memperbaikinya sendiri.",
+      "context": "Peringatan keselamatan: jangan membongkar, memperbaiki, atau mencoba menjalankan kembali mesin kecuali kamu terlatih, berwenang, dan telah mengikuti prosedur resmi lokasi. Tunggu pemeriksaan dan izin dari personel yang berwenang.",
+      "politeness": "tegas dan sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_machine_help"
+      ],
+      "audio_text": "请不要自己修理",
+      "level_estimate": 4,
+      "tags": [
+        "kerja",
+        "keselamatan",
+        "batas kewenangan"
+      ]
     }
   ]
 }
