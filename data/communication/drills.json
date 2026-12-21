@@ -5583,6 +5583,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Minta keputusan secara jelas.",
       "feedback_incorrect": "Gunakan: 请管理层确认计划和负责人。"
+    },
+    {
+      "id": "d_management_challenge_1",
+      "prompt_hanzi": "管理层问：为什么你们认为这个办法有效？",
+      "prompt_pinyin": "Guǎnlǐ céng wèn: Wèishénme nǐmen rènwéi zhège bànfǎ yǒuxiào?",
+      "prompt_meaning": "Manajemen bertanya: Mengapa kalian menganggap cara ini efektif?",
+      "expected_answers": [
+        {
+          "text": "根据现有资料，我们可以说明这项措施有一定效果。",
+          "normalized": "根据现有资料我们可以说明这项措施有一定效果",
+          "note": "Jelaskan dasar rekomendasi tanpa melebih-lebihkan bukti."
+        }
+      ],
+      "hint": "Jelaskan dasar rekomendasi tanpa melebih-lebihkan bukti.",
+      "pattern_ids": [
+        "p_management_defend_evidence"
+      ],
+      "chunk_ids": [
+        "management_answer_challenge"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
+      "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
+    },
+    {
+      "id": "d_management_sample_limit_1",
+      "prompt_hanzi": "如果样本还不够，应该怎样回答？",
+      "prompt_pinyin": "Rúguǒ yàngběn hái bú gòu, yīnggāi zěnyàng huídá?",
+      "prompt_meaning": "Jika sampel belum cukup, bagaimana sebaiknya menjawab?",
+      "expected_answers": [
+        {
+          "text": "不过，样本还不够，需要进一步核实。",
+          "normalized": "不过样本还不够需要进一步核实",
+          "note": "Akui keterbatasan dan sebutkan verifikasi lanjutan."
+        }
+      ],
+      "hint": "Akui keterbatasan dan sebutkan verifikasi lanjutan.",
+      "pattern_ids": [
+        "p_management_defend_evidence"
+      ],
+      "chunk_ids": [
+        "management_verify_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
+      "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
+    },
+    {
+      "id": "d_management_objection_1",
+      "prompt_hanzi": "经理担心成本太高，怎样回应？",
+      "prompt_pinyin": "Jīnglǐ dānxīn chéngběn tài gāo, zěnyàng huíyìng?",
+      "prompt_meaning": "Manajer khawatir biayanya terlalu tinggi. Bagaimana menanggapi?",
+      "expected_answers": [
+        {
+          "text": "我理解您对成本的担心。",
+          "normalized": "我理解您对成本的担心",
+          "note": "Akui kekhawatiran sebelum menawarkan pilihan."
+        }
+      ],
+      "hint": "Akui kekhawatiran sebelum menawarkan pilihan.",
+      "pattern_ids": [
+        "p_management_respond_objection"
+      ],
+      "chunk_ids": [
+        "management_acknowledge_objection"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
+      "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
+    },
+    {
+      "id": "d_management_tradeoff_1",
+      "prompt_hanzi": "如果人员没有增加，应该说明什么？",
+      "prompt_pinyin": "Rúguǒ rényuán méiyǒu zēngjiā, yīnggāi shuōmíng shénme?",
+      "prompt_meaning": "Jika personel tidak bertambah, apa yang perlu dijelaskan?",
+      "expected_answers": [
+        {
+          "text": "如果人员没有增加，我们需要调整时间或目标。",
+          "normalized": "如果人员没有增加我们需要调整时间或目标",
+          "note": "Jelaskan konsekuensi pada waktu atau target."
+        }
+      ],
+      "hint": "Jelaskan konsekuensi pada waktu atau target.",
+      "pattern_ids": [
+        "p_management_negotiate_tradeoff"
+      ],
+      "chunk_ids": [
+        "management_tradeoff_resources"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
+      "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
+    },
+    {
+      "id": "d_management_commitment_1",
+      "prompt_hanzi": "结果还不能确定时，怎样避免作出保证？",
+      "prompt_pinyin": "Jiéguǒ hái bù néng quèdìng shí, zěnyàng bìmiǎn zuòchū bǎozhèng?",
+      "prompt_meaning": "Jika hasil belum pasti, bagaimana menghindari janji yang tidak berdasar?",
+      "expected_answers": [
+        {
+          "text": "目前我们还不能保证这个结果。",
+          "normalized": "目前我们还不能保证这个结果",
+          "note": "Jangan menjanjikan hasil yang belum dapat dipastikan."
+        }
+      ],
+      "hint": "Jangan menjanjikan hasil yang belum dapat dipastikan.",
+      "pattern_ids": [
+        "p_management_negotiate_tradeoff"
+      ],
+      "chunk_ids": [
+        "management_limit_commitment"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
+      "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
+    },
+    {
+      "id": "d_management_trial_1",
+      "prompt_hanzi": "怎样提出先试行，再评估结果？",
+      "prompt_pinyin": "Zěnyàng tíchū xiān shìxíng, zài pínggū jiéguǒ?",
+      "prompt_meaning": "Bagaimana mengusulkan uji coba terlebih dahulu lalu mengevaluasi hasil?",
+      "expected_answers": [
+        {
+          "text": "我们可以先试行一个月，再根据结果决定。",
+          "normalized": "我们可以先试行一个月再根据结果决定",
+          "note": "Uji coba memerlukan durasi dan evaluasi yang disepakati."
+        }
+      ],
+      "hint": "Uji coba memerlukan durasi dan evaluasi yang disepakati.",
+      "pattern_ids": [
+        "p_management_respond_objection"
+      ],
+      "chunk_ids": [
+        "management_negotiate_trial"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
+      "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
     }
   ]
 }
