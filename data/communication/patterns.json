@@ -3924,6 +3924,111 @@
       "prerequisites": [
         "p_crossdept_coordinate"
       ]
+    },
+    {
+      "id": "p_audit_identify_record",
+      "title": "Menemukan dan mengidentifikasi catatan operasional",
+      "function": "Meminta catatan yang tepat serta mengonfirmasi nomor, tanggal, dan versi dokumen.",
+      "formula": "请先查一下记录；请告诉我记录编号和日期；请确认文件版本。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请先查一下记录。",
+          "pinyin": "Qǐng xiān chá yíxià jìlù.",
+          "meaning": "Tolong cari catatannya terlebih dahulu."
+        },
+        {
+          "hanzi": "请告诉我记录编号和日期。",
+          "pinyin": "Qǐng gàosu wǒ jìlù biānhào hé rìqī.",
+          "meaning": "Tolong beri tahu saya nomor dan tanggal catatan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap dua dokumen sama hanya karena judulnya mirip.",
+        "Pastikan nomor, tanggal, dan versi sesuai sebelum menggunakan catatan."
+      ],
+      "chunk_ids": [
+        "audit_find_record",
+        "audit_confirm_number_date",
+        "audit_confirm_version"
+      ],
+      "drill_ids": [
+        "d_audit_find_1",
+        "d_audit_number_1",
+        "d_audit_version_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_quality_corrective_followup"
+      ]
+    },
+    {
+      "id": "p_audit_trace_source",
+      "title": "Menelusuri penanggung jawab dan bukti pendukung",
+      "function": "Memastikan siapa yang membuat dan memeriksa catatan serta meminta dokumen pendukung.",
+      "formula": "请确认谁填写、谁检查；请提供相关资料。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请确认谁填写、谁检查。",
+          "pinyin": "Qǐng quèrèn shéi tiánxiě, shéi jiǎnchá.",
+          "meaning": "Tolong pastikan siapa yang mengisi dan siapa yang memeriksa."
+        },
+        {
+          "hanzi": "请提供相关资料。",
+          "pinyin": "Qǐng tígōng xiāngguān zīliào.",
+          "meaning": "Tolong berikan dokumen atau informasi pendukung yang terkait."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyimpulkan penanggung jawab hanya dari ingatan atau jabatan.",
+        "Bukti pendukung harus berasal dari sumber yang dapat diperiksa."
+      ],
+      "chunk_ids": [
+        "audit_trace_responsible",
+        "audit_request_evidence"
+      ],
+      "drill_ids": [
+        "d_audit_responsible_1",
+        "d_audit_evidence_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_audit_identify_record"
+      ]
+    },
+    {
+      "id": "p_audit_control_revision",
+      "title": "Menjaga riwayat dan status perubahan dokumen",
+      "function": "Memastikan perubahan dicatat dan versi sebelumnya tetap dapat ditelusuri.",
+      "formula": "修改以后，请保存原来的记录；请记录修改时间和负责人。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "修改以后，请保存原来的记录。",
+          "pinyin": "Xiūgǎi yǐhòu, qǐng bǎocún yuánlái de jìlù.",
+          "meaning": "Setelah perubahan, mohon simpan catatan yang asli."
+        },
+        {
+          "hanzi": "请记录修改时间和负责人。",
+          "pinyin": "Qǐng jìlù xiūgǎi shíjiān hé fùzérén.",
+          "meaning": "Tolong catat waktu perubahan dan penanggung jawabnya."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menimpa atau menghapus catatan historis tanpa prosedur resmi.",
+        "Perubahan, pemeriksaan, dan persetujuan harus dibedakan; jangan menyatakan dokumen disetujui jika belum."
+      ],
+      "chunk_ids": [
+        "audit_preserve_revision"
+      ],
+      "drill_ids": [
+        "d_audit_revision_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_audit_trace_source"
+      ]
     }
   ]
 }
