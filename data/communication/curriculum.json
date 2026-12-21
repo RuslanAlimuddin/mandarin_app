@@ -438,6 +438,46 @@
           "c_work_delay_reporting"
         ]
       }
+    },
+    {
+      "stage_id": "starter_12",
+      "title": "Menyampaikan pendapat dan mengonfirmasi keputusan rapat",
+      "objective": "Menyampaikan pendapat sederhana, mengusulkan langkah beserta alasan, menyatakan persetujuan secara tepat, dan mengonfirmasi keputusan rapat.",
+      "order": 12,
+      "chunk_ids": [
+        "meeting_opinion",
+        "meeting_compare",
+        "meeting_suggestion",
+        "meeting_reason",
+        "meeting_agree",
+        "meeting_confirm_decision"
+      ],
+      "pattern_ids": [
+        "p_meeting_opinion",
+        "p_meeting_suggestion_reason",
+        "p_meeting_agree_confirm"
+      ],
+      "drill_ids": [
+        "d_meeting_opinion_1",
+        "d_meeting_compare_1",
+        "d_meeting_suggestion_1",
+        "d_meeting_reason_1",
+        "d_meeting_agree_1",
+        "d_meeting_confirm_1"
+      ],
+      "conversation_ids": [
+        "c_work_meeting_opinions"
+      ],
+      "prerequisites": [
+        "starter_11"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_work_meeting_opinions"
+        ]
+      }
     }
   ]
 }
