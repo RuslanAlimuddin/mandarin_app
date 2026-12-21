@@ -199,3 +199,10 @@ assert.ok(firstMeeting.chunk_ids.includes('intro_language'),'first meeting must 
 assert.equal(firstMeeting.completion_revision,4,'expanded first meeting must invalidate earlier completion evidence');
 assert.equal(firstMeeting.session_revision,2,'expanded first meeting must invalidate stale in-progress sessions');
 
+
+const extendedIntroduction=conversations.items.find(x=>x.id==='c_extended_introduction');
+assert.ok(extendedIntroduction.objective.includes('teman yang sedang bersama kamu'),'extended introduction must establish that the learner is accompanied by a friend');
+assert.equal(extendedIntroduction.roles.find(x=>x.id==='B').label,'Kamu (sedang bersama teman)','learner role must make the friend context explicit before the friend-introduction question');
+assert.equal(extendedIntroduction.turns.find(x=>(x.expected_user_response_ids||[]).includes('d_introduce_person_1')).hanzi,'这是谁？','friend introduction must continue to use the existing beginner drill prompt');
+assert.equal(extendedIntroduction.completion_revision,2,'clarified dialogue context must invalidate earlier completion evidence');
+assert.equal(extendedIntroduction.session_revision,2,'clarified dialogue context must invalidate stale in-progress sessions');
