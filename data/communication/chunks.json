@@ -2677,6 +2677,132 @@
         "pemasok",
         "jadwal pembayaran"
       ]
+    },
+    {
+      "id": "complaint_apology",
+      "situation_id": "business_complaint",
+      "function": "meminta maaf atas ketidaknyamanan yang dirasakan mitra",
+      "hanzi": "很抱歉给你带来不便。",
+      "pinyin": "Hěn bàoqiàn gěi nǐ dàilái bùbiàn.",
+      "meaning": "Mohon maaf atas ketidaknyamanan yang kamu alami.",
+      "context": "Gunakan untuk mengakui ketidaknyamanan yang disampaikan mitra; kalimat ini tidak menetapkan penyebab atau tanggung jawab sebelum pemeriksaan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_complaint_acknowledge"
+      ],
+      "audio_text": "很抱歉给你带来不便",
+      "level_estimate": 5,
+      "tags": [
+        "bisnis",
+        "keluhan",
+        "empati"
+      ]
+    },
+    {
+      "id": "complaint_empathy",
+      "situation_id": "business_complaint",
+      "function": "menunjukkan pemahaman terhadap perasaan mitra",
+      "hanzi": "我理解你的感受。",
+      "pinyin": "Wǒ lǐjiě nǐ de gǎnshòu.",
+      "meaning": "Saya memahami perasaanmu.",
+      "context": "Gunakan untuk menunjukkan bahwa keluhan didengar; lanjutkan dengan pertanyaan yang membantu memahami fakta.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_complaint_acknowledge"
+      ],
+      "audio_text": "我理解你的感受",
+      "level_estimate": 4,
+      "tags": [
+        "bisnis",
+        "keluhan",
+        "empati"
+      ]
+    },
+    {
+      "id": "complaint_details",
+      "situation_id": "business_complaint",
+      "function": "meminta rincian situasi yang dikeluhkan",
+      "hanzi": "请告诉我具体情况。",
+      "pinyin": "Qǐng gàosu wǒ jùtǐ qíngkuàng.",
+      "meaning": "Tolong jelaskan situasinya secara rinci.",
+      "context": "Minta fakta yang spesifik sebelum menyimpulkan penyebab atau pihak yang bertanggung jawab.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_complaint_clarify"
+      ],
+      "audio_text": "请告诉我具体情况",
+      "level_estimate": 4,
+      "tags": [
+        "bisnis",
+        "keluhan",
+        "klarifikasi"
+      ]
+    },
+    {
+      "id": "complaint_preferred_action",
+      "situation_id": "business_complaint",
+      "function": "menanyakan penanganan yang diharapkan mitra",
+      "hanzi": "你希望我们怎么处理？",
+      "pinyin": "Nǐ xīwàng wǒmen zěnme chǔlǐ?",
+      "meaning": "Bagaimana kamu berharap kami menanganinya?",
+      "context": "Cari tahu harapan mitra; jangan menyetujui kompensasi atau perubahan apa pun sebelum otorisasi.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_complaint_clarify"
+      ],
+      "audio_text": "你希望我们怎么处理",
+      "level_estimate": 5,
+      "tags": [
+        "bisnis",
+        "keluhan",
+        "solusi"
+      ]
+    },
+    {
+      "id": "complaint_check_situation",
+      "situation_id": "business_complaint",
+      "function": "menyatakan bahwa keluhan akan diperiksa terlebih dahulu",
+      "hanzi": "我会先了解情况。",
+      "pinyin": "Wǒ huì xiān liǎojiě qíngkuàng.",
+      "meaning": "Saya akan memeriksa dan memahami situasinya terlebih dahulu.",
+      "context": "Nyatakan langkah yang benar-benar akan dilakukan; jangan mengklaim pemeriksaan sudah selesai.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_complaint_followup"
+      ],
+      "audio_text": "我会先了解情况",
+      "level_estimate": 4,
+      "tags": [
+        "bisnis",
+        "keluhan",
+        "pemeriksaan"
+      ]
+    },
+    {
+      "id": "complaint_confirm_followup",
+      "situation_id": "business_complaint",
+      "function": "menjanjikan jawaban setelah fakta dikonfirmasi",
+      "hanzi": "确认后给你答复。",
+      "pinyin": "Quèrèn hòu gěi nǐ dáfù.",
+      "meaning": "Saya akan memberikan jawaban setelah dikonfirmasi.",
+      "context": "Berikan jawaban setelah informasi diperiksa; jangan menjanjikan tenggat atau hasil yang belum disetujui.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_complaint_followup"
+      ],
+      "audio_text": "确认后给你答复",
+      "level_estimate": 5,
+      "tags": [
+        "bisnis",
+        "keluhan",
+        "tindak lanjut"
+      ]
     }
   ]
 }
