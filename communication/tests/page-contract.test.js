@@ -269,3 +269,27 @@ assert.ok(safetyPatterns.find(x=>x.id==='p_safety_stop').common_mistakes.some(x=
 
 assert.ok(!safetyConversation.turns.flatMap(x=>(x.response_input?.accepted_answers||[]).map(a=>a.followup?.hanzi||'')).join('').match(/指示|应急|急救|联系|现场/),'safety follow-ups must not introduce untaught advanced operational vocabulary');
 assert.ok(safetyConversation.turns[2].response_input.accepted_answers.every(x=>x.followup.hanzi==='我知道了，请马上报告经理。'),'incident follow-up must remain understandable at this learning stage');
+
+const machineStage=JSON.parse(read('../../data/communication/curriculum.json')).stages.find(x=>x.stage_id==='starter_07');
+const machinePatterns=JSON.parse(read('../../data/communication/patterns.json')).items;
+const machineChunks=JSON.parse(read('../../data/communication/chunks.json')).items;
+const machineDrills=JSON.parse(read('../../data/communication/drills.json')).items;
+const machineWords=JSON.parse(read('../../data/app_words.json'));
+const machineConversation=conversations.items.find(x=>x.id==='c_machine_problem_basic');
+assert.ok(machineStage,'starter_07 machine communication stage must exist');
+assert.deepEqual(machineStage.prerequisites,['starter_06'],'machine communication must follow workplace safety basics');
+assert.equal(machineStage.drill_ids.length,6,'machine stage must provide six focused drills');
+assert.equal(machineStage.completion_criteria.minimum_drills_completed,6,'all six machine drills must be required');
+for(const id of machineStage.pattern_ids)assert.ok(machinePatterns.some(x=>x.id===id),'missing machine pattern '+id);
+for(const id of machineStage.chunk_ids)assert.ok(machineChunks.some(x=>x.id===id),'missing machine chunk '+id);
+for(const id of machineStage.drill_ids)assert.ok(machineDrills.some(x=>x.id===id),'missing machine drill '+id);
+assert.ok(machineConversation,'machine problem conversation must exist');
+assert.equal(machineConversation.support_level,4,'machine problem dialogue must build on workplace and safety communication');
+assert.equal(machineConversation.turns.length,3,'machine dialogue must cover symptom, help request and no-self-repair warning');
+for(const turn of machineConversation.turns.filter(x=>x.response_input))assert.ok(turn.response_input.accepted_answers.every(x=>x.followup?.hanzi),'every accepted machine report/help answer must receive a contextual reply');
+for(const word of ['机器','声音','正常','坏','了','请','帮助','我','需要','告诉','经理','不要','自己','修理','不'])assert.ok(machineWords.some(x=>x.simplified===word),'machine stage must use dictionary word '+word);
+assert.ok(machineChunks.find(x=>x.id==='machine_no_self_repair').context.includes('terlatih, berwenang'),'machine repair caution must require training and authorization');
+assert.ok(machineChunks.find(x=>x.id==='machine_sound_abnormal').context.includes('bukan diagnosis'),'machine symptom chunk must distinguish observation from diagnosis');
+assert.ok(machineConversation.turns[0].response_input.accepted_answers.every(x=>x.hanzi.includes('机器')),'machine report answers must name the affected machine');
+assert.ok(machineConversation.turns[2].hanzi.includes('不要自己修理'),'dialogue must explicitly discourage unauthorized self-repair');
+assert.ok(!machineConversation.turns.flatMap(x=>(x.response_input?.accepted_answers||[]).map(a=>a.hanzi)).join('').match(/拆卸|电气|维修|复位/),'beginner machine dialogue must not teach technical repair or operating procedures');
