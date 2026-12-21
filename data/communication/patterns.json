@@ -4445,6 +4445,111 @@
       "prerequisites": [
         "p_customer_offer_options"
       ]
+    },
+    {
+      "id": "p_customer_verify_outcome",
+      "title": "Memverifikasi hasil penyelesaian",
+      "function": "Meminta pelanggan memeriksa hasil setelah tindakan selesai, tanpa menganggap pekerjaan internal otomatis berarti masalah pelanggan sudah tuntas.",
+      "formula": "请您确认处理结果。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们已经完成了处理。",
+          "pinyin": "Wǒmen yǐjīng wánchéng le chǔlǐ.",
+          "meaning": "Kami sudah menyelesaikan penanganannya."
+        },
+        {
+          "hanzi": "请您确认处理结果。",
+          "pinyin": "Qǐng nín quèrèn chǔlǐ jiéguǒ.",
+          "meaning": "Mohon konfirmasikan hasil penanganannya."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan pekerjaan selesai jika tindakan belum benar-benar dilakukan.",
+        "Penyelesaian internal belum membuktikan pelanggan telah menerima hasil yang sesuai."
+      ],
+      "chunk_ids": [
+        "customer_confirm_result",
+        "customer_review_outcome"
+      ],
+      "drill_ids": [
+        "d_customer_result_1",
+        "d_customer_review_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_confirm_resolution"
+      ]
+    },
+    {
+      "id": "p_customer_collect_feedback",
+      "title": "Meminta umpan balik dan menangani masalah tersisa",
+      "function": "Meminta pelanggan menyampaikan masalah yang masih ada, mencatat pendapatnya, dan melanjutkan penanganan jika hasil belum memadai.",
+      "formula": "如果还有问题，请告诉我们。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "如果还有问题，请告诉我们。",
+          "pinyin": "Rúguǒ hái yǒu wèntí, qǐng gàosu wǒmen.",
+          "meaning": "Jika masih ada masalah, mohon beri tahu kami."
+        },
+        {
+          "hanzi": "我们会记录您的意见。",
+          "pinyin": "Wǒmen huì jìlù nín de yìjiàn.",
+          "meaning": "Kami akan mencatat pendapat Anda."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menutup kasus ketika masalah yang relevan masih dilaporkan.",
+        "Catat umpan balik secara akurat; jangan mengubahnya agar terlihat positif."
+      ],
+      "chunk_ids": [
+        "customer_report_remaining",
+        "customer_record_feedback"
+      ],
+      "drill_ids": [
+        "d_customer_remaining_1",
+        "d_customer_feedback_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_verify_outcome"
+      ]
+    },
+    {
+      "id": "p_customer_close_followup",
+      "title": "Mengonfirmasi kepuasan dan menutup tindak lanjut",
+      "function": "Memastikan pelanggan tidak memiliki masalah lanjutan sebelum menutup komunikasi, sambil tetap membuka jalur tindak lanjut jika masalah muncul kembali.",
+      "formula": "如果没有其他问题，我们就结束处理。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "您对处理结果满意吗？",
+          "pinyin": "Nín duì chǔlǐ jiéguǒ mǎnyì ma?",
+          "meaning": "Apakah Anda puas dengan hasil penanganannya?"
+        },
+        {
+          "hanzi": "如果没有其他问题，我们就结束处理。",
+          "pinyin": "Rúguǒ méiyǒu qítā wèntí, wǒmen jiù jiéshù chǔlǐ.",
+          "meaning": "Jika tidak ada masalah lain, kita akan menutup penanganan ini."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyamakan tidak adanya balasan dengan persetujuan atau kepuasan pelanggan.",
+        "Jika pelanggan masih menyampaikan masalah, lanjutkan tindak lanjut sesuai prosedur."
+      ],
+      "chunk_ids": [
+        "customer_confirm_satisfaction",
+        "customer_close_followup"
+      ],
+      "drill_ids": [
+        "d_customer_satisfaction_1",
+        "d_customer_close_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_collect_feedback"
+      ]
     }
   ]
 }
