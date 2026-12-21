@@ -5240,6 +5240,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Ini latihan komunikasi audit, bukan pengganti kebijakan pengendalian dokumen perusahaan. Gunakan sumber resmi dan bukti yang dapat diperiksa; jangan mengarang nomor, tanggal, penanggung jawab, atau isi catatan. Jangan menimpa, menghapus, atau mengubah catatan historis tanpa prosedur dan otorisasi. Catat perubahan, pemeriksa, dan status persetujuan secara terpisah; keberadaan dokumen tidak otomatis berarti dokumen telah disetujui."
+    },
+    {
+      "id": "c_operational_risk_escalation",
+      "situation_id": "operational_risk_escalation",
+      "title": "Melaporkan risiko dan meminta eskalasi",
+      "objective": "Melaporkan kondisi yang berpotensi berisiko, menjelaskan dampak dan ketidakpastian, meminta penilaian, menghubungi penanggung jawab, dan memastikan arahan berikutnya.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Supervisor operasional"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai koordinator lapangan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你发现了什么情况？",
+          "pinyin": "Nǐ fāxiàn le shénme qíngkuàng?",
+          "meaning": "Kondisi apa yang kamu temukan?",
+          "audio_text": "你发现了什么情况",
+          "response_input": {
+            "instruction": "Laporkan bahwa kondisi tersebut mungkin mengandung risiko.",
+            "placeholder": "Contoh：这里可能有风险。",
+            "hints": [
+              "这里可能有风险。"
+            ],
+            "feedback_incorrect": "Gunakan: 这里可能有风险。",
+            "accepted_answers": [
+              {
+                "hanzi": "这里可能有风险。",
+                "pinyin": "Zhèlǐ kěnéng yǒu fēngxiǎn.",
+                "meaning": "Di sini mungkin ada risiko.",
+                "followup": {
+                  "hanzi": "这可能影响生产。",
+                  "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn.",
+                  "meaning": "Ini mungkin berdampak pada produksi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这件事会有什么影响？",
+          "pinyin": "Zhè jiàn shì huì yǒu shénme yǐngxiǎng?",
+          "meaning": "Apa dampak dari hal ini?",
+          "audio_text": "这件事会有什么影响",
+          "response_input": {
+            "instruction": "Jelaskan potensi dampak terhadap produksi.",
+            "placeholder": "Contoh：这可能影响生产。",
+            "hints": [
+              "这可能影响生产。"
+            ],
+            "feedback_incorrect": "Gunakan: 这可能影响生产。",
+            "accepted_answers": [
+              {
+                "hanzi": "这可能影响生产。",
+                "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn.",
+                "meaning": "Ini mungkin berdampak pada produksi.",
+                "followup": {
+                  "hanzi": "原因还不清楚。",
+                  "pinyin": "Yuányīn hái bù qīngchu.",
+                  "meaning": "Penyebabnya masih belum jelas."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "知道问题的原因了吗？",
+          "pinyin": "Zhīdào wèntí de yuányīn le ma?",
+          "meaning": "Apakah penyebab masalah sudah diketahui?",
+          "audio_text": "知道问题的原因了吗",
+          "response_input": {
+            "instruction": "Jelaskan bahwa penyebabnya belum diketahui.",
+            "placeholder": "Contoh：原因还不清楚。",
+            "hints": [
+              "原因还不清楚。"
+            ],
+            "feedback_incorrect": "Gunakan: 原因还不清楚。",
+            "accepted_answers": [
+              {
+                "hanzi": "原因还不清楚。",
+                "pinyin": "Yuányīn hái bù qīngchu.",
+                "meaning": "Penyebabnya masih belum jelas.",
+                "followup": {
+                  "hanzi": "请评估一下。",
+                  "pinyin": "Qǐng pínggū yíxià.",
+                  "meaning": "Tolong lakukan penilaian."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们需要判断风险程度。",
+          "pinyin": "Wǒmen xūyào pànduàn fēngxiǎn chéngdù.",
+          "meaning": "Kita perlu menilai tingkat risikonya.",
+          "audio_text": "我们需要判断风险程度",
+          "response_input": {
+            "instruction": "Minta penilaian risiko sesuai prosedur.",
+            "placeholder": "Contoh：请评估一下。",
+            "hints": [
+              "请评估一下。"
+            ],
+            "feedback_incorrect": "Gunakan: 请评估一下。",
+            "accepted_answers": [
+              {
+                "hanzi": "请评估一下。",
+                "pinyin": "Qǐng pínggū yíxià.",
+                "meaning": "Tolong lakukan penilaian.",
+                "followup": {
+                  "hanzi": "请马上通知负责人。",
+                  "pinyin": "Qǐng mǎshàng tōngzhī fùzérén.",
+                  "meaning": "Tolong segera beri tahu penanggung jawab."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我会联系负责人。接下来怎么办？",
+          "pinyin": "Hǎo de, wǒ huì liánxì fùzérén. Jiēxiàlái zěnme bàn?",
+          "meaning": "Baik, saya akan menghubungi penanggung jawab. Selanjutnya bagaimana?",
+          "audio_text": "好的我会联系负责人接下来怎么办",
+          "response_input": {
+            "instruction": "Minta arahan langkah berikutnya dari pihak berwenang.",
+            "placeholder": "Contoh：请确认下一步怎么做。",
+            "hints": [
+              "请确认下一步怎么做。"
+            ],
+            "feedback_incorrect": "Gunakan: 请确认下一步怎么做。",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认下一步怎么做。",
+                "pinyin": "Qǐng quèrèn xià yí bù zěnme zuò.",
+                "meaning": "Tolong konfirmasikan langkah berikutnya.",
+                "followup": {
+                  "hanzi": "谢谢，我会按照确认的安排执行。",
+                  "pinyin": "Xièxie, wǒ huì ànzhào quèrèn de ānpái zhíxíng.",
+                  "meaning": "Terima kasih, saya akan mengikuti pengaturan yang telah dikonfirmasi."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_risk_report_assessment",
+        "p_risk_explain_impact",
+        "p_risk_escalate_followup"
+      ],
+      "chunk_ids": [
+        "risk_report_potential",
+        "risk_describe_impact",
+        "risk_state_uncertainty",
+        "risk_urgency_assessment",
+        "risk_escalate_owner",
+        "risk_confirm_next_action"
+      ],
+      "estimated_duration": 15,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Ini latihan bahasa, bukan sistem penilaian risiko atau prosedur darurat. Gunakan matriks risiko, jalur eskalasi, dan SOP perusahaan; jangan menetapkan tingkat risiko, penyebab, atau dampak sebagai fakta tanpa bukti. Jika ada bahaya langsung, hentikan aktivitas hanya sesuai kewenangan dan prosedur lokasi, menjauh ke tempat aman, serta segera aktifkan jalur darurat setempat. Jangan menunda tindakan darurat demi menyelesaikan dialog atau meminta persetujuan percakapan."
     }
   ]
 }
