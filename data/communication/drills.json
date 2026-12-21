@@ -2395,7 +2395,7 @@
     {
       "id": "d_spec_confirm_1",
       "prompt_hanzi": "你要请对方确认货物型号。怎么说？",
-      "prompt_pinyin": "",
+      "prompt_pinyin": "Nǐ yào qǐng duìfāng quèrèn huòwù xínghào. Zěnme shuō?",
       "prompt_meaning": "Kamu ingin meminta pihak lain memastikan model barang. Bagaimana mengatakannya?",
       "expected_answers": [
         {
@@ -2419,7 +2419,7 @@
     {
       "id": "d_spec_compare_1",
       "prompt_hanzi": "你要问这个型号和订单是否一样。怎么问？",
-      "prompt_pinyin": "",
+      "prompt_pinyin": "Nǐ yào wèn zhège xínghào hé dìngdān shìfǒu yíyàng. Zěnme wèn?",
       "prompt_meaning": "Kamu ingin menanyakan apakah model ini sama dengan pesanan. Bagaimana bertanya?",
       "expected_answers": [
         {
@@ -2443,7 +2443,7 @@
     {
       "id": "d_goods_mismatch_1",
       "prompt_hanzi": "收到的型号和订单不同。怎么报告？",
-      "prompt_pinyin": "",
+      "prompt_pinyin": "Shōudào de xínghào hé dìngdān bùtóng. Zěnme bàogào?",
       "prompt_meaning": "Model yang diterima berbeda dari pesanan. Bagaimana melaporkan?",
       "expected_answers": [
         {
@@ -2467,7 +2467,7 @@
     {
       "id": "d_goods_size_1",
       "prompt_hanzi": "检查后，你发现尺寸不符合要求。怎么报告？",
-      "prompt_pinyin": "",
+      "prompt_pinyin": "Jiǎnchá hòu, nǐ fāxiàn chǐcun bù fúhé yāoqiú. Zěnme bàogào?",
       "prompt_meaning": "Setelah diperiksa, kamu menemukan ukuran tidak sesuai persyaratan. Bagaimana melaporkan?",
       "expected_answers": [
         {
@@ -2491,7 +2491,7 @@
     {
       "id": "d_supplier_check_1",
       "prompt_hanzi": "你要请供应商检查这个问题。怎么说？",
-      "prompt_pinyin": "",
+      "prompt_pinyin": "Nǐ yào qǐng gōngyìngshāng jiǎnchá zhège wèntí. Zěnme shuō?",
       "prompt_meaning": "Kamu ingin meminta pemasok memeriksa masalah ini. Bagaimana mengatakannya?",
       "expected_answers": [
         {
@@ -2515,7 +2515,7 @@
     {
       "id": "d_supplier_photo_1",
       "prompt_hanzi": "你需要照片作为记录，请对方提供。怎么说？",
-      "prompt_pinyin": "",
+      "prompt_pinyin": "Nǐ xūyào zhàopiàn zuò jìlù, qǐng duìfāng tígōng. Zěnme shuō?",
       "prompt_meaning": "Kamu membutuhkan foto sebagai dokumentasi dan meminta pihak lain memberikannya. Bagaimana mengatakannya?",
       "expected_answers": [
         {
