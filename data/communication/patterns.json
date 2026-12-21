@@ -1658,6 +1658,152 @@
         "p_work_report",
         "p_task_priority"
       ]
+    },
+    {
+      "id": "p_report_delay",
+      "title": "Melaporkan pekerjaan yang terlambat atau belum selesai",
+      "function": "Menyampaikan bahwa target hari ini mungkin tidak tercapai tanpa menyembunyikan status pekerjaan.",
+      "formula": "[waktu] + 可能 + 没 + 完成 + [tugas]；atau [tugas] + 还没 + 完成。",
+      "slots": [
+        {
+          "name": "waktu",
+          "type": "keterangan waktu",
+          "examples": [
+            "今天"
+          ]
+        },
+        {
+          "name": "tugas",
+          "type": "pekerjaan",
+          "examples": [
+            "任务"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "今天的任务还没完成。",
+          "pinyin": "Jīntiān de rènwu hái méi wánchéng.",
+          "meaning": "Tugas hari ini masih belum selesai."
+        },
+        {
+          "hanzi": "我今天可能没完成任务。",
+          "pinyin": "Wǒ jīntiān kěnéng méi wánchéng rènwu.",
+          "meaning": "Hari ini mungkin saya belum menyelesaikan tugas."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut pekerjaan selesai jika faktanya belum selesai.",
+        "Laporkan keterlambatan sedini mungkin, bukan setelah tenggat terlewati."
+      ],
+      "chunk_ids": [
+        "delay_incomplete",
+        "delay_early_notice"
+      ],
+      "drill_ids": [
+        "d_delay_status_1",
+        "d_delay_notice_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_progress",
+        "p_report_change"
+      ]
+    },
+    {
+      "id": "p_explain_delay",
+      "title": "Menjelaskan alasan keterlambatan berdasarkan fakta",
+      "function": "Menghubungkan alasan yang benar-benar diketahui dengan dampaknya pada waktu kerja.",
+      "formula": "因为 + [alasan yang diketahui]，所以 + [dampak]。",
+      "slots": [
+        {
+          "name": "alasan",
+          "type": "fakta yang diketahui",
+          "examples": [
+            "还有两个任务"
+          ]
+        },
+        {
+          "name": "dampak",
+          "type": "dampak pada waktu",
+          "examples": [
+            "时间不够"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "因为还有两个任务，所以时间不够。",
+          "pinyin": "Yīnwèi hái yǒu liǎng ge rènwu, suǒyǐ shíjiān bú gòu.",
+          "meaning": "Karena masih ada dua tugas, waktu tidak cukup."
+        }
+      ],
+      "common_mistakes": [
+        "Gunakan 因为 dan 所以 untuk menghubungkan alasan dengan dampak.",
+        "Jangan mengarang alasan atau menyalahkan orang lain tanpa bukti."
+      ],
+      "chunk_ids": [
+        "delay_explain_reason"
+      ],
+      "drill_ids": [
+        "d_delay_reason_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_report_unknown_cause",
+        "p_work_progress"
+      ]
+    },
+    {
+      "id": "p_estimate_and_negotiate",
+      "title": "Memperkirakan waktu dan meminta penyesuaian tenggat",
+      "function": "Memberi perkiraan hanya jika cukup dasar, menyatakan ketidakpastian, lalu meminta persetujuan atas waktu penyelesaian yang baru.",
+      "formula": "我预计 + [waktu] + 可以完成；请问 + [waktu] + 可以完成吗？",
+      "slots": [
+        {
+          "name": "waktu",
+          "type": "waktu penyelesaian",
+          "examples": [
+            "明天"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我预计明天可以完成。",
+          "pinyin": "Wǒ yùjì míngtiān kěyǐ wánchéng.",
+          "meaning": "Saya memperkirakan bisa menyelesaikannya besok."
+        },
+        {
+          "hanzi": "请问明天可以完成吗？",
+          "pinyin": "Qǐngwèn míngtiān kěyǐ wánchéng ma?",
+          "meaning": "Permisi, apakah boleh diselesaikan besok?"
+        },
+        {
+          "hanzi": "我还不知道需要多少时间。",
+          "pinyin": "Wǒ hái bù zhīdào xūyào duōshao shíjiān.",
+          "meaning": "Saya masih belum tahu membutuhkan waktu berapa lama."
+        }
+      ],
+      "common_mistakes": [
+        "预计 adalah perkiraan, bukan jaminan; gunakan hanya jika ada dasar yang masuk akal.",
+        "Jika belum bisa memperkirakan, katakan terus terang dan periksa dulu sebelum memberi janji."
+      ],
+      "chunk_ids": [
+        "delay_estimate",
+        "delay_uncertain",
+        "delay_request_extension"
+      ],
+      "drill_ids": [
+        "d_delay_estimate_1",
+        "d_delay_uncertain_1",
+        "d_delay_request_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_task_confirm",
+        "p_report_delay"
+      ]
     }
   ]
 }
