@@ -5007,6 +5007,150 @@
       "difficulty": 7,
       "feedback_correct": "Benar. Sampaikan informasi yang telah dikonfirmasi dan jelaskan batas kepastiannya.",
       "feedback_incorrect": "Gunakan: 我们会尽快答复。"
+    },
+    {
+      "id": "d_customer_need_1",
+      "prompt_hanzi": "客户提出意见以后，我们先做什么？",
+      "prompt_pinyin": "Kèhù tíchū yìjiàn yǐhòu, wǒmen xiān zuò shénme?",
+      "prompt_meaning": "Setelah pelanggan menyampaikan keberatan, apa yang kita lakukan terlebih dahulu?",
+      "expected_answers": [
+        {
+          "text": "我们先了解您的需要。",
+          "normalized": "我们先了解您的需要",
+          "note": "Pahami kebutuhan pelanggan sebelum menawarkan opsi."
+        }
+      ],
+      "hint": "我们先了解您的需要。",
+      "pattern_ids": [
+        "p_customer_understand_priority"
+      ],
+      "chunk_ids": [
+        "customer_clarify_need"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Pahami kebutuhan pelanggan sebelum memilih penyelesaian.",
+      "feedback_incorrect": "Gunakan: 我们先了解您的需要。"
+    },
+    {
+      "id": "d_customer_options_1",
+      "prompt_hanzi": "我们可以怎样提出不同的解决办法？",
+      "prompt_pinyin": "Wǒmen kěyǐ zěnyàng tíchū bùtóng de jiějué bànfǎ?",
+      "prompt_meaning": "Bagaimana kita dapat menawarkan beberapa cara penyelesaian?",
+      "expected_answers": [
+        {
+          "text": "我们可以提供两个方案。",
+          "normalized": "我们可以提供两个方案",
+          "note": "Tawarkan opsi untuk dibahas, bukan janji final."
+        }
+      ],
+      "hint": "我们可以提供两个方案。",
+      "pattern_ids": [
+        "p_customer_offer_options"
+      ],
+      "chunk_ids": [
+        "customer_offer_options"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Opsi harus benar-benar tersedia dan belum dianggap disetujui.",
+      "feedback_incorrect": "Gunakan: 我们可以提供两个方案。"
+    },
+    {
+      "id": "d_customer_priority_1",
+      "prompt_hanzi": "了解客户需要以后，下一步怎么做？",
+      "prompt_pinyin": "Liǎojiě kèhù xūyào yǐhòu, xià yí bù zěnme zuò?",
+      "prompt_meaning": "Setelah memahami kebutuhan pelanggan, apa langkah berikutnya?",
+      "expected_answers": [
+        {
+          "text": "我们再选择方案。",
+          "normalized": "我们再选择方案",
+          "note": "Pilih opsi berdasarkan kebutuhan yang sudah dipahami."
+        }
+      ],
+      "hint": "我们再选择方案。",
+      "pattern_ids": [
+        "p_customer_understand_priority"
+      ],
+      "chunk_ids": [
+        "customer_compare_option"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Hubungkan pilihan dengan kebutuhan pelanggan.",
+      "feedback_incorrect": "Gunakan: 我们再选择方案。"
+    },
+    {
+      "id": "d_customer_terms_1",
+      "prompt_hanzi": "提出方案以前，哪些内容需要确认？",
+      "prompt_pinyin": "Tíchū fāng'àn yǐqián, nǎxiē nèiróng xūyào quèrèn?",
+      "prompt_meaning": "Sebelum mengajukan opsi, hal apa yang perlu dikonfirmasi?",
+      "expected_answers": [
+        {
+          "text": "请先确认费用和条件。",
+          "normalized": "请先确认费用和条件",
+          "note": "Pastikan biaya dan syarat berdasarkan informasi yang sah."
+        }
+      ],
+      "hint": "请先确认费用和条件。",
+      "pattern_ids": [
+        "p_customer_offer_options"
+      ],
+      "chunk_ids": [
+        "customer_confirm_terms"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Biaya dan syarat harus diverifikasi.",
+      "feedback_incorrect": "Gunakan: 请先确认费用和条件。"
+    },
+    {
+      "id": "d_customer_approval_1",
+      "prompt_hanzi": "公司还没有批准方案，应该怎样说明？",
+      "prompt_pinyin": "Gōngsī hái méiyǒu pīzhǔn fāng'àn, yīnggāi zěnyàng shuōmíng?",
+      "prompt_meaning": "Perusahaan belum menyetujui opsi. Bagaimana menjelaskannya?",
+      "expected_answers": [
+        {
+          "text": "我们需要经理批准。",
+          "normalized": "我们需要经理批准",
+          "note": "Nyatakan kebutuhan persetujuan internal secara jelas."
+        }
+      ],
+      "hint": "我们需要经理批准。",
+      "pattern_ids": [
+        "p_customer_confirm_resolution"
+      ],
+      "chunk_ids": [
+        "customer_approval"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Jangan menyebut opsi disetujui sebelum otorisasi diberikan.",
+      "feedback_incorrect": "Gunakan: 我们需要经理批准。"
+    },
+    {
+      "id": "d_customer_agreement_1",
+      "prompt_hanzi": "双方同意以后，怎样说明下一步？",
+      "prompt_pinyin": "Shuāngfāng tóngyì yǐhòu, zěnyàng shuōmíng xià yí bù?",
+      "prompt_meaning": "Setelah kedua pihak setuju, bagaimana menjelaskan langkah berikutnya?",
+      "expected_answers": [
+        {
+          "text": "双方同意以后，我们再安排处理。",
+          "normalized": "双方同意以后我们再安排处理",
+          "note": "Jadwalkan penanganan setelah kedua pihak setuju."
+        }
+      ],
+      "hint": "双方同意以后，我们再安排处理。",
+      "pattern_ids": [
+        "p_customer_confirm_resolution"
+      ],
+      "chunk_ids": [
+        "customer_agreed_next_step"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Pastikan kesepakatan jelas sebelum mengatur pelaksanaan.",
+      "feedback_incorrect": "Gunakan: 双方同意以后，我们再安排处理。"
     }
   ]
 }
