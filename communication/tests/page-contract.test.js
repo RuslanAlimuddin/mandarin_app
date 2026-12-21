@@ -241,3 +241,5 @@ assert.ok(workplaceConversation.objective.includes('meminta pengulangan'),'workp
 
 assert.equal(workplaceConversation.turns[2].hanzi,'检查完了吗？有没有问题？','workplace report prompt must ask both about completion and findings');
 assert.ok(workplaceConversation.turns[2].response_input.accepted_answers.some(x=>x.hanzi==='检查完了，没有问题。'),'learner must be able to report a completed check with no problem found');
+
+assert.ok(!drills.items.find(x=>x.id==='d_work_check_1').prompt_hanzi.includes('主管'),'beginner workplace drill must not introduce an untaught HSK 5 job title');
