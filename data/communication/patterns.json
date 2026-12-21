@@ -946,6 +946,161 @@
       "prerequisites": [
         "p_work_instruction"
       ]
+    },
+    {
+      "id": "p_safety_warning",
+      "title": "Mengenali dan memahami peringatan bahaya",
+      "function": "Memahami peringatan sederhana tentang bahaya dan kondisi sekitar.",
+      "formula": "小心！ + [lokasi] + 很危险！",
+      "slots": [
+        {
+          "name": "lokasi",
+          "type": "kata penunjuk tempat",
+          "examples": [
+            "这里",
+            "那里"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "小心！这里很危险！",
+          "pinyin": "Xiǎoxīn! Zhèlǐ hěn wēixiǎn!",
+          "meaning": "Hati-hati! Di sini sangat berbahaya!"
+        },
+        {
+          "hanzi": "那里很危险。",
+          "pinyin": "Nàli hěn wēixiǎn.",
+          "meaning": "Di sana berbahaya."
+        }
+      ],
+      "common_mistakes": [
+        "危险 adalah kata sifat; 很危险 menyatakan keadaan berbahaya.",
+        "小心 adalah peringatan untuk berhati-hati, bukan penjelasan lengkap tentang sumber bahaya."
+      ],
+      "chunk_ids": [
+        "safety_warning",
+        "safety_leave"
+      ],
+      "drill_ids": [
+        "d_safety_warning_1",
+        "d_safety_leave_1"
+      ],
+      "difficulty": 2,
+      "prerequisites": [
+        "p_work_instruction"
+      ]
+    },
+    {
+      "id": "p_safety_stop",
+      "title": "Meminta penghentian aktivitas dan menjauh dari bahaya",
+      "function": "Menyampaikan instruksi singkat untuk menghentikan pekerjaan dan meninggalkan area berbahaya.",
+      "formula": "请 + 马上 + 停止 + 工作；请 + 马上 + 离开 + 这里。",
+      "slots": [
+        {
+          "name": "tindakan",
+          "type": "kata kerja",
+          "examples": [
+            "停止",
+            "离开"
+          ]
+        },
+        {
+          "name": "objek",
+          "type": "kata benda",
+          "examples": [
+            "工作",
+            "这里"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请马上停止工作。",
+          "pinyin": "Qǐng mǎshàng tíngzhǐ gōngzuò.",
+          "meaning": "Tolong segera hentikan pekerjaan."
+        },
+        {
+          "hanzi": "请马上离开这里。",
+          "pinyin": "Qǐng mǎshàng líkāi zhèlǐ.",
+          "meaning": "Tolong segera tinggalkan tempat ini."
+        }
+      ],
+      "common_mistakes": [
+        "马上 berarti segera; jangan menunda tindakan ketika peringatan keselamatan yang sah diberikan.",
+        "Kalimat latihan bahasa ini tidak menggantikan instruksi evakuasi atau prosedur darurat resmi di tempat kerja."
+      ],
+      "chunk_ids": [
+        "safety_stop_work",
+        "safety_leave"
+      ],
+      "drill_ids": [
+        "d_safety_stop_1",
+        "d_safety_leave_1"
+      ],
+      "difficulty": 2,
+      "prerequisites": [
+        "p_safety_warning"
+      ]
+    },
+    {
+      "id": "p_safety_report",
+      "title": "Melaporkan keadaan darurat atau orang yang terluka",
+      "function": "Menyampaikan informasi singkat tentang api atau orang yang terluka dan meneruskan laporan kepada penanggung jawab.",
+      "formula": "这里有 + [kejadian]；有人 + [kondisi]；请马上报告 + [penanggung jawab]。",
+      "slots": [
+        {
+          "name": "kejadian",
+          "type": "kata benda",
+          "examples": [
+            "火",
+            "事故"
+          ]
+        },
+        {
+          "name": "kondisi",
+          "type": "kata kerja/kondisi",
+          "examples": [
+            "受伤"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这里有火！",
+          "pinyin": "Zhèlǐ yǒu huǒ!",
+          "meaning": "Ada api di sini!"
+        },
+        {
+          "hanzi": "有人受伤！",
+          "pinyin": "Yǒu rén shòushāng!",
+          "meaning": "Ada orang yang terluka!"
+        },
+        {
+          "hanzi": "请马上报告经理。",
+          "pinyin": "Qǐng mǎshàng bàogào jīnglǐ.",
+          "meaning": "Tolong segera laporkan kepada manajer."
+        }
+      ],
+      "common_mistakes": [
+        "Sampaikan kejadian yang benar-benar terlihat atau diketahui; jangan menebak penyebabnya.",
+        "Kalimat laporan bukan pengganti alarm, layanan darurat, atau prosedur pelaporan resmi perusahaan."
+      ],
+      "chunk_ids": [
+        "safety_fire",
+        "safety_injury",
+        "safety_report_manager"
+      ],
+      "drill_ids": [
+        "d_safety_fire_1",
+        "d_safety_injury_1",
+        "d_safety_report_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_safety_warning",
+        "p_safety_stop"
+      ]
     }
   ]
 }
