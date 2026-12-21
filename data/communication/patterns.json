@@ -1208,6 +1208,168 @@
         "p_help",
         "p_work_report"
       ]
+    },
+    {
+      "id": "p_work_progress",
+      "title": "Melaporkan pekerjaan sedang berlangsung, selesai, atau belum selesai",
+      "function": "Menyampaikan status pekerjaan secara jelas agar rekan kerja mengetahui kondisi terakhir.",
+      "formula": "我正在 + [kegiatan]；[pekerjaan] + 已经 + 完成了；[pekerjaan] + 还没有 + 完成。",
+      "slots": [
+        {
+          "name": "kegiatan",
+          "type": "kata kerja dan objek",
+          "examples": [
+            "检查机器"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "penanda progres",
+          "examples": [
+            "正在",
+            "已经完成了",
+            "还没有完成"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我正在检查机器。",
+          "pinyin": "Wǒ zhèngzài jiǎnchá jīqì.",
+          "meaning": "Saya sedang memeriksa mesin."
+        },
+        {
+          "hanzi": "今天的工作已经完成了。",
+          "pinyin": "Jīntiān de gōngzuò yǐjīng wánchéng le.",
+          "meaning": "Pekerjaan hari ini sudah selesai."
+        },
+        {
+          "hanzi": "机器检查还没有完成。",
+          "pinyin": "Jīqì jiǎnchá hái méiyǒu wánchéng.",
+          "meaning": "Pemeriksaan mesin belum selesai."
+        }
+      ],
+      "common_mistakes": [
+        "正在 menyatakan kegiatan yang sedang berlangsung; jangan gunakan untuk pekerjaan yang sudah selesai.",
+        "已经 menandakan sesuatu sudah tercapai; 还没有 menyatakan belum terjadi atau belum selesai.",
+        "Laporkan status sebenarnya, bukan status yang diharapkan."
+      ],
+      "chunk_ids": [
+        "progress_in_progress",
+        "progress_completed",
+        "progress_not_completed"
+      ],
+      "drill_ids": [
+        "d_progress_in_progress_1",
+        "d_progress_completed_1",
+        "d_progress_not_completed_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_instruction",
+        "p_work_report"
+      ]
+    },
+    {
+      "id": "p_work_quantity",
+      "title": "Menanyakan jumlah produksi",
+      "function": "Menanyakan kuantitas hasil produksi dengan pertanyaan sederhana.",
+      "formula": "[waktu] + 生产了 + 多少？",
+      "slots": [
+        {
+          "name": "waktu",
+          "type": "keterangan waktu",
+          "examples": [
+            "今天",
+            "昨天"
+          ]
+        },
+        {
+          "name": "kegiatan",
+          "type": "kata kerja",
+          "examples": [
+            "生产"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "今天生产了多少？",
+          "pinyin": "Jīntiān shēngchǎn le duōshao?",
+          "meaning": "Hari ini sudah memproduksi berapa banyak?"
+        }
+      ],
+      "common_mistakes": [
+        "多少 digunakan untuk menanyakan jumlah; jawaban harus mengikuti satuan yang dipakai di tempat kerja.",
+        "Jangan mengarang angka. Gunakan angka dari catatan produksi yang benar."
+      ],
+      "chunk_ids": [
+        "progress_quantity"
+      ],
+      "drill_ids": [
+        "d_progress_quantity_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_quantity"
+      ]
+    },
+    {
+      "id": "p_work_handover",
+      "title": "Mencatat hasil dan menyampaikan informasi kepada shift berikutnya",
+      "function": "Menyatakan bahwa hasil sudah dicatat dan memastikan rekan shift berikutnya menerima informasi.",
+      "formula": "我已经 + 记录了 + [hasil]；请告诉 + [penerima]。",
+      "slots": [
+        {
+          "name": "hasil",
+          "type": "kata benda",
+          "examples": [
+            "结果"
+          ]
+        },
+        {
+          "name": "penerima",
+          "type": "frasa orang",
+          "examples": [
+            "下一班的同事"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我已经记录了结果。",
+          "pinyin": "Wǒ yǐjīng jìlù le jiéguǒ.",
+          "meaning": "Saya sudah mencatat hasilnya."
+        },
+        {
+          "hanzi": "请告诉下一班的同事。",
+          "pinyin": "Qǐng gàosu xià yī bān de tóngshì.",
+          "meaning": "Tolong beri tahu rekan shift berikutnya."
+        },
+        {
+          "hanzi": "我已经告诉下一班的同事了。",
+          "pinyin": "Wǒ yǐjīng gàosu xià yī bān de tóngshì le.",
+          "meaning": "Saya sudah memberi tahu rekan shift berikutnya."
+        }
+      ],
+      "common_mistakes": [
+        "记录了结果 berarti hasil sudah dicatat; jangan menyatakan pencatatan selesai jika belum dilakukan.",
+        "下一班 berarti shift berikutnya, bukan hari berikutnya.",
+        "Serah-terima lisan tidak menggantikan catatan, formulir, atau prosedur pergantian shift resmi."
+      ],
+      "chunk_ids": [
+        "progress_record_result",
+        "handover_next_shift"
+      ],
+      "drill_ids": [
+        "d_progress_record_1",
+        "d_handover_next_shift_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_report",
+        "p_work_progress"
+      ]
     }
   ]
 }
