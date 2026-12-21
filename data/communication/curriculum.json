@@ -800,6 +800,46 @@
           "c_supplier_invoice_payment"
         ]
       }
+    },
+    {
+      "stage_id": "starter_21",
+      "title": "Menanggapi keluhan mitra bisnis dan menindaklanjuti masalah",
+      "objective": "Menanggapi ketidakpuasan secara profesional, menunjukkan empati, meminta rincian dan harapan penanganan, lalu menyampaikan pemeriksaan serta tindak lanjut setelah fakta dikonfirmasi tanpa membuat janji di luar kewenangan.",
+      "order": 21,
+      "chunk_ids": [
+        "complaint_apology",
+        "complaint_empathy",
+        "complaint_details",
+        "complaint_preferred_action",
+        "complaint_check_situation",
+        "complaint_confirm_followup"
+      ],
+      "pattern_ids": [
+        "p_complaint_acknowledge",
+        "p_complaint_clarify",
+        "p_complaint_followup"
+      ],
+      "drill_ids": [
+        "d_complaint_apology_1",
+        "d_complaint_empathy_1",
+        "d_complaint_details_1",
+        "d_complaint_action_1",
+        "d_complaint_check_1",
+        "d_complaint_followup_1"
+      ],
+      "conversation_ids": [
+        "c_business_complaint_response"
+      ],
+      "prerequisites": [
+        "starter_20"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_business_complaint_response"
+        ]
+      }
     }
   ]
 }
