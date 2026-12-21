@@ -3728,6 +3728,150 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Periksa surat jalan dengan dokumen pesanan, catatan penerimaan, dan prosedur perusahaan. Jangan mengarang atau mengubah informasi dokumen. Jangan menandatangani dokumen kosong, belum lengkap, atau belum diverifikasi. Tanda tangan hanya boleh dilakukan oleh orang yang berwenang setelah pemeriksaan sesuai prosedur; latihan bahasa ini bukan persetujuan penerimaan barang atau pemberian kewenangan."
+    },
+    {
+      "id": "c_supplier_invoice_payment",
+      "situation_id": "supplier_invoice_payment",
+      "title": "Memeriksa faktur dan mengonfirmasi jadwal pembayaran",
+      "objective": "Meminta faktur yang belum diterima, mengonfirmasi penerimaan, melaporkan nominal yang tidak sesuai, dan menyampaikan bahwa jadwal pembayaran masih menunggu konfirmasi.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pemasok"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai pihak pembeli"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你收到发票了吗？",
+          "pinyin": "Nǐ shōudào fāpiào le ma?",
+          "meaning": "Apakah kamu sudah menerima faktur?",
+          "audio_text": "你收到发票了吗",
+          "response_input": {
+            "instruction": "Jawab bahwa faktur belum diterima dan minta pemasok mengirimkannya.",
+            "placeholder": "Contoh：我还没有收到发票。请把发票发给我。",
+            "hints": [
+              "我还没有收到发票。请把发票发给我。"
+            ],
+            "feedback_incorrect": "Nyatakan belum menerima faktur dan minta dikirim: 我还没有收到发票。请把发票发给我。",
+            "accepted_answers": [
+              {
+                "hanzi": "我还没有收到发票。请把发票发给我。",
+                "pinyin": "Wǒ hái méiyǒu shōudào fāpiào. Qǐng bǎ fāpiào fā gěi wǒ.",
+                "meaning": "Saya belum menerima faktur. Tolong kirimkan faktur kepada saya.",
+                "followup": {
+                  "hanzi": "好的，我现在发给你。",
+                  "pinyin": "Hǎo de, wǒ xiànzài fā gěi nǐ.",
+                  "meaning": "Baik, saya kirimkan sekarang."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我现在发给你。",
+          "pinyin": "Hǎo de, wǒ xiànzài fā gěi nǐ.",
+          "meaning": "Baik, saya kirimkan sekarang.",
+          "audio_text": "好的我现在发给你",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa faktur sudah diterima.",
+            "placeholder": "Contoh：我收到了发票。谢谢。",
+            "hints": [
+              "我收到了发票。谢谢。"
+            ],
+            "feedback_incorrect": "Konfirmasikan penerimaan: 我收到了发票。谢谢。",
+            "accepted_answers": [
+              {
+                "hanzi": "我收到了发票。谢谢。",
+                "pinyin": "Wǒ shōudào le fāpiào. Xièxie.",
+                "meaning": "Saya sudah menerima faktur. Terima kasih.",
+                "followup": {
+                  "hanzi": "发票上的金额对吗？",
+                  "pinyin": "Fāpiào shàng de jīn'é duì ma?",
+                  "meaning": "Apakah nominal pada faktur sudah benar?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "发票上的金额对吗？",
+          "pinyin": "Fāpiào shàng de jīn'é duì ma?",
+          "meaning": "Apakah nominal pada faktur sudah benar?",
+          "audio_text": "发票上的金额对吗",
+          "response_input": {
+            "instruction": "Laporkan bahwa nominal tidak sesuai dan minta pemasok memeriksanya.",
+            "placeholder": "Contoh：金额不对，请确认。",
+            "hints": [
+              "金额不对，请确认。"
+            ],
+            "feedback_incorrect": "Laporkan ketidaksesuaian dan minta pemeriksaan: 金额不对，请确认。",
+            "accepted_answers": [
+              {
+                "hanzi": "金额不对，请确认。",
+                "pinyin": "Jīn'é bú duì, qǐng quèrèn.",
+                "meaning": "Nominalnya tidak sesuai. Tolong periksa.",
+                "followup": {
+                  "hanzi": "好的，我会再确认。",
+                  "pinyin": "Hǎo de, wǒ huì zài quèrèn.",
+                  "meaning": "Baik, saya akan memeriksa kembali."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请问，什么时候付款？",
+          "pinyin": "Qǐngwèn, shénme shíhou fùkuǎn?",
+          "meaning": "Boleh saya tahu, kapan pembayarannya?",
+          "audio_text": "请问什么时候付款",
+          "response_input": {
+            "instruction": "Jelaskan bahwa waktu pembayaran belum dikonfirmasi dan kamu akan memberi tahu setelah ada konfirmasi.",
+            "placeholder": "Contoh：付款时间还没有确认。确认后告诉你。",
+            "hints": [
+              "付款时间还没有确认。确认后告诉你。"
+            ],
+            "feedback_incorrect": "Jangan menjanjikan tanggal yang belum disetujui. Gunakan: 付款时间还没有确认。确认后告诉你。",
+            "accepted_answers": [
+              {
+                "hanzi": "付款时间还没有确认。确认后告诉你。",
+                "pinyin": "Fùkuǎn shíjiān hái méiyǒu quèrèn. Quèrèn hòu gàosu nǐ.",
+                "meaning": "Waktu pembayaran belum dikonfirmasi. Saya akan memberi tahu setelah ada konfirmasi.",
+                "followup": {
+                  "hanzi": "好的，请确认后告诉我。",
+                  "pinyin": "Hǎo de, qǐng quèrèn hòu gàosu wǒ.",
+                  "meaning": "Baik, mohon beri tahu saya setelah dikonfirmasi."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_invoice_request_status",
+        "p_invoice_amount_review",
+        "p_payment_schedule_status"
+      ],
+      "chunk_ids": [
+        "invoice_request",
+        "invoice_not_received",
+        "invoice_received",
+        "invoice_amount_check",
+        "invoice_amount_mismatch",
+        "payment_schedule_pending"
+      ],
+      "estimated_duration": 9,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Cocokkan faktur dengan pesanan, kontrak, dan persetujuan perusahaan. Penerimaan faktur tidak berarti faktur telah disetujui atau kewajiban pembayaran sudah jatuh tempo. Jangan mengubah nominal, mengonfirmasi pembayaran yang belum terjadi, atau menjanjikan tanggal pembayaran tanpa persetujuan pihak berwenang. Ikuti prosedur keuangan dan otorisasi perusahaan."
     }
   ]
 }
