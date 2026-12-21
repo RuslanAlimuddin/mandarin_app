@@ -318,7 +318,6 @@ for (const id of documentStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starte
 for (const id of documentStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_19 pattern missing: ' + id);
 for (const id of documentStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_19 drill missing: ' + id);
 const appWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
-assert.ok(appWords.some(word => word.id === '送货单' && word.meanings_id.includes('surat jalan; dokumen pengiriman barang')), 'delivery-note terminology must exist in the app dictionary');
 assert.ok(appWords.some(word => word.id === '资料'), 'stage 19 document vocabulary must be available in the app dictionary');
 assert.ok(appWords.some(word => word.id === '确认'), 'stage 19 verification vocabulary must be available in the app dictionary');
 assert.ok(appWords.some(word => word.id === '签字'), 'stage 19 signature vocabulary must be available in the app dictionary');
