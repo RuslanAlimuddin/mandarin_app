@@ -6294,6 +6294,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan ini untuk komunikasi dan evaluasi layanan, bukan penetapan akar penyebab atau keputusan operasional nyata. Tinjau keluhan berdasarkan catatan yang dapat diperiksa; jangan menyimpulkan masalah berulang dari dugaan. Penyebab harus diverifikasi oleh pihak berwenang. Rencana perbaikan, penanggung jawab, dan tenggat harus disepakati serta memperoleh persetujuan internal yang diperlukan. Jangan menjanjikan hasil atau waktu yang belum dikonfirmasi."
+    },
+    {
+      "id": "c_management_service_evaluation",
+      "situation_id": "management_evaluation_presentation",
+      "title": "Mempresentasikan evaluasi layanan dan mempertahankan rekomendasi",
+      "objective": "Menyampaikan hasil berbasis data, membandingkan periode, menjelaskan bagian yang belum selesai dan penyebab yang belum pasti, lalu merekomendasikan tindakan dan meminta keputusan manajemen.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penyaji laporan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "请先说明本期的实际结果。",
+          "pinyin": "Qǐng xiān shuōmíng běn qī de shíjì jiéguǒ.",
+          "meaning": "Silakan jelaskan hasil aktual periode ini terlebih dahulu.",
+          "audio_text": "请先说明本期的实际结果",
+          "response_input": {
+            "instruction": "Sampaikan hasil aktual dengan merujuk data.",
+            "placeholder": "Contoh：根据数据，实际结果已经达到目标。",
+            "hints": [
+              "根据数据，实际结果已经达到目标。"
+            ],
+            "feedback_incorrect": "Gunakan: 根据数据，实际结果已经达到目标。",
+            "accepted_answers": [
+              {
+                "hanzi": "根据数据，实际结果已经达到目标。",
+                "pinyin": "Gēnjù shùjù, shíjì jiéguǒ yǐjīng dádào mùbiāo.",
+                "meaning": "Berdasarkan data, hasil aktual sudah mencapai target.",
+                "followup": {
+                  "hanzi": "与上个月相比，问题减少了。",
+                  "pinyin": "Yǔ shàng ge yuè xiāngbǐ, wèntí jiǎnshǎo le.",
+                  "meaning": "Dibandingkan bulan lalu, masalah berkurang."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "和上个月相比，情况有什么变化？",
+          "pinyin": "Hé shàng ge yuè xiāngbǐ, qíngkuàng yǒu shénme biànhuà?",
+          "meaning": "Dibandingkan bulan lalu, apa perubahannya?",
+          "audio_text": "和上个月相比情况有什么变化",
+          "response_input": {
+            "instruction": "Jelaskan perbandingan hanya jika periode dan pencatatannya sebanding.",
+            "placeholder": "Contoh：与上个月相比，问题减少了。",
+            "hints": [
+              "与上个月相比，问题减少了。"
+            ],
+            "feedback_incorrect": "Gunakan: 与上个月相比，问题减少了。",
+            "accepted_answers": [
+              {
+                "hanzi": "与上个月相比，问题减少了。",
+                "pinyin": "Yǔ shàng ge yuè xiāngbǐ, wèntí jiǎnshǎo le.",
+                "meaning": "Dibandingkan bulan lalu, masalah berkurang.",
+                "followup": {
+                  "hanzi": "这部分还没有完成，需要进一步分析。",
+                  "pinyin": "Zhè bùfen hái méiyǒu wánchéng, xūyào jìnyíbù fēnxī.",
+                  "meaning": "Bagian ini belum selesai dan perlu dianalisis lebih lanjut."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "还有哪些工作没有完成？",
+          "pinyin": "Hái yǒu nǎxiē gōngzuò méiyǒu wánchéng?",
+          "meaning": "Pekerjaan apa lagi yang belum selesai?",
+          "audio_text": "还有哪些工作没有完成",
+          "response_input": {
+            "instruction": "Akui bagian yang belum selesai dan kebutuhan analisis lebih lanjut.",
+            "placeholder": "Contoh：这部分还没有完成，需要进一步分析。",
+            "hints": [
+              "这部分还没有完成，需要进一步分析。"
+            ],
+            "feedback_incorrect": "Gunakan: 这部分还没有完成，需要进一步分析。",
+            "accepted_answers": [
+              {
+                "hanzi": "这部分还没有完成，需要进一步分析。",
+                "pinyin": "Zhè bùfen hái méiyǒu wánchéng, xūyào jìnyíbù fēnxī.",
+                "meaning": "Bagian ini belum selesai dan perlu dianalisis lebih lanjut.",
+                "followup": {
+                  "hanzi": "目前还不能确认全部原因。",
+                  "pinyin": "Mùqián hái bù néng quèrèn quánbù yuányīn.",
+                  "meaning": "Saat ini belum dapat dipastikan seluruh penyebabnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们的建议是什么？",
+          "pinyin": "Nǐmen de jiànyì shì shénme?",
+          "meaning": "Apa rekomendasi kalian?",
+          "audio_text": "你们的建议是什么",
+          "response_input": {
+            "instruction": "Berikan rekomendasi sebagai usulan, bukan keputusan final.",
+            "placeholder": "Contoh：我们建议继续执行这项措施。",
+            "hints": [
+              "我们建议继续执行这项措施。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们建议继续执行这项措施。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们建议继续执行这项措施。",
+                "pinyin": "Wǒmen jiànyì jìxù zhíxíng zhè xiàng cuòshī.",
+                "meaning": "Kami menyarankan untuk melanjutkan tindakan ini.",
+                "followup": {
+                  "hanzi": "请管理层确认计划和负责人。",
+                  "pinyin": "Qǐng guǎnlǐ céng quèrèn jìhuà hé fùzérén.",
+                  "meaning": "Mohon manajemen mengonfirmasi rencana dan penanggung jawab."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "需要管理层作出什么决定？",
+          "pinyin": "Xūyào guǎnlǐ céng zuòchū shénme juédìng?",
+          "meaning": "Keputusan apa yang perlu dibuat manajemen?",
+          "audio_text": "需要管理层作出什么决定",
+          "response_input": {
+            "instruction": "Minta konfirmasi rencana dan penanggung jawab oleh manajemen.",
+            "placeholder": "Contoh：请管理层确认计划和负责人。",
+            "hints": [
+              "请管理层确认计划和负责人。"
+            ],
+            "feedback_incorrect": "Gunakan: 请管理层确认计划和负责人。",
+            "accepted_answers": [
+              {
+                "hanzi": "请管理层确认计划和负责人。",
+                "pinyin": "Qǐng guǎnlǐ céng quèrèn jìhuà hé fùzérén.",
+                "meaning": "Mohon manajemen mengonfirmasi rencana dan penanggung jawab.",
+                "followup": {
+                  "hanzi": "确认以后，我们会记录结果。",
+                  "pinyin": "Quèrèn yǐhòu, wǒmen huì jìlù jiéguǒ.",
+                  "meaning": "Setelah dikonfirmasi, kami akan mencatat hasilnya."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_management_evidence_summary",
+        "p_management_explain_gap",
+        "p_management_recommend_decision"
+      ],
+      "chunk_ids": [
+        "management_report_evidence",
+        "management_compare_period",
+        "management_state_gap",
+        "management_state_unknown",
+        "management_recommend_action",
+        "management_request_decision"
+      ],
+      "estimated_duration": 20,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan ini untuk komunikasi profesional, bukan laporan kinerja nyata. Gunakan angka, periode, definisi indikator, dan bukti dari catatan resmi; contoh kalimat hanya pola bahasa. Jangan menyatakan target tercapai atau masalah berkurang tanpa data yang sebanding. Pisahkan fakta, interpretasi, dan penyebab yang belum terverifikasi. Rekomendasi bukan keputusan; biaya, risiko, sumber daya, rencana, dan penanggung jawab harus dikonfirmasi oleh pihak berwenang."
     }
   ]
 }
