@@ -880,6 +880,46 @@
           "c_business_meeting_evaluation"
         ]
       }
+    },
+    {
+      "stage_id": "starter_23",
+      "title": "Melaporkan kinerja operasional kepada manajemen",
+      "objective": "Menyusun laporan terstruktur tentang target, hasil aktual, kesenjangan, penyebab yang perlu dianalisis, rekomendasi tindakan perbaikan, dan tindak lanjut kepada manajemen.",
+      "order": 23,
+      "chunk_ids": [
+        "performance_target_actual",
+        "performance_below_target",
+        "performance_gap_amount",
+        "performance_cause_analysis",
+        "performance_recommend_action",
+        "performance_report_followup"
+      ],
+      "pattern_ids": [
+        "p_performance_target_actual",
+        "p_performance_gap",
+        "p_performance_analysis_action"
+      ],
+      "drill_ids": [
+        "d_performance_target_actual_1",
+        "d_performance_gap_1",
+        "d_performance_gap_amount_1",
+        "d_performance_cause_1",
+        "d_performance_action_1",
+        "d_performance_followup_1"
+      ],
+      "conversation_ids": [
+        "c_operational_performance_report"
+      ],
+      "prerequisites": [
+        "starter_22"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_operational_performance_report"
+        ]
+      }
     }
   ]
 }
