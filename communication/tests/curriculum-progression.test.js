@@ -556,3 +556,26 @@ const riskWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.jso
 for (const term of ['风险','影响','可能','原因','报告','通知','负责人','确认','情况','评估','生产','下','步']) assert.ok(riskWords.some(word => word.id === term), 'starter_29 dictionary term missing: ' + term);
 assert.ok(riskConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 29 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_29 risk reporting, impact, uncertainty, assessment, and escalation.');
+
+const incidentStage = stage('starter_30');
+assert.ok(incidentStage && incidentStage.prerequisites.includes('starter_29'), 'starter_30 must follow operational risk escalation');
+assert.equal(incidentStage.pattern_ids.length, 3);
+assert.equal(incidentStage.chunk_ids.length, 6);
+assert.equal(incidentStage.drill_ids.length, 6);
+assert.equal(incidentStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(incidentStage.completion_criteria.required_conversation_ids.includes('c_incident_conflict_alignment'));
+const incidentConversation = maps.conversations.get('c_incident_conflict_alignment');
+assert.equal(incidentConversation.turns.length, 5, 'incident dialogue must cover neutral accounts, unconfirmed facts, verification, unified update, and communication ownership');
+assert.ok(incidentConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('双方分别说明')));
+assert.ok(incidentConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('还没有确认事实')));
+assert.ok(incidentConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('核实相关信息')));
+assert.ok(incidentConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('统一说明已经确认')));
+assert.ok(incidentConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('确认负责人')));
+assert.ok(/jangan menyalahkan|fakta terverifikasi|SOP/i.test(incidentConversation.safety_note));
+for (const id of incidentStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_30 chunk missing: ' + id);
+for (const id of incidentStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_30 pattern missing: ' + id);
+for (const id of incidentStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_30 drill missing: ' + id);
+const incidentWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['事件','双方','说法','分别','说明','目前','事实','确认','核实','相关','信息','统一','通知','负责人','沟通','进展','情况','经过']) assert.ok(incidentWords.some(word => word.id === term), 'starter_30 dictionary term missing: ' + term);
+assert.ok(incidentConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 30 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_30 neutral incident communication, fact verification, unified updates, and follow-up ownership.');
