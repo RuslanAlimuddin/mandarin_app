@@ -318,6 +318,46 @@
           "c_shift_handover_basic"
         ]
       }
+    },
+    {
+      "stage_id": "starter_09",
+      "title": "Koordinasi tugas: tujuan, prioritas, dan waktu",
+      "objective": "Menanyakan tujuan tugas, meminta penanggung jawab menentukan prioritas ketika ada beberapa tugas, mengonfirmasi urutan pekerjaan, meminta pengulangan jika belum paham, dan melaporkan kebutuhan waktu tambahan tanpa menjanjikan hasil yang tidak realistis.",
+      "order": 9,
+      "chunk_ids": [
+        "task_goal_question",
+        "task_priority_question",
+        "task_sequence",
+        "task_confirm_order",
+        "task_need_more_time",
+        "task_request_direction"
+      ],
+      "pattern_ids": [
+        "p_task_goal",
+        "p_task_priority",
+        "p_task_confirm"
+      ],
+      "drill_ids": [
+        "d_task_goal_1",
+        "d_task_priority_1",
+        "d_task_sequence_1",
+        "d_task_confirm_1",
+        "d_task_time_1",
+        "d_task_direction_1"
+      ],
+      "conversation_ids": [
+        "c_work_task_coordination"
+      ],
+      "prerequisites": [
+        "starter_08"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_work_task_coordination"
+        ]
+      }
     }
   ]
 }
