@@ -1907,6 +1907,154 @@
         "dokumentasi",
         "bukti"
       ]
+    },
+    {
+      "id": "supplier_ask_price",
+      "situation_id": "supplier_price_negotiation",
+      "function": "menanyakan harga barang kepada pemasok",
+      "hanzi": "请问，这个东西多少钱？",
+      "pinyin": "Qǐngwèn, zhège dōngxi duōshao qián?",
+      "meaning": "Permisi, berapa harga barang ini?",
+      "context": "Gunakan untuk meminta penawaran harga. Pastikan pemasok menjelaskan apakah harga yang disebutkan berlaku per unit atau untuk seluruh pesanan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_supplier_price"
+      ],
+      "audio_text": "请问这个东西多少钱",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "harga",
+        "negosiasi"
+      ]
+    },
+    {
+      "id": "supplier_purchase_quantity",
+      "situation_id": "supplier_price_negotiation",
+      "function": "menyampaikan jumlah barang yang akan dibeli",
+      "hanzi": "我们需要买十个。",
+      "pinyin": "Wǒmen xūyào mǎi shí ge.",
+      "meaning": "Kami perlu membeli sepuluh buah.",
+      "context": "Sebutkan jumlah sesuai kebutuhan dan data pembelian yang sudah diperiksa; angka sepuluh hanya contoh latihan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_negotiate_quantity_price"
+      ],
+      "audio_text": "我们需要买十个",
+      "level_estimate": 3,
+      "tags": [
+        "pemasok",
+        "jumlah",
+        "pembelian"
+      ]
+    },
+    {
+      "id": "supplier_request_discount",
+      "situation_id": "supplier_price_negotiation",
+      "function": "meminta penyesuaian harga karena jumlah pembelian",
+      "hanzi": "如果买十个，价格可以便宜一点吗？",
+      "pinyin": "Rúguǒ mǎi shí ge, jiàgé kěyǐ piányi yìdiǎn ma?",
+      "meaning": "Jika membeli sepuluh buah, apakah harganya bisa sedikit lebih murah?",
+      "context": "Ajukan sebagai permintaan, bukan tuntutan atau anggapan bahwa potongan harga pasti diberikan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_negotiate_quantity_price"
+      ],
+      "audio_text": "如果买十个价格可以便宜一点吗",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "negosiasi",
+        "harga"
+      ]
+    },
+    {
+      "id": "supplier_counteroffer_price",
+      "situation_id": "supplier_price_negotiation",
+      "function": "memahami tawaran balik harga satuan dari pemasok",
+      "hanzi": "九十块钱一个，可以吗？",
+      "pinyin": "Jiǔshí kuài qián yí ge, kěyǐ ma?",
+      "meaning": "Sembilan puluh yuan per buah, apakah bisa?",
+      "context": "Perhatikan 一个: harga tersebut berlaku untuk satu unit. Minta klarifikasi jika satuan atau mata uang tidak jelas.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_negotiate_quantity_price"
+      ],
+      "audio_text": "九十块钱一个可以吗",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "tawaran balik",
+        "harga satuan"
+      ]
+    },
+    {
+      "id": "supplier_accept_price",
+      "situation_id": "supplier_price_negotiation",
+      "function": "menyatakan persetujuan terhadap harga yang sudah jelas",
+      "hanzi": "可以，我们同意这个价格。",
+      "pinyin": "Kěyǐ, wǒmen tóngyì zhège jiàgé.",
+      "meaning": "Bisa, kami setuju dengan harga ini.",
+      "context": "Gunakan hanya setelah harga, mata uang, dan satuan dipahami serta persetujuan memang sudah diberikan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_confirm_business_terms"
+      ],
+      "audio_text": "可以我们同意这个价格",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "persetujuan",
+        "harga"
+      ]
+    },
+    {
+      "id": "supplier_ask_payment",
+      "situation_id": "supplier_price_negotiation",
+      "function": "menanyakan apakah pembayaran tunai dapat diterima",
+      "hanzi": "可以用现金支付吗？",
+      "pinyin": "Kěyǐ yòng xiànjīn zhīfù ma?",
+      "meaning": "Apakah bisa membayar dengan uang tunai?",
+      "context": "Ini contoh untuk menanyakan salah satu metode pembayaran; jangan menganggap tunai selalu diperbolehkan dalam transaksi perusahaan.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_confirm_business_terms"
+      ],
+      "audio_text": "可以用现金支付吗",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "pembayaran",
+        "metode"
+      ]
+    },
+    {
+      "id": "supplier_confirm_terms",
+      "situation_id": "supplier_price_negotiation",
+      "function": "mengonfirmasi jumlah dan harga satuan yang disepakati",
+      "hanzi": "我们确认，数量是十个，价格是九十块钱一个。",
+      "pinyin": "Wǒmen quèrèn, shùliàng shì shí ge, jiàgé shì jiǔshí kuài qián yí ge.",
+      "meaning": "Kami mengonfirmasi jumlahnya sepuluh buah dan harganya 90 yuan per buah.",
+      "context": "Ulangi jumlah, mata uang, dan harga satuan yang benar-benar disepakati. Jangan mengubah harga satuan menjadi total pesanan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_confirm_business_terms"
+      ],
+      "audio_text": "我们确认数量是十个价格是九十块钱一个",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "konfirmasi",
+        "jumlah",
+        "harga"
+      ]
     }
   ]
 }
