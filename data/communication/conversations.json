@@ -2638,6 +2638,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Dialog ini hanya latihan bahasa. Usulan pemeriksaan mesin hanya boleh dijalankan oleh personel berwenang sesuai SOP. Jika keputusan rapat belum jelas atau bertentangan dengan prosedur keselamatan, minta klarifikasi sebelum bertindak."
+    },
+    {
+      "id": "c_work_material_supply",
+      "situation_id": "work_material_supply",
+      "title": "Melaporkan persediaan dan mengonfirmasi kedatangan bahan",
+      "objective": "Menanyakan jumlah bahan, jujur tentang data yang belum diperiksa, melaporkan kekurangan yang terverifikasi, dan meminta kepastian status pesanan serta kedatangan bahan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer atau penanggung jawab persediaan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "材料还有多少？",
+          "pinyin": "Cáiliào hái yǒu duōshao?",
+          "meaning": "Masih ada berapa banyak bahan?",
+          "audio_text": "材料还有多少",
+          "response_input": {
+            "instruction": "Jika belum memeriksa stok atau catatan, jangan mengarang jumlah. Nyatakan bahwa jumlahnya belum diketahui.",
+            "placeholder": "Contoh: 我还不知道材料还有多少。",
+            "hints": [
+              "我还不知道材料还有多少。"
+            ],
+            "feedback_incorrect": "Jangan menebak jumlah persediaan. Katakan bahwa kamu belum tahu.",
+            "accepted_answers": [
+              {
+                "hanzi": "我还不知道材料还有多少。",
+                "pinyin": "Wǒ hái bù zhīdào cáiliào hái yǒu duōshao.",
+                "meaning": "Saya masih belum tahu berapa banyak bahan yang tersisa.",
+                "followup": {
+                  "hanzi": "请先检查材料。",
+                  "pinyin": "Qǐng xiān jiǎnchá cáiliào.",
+                  "meaning": "Tolong periksa bahan terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这些材料够吗？",
+          "pinyin": "Zhèxiē cáiliào gòu ma?",
+          "meaning": "Apakah bahan-bahan ini cukup?",
+          "audio_text": "这些材料够吗",
+          "response_input": {
+            "instruction": "Jawab berdasarkan hasil pemeriksaan. Jika memang tidak cukup, laporkan secara langsung.",
+            "placeholder": "Contoh: 这些材料不够。",
+            "hints": [
+              "这些材料不够。"
+            ],
+            "feedback_incorrect": "Sampaikan kondisi bahan yang benar-benar kamu periksa.",
+            "accepted_answers": [
+              {
+                "hanzi": "这些材料不够。",
+                "pinyin": "Zhèxiē cáiliào bú gòu.",
+                "meaning": "Bahan-bahan ini tidak cukup.",
+                "followup": {
+                  "hanzi": "我们还需要一些材料吗？",
+                  "pinyin": "Wǒmen hái xūyào yìxiē cáiliào ma?",
+                  "meaning": "Apakah kita masih membutuhkan sejumlah bahan?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们还需要材料吗？",
+          "pinyin": "Wǒmen hái xūyào cáiliào ma?",
+          "meaning": "Apakah kita masih membutuhkan bahan?",
+          "audio_text": "我们还需要材料吗",
+          "response_input": {
+            "instruction": "Nyatakan kebutuhan tambahan tanpa mengarang jumlah yang belum dihitung.",
+            "placeholder": "Contoh: 我们还需要一些材料。",
+            "hints": [
+              "我们还需要一些材料。"
+            ],
+            "feedback_incorrect": "Gunakan 我们还需要一些材料。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们还需要一些材料。",
+                "pinyin": "Wǒmen hái xūyào yìxiē cáiliào.",
+                "meaning": "Kami masih membutuhkan sejumlah bahan.",
+                "followup": {
+                  "hanzi": "订单已经确认了吗？",
+                  "pinyin": "Dìngdān yǐjīng quèrèn le ma?",
+                  "meaning": "Apakah pesanan sudah dikonfirmasi?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "订单已经确认了吗？",
+          "pinyin": "Dìngdān yǐjīng quèrèn le ma?",
+          "meaning": "Apakah pesanan sudah dikonfirmasi?",
+          "audio_text": "订单已经确认了吗",
+          "response_input": {
+            "instruction": "Jawab sesuai status yang benar-benar diketahui. Jika belum ada konfirmasi, jangan mengatakan sudah.",
+            "placeholder": "Contoh: 订单还没有确认。",
+            "hints": [
+              "订单还没有确认。"
+            ],
+            "feedback_incorrect": "Bedakan status belum dikonfirmasi dengan status sudah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "订单还没有确认。",
+                "pinyin": "Dìngdān hái méiyǒu quèrèn.",
+                "meaning": "Pesanan masih belum dikonfirmasi.",
+                "followup": {
+                  "hanzi": "请确认材料什么时候到。",
+                  "pinyin": "Qǐng quèrèn cáiliào shénme shíhou dào.",
+                  "meaning": "Tolong pastikan kapan bahan tiba."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你需要确认什么？",
+          "pinyin": "Nǐ xūyào quèrèn shénme?",
+          "meaning": "Apa yang perlu kamu pastikan?",
+          "audio_text": "你需要确认什么",
+          "response_input": {
+            "instruction": "Minta penanggung jawab memastikan waktu kedatangan bahan. Jangan menyebut tanggal yang belum dikonfirmasi.",
+            "placeholder": "Contoh: 请确认材料什么时候到。",
+            "hints": [
+              "请确认材料什么时候到。"
+            ],
+            "feedback_incorrect": "Minta kepastian waktu: 请确认材料什么时候到。",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认材料什么时候到。",
+                "pinyin": "Qǐng quèrèn cáiliào shénme shíhou dào.",
+                "meaning": "Tolong pastikan kapan bahan tiba.",
+                "followup": {
+                  "hanzi": "好的，我会确认。",
+                  "pinyin": "Hǎo de, wǒ huì quèrèn.",
+                  "meaning": "Baik, saya akan memastikan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_check_material_quantity",
+        "p_report_material_shortage",
+        "p_confirm_material_supply"
+      ],
+      "chunk_ids": [
+        "material_stock_question",
+        "material_stock_unknown",
+        "material_shortage",
+        "material_need_more",
+        "material_order_status",
+        "material_confirm_arrival"
+      ],
+      "estimated_duration": 8,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Data persediaan, status pesanan, dan tanggal kedatangan harus diperiksa dari catatan atau pihak yang berwenang. Jangan membuat angka atau janji pengiriman. Dialog ini hanya latihan bahasa dan tidak menggantikan prosedur pembelian, penerimaan barang, atau keselamatan lokasi."
     }
   ]
 }
