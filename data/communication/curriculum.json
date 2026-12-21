@@ -640,6 +640,46 @@
           "c_supplier_delivery_schedule"
         ]
       }
+    },
+    {
+      "stage_id": "starter_17",
+      "title": "Menerima barang dan memeriksa jumlah kiriman",
+      "objective": "Mengonfirmasi barang yang diterima, membandingkan jumlah aktual dengan pesanan, melaporkan kekurangan atau kelebihan secara faktual, serta meminta pemasok memeriksa dan menangani selisih.",
+      "order": 17,
+      "chunk_ids": [
+        "receipt_ask_status",
+        "receipt_state_quantity",
+        "receipt_report_short",
+        "receipt_report_excess",
+        "receipt_confirm_checked",
+        "receipt_request_action"
+      ],
+      "pattern_ids": [
+        "p_receipt_quantity",
+        "p_compare_received_quantity",
+        "p_report_quantity_discrepancy"
+      ],
+      "drill_ids": [
+        "d_receipt_ask_1",
+        "d_receipt_quantity_1",
+        "d_receipt_short_1",
+        "d_receipt_excess_1",
+        "d_receipt_check_1",
+        "d_receipt_action_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_receipt_quantity"
+      ],
+      "prerequisites": [
+        "starter_16"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_receipt_quantity"
+        ]
+      }
     }
   ]
 }
