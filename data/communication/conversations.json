@@ -2497,23 +2497,12 @@
           "audio_text": "今天开会我们讨论工作计划你觉得这个计划怎么样",
           "response_input": {
             "instruction": "Sampaikan pendapat pribadi dengan sopan.",
-            "placeholder": "Contoh: 我觉得这个计划很好。",
+            "placeholder": "Contoh: 我觉得这个办法更好。",
             "hints": [
-              "我觉得这个计划很好。",
               "我觉得这个办法更好。"
             ],
             "feedback_incorrect": "Gunakan 我觉得 untuk menandai pendapat pribadi.",
             "accepted_answers": [
-              {
-                "hanzi": "我觉得这个计划很好。",
-                "pinyin": "Wǒ juéde zhège jìhuà hěn hǎo.",
-                "meaning": "Menurut saya rencana ini sangat baik.",
-                "followup": {
-                  "hanzi": "为什么你觉得这个计划很好？",
-                  "pinyin": "Wèishénme nǐ juéde zhège jìhuà hěn hǎo?",
-                  "meaning": "Mengapa menurutmu rencana ini sangat baik?"
-                }
-              },
               {
                 "hanzi": "我觉得这个办法更好。",
                 "pinyin": "Wǒ juéde zhège bànfǎ gèng hǎo.",
@@ -2545,6 +2534,16 @@
                 "hanzi": "我建议先检查机器，然后记录结果。",
                 "pinyin": "Wǒ jiànyì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
                 "meaning": "Saya menyarankan memeriksa mesin dahulu, kemudian mencatat hasilnya.",
+                "followup": {
+                  "hanzi": "大家同意这个计划吗？",
+                  "pinyin": "Dàjiā tóngyì zhège jìhuà ma?",
+                  "meaning": "Apakah semua orang setuju dengan rencana ini?"
+                }
+              },
+              {
+                "hanzi": "因为这个办法更好，所以我支持这个计划。",
+                "pinyin": "Yīnwèi zhège bànfǎ gèng hǎo, suǒyǐ wǒ zhīchí zhège jìhuà.",
+                "meaning": "Karena cara ini lebih baik, saya mendukung rencana ini.",
                 "followup": {
                   "hanzi": "大家同意这个计划吗？",
                   "pinyin": "Dàjiā tóngyì zhège jìhuà ma?",
