@@ -526,6 +526,161 @@
         "perpisahan",
         "salam"
       ]
+    },
+    {
+      "id": "work_check_equipment",
+      "situation_id": "work_instruction",
+      "function": "menjalankan instruksi pemeriksaan sederhana",
+      "hanzi": "请先检查设备。",
+      "pinyin": "Qǐng xiān jiǎnchá shèbèi.",
+      "meaning": "Tolong periksa peralatan terlebih dahulu.",
+      "context": "Instruksi singkat dari rekan atau atasan di tempat kerja. Pastikan tindakan dan objek yang diminta benar-benar dipahami sebelum melakukannya.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "请先检查机器。",
+          "pinyin": "Qǐng xiān jiǎnchá jīqì.",
+          "meaning": "Tolong periksa mesin terlebih dahulu."
+        }
+      ],
+      "pattern_ids": [
+        "p_work_instruction"
+      ],
+      "audio_text": "请先检查设备",
+      "level_estimate": 2,
+      "tags": [
+        "kerja",
+        "instruksi",
+        "peralatan"
+      ]
+    },
+    {
+      "id": "work_understand",
+      "situation_id": "work_instruction",
+      "function": "mengonfirmasi pemahaman instruksi",
+      "hanzi": "我明白了。",
+      "pinyin": "Wǒ míngbai le.",
+      "meaning": "Saya mengerti.",
+      "context": "Gunakan hanya jika instruksi memang sudah dipahami.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "好的，我明白了。",
+          "pinyin": "Hǎo de, wǒ míngbai le.",
+          "meaning": "Baik, saya mengerti."
+        }
+      ],
+      "pattern_ids": [
+        "p_work_instruction"
+      ],
+      "audio_text": "我明白了",
+      "level_estimate": 1,
+      "tags": [
+        "kerja",
+        "konfirmasi"
+      ]
+    },
+    {
+      "id": "work_clarify_repeat",
+      "situation_id": "work_clarification",
+      "function": "meminta instruksi diulang",
+      "hanzi": "不好意思，我不太明白。请再说一遍。",
+      "pinyin": "Bù hǎoyìsi, wǒ bú tài míngbai. Qǐng zài shuō yí biàn.",
+      "meaning": "Maaf, saya kurang paham. Tolong ulangi sekali lagi.",
+      "context": "Gunakan ketika instruksi belum dipahami. Dalam pekerjaan, meminta pengulangan lebih aman daripada berpura-pura mengerti.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "我不太明白，请再说一遍。",
+          "pinyin": "Wǒ bú tài míngbai, qǐng zài shuō yí biàn.",
+          "meaning": "Saya kurang paham, tolong ulangi sekali lagi."
+        }
+      ],
+      "pattern_ids": [
+        "p_work_clarify"
+      ],
+      "audio_text": "不好意思，我不太明白，请再说一遍",
+      "level_estimate": 2,
+      "tags": [
+        "kerja",
+        "klarifikasi",
+        "kesopanan"
+      ]
+    },
+    {
+      "id": "work_speak_slow",
+      "situation_id": "work_clarification",
+      "function": "meminta lawan bicara berbicara lebih pelan",
+      "hanzi": "请说慢一点。",
+      "pinyin": "Qǐng shuō màn yìdiǎn.",
+      "meaning": "Tolong bicara sedikit lebih pelan.",
+      "context": "Gunakan ketika kecepatan bicara membuat instruksi sulit dipahami.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_work_clarify"
+      ],
+      "audio_text": "请说慢一点",
+      "level_estimate": 2,
+      "tags": [
+        "kerja",
+        "klarifikasi",
+        "listening"
+      ]
+    },
+    {
+      "id": "work_finish_check",
+      "situation_id": "work_report",
+      "function": "melaporkan pemeriksaan telah selesai",
+      "hanzi": "我检查完了。",
+      "pinyin": "Wǒ jiǎnchá wán le.",
+      "meaning": "Saya sudah selesai memeriksa.",
+      "context": "Sampaikan setelah pemeriksaan benar-benar selesai; ungkapan ini tidak menyatakan bahwa peralatan pasti aman atau bebas masalah.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "检查完了。",
+          "pinyin": "Jiǎnchá wán le.",
+          "meaning": "Pemeriksaan sudah selesai."
+        }
+      ],
+      "pattern_ids": [
+        "p_work_report"
+      ],
+      "audio_text": "我检查完了",
+      "level_estimate": 2,
+      "tags": [
+        "kerja",
+        "laporan",
+        "pemeriksaan"
+      ]
+    },
+    {
+      "id": "work_report_problem",
+      "situation_id": "work_report",
+      "function": "melaporkan masalah pada peralatan",
+      "hanzi": "设备有问题。",
+      "pinyin": "Shèbèi yǒu wèntí.",
+      "meaning": "Peralatan bermasalah.",
+      "context": "Laporkan masalah secara jelas kepada rekan atau penanggung jawab. Kalimat ini hanya melaporkan adanya masalah, bukan memberi diagnosis atau instruksi perbaikan.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "机器有问题。",
+          "pinyin": "Jīqì yǒu wèntí.",
+          "meaning": "Mesin bermasalah."
+        }
+      ],
+      "pattern_ids": [
+        "p_work_report"
+      ],
+      "audio_text": "设备有问题",
+      "level_estimate": 2,
+      "tags": [
+        "kerja",
+        "laporan",
+        "masalah"
+      ]
     }
   ]
 }
