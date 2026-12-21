@@ -788,7 +788,7 @@
       "id": "c_extended_introduction",
       "situation_id": "introduction",
       "title": "Perkenalan lebih lanjut",
-      "objective": "Menanyakan tempat tinggal dan bahasa yang dikuasai, lalu memperkenalkan seorang teman beserta namanya.",
+      "objective": "Melanjutkan perkenalan dengan menyebutkan tempat tinggal dan bahasa yang dikuasai, lalu memperkenalkan teman yang sedang bersama kamu.",
       "roles": [
         {
           "id": "A",
@@ -796,7 +796,7 @@
         },
         {
           "id": "B",
-          "label": "Kamu"
+          "label": "Kamu (sedang bersama teman)"
         }
       ],
       "turns": [
@@ -863,7 +863,8 @@
         "intro_friend"
       ],
       "estimated_duration": 4,
-      "session_revision": 1
+      "session_revision": 2,
+      "completion_revision": 2
     },
     {
       "id": "c_ask_help",
