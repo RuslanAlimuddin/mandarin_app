@@ -1686,6 +1686,134 @@
       "estimated_duration": 5,
       "completion_revision": 1,
       "session_revision": 1
+    },
+    {
+      "id": "c_machine_problem_basic",
+      "situation_id": "machine_problem",
+      "title": "Melaporkan masalah mesin dan meminta bantuan",
+      "objective": "Melaporkan gejala mesin berdasarkan hal yang diamati, meminta bantuan, dan memahami bahwa perbaikan harus ditangani personel berwenang.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Rekan kerja atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "机器有什么问题？",
+          "pinyin": "Jīqì yǒu shénme wèntí?",
+          "meaning": "Apa masalah pada mesin?",
+          "audio_text": "机器有什么问题",
+          "response_input": {
+            "instruction": "Laporkan gejala yang benar-benar kamu amati atau dengar. Jangan menebak penyebab kerusakan.",
+            "placeholder": "Contoh: 机器的声音不正常。 / 机器坏了。",
+            "hints": [
+              "Jika bunyinya tidak normal: 机器的声音不正常。",
+              "Jika mesin memang rusak: 机器坏了。"
+            ],
+            "feedback_incorrect": "Sampaikan gejala yang diketahui: 机器的声音不正常 atau 机器坏了。",
+            "accepted_answers": [
+              {
+                "hanzi": "机器的声音不正常。",
+                "pinyin": "Jīqì de shēngyīn bù zhèngcháng.",
+                "meaning": "Suara mesin tidak normal.",
+                "followup": {
+                  "hanzi": "我知道了。请告诉经理。",
+                  "pinyin": "Wǒ zhīdào le. Qǐng gàosu jīnglǐ.",
+                  "meaning": "Saya mengerti. Tolong beri tahu manajer."
+                }
+              },
+              {
+                "hanzi": "机器坏了。",
+                "pinyin": "Jīqì huài le.",
+                "meaning": "Mesinnya rusak.",
+                "followup": {
+                  "hanzi": "我知道了。请告诉经理。",
+                  "pinyin": "Wǒ zhīdào le. Qǐng gàosu jīnglǐ.",
+                  "meaning": "Saya mengerti. Tolong beri tahu manajer."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你需要帮助吗？",
+          "pinyin": "Nǐ xūyào bāngzhù ma?",
+          "meaning": "Apakah kamu membutuhkan bantuan?",
+          "audio_text": "你需要帮助吗",
+          "response_input": {
+            "instruction": "Jawab dengan jelas jika kamu membutuhkan bantuan.",
+            "placeholder": "Contoh: 我需要帮助。",
+            "hints": [
+              "我需要帮助。",
+              "请帮助我。"
+            ],
+            "feedback_incorrect": "Gunakan 我需要帮助 atau 请帮助我。",
+            "accepted_answers": [
+              {
+                "hanzi": "我需要帮助。",
+                "pinyin": "Wǒ xūyào bāngzhù.",
+                "meaning": "Saya membutuhkan bantuan.",
+                "followup": {
+                  "hanzi": "好的，我会告诉经理。",
+                  "pinyin": "Hǎo de, wǒ huì gàosu jīnglǐ.",
+                  "meaning": "Baik, saya akan memberi tahu manajer."
+                }
+              },
+              {
+                "hanzi": "请帮助我。",
+                "pinyin": "Qǐng bāngzhù wǒ.",
+                "meaning": "Tolong bantu saya.",
+                "followup": {
+                  "hanzi": "好的，我会告诉经理。",
+                  "pinyin": "Hǎo de, wǒ huì gàosu jīnglǐ.",
+                  "meaning": "Baik, saya akan memberi tahu manajer."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请不要自己修理。",
+          "pinyin": "Qǐng bú yào zìjǐ xiūlǐ.",
+          "meaning": "Tolong jangan memperbaikinya sendiri.",
+          "audio_text": "请不要自己修理",
+          "response_options": [
+            {
+              "hanzi": "好的，我知道了。",
+              "pinyin": "Hǎo de, wǒ zhīdào le.",
+              "meaning": "Baik, saya mengerti."
+            },
+            {
+              "hanzi": "好的。",
+              "pinyin": "Hǎo de.",
+              "meaning": "Baik."
+            }
+          ]
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_machine_symptom",
+        "p_machine_help"
+      ],
+      "chunk_ids": [
+        "machine_sound_abnormal",
+        "machine_broken",
+        "machine_need_help",
+        "machine_report_manager",
+        "machine_no_self_repair"
+      ],
+      "estimated_duration": 5,
+      "completion_revision": 1,
+      "session_revision": 1
     }
   ]
 }
