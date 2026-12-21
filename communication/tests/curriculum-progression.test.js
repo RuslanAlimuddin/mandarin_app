@@ -198,3 +198,20 @@ for (const id of supplyStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_
 for (const id of supplyStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_13 pattern missing: ' + id);
 for (const id of supplyStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_13 drill missing: ' + id);
 console.log('PASS: starter_13 stock accuracy, material shortage, additional needs, order status, and arrival confirmation.');
+
+const supplierStage = stage('starter_14');
+assert.ok(supplierStage && supplierStage.prerequisites.includes('starter_13'));
+assert.equal(supplierStage.pattern_ids.length, 3);
+assert.equal(supplierStage.chunk_ids.length, 6);
+assert.equal(supplierStage.drill_ids.length, 6);
+assert.equal(supplierStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(supplierStage.completion_criteria.required_conversation_ids.includes('c_supplier_spec_quality'));
+const supplierConversation = maps.conversations.get('c_supplier_spec_quality');
+assert.equal(supplierConversation.turns.length, 4);
+assert.ok(supplierConversation.turns.some(turn => turn.response_input.accepted_answers.some(answer => answer.hanzi.includes('型号和订单不一样'))), 'must report observable model mismatch');
+assert.ok(supplierConversation.turns.some(turn => turn.response_input.accepted_answers.some(answer => answer.hanzi.includes('提供照片'))), 'must request supporting evidence');
+assert.ok(supplierConversation.safety_note && /pemeriksaan|berwenang|prosedur/i.test(supplierConversation.safety_note), 'must defer acceptance to authorized quality process');
+for (const id of supplierStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of supplierStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of supplierStage.drill_ids) assert.ok(maps.drills.has(id));
+console.log('PASS: starter_14 supplier specification and mismatch communication.');
