@@ -1518,6 +1518,146 @@
         "p_work_progress",
         "p_work_handover"
       ]
+    },
+    {
+      "id": "p_report_change",
+      "title": "Melaporkan perubahan kondisi yang diamati",
+      "function": "Menyebutkan perubahan yang benar-benar terjadi tanpa menambahkan dugaan penyebab.",
+      "formula": "刚才 + [kejadian] + 了；现在 + [keadaan]。",
+      "slots": [
+        {
+          "name": "kejadian",
+          "type": "peristiwa yang diamati",
+          "examples": [
+            "机器停止工作"
+          ]
+        },
+        {
+          "name": "keadaan",
+          "type": "kondisi saat ini",
+          "examples": [
+            "情况变了"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "刚才机器停止工作了。",
+          "pinyin": "Gāngcái jīqì tíngzhǐ gōngzuò le.",
+          "meaning": "Tadi mesin berhenti bekerja."
+        },
+        {
+          "hanzi": "现在情况变了。",
+          "pinyin": "Xiànzài qíngkuàng biàn le.",
+          "meaning": "Sekarang kondisinya berubah."
+        }
+      ],
+      "common_mistakes": [
+        "Laporkan peristiwa yang diamati, bukan penyebab yang belum dipastikan.",
+        "刚才 merujuk pada kejadian yang baru saja terjadi."
+      ],
+      "chunk_ids": [
+        "change_machine_stopped",
+        "change_condition_now"
+      ],
+      "drill_ids": [
+        "d_change_observed_1",
+        "d_change_now_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_report",
+        "p_machine_symptom"
+      ]
+    },
+    {
+      "id": "p_report_impact",
+      "title": "Menjelaskan dampak perubahan terhadap pekerjaan",
+      "function": "Menghubungkan masalah yang diketahui dengan dampak yang benar-benar terlihat pada pekerjaan atau produksi.",
+      "formula": "这个问题 + 影响 + [pekerjaan/produksi]。",
+      "slots": [
+        {
+          "name": "dampak",
+          "type": "objek yang terdampak",
+          "examples": [
+            "生产",
+            "工作"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个问题影响生产。",
+          "pinyin": "Zhège wèntí yǐngxiǎng shēngchǎn.",
+          "meaning": "Masalah ini memengaruhi produksi."
+        },
+        {
+          "hanzi": "这个问题影响工作。",
+          "pinyin": "Zhège wèntí yǐngxiǎng gōngzuò.",
+          "meaning": "Masalah ini memengaruhi pekerjaan."
+        }
+      ],
+      "common_mistakes": [
+        "Sebutkan dampak hanya jika memang diketahui atau diamati.",
+        "影响 menyatakan dampak, bukan penyebab teknis."
+      ],
+      "chunk_ids": [
+        "change_production_impact",
+        "change_work_impact"
+      ],
+      "drill_ids": [
+        "d_change_impact_1",
+        "d_change_impact_2"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_progress",
+        "p_machine_symptom"
+      ]
+    },
+    {
+      "id": "p_report_unknown_cause",
+      "title": "Menyatakan penyebab belum diketahui dan meminta arahan",
+      "function": "Jujur menyampaikan bahwa penyebab belum diketahui, kemudian meminta instruksi tentang langkah berikutnya.",
+      "formula": "我不知道 + 原因。；请告诉我 + 现在 + 怎么办。",
+      "slots": [
+        {
+          "name": "hal yang belum diketahui",
+          "type": "kata benda",
+          "examples": [
+            "原因"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我不知道原因。",
+          "pinyin": "Wǒ bù zhīdào yuányīn.",
+          "meaning": "Saya tidak tahu penyebabnya."
+        },
+        {
+          "hanzi": "请告诉我现在怎么办。",
+          "pinyin": "Qǐng gàosu wǒ xiànzài zěnme bàn.",
+          "meaning": "Tolong beri tahu saya apa yang harus dilakukan sekarang."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengarang penyebab untuk terdengar yakin.",
+        "Meminta arahan tidak berarti mengambil tindakan teknis tanpa wewenang."
+      ],
+      "chunk_ids": [
+        "change_cause_unknown",
+        "change_request_direction"
+      ],
+      "drill_ids": [
+        "d_change_cause_1",
+        "d_change_direction_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_work_report",
+        "p_task_priority"
+      ]
     }
   ]
 }
