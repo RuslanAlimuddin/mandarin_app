@@ -1000,6 +1000,46 @@
           "c_resource_priority_negotiation"
         ]
       }
+    },
+    {
+      "stage_id": "starter_26",
+      "title": "Mengelola perubahan rencana operasional dan jadwal produksi",
+      "objective": "Mengonfirmasi perubahan rencana dan urutan kerja, memahami dampaknya terhadap bagian terkait, menjalankan rencana yang telah disetujui, serta menyampaikan perubahan dan waktu mulai kepada departemen terkait.",
+      "order": 26,
+      "chunk_ids": [
+        "plan_change_notice",
+        "plan_production_adjust",
+        "plan_confirm_sequence",
+        "plan_repeat_sequence",
+        "plan_execute_confirmed",
+        "plan_notify_departments"
+      ],
+      "pattern_ids": [
+        "p_plan_change_confirm",
+        "p_plan_sequence_adjust",
+        "p_plan_communicate_execute"
+      ],
+      "drill_ids": [
+        "d_plan_change_1",
+        "d_plan_adjust_1",
+        "d_plan_sequence_1",
+        "d_plan_repeat_1",
+        "d_plan_execute_1",
+        "d_plan_notify_1"
+      ],
+      "conversation_ids": [
+        "c_operational_plan_change"
+      ],
+      "prerequisites": [
+        "starter_25"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_operational_plan_change"
+        ]
+      }
     }
   ]
 }
