@@ -238,3 +238,6 @@ assert.ok(workplaceConversation.turns[1].response_input.accepted_answers.every(x
 assert.ok(workplaceConversation.turns[2].response_input.accepted_answers.every(x=>x.followup?.hanzi),'every workplace report must receive a relevant reply');
 for(const word of ['设备','检查','明白','问题','经理','机器','说','慢','再','遍','先'])assert.ok(workplaceWords.some(x=>x.simplified===word),'workplace curriculum uses dictionary word '+word);
 assert.ok(workplaceConversation.objective.includes('meminta pengulangan'),'workplace objective must include clarification as a communication skill');
+
+assert.equal(workplaceConversation.turns[2].hanzi,'检查完了吗？有没有问题？','workplace report prompt must ask both about completion and findings');
+assert.ok(workplaceConversation.turns[2].response_input.accepted_answers.some(x=>x.hanzi==='检查完了，没有问题。'),'learner must be able to report a completed check with no problem found');
