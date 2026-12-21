@@ -558,6 +558,48 @@
           "c_supplier_spec_quality"
         ]
       }
+    },
+    {
+      "stage_id": "starter_15",
+      "title": "Menegosiasikan harga, jumlah pembelian, dan pembayaran",
+      "objective": "Menanyakan harga satuan, meminta penyesuaian harga berdasarkan jumlah pembelian, memahami tawaran balik, menyatakan persetujuan secara jelas, menanyakan metode pembayaran, dan mengonfirmasi jumlah serta harga akhir sebelum pesanan disepakati.",
+      "order": 15,
+      "chunk_ids": [
+        "supplier_ask_price",
+        "supplier_purchase_quantity",
+        "supplier_request_discount",
+        "supplier_counteroffer_price",
+        "supplier_accept_price",
+        "supplier_ask_payment",
+        "supplier_confirm_terms"
+      ],
+      "pattern_ids": [
+        "p_supplier_price",
+        "p_negotiate_quantity_price",
+        "p_confirm_business_terms"
+      ],
+      "drill_ids": [
+        "d_supplier_price_1",
+        "d_supplier_quantity_1",
+        "d_supplier_discount_1",
+        "d_supplier_counteroffer_1",
+        "d_supplier_agree_1",
+        "d_supplier_payment_1",
+        "d_supplier_confirm_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_price_negotiation"
+      ],
+      "prerequisites": [
+        "starter_14"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 7,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_price_negotiation"
+        ]
+      }
     }
   ]
 }
