@@ -4287,6 +4287,150 @@
       "difficulty": 6,
       "feedback_correct": "Benar. Pastikan perubahan dan urutan kerja telah dikonfirmasi.",
       "feedback_incorrect": "Gunakan: 我会通知各部门，并确认开始时间。"
+    },
+    {
+      "id": "d_quality_result_1",
+      "prompt_hanzi": "检查结果不符合要求。你怎样报告？",
+      "prompt_pinyin": "Jiǎnchá jiéguǒ bù fúhé yāoqiú. Nǐ zěnyàng bàogào?",
+      "prompt_meaning": "Hasil pemeriksaan tidak memenuhi persyaratan. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "检查结果不符合要求。",
+          "normalized": "检查结果不符合要求",
+          "note": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut yang dapat diverifikasi."
+        }
+      ],
+      "hint": "检查结果不符合要求。",
+      "pattern_ids": [
+        "p_quality_report_finding"
+      ],
+      "chunk_ids": [
+        "quality_result_not_match"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 检查结果不符合要求。"
+    },
+    {
+      "id": "d_quality_finding_1",
+      "prompt_hanzi": "发现了质量问题。怎样说明？",
+      "prompt_pinyin": "Fāxiàn le zhìliàng wèntí. Zěnyàng shuōmíng?",
+      "prompt_meaning": "Ditemukan masalah mutu. Bagaimana menyampaikannya?",
+      "expected_answers": [
+        {
+          "text": "我们发现了质量问题。",
+          "normalized": "我们发现了质量问题",
+          "note": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut yang dapat diverifikasi."
+        }
+      ],
+      "hint": "我们发现了质量问题。",
+      "pattern_ids": [
+        "p_quality_report_finding"
+      ],
+      "chunk_ids": [
+        "quality_report_finding"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 我们发现了质量问题。"
+    },
+    {
+      "id": "d_quality_recheck_1",
+      "prompt_hanzi": "需要再次检查。你怎样请求？",
+      "prompt_pinyin": "Xūyào zài cì jiǎnchá. Nǐ zěnyàng qǐngqiú?",
+      "prompt_meaning": "Perlu pemeriksaan sekali lagi. Bagaimana meminta?",
+      "expected_answers": [
+        {
+          "text": "请再检查一次。",
+          "normalized": "请再检查一次",
+          "note": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut yang dapat diverifikasi."
+        }
+      ],
+      "hint": "请再检查一次。",
+      "pattern_ids": [
+        "p_quality_recheck_record"
+      ],
+      "chunk_ids": [
+        "quality_request_recheck"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 请再检查一次。"
+    },
+    {
+      "id": "d_quality_record_1",
+      "prompt_hanzi": "检查以后，需要记录什么？",
+      "prompt_pinyin": "Jiǎnchá yǐhòu, xūyào jìlù shénme?",
+      "prompt_meaning": "Setelah pemeriksaan, apa yang perlu dicatat?",
+      "expected_answers": [
+        {
+          "text": "请记录检查结果。",
+          "normalized": "请记录检查结果",
+          "note": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut yang dapat diverifikasi."
+        }
+      ],
+      "hint": "请记录检查结果。",
+      "pattern_ids": [
+        "p_quality_recheck_record"
+      ],
+      "chunk_ids": [
+        "quality_record_result"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 请记录检查结果。"
+    },
+    {
+      "id": "d_quality_action_1",
+      "prompt_hanzi": "需要确认改进措施。你怎样说？",
+      "prompt_pinyin": "Xūyào quèrèn gǎijìn cuòshī. Nǐ zěnyàng shuō?",
+      "prompt_meaning": "Tindakan perbaikan perlu dikonfirmasi. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请确认改进措施。",
+          "normalized": "请确认改进措施",
+          "note": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut yang dapat diverifikasi."
+        }
+      ],
+      "hint": "请确认改进措施。",
+      "pattern_ids": [
+        "p_quality_corrective_followup"
+      ],
+      "chunk_ids": [
+        "quality_corrective_action"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 请确认改进措施。"
+    },
+    {
+      "id": "d_quality_followup_1",
+      "prompt_hanzi": "处理以后，需要确认什么？",
+      "prompt_pinyin": "Chǔlǐ yǐhòu, xūyào quèrèn shénme?",
+      "prompt_meaning": "Setelah penanganan, apa yang perlu dikonfirmasi?",
+      "expected_answers": [
+        {
+          "text": "请确认处理结果。",
+          "normalized": "请确认处理结果",
+          "note": "Melaporkan hasil pemeriksaan dan meminta tindak lanjut yang dapat diverifikasi."
+        }
+      ],
+      "hint": "请确认处理结果。",
+      "pattern_ids": [
+        "p_quality_corrective_followup"
+      ],
+      "chunk_ids": [
+        "quality_confirm_followup"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
+      "feedback_incorrect": "Gunakan: 请确认处理结果。"
     }
   ]
 }
