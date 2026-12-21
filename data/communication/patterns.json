@@ -4760,6 +4760,112 @@
       "prerequisites": [
         "p_management_explain_gap"
       ]
+    },
+    {
+      "id": "p_management_defend_evidence",
+      "title": "Menjawab pertanyaan kritis tentang bukti",
+      "function": "Menjelaskan dasar kesimpulan dan mengakui batas bukti yang tersedia.",
+      "formula": "根据现有资料，我们可以说明……，但还需要核实……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "根据现有资料，我们可以说明这项措施有一定效果。",
+          "pinyin": "Gēnjù xiànyǒu zīliào, wǒmen kěyǐ shuōmíng zhè xiàng cuòshī yǒu yídìng xiàoguǒ.",
+          "meaning": "Berdasarkan informasi yang tersedia, kami dapat menjelaskan bahwa tindakan ini memiliki efek tertentu."
+        },
+        {
+          "hanzi": "不过，样本还不够，需要进一步核实。",
+          "pinyin": "Búguò, yàngběn hái bú gòu, xūyào jìnyíbù héshí.",
+          "meaning": "Namun, sampelnya belum cukup dan perlu diverifikasi lebih lanjut."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengubah bukti terbatas menjadi kesimpulan pasti.",
+        "Bedakan data yang sudah diperiksa dari informasi yang masih perlu diverifikasi."
+      ],
+      "chunk_ids": [
+        "management_answer_challenge",
+        "management_verify_evidence"
+      ],
+      "drill_ids": [
+        "d_management_challenge_1",
+        "d_management_sample_limit_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_management_evidence_summary"
+      ]
+    },
+    {
+      "id": "p_management_respond_objection",
+      "title": "Menanggapi keberatan tanpa bersikap defensif",
+      "function": "Mengakui kekhawatiran pihak lain, menjelaskan pertimbangan, dan menawarkan pilihan yang dapat diperiksa.",
+      "formula": "我理解您的担心。我们可以先……，再根据结果决定。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我理解您对成本的担心。",
+          "pinyin": "Wǒ lǐjiě nín duì chéngběn de dānxīn.",
+          "meaning": "Saya memahami kekhawatiran Anda mengenai biaya."
+        },
+        {
+          "hanzi": "我们可以先试行，再根据结果决定。",
+          "pinyin": "Wǒmen kěyǐ xiān shìxíng, zài gēnjù jiéguǒ juédìng.",
+          "meaning": "Kita dapat mengujicobakannya terlebih dahulu, lalu memutuskan berdasarkan hasil."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menolak keberatan tanpa memahami alasannya.",
+        "Uji coba harus memiliki batas waktu, cakupan, dan ukuran evaluasi yang disepakati."
+      ],
+      "chunk_ids": [
+        "management_acknowledge_objection",
+        "management_negotiate_trial"
+      ],
+      "drill_ids": [
+        "d_management_objection_1",
+        "d_management_trial_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_management_recommend_decision"
+      ]
+    },
+    {
+      "id": "p_management_negotiate_tradeoff",
+      "title": "Menegosiasikan sumber daya, waktu, dan target",
+      "function": "Menjelaskan konsekuensi pilihan dan meminta keputusan atas kompromi yang realistis.",
+      "formula": "如果……，我们需要调整……；请确认……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "如果人员没有增加，我们需要调整时间或目标。",
+          "pinyin": "Rúguǒ rényuán méiyǒu zēngjiā, wǒmen xūyào tiáozhěng shíjiān huò mùbiāo.",
+          "meaning": "Jika jumlah personel tidak bertambah, kita perlu menyesuaikan waktu atau target."
+        },
+        {
+          "hanzi": "请确认我们先执行哪一个方案。",
+          "pinyin": "Qǐng quèrèn wǒmen xiān zhíxíng nǎ yí ge fāng'àn.",
+          "meaning": "Mohon konfirmasikan rencana mana yang harus kita jalankan terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menjanjikan target yang tidak didukung sumber daya.",
+        "Jelaskan konsekuensi setiap pilihan sebelum meminta keputusan."
+      ],
+      "chunk_ids": [
+        "management_tradeoff_resources",
+        "management_limit_commitment"
+      ],
+      "drill_ids": [
+        "d_management_tradeoff_1",
+        "d_management_commitment_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_management_explain_gap",
+        "p_management_recommend_decision"
+      ]
     }
   ]
 }
