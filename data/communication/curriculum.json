@@ -1160,6 +1160,46 @@
           "c_operational_risk_escalation"
         ]
       }
+    },
+    {
+      "stage_id": "starter_30",
+      "title": "Menengahi konflik dan menyelaraskan komunikasi saat insiden",
+      "objective": "Mengumpulkan keterangan yang berbeda secara netral, memisahkan fakta dari informasi yang belum terverifikasi, menyepakati pembaruan berdasarkan fakta yang telah dikonfirmasi, dan menetapkan penanggung jawab komunikasi lanjutan tanpa menyalahkan pihak sebelum bukti diperiksa.",
+      "order": 30,
+      "chunk_ids": [
+        "incident_hear_both",
+        "incident_separate_accounts",
+        "incident_fact_status",
+        "incident_verify_information",
+        "incident_unified_update",
+        "incident_confirm_owner"
+      ],
+      "pattern_ids": [
+        "p_incident_neutral_accounts",
+        "p_incident_verify_facts",
+        "p_incident_unified_update"
+      ],
+      "drill_ids": [
+        "d_incident_accounts_1",
+        "d_incident_accounts_2",
+        "d_incident_facts_1",
+        "d_incident_verify_1",
+        "d_incident_update_1",
+        "d_incident_owner_1"
+      ],
+      "conversation_ids": [
+        "c_incident_conflict_alignment"
+      ],
+      "prerequisites": [
+        "starter_29"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_incident_conflict_alignment"
+        ]
+      }
     }
   ]
 }
