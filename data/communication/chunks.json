@@ -3548,6 +3548,126 @@
         "mutu produksi",
         "verifikasi tindak lanjut"
       ]
+    },
+    {
+      "id": "audit_find_record",
+      "situation_id": "operational_record_traceability",
+      "function": "meminta pencarian catatan operasional",
+      "hanzi": "请先查一下记录。",
+      "pinyin": "Qǐng xiān chá yíxià jìlù.",
+      "meaning": "Tolong cari catatannya terlebih dahulu.",
+      "context": "Mulai dari catatan yang relevan; jangan mengandalkan ingatan saja.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_audit_identify_record"
+      ],
+      "audio_text": "请先查一下记录",
+      "level_estimate": 7,
+      "tags": [
+        "audit",
+        "catatan operasional"
+      ]
+    },
+    {
+      "id": "audit_confirm_number_date",
+      "situation_id": "operational_record_traceability",
+      "function": "memastikan nomor dan tanggal catatan",
+      "hanzi": "请告诉我记录编号和日期。",
+      "pinyin": "Qǐng gàosu wǒ jìlù biānhào hé rìqī.",
+      "meaning": "Tolong beri tahu saya nomor dan tanggal catatan.",
+      "context": "Nomor dan tanggal membantu membedakan catatan yang mirip.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_audit_identify_record"
+      ],
+      "audio_text": "请告诉我记录编号和日期",
+      "level_estimate": 7,
+      "tags": [
+        "audit",
+        "identifikasi dokumen"
+      ]
+    },
+    {
+      "id": "audit_confirm_version",
+      "situation_id": "operational_record_traceability",
+      "function": "memastikan versi dokumen",
+      "hanzi": "请确认文件版本。",
+      "pinyin": "Qǐng quèrèn wénjiàn bǎnběn.",
+      "meaning": "Tolong konfirmasikan versi dokumen.",
+      "context": "Gunakan versi yang berlaku dan dapat ditelusuri menurut prosedur perusahaan.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_audit_identify_record"
+      ],
+      "audio_text": "请确认文件版本",
+      "level_estimate": 7,
+      "tags": [
+        "audit",
+        "versi dokumen"
+      ]
+    },
+    {
+      "id": "audit_trace_responsible",
+      "situation_id": "operational_record_traceability",
+      "function": "menelusuri pihak yang mengisi dan memeriksa",
+      "hanzi": "请确认谁填写、谁检查。",
+      "pinyin": "Qǐng quèrèn shéi tiánxiě, shéi jiǎnchá.",
+      "meaning": "Tolong pastikan siapa yang mengisi dan siapa yang memeriksa.",
+      "context": "Pisahkan pembuat catatan dari pihak yang memeriksa atau menyetujuinya.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_audit_trace_source"
+      ],
+      "audio_text": "请确认谁填写谁检查",
+      "level_estimate": 7,
+      "tags": [
+        "audit",
+        "ketertelusuran"
+      ]
+    },
+    {
+      "id": "audit_request_evidence",
+      "situation_id": "operational_record_traceability",
+      "function": "meminta bukti atau dokumen pendukung",
+      "hanzi": "请提供相关资料。",
+      "pinyin": "Qǐng tígōng xiāngguān zīliào.",
+      "meaning": "Tolong berikan dokumen atau informasi pendukung yang terkait.",
+      "context": "Mintalah bukti yang dapat diperiksa dan sesuai dengan catatan.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_audit_trace_source"
+      ],
+      "audio_text": "请提供相关资料",
+      "level_estimate": 7,
+      "tags": [
+        "audit",
+        "bukti pendukung"
+      ]
+    },
+    {
+      "id": "audit_preserve_revision",
+      "situation_id": "operational_record_traceability",
+      "function": "memastikan riwayat perubahan tetap tersimpan",
+      "hanzi": "修改以后，请保存原来的记录。",
+      "pinyin": "Xiūgǎi yǐhòu, qǐng bǎocún yuánlái de jìlù.",
+      "meaning": "Setelah perubahan, mohon simpan catatan yang asli.",
+      "context": "Perubahan harus mengikuti prosedur; versi sebelumnya tetap dapat ditelusuri.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_audit_control_revision"
+      ],
+      "audio_text": "修改以后请保存原来的记录",
+      "level_estimate": 7,
+      "tags": [
+        "audit",
+        "riwayat perubahan"
+      ]
     }
   ]
 }
