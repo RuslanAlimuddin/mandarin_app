@@ -1320,6 +1320,46 @@
           "c_customer_outcome_followup"
         ]
       }
+    },
+    {
+      "stage_id": "starter_34",
+      "title": "Meninjau hubungan pelanggan dan menyusun perbaikan berkelanjutan",
+      "objective": "Meninjau umpan balik dan masalah berulang berdasarkan catatan, memastikan penyebab sebelum menyusun perbaikan, lalu menyepakati penanggung jawab, waktu penyelesaian, dan pembaruan kepada pelanggan.",
+      "order": 34,
+      "chunk_ids": [
+        "customer_review_feedback",
+        "customer_identify_repeat",
+        "customer_confirm_cause",
+        "customer_propose_improvement",
+        "customer_assign_owner",
+        "customer_set_review_time"
+      ],
+      "pattern_ids": [
+        "p_customer_review_trends",
+        "p_customer_plan_improvement",
+        "p_customer_assign_review"
+      ],
+      "drill_ids": [
+        "d_customer_review_trend_1",
+        "d_customer_repeat_issue_1",
+        "d_customer_cause_review_1",
+        "d_customer_improvement_plan_1",
+        "d_customer_owner_1",
+        "d_customer_review_time_1"
+      ],
+      "conversation_ids": [
+        "c_customer_relationship_review"
+      ],
+      "prerequisites": [
+        "starter_33"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_customer_relationship_review"
+        ]
+      }
     }
   ]
 }
