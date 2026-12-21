@@ -5411,6 +5411,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Ini latihan bahasa, bukan sistem penilaian risiko atau prosedur darurat. Gunakan matriks risiko, jalur eskalasi, dan SOP perusahaan; jangan menetapkan tingkat risiko, penyebab, atau dampak sebagai fakta tanpa bukti. Jika ada bahaya langsung, hentikan aktivitas hanya sesuai kewenangan dan prosedur lokasi, menjauh ke tempat aman, serta segera aktifkan jalur darurat setempat. Jangan menunda tindakan darurat demi menyelesaikan dialog atau meminta persetujuan percakapan."
+    },
+    {
+      "id": "c_incident_conflict_alignment",
+      "situation_id": "incident_conflict_communication",
+      "title": "Menengahi perbedaan keterangan saat insiden",
+      "objective": "Mengumpulkan keterangan kedua pihak secara netral, membedakan fakta terkonfirmasi dari informasi yang belum diperiksa, memverifikasi informasi, menyampaikan pembaruan yang konsisten, dan menetapkan penanggung jawab komunikasi lanjutan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai koordinator komunikasi insiden"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "双方的说法不一样，我们应该怎么办？",
+          "pinyin": "Shuāngfāng de shuōfǎ bù yíyàng, wǒmen yīnggāi zěnme bàn?",
+          "meaning": "Keterangan kedua pihak berbeda. Apa yang sebaiknya kita lakukan?",
+          "audio_text": "双方的说法不一样，我们应该怎么办",
+          "response_input": {
+            "instruction": "Minta kedua pihak menjelaskan situasi masing-masing secara terpisah dan netral.",
+            "placeholder": "Contoh：请双方分别说明情况。",
+            "hints": [
+              "请双方分别说明情况。"
+            ],
+            "feedback_incorrect": "Gunakan: 请双方分别说明情况。",
+            "accepted_answers": [
+              {
+                "hanzi": "请双方分别说明情况。",
+                "pinyin": "Qǐng shuāngfāng fēnbié shuōmíng qíngkuàng.",
+                "meaning": "Mohon kedua pihak menjelaskan situasi masing-masing.",
+                "followup": {
+                  "hanzi": "先听双方的说法。",
+                  "pinyin": "Xiān tīng shuāngfāng de shuōfǎ.",
+                  "meaning": "Dengarkan keterangan kedua pihak terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "目前我们能确定事实吗？",
+          "pinyin": "Mùqián wǒmen néng quèdìng shìshí ma?",
+          "meaning": "Apakah saat ini kita dapat memastikan fakta?",
+          "audio_text": "目前我们能确定事实吗",
+          "response_input": {
+            "instruction": "Nyatakan bahwa fakta belum dikonfirmasi.",
+            "placeholder": "Contoh：目前还没有确认事实。",
+            "hints": [
+              "目前还没有确认事实。"
+            ],
+            "feedback_incorrect": "Gunakan: 目前还没有确认事实。",
+            "accepted_answers": [
+              {
+                "hanzi": "目前还没有确认事实。",
+                "pinyin": "Mùqián hái méiyǒu quèrèn shìshí.",
+                "meaning": "Saat ini fakta-faktanya belum dikonfirmasi.",
+                "followup": {
+                  "hanzi": "原因和经过还需要核实。",
+                  "pinyin": "Yuányīn hé jīngguò hái xūyào héshí.",
+                  "meaning": "Penyebab dan kronologi masih perlu diverifikasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "怎样避免把不同的说法当成事实？",
+          "pinyin": "Zěnyàng bìmiǎn bǎ bùtóng de shuōfǎ dàngchéng shìshí?",
+          "meaning": "Bagaimana menghindari anggapan bahwa keterangan yang berbeda adalah fakta?",
+          "audio_text": "怎样避免把不同的说法当成事实",
+          "response_input": {
+            "instruction": "Usulkan verifikasi informasi yang terkait terlebih dahulu.",
+            "placeholder": "Contoh：我们先核实相关信息。",
+            "hints": [
+              "我们先核实相关信息。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们先核实相关信息。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们先核实相关信息。",
+                "pinyin": "Wǒmen xiān héshí xiāngguān xìnxī.",
+                "meaning": "Mari kita verifikasi informasi yang terkait terlebih dahulu.",
+                "followup": {
+                  "hanzi": "请分别确认信息来源。",
+                  "pinyin": "Qǐng fēnbié quèrèn xìnxī láiyuán.",
+                  "meaning": "Mohon pastikan sumber informasi masing-masing."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "核实以后，怎样通知相关部门？",
+          "pinyin": "Héshí yǐhòu, zěnyàng tōngzhī xiāngguān bùmén?",
+          "meaning": "Setelah verifikasi, bagaimana memberi tahu departemen terkait?",
+          "audio_text": "核实以后，怎样通知相关部门",
+          "response_input": {
+            "instruction": "Minta pembaruan konsisten yang hanya memuat situasi terkonfirmasi.",
+            "placeholder": "Contoh：请统一说明已经确认的情况。",
+            "hints": [
+              "请统一说明已经确认的情况。"
+            ],
+            "feedback_incorrect": "Gunakan: 请统一说明已经确认的情况。",
+            "accepted_answers": [
+              {
+                "hanzi": "请统一说明已经确认的情况。",
+                "pinyin": "Qǐng tǒngyī shuōmíng yǐjīng quèrèn de qíngkuàng.",
+                "meaning": "Mohon sampaikan secara konsisten situasi yang sudah dikonfirmasi.",
+                "followup": {
+                  "hanzi": "还没有确认的部分要说明清楚。",
+                  "pinyin": "Hái méiyǒu quèrèn de bùfen yào shuōmíng qīngchu.",
+                  "meaning": "Bagian yang belum dikonfirmasi harus dijelaskan dengan jelas."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁来负责后续沟通和进展通知？",
+          "pinyin": "Shéi lái fùzé hòuxù gōutōng hé jìnzhǎn tōngzhī?",
+          "meaning": "Siapa yang bertanggung jawab atas komunikasi lanjutan dan pemberitahuan perkembangan?",
+          "audio_text": "谁来负责后续沟通和进展通知",
+          "response_input": {
+            "instruction": "Minta penanggung jawab komunikasi dipastikan.",
+            "placeholder": "Contoh：请确认负责人。",
+            "hints": [
+              "请确认负责人。"
+            ],
+            "feedback_incorrect": "Gunakan: 请确认负责人。",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认负责人。",
+                "pinyin": "Qǐng quèrèn fùzérén.",
+                "meaning": "Mohon pastikan siapa penanggung jawabnya.",
+                "followup": {
+                  "hanzi": "请通知相关部门，并继续沟通。",
+                  "pinyin": "Qǐng tōngzhī xiāngguān bùmén, bìng jìxù gōutōng.",
+                  "meaning": "Mohon beri tahu departemen terkait dan lanjutkan komunikasi."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_incident_neutral_accounts",
+        "p_incident_verify_facts",
+        "p_incident_unified_update"
+      ],
+      "chunk_ids": [
+        "incident_hear_both",
+        "incident_separate_accounts",
+        "incident_fact_status",
+        "incident_verify_information",
+        "incident_unified_update",
+        "incident_confirm_owner"
+      ],
+      "estimated_duration": 18,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Ini latihan komunikasi, bukan prosedur komando insiden atau penanganan teknis. Jangan menyalahkan pihak tertentu sebelum bukti diperiksa; pisahkan pengamatan, keterangan, dan fakta terverifikasi. Gunakan catatan resmi dan jalur komunikasi perusahaan; jangan mengubah bukti atau menyebarkan informasi yang belum dikonfirmasi. Pembaruan bersama harus menyebutkan ketidakpastian secara jujur. Tindakan keselamatan dan penanganan insiden tetap mengikuti SOP serta keputusan personel berwenang."
     }
   ]
 }
