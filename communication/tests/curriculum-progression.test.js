@@ -120,3 +120,20 @@ assert.ok(taskConversation.safety_note && /SOP|prosedur keselamatan/i.test(taskC
 for (const id of ['task_goal_question','task_priority_question','task_sequence','task_confirm_order','task_need_more_time','task_request_direction']) assert.ok(maps.chunks.has(id) || coordination.chunk_ids.includes(id));
 for (const id of ['d_task_goal_1','d_task_priority_1','d_task_sequence_1','d_task_confirm_1','d_task_time_1','d_task_direction_1']) assert.ok(maps.drills.has(id) || coordination.drill_ids.includes(id));
 console.log('PASS: starter_09 task goals, priority clarification, sequence confirmation, adaptive dialogue, and safety guardrail.');
+
+
+const conditionChange = stage('starter_10');
+assert.ok(conditionChange && conditionChange.prerequisites.includes('starter_09'), 'starter_10 must follow task coordination');
+assert.equal(conditionChange.pattern_ids.length, 3);
+assert.equal(conditionChange.chunk_ids.length, 6);
+assert.equal(conditionChange.drill_ids.length, 6);
+assert.equal(conditionChange.completion_criteria.minimum_drills_completed, 6);
+assert.ok(conditionChange.completion_criteria.required_conversation_ids.includes('c_work_condition_change'));
+const changeConversation = maps.conversations.get('c_work_condition_change');
+assert.equal(changeConversation.turns.length, 4, 'condition-change practice must be a multi-turn dialogue');
+assert.ok(changeConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('机器停止工作了')), 'learner must report an observed event');
+assert.ok(changeConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('影响生产')), 'learner must report operational impact');
+assert.ok(changeConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('不知道原因')), 'learner must distinguish unknown cause from fact');
+assert.ok(changeConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('请告诉我现在怎么办')), 'learner must request next-step direction');
+assert.ok(changeConversation.safety_note && /SOP|prosedur keselamatan/i.test(changeConversation.safety_note), 'condition changes must defer to site safety procedures');
+console.log('PASS: starter_10 observed changes, operational impact, unknown causes, and safe escalation.');
