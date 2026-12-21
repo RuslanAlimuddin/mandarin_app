@@ -4214,6 +4214,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Gunakan data yang dapat diverifikasi; jangan mengarang biaya, hasil, atau risiko. Jangan menyetujui rencana sebelum risiko penting diperiksa oleh pihak berwenang. Pastikan penanggung jawab dan tenggat benar-benar disepakati. Catatan latihan tidak menggantikan notulen atau sistem tindak lanjut resmi perusahaan."
+    },
+    {
+      "id": "c_operational_performance_report",
+      "situation_id": "operational_performance_report",
+      "title": "Melaporkan hasil operasional dan rekomendasi kepada manajemen",
+      "objective": "Menyampaikan target dan hasil aktual, menjelaskan kesenjangan, membedakan penyebab yang belum diketahui dari fakta, mengusulkan tindakan perbaikan, dan memastikan tindak lanjut.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai pelapor"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "本周生产情况怎么样？",
+          "pinyin": "Běn zhōu shēngchǎn qíngkuàng zěnmeyàng?",
+          "meaning": "Bagaimana kondisi produksi minggu ini?",
+          "audio_text": "本周生产情况怎么样",
+          "response_input": {
+            "instruction": "Laporkan target dan hasil aktual menggunakan angka serta satuan yang diberikan dalam skenario latihan.",
+            "placeholder": "Contoh：本周目标是一千件，实际完成了八百五十件。",
+            "hints": [
+              "本周目标是一千件，实际完成了八百五十件。"
+            ],
+            "feedback_incorrect": "Gunakan: 本周目标是一千件，实际完成了八百五十件。",
+            "accepted_answers": [
+              {
+                "hanzi": "本周目标是一千件，实际完成了八百五十件。",
+                "pinyin": "Běn zhōu mùbiāo shì yì qiān jiàn, shíjì wánchéng le bā bǎi wǔ shí jiàn.",
+                "meaning": "Target minggu ini adalah seribu unit, sedangkan hasil aktualnya delapan ratus lima puluh unit.",
+                "followup": {
+                  "hanzi": "达到目标了吗？",
+                  "pinyin": "Dádào mùbiāo le ma?",
+                  "meaning": "Apakah target tercapai?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "达到目标了吗？",
+          "pinyin": "Dádào mùbiāo le ma?",
+          "meaning": "Apakah target tercapai?",
+          "audio_text": "达到目标了吗",
+          "response_input": {
+            "instruction": "Jelaskan bahwa hasil aktual di bawah target dan sebutkan selisih dari contoh data.",
+            "placeholder": "Contoh：实际产量低于目标，差距是一百五十件。",
+            "hints": [
+              "实际产量低于目标，差距是一百五十件。"
+            ],
+            "feedback_incorrect": "Gunakan: 实际产量低于目标，差距是一百五十件。",
+            "accepted_answers": [
+              {
+                "hanzi": "实际产量低于目标，差距是一百五十件。",
+                "pinyin": "Shíjì chǎnliàng dīyú mùbiāo, chājù shì yì bǎi wǔ shí jiàn.",
+                "meaning": "Produksi aktual berada di bawah target, dengan selisih seratus lima puluh unit.",
+                "followup": {
+                  "hanzi": "原因是什么？",
+                  "pinyin": "Yuányīn shì shénme?",
+                  "meaning": "Apa penyebabnya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "原因是什么？",
+          "pinyin": "Yuányīn shì shénme?",
+          "meaning": "Apa penyebabnya?",
+          "audio_text": "原因是什么",
+          "response_input": {
+            "instruction": "Jika penyebab belum diverifikasi, katakan bahwa penyebab spesifik masih perlu dianalisis.",
+            "placeholder": "Contoh：具体原因还需要分析。",
+            "hints": [
+              "具体原因还需要分析。"
+            ],
+            "feedback_incorrect": "Gunakan: 具体原因还需要分析。",
+            "accepted_answers": [
+              {
+                "hanzi": "具体原因还需要分析。",
+                "pinyin": "Jùtǐ yuányīn hái xūyào fēnxī.",
+                "meaning": "Penyebab spesifiknya masih perlu dianalisis.",
+                "followup": {
+                  "hanzi": "你建议怎么做？",
+                  "pinyin": "Nǐ jiànyì zěnme zuò?",
+                  "meaning": "Apa rekomendasimu?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你建议怎么做？",
+          "pinyin": "Nǐ jiànyì zěnme zuò?",
+          "meaning": "Apa rekomendasimu?",
+          "audio_text": "你建议怎么做",
+          "response_input": {
+            "instruction": "Usulkan analisis data terlebih dahulu sebelum tindakan perbaikan.",
+            "placeholder": "Contoh：我建议先分析数据，再采取改进措施。",
+            "hints": [
+              "我建议先分析数据，再采取改进措施。"
+            ],
+            "feedback_incorrect": "Gunakan: 我建议先分析数据，再采取改进措施。",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先分析数据，再采取改进措施。",
+                "pinyin": "Wǒ jiànyì xiān fēnxī shùjù, zài cǎiqǔ gǎijìn cuòshī.",
+                "meaning": "Saya menyarankan agar kita menganalisis data terlebih dahulu, kemudian mengambil langkah perbaikan.",
+                "followup": {
+                  "hanzi": "谁来检查结果？",
+                  "pinyin": "Shéi lái jiǎnchá jiéguǒ?",
+                  "meaning": "Siapa yang akan memeriksa hasilnya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁来检查结果？",
+          "pinyin": "Shéi lái jiǎnchá jiéguǒ?",
+          "meaning": "Siapa yang akan memeriksa hasilnya?",
+          "audio_text": "谁来检查结果",
+          "response_input": {
+            "instruction": "Konfirmasikan tindak lanjut yang menjadi tanggung jawabmu dan pelaporan kepada manajer.",
+            "placeholder": "Contoh：我会检查结果，并向您报告。",
+            "hints": [
+              "我会检查结果，并向您报告。"
+            ],
+            "feedback_incorrect": "Gunakan: 我会检查结果，并向您报告。",
+            "accepted_answers": [
+              {
+                "hanzi": "我会检查结果，并向您报告。",
+                "pinyin": "Wǒ huì jiǎnchá jiéguǒ, bìng xiàng nín bàogào.",
+                "meaning": "Saya akan memeriksa hasilnya dan melaporkannya kepada Anda.",
+                "followup": {
+                  "hanzi": "好的，请根据实际数据报告。",
+                  "pinyin": "Hǎo de, qǐng gēnjù shíjì shùjù bàogào.",
+                  "meaning": "Baik, silakan melapor berdasarkan data aktual."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 6,
+      "pattern_ids": [
+        "p_performance_target_actual",
+        "p_performance_gap",
+        "p_performance_analysis_action"
+      ],
+      "chunk_ids": [
+        "performance_target_actual",
+        "performance_below_target",
+        "performance_gap_amount",
+        "performance_cause_analysis",
+        "performance_recommend_action",
+        "performance_report_followup"
+      ],
+      "estimated_duration": 10,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Seluruh angka dalam dialog ini adalah contoh fiktif untuk latihan bahasa. Dalam laporan nyata, verifikasi periode, satuan, target, hasil aktual, dan perhitungan selisih dari catatan resmi. Jangan menyatakan dugaan sebagai penyebab yang terbukti. Rekomendasi bukan persetujuan untuk mengubah prosedur, target, atau langkah teknis; ikuti kewenangan dan prosedur perusahaan."
     }
   ]
 }
