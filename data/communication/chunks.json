@@ -1385,6 +1385,150 @@
         "meminta arahan",
         "laporan"
       ]
+    },
+    {
+      "id": "delay_early_notice",
+      "situation_id": "work_delay_reporting",
+      "function": "memberi tahu lebih awal bahwa target hari ini mungkin tidak tercapai",
+      "hanzi": "我今天可能没完成任务。",
+      "pinyin": "Wǒ jīntiān kěnéng méi wánchéng rènwu.",
+      "meaning": "Hari ini mungkin saya belum menyelesaikan tugas.",
+      "context": "Gunakan untuk memberi tahu lebih awal ketika kamu melihat target hari ini mungkin tidak tercapai. Ini bukan pernyataan bahwa tugas sudah selesai.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "今天的任务可能还没完成。",
+          "pinyin": "Jīntiān de rènwu kěnéng hái méi wánchéng.",
+          "meaning": "Tugas hari ini mungkin masih belum selesai."
+        }
+      ],
+      "pattern_ids": [
+        "p_report_delay"
+      ],
+      "audio_text": "我今天可能没完成任务",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "keterlambatan",
+        "laporan awal"
+      ]
+    },
+    {
+      "id": "delay_incomplete",
+      "situation_id": "work_delay_reporting",
+      "function": "menyatakan status tugas yang belum selesai",
+      "hanzi": "今天的任务还没完成。",
+      "pinyin": "Jīntiān de rènwu hái méi wánchéng.",
+      "meaning": "Tugas hari ini masih belum selesai.",
+      "context": "Laporkan status sebenarnya. Jangan mengubah laporan menjadi selesai hanya untuk memenuhi target.",
+      "politeness": "netral",
+      "variants": [
+        {
+          "hanzi": "任务还没完成。",
+          "pinyin": "Rènwu hái méi wánchéng.",
+          "meaning": "Tugas masih belum selesai."
+        }
+      ],
+      "pattern_ids": [
+        "p_report_delay"
+      ],
+      "audio_text": "今天的任务还没完成",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "status tugas",
+        "laporan"
+      ]
+    },
+    {
+      "id": "delay_explain_reason",
+      "situation_id": "work_delay_reporting",
+      "function": "menjelaskan alasan yang diketahui mengapa waktu tidak cukup",
+      "hanzi": "因为还有两个任务，所以时间不够。",
+      "pinyin": "Yīnwèi hái yǒu liǎng ge rènwu, suǒyǐ shíjiān bú gòu.",
+      "meaning": "Karena masih ada dua tugas, waktu tidak cukup.",
+      "context": "Gunakan hanya jika memang masih ada dua tugas yang harus dikerjakan. Ganti alasan dengan fakta yang benar; jangan mengarang alasan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_explain_delay"
+      ],
+      "audio_text": "因为还有两个任务所以时间不够",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "alasan",
+        "waktu"
+      ]
+    },
+    {
+      "id": "delay_estimate",
+      "situation_id": "work_delay_reporting",
+      "function": "memberikan perkiraan waktu penyelesaian",
+      "hanzi": "我预计明天可以完成。",
+      "pinyin": "Wǒ yùjì míngtiān kěyǐ wánchéng.",
+      "meaning": "Saya memperkirakan bisa menyelesaikannya besok.",
+      "context": "Sampaikan perkiraan hanya setelah mempertimbangkan sisa pekerjaan dan waktu yang tersedia. Jangan menjadikannya janji pasti jika belum ada dasar.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_estimate_and_negotiate"
+      ],
+      "audio_text": "我预计明天可以完成",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "perkiraan",
+        "tenggat"
+      ]
+    },
+    {
+      "id": "delay_uncertain",
+      "situation_id": "work_delay_reporting",
+      "function": "menyatakan bahwa lama waktu yang dibutuhkan belum dapat diperkirakan",
+      "hanzi": "我还不知道需要多少时间。",
+      "pinyin": "Wǒ hái bù zhīdào xūyào duōshao shíjiān.",
+      "meaning": "Saya masih belum tahu membutuhkan waktu berapa lama.",
+      "context": "Gunakan jika belum ada cukup informasi untuk memberi perkiraan. Periksa sisa pekerjaan terlebih dahulu, lalu perbarui penanggung jawab.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_estimate_and_negotiate"
+      ],
+      "audio_text": "我还不知道需要多少时间",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "ketidakpastian",
+        "waktu"
+      ]
+    },
+    {
+      "id": "delay_request_extension",
+      "situation_id": "work_delay_reporting",
+      "function": "meminta persetujuan untuk menyelesaikan tugas besok",
+      "hanzi": "请问明天可以完成吗？",
+      "pinyin": "Qǐngwèn míngtiān kěyǐ wánchéng ma?",
+      "meaning": "Permisi, apakah boleh diselesaikan besok?",
+      "context": "Ajukan sebagai permintaan penyesuaian tenggat kepada penanggung jawab. Jangan menganggap tenggat berubah sebelum disetujui.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "明天完成，可以吗？",
+          "pinyin": "Míngtiān wánchéng, kěyǐ ma?",
+          "meaning": "Diselesaikan besok, boleh?"
+        }
+      ],
+      "pattern_ids": [
+        "p_estimate_and_negotiate"
+      ],
+      "audio_text": "请问明天可以完成吗",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "negosiasi tenggat",
+        "permintaan"
+      ]
     }
   ]
 }
