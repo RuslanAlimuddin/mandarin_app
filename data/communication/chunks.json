@@ -4520,6 +4520,132 @@
         "manajemen",
         "keputusan"
       ]
+    },
+    {
+      "id": "management_answer_challenge",
+      "situation_id": "management_critical_review",
+      "function": "menjawab pertanyaan tentang dasar rekomendasi",
+      "hanzi": "根据现有资料，我们可以说明这项措施有一定效果。",
+      "pinyin": "Gēnjù xiànyǒu zīliào, wǒmen kěyǐ shuōmíng zhè xiàng cuòshī yǒu yídìng xiàoguǒ.",
+      "meaning": "Berdasarkan informasi yang tersedia, kami dapat menjelaskan bahwa tindakan ini memiliki efek tertentu.",
+      "context": "Gunakan tingkat kepastian yang sesuai dengan bukti; jangan mengklaim keberhasilan mutlak.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_defend_evidence"
+      ],
+      "audio_text": "根据现有资料我们可以说明这项措施有一定效果",
+      "level_estimate": 8,
+      "tags": [
+        "manajemen",
+        "bukti",
+        "tanya-jawab"
+      ]
+    },
+    {
+      "id": "management_verify_evidence",
+      "situation_id": "management_critical_review",
+      "function": "menyatakan keterbatasan bukti",
+      "hanzi": "不过，样本还不够，需要进一步核实。",
+      "pinyin": "Búguò, yàngběn hái bú gòu, xūyào jìnyíbù héshí.",
+      "meaning": "Namun, sampelnya belum cukup dan perlu diverifikasi lebih lanjut.",
+      "context": "Sebutkan keterbatasan data dan langkah verifikasi, bukan menutupinya.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_defend_evidence"
+      ],
+      "audio_text": "不过样本还不够需要进一步核实",
+      "level_estimate": 8,
+      "tags": [
+        "manajemen",
+        "data",
+        "ketidakpastian"
+      ]
+    },
+    {
+      "id": "management_acknowledge_objection",
+      "situation_id": "management_critical_review",
+      "function": "mengakui kekhawatiran manajemen",
+      "hanzi": "我理解您对成本的担心。",
+      "pinyin": "Wǒ lǐjiě nín duì chéngběn de dānxīn.",
+      "meaning": "Saya memahami kekhawatiran Anda mengenai biaya.",
+      "context": "Akui keberatan dengan tenang sebelum menjelaskan pilihan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_respond_objection"
+      ],
+      "audio_text": "我理解您对成本的担心",
+      "level_estimate": 8,
+      "tags": [
+        "manajemen",
+        "keberatan",
+        "biaya"
+      ]
+    },
+    {
+      "id": "management_tradeoff_resources",
+      "situation_id": "management_critical_review",
+      "function": "menjelaskan kompromi sumber daya",
+      "hanzi": "如果人员没有增加，我们需要调整时间或目标。",
+      "pinyin": "Rúguǒ rényuán méiyǒu zēngjiā, wǒmen xūyào tiáozhěng shíjiān huò mùbiāo.",
+      "meaning": "Jika jumlah personel tidak bertambah, kita perlu menyesuaikan waktu atau target.",
+      "context": "Jelaskan hubungan sumber daya, waktu, dan target; jangan menjanjikan semuanya tanpa dasar.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_negotiate_tradeoff"
+      ],
+      "audio_text": "如果人员没有增加我们需要调整时间或目标",
+      "level_estimate": 8,
+      "tags": [
+        "manajemen",
+        "sumber daya",
+        "negosiasi"
+      ]
+    },
+    {
+      "id": "management_limit_commitment",
+      "situation_id": "management_critical_review",
+      "function": "membatasi janji pada hal yang dapat dipastikan",
+      "hanzi": "目前我们还不能保证这个结果。",
+      "pinyin": "Mùqián wǒmen hái bù néng bǎozhèng zhège jiéguǒ.",
+      "meaning": "Saat ini kami belum dapat menjamin hasil tersebut.",
+      "context": "Jelaskan hal yang belum dapat dijamin dan informasi yang dibutuhkan untuk memperkirakannya.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_negotiate_tradeoff"
+      ],
+      "audio_text": "目前我们还不能保证这个结果",
+      "level_estimate": 8,
+      "tags": [
+        "manajemen",
+        "komitmen",
+        "risiko"
+      ]
+    },
+    {
+      "id": "management_negotiate_trial",
+      "situation_id": "management_critical_review",
+      "function": "mengusulkan uji coba dan evaluasi",
+      "hanzi": "我们可以先试行一个月，再根据结果决定。",
+      "pinyin": "Wǒmen kěyǐ xiān shìxíng yí ge yuè, zài gēnjù jiéguǒ juédìng.",
+      "meaning": "Kita dapat mengujicobakannya selama satu bulan terlebih dahulu, lalu memutuskan berdasarkan hasil.",
+      "context": "Durasi dan ukuran evaluasi dalam contoh adalah pola bahasa; sesuaikan dengan keputusan resmi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_management_respond_objection"
+      ],
+      "audio_text": "我们可以先试行一个月再根据结果决定",
+      "level_estimate": 8,
+      "tags": [
+        "manajemen",
+        "uji coba",
+        "evaluasi"
+      ]
     }
   ]
 }
