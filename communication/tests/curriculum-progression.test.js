@@ -532,3 +532,27 @@ const auditWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.js
 for (const term of ['记录','文件','日期','编号','版本','确认','检查','资料','保存','修改','时间','负责','部门','提供','来源','审核','查']) assert.ok(auditWords.some(word => word.id === term), 'starter_28 dictionary term missing: ' + term);
 assert.ok(auditConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 28 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_28 audit records, document identity/version, traceability, supporting evidence, and controlled revision.');
+
+
+const riskStage = stage('starter_29');
+assert.ok(riskStage && riskStage.prerequisites.includes('starter_28'), 'starter_29 must follow audit and traceability');
+assert.equal(riskStage.pattern_ids.length, 3);
+assert.equal(riskStage.chunk_ids.length, 6);
+assert.equal(riskStage.drill_ids.length, 6);
+assert.equal(riskStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(riskStage.completion_criteria.required_conversation_ids.includes('c_operational_risk_escalation'));
+const riskConversation = maps.conversations.get('c_operational_risk_escalation');
+assert.equal(riskConversation.turns.length, 5);
+assert.ok(riskConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('可能有风险')));
+assert.ok(riskConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('影响生产')));
+assert.ok(riskConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('原因还不清楚')));
+assert.ok(riskConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('评估')));
+assert.ok(riskConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('下一步怎么做')));
+assert.ok(/bahaya langsung|prosedur darurat|matriks risiko/i.test(riskConversation.safety_note));
+for (const id of riskStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_29 chunk missing: ' + id);
+for (const id of riskStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_29 pattern missing: ' + id);
+for (const id of riskStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_29 drill missing: ' + id);
+const riskWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['风险','影响','可能','原因','报告','通知','负责人','确认','情况','评估','生产','下一步']) assert.ok(riskWords.some(word => word.id === term), 'starter_29 dictionary term missing: ' + term);
+assert.ok(riskConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 29 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_29 risk reporting, impact, uncertainty, assessment, and escalation.');
