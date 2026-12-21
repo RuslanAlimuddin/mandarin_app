@@ -947,6 +947,138 @@
         "keselamatan",
         "batas kewenangan"
       ]
+    },
+    {
+      "id": "progress_in_progress",
+      "situation_id": "work_progress",
+      "function": "melaporkan pekerjaan yang sedang berlangsung",
+      "hanzi": "我正在检查机器。",
+      "pinyin": "Wǒ zhèngzài jiǎnchá jīqì.",
+      "meaning": "Saya sedang memeriksa mesin.",
+      "context": "Gunakan untuk menjelaskan kegiatan yang benar-benar sedang dilakukan. Ungkapan ini melaporkan status, bukan menyatakan bahwa mesin sudah aman atau layak dioperasikan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_work_progress"
+      ],
+      "audio_text": "我正在检查机器",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "progres",
+        "pemeriksaan"
+      ]
+    },
+    {
+      "id": "progress_completed",
+      "situation_id": "work_progress",
+      "function": "melaporkan pekerjaan hari ini sudah selesai",
+      "hanzi": "今天的工作已经完成了。",
+      "pinyin": "Jīntiān de gōngzuò yǐjīng wánchéng le.",
+      "meaning": "Pekerjaan hari ini sudah selesai.",
+      "context": "Gunakan hanya setelah pekerjaan yang dimaksud benar-benar selesai sesuai ruang lingkup dan standar kerja.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_work_progress"
+      ],
+      "audio_text": "今天的工作已经完成了",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "progres",
+        "selesai"
+      ]
+    },
+    {
+      "id": "progress_not_completed",
+      "situation_id": "work_progress",
+      "function": "melaporkan pekerjaan belum selesai",
+      "hanzi": "机器检查还没有完成。",
+      "pinyin": "Jīqì jiǎnchá hái méiyǒu wánchéng.",
+      "meaning": "Pemeriksaan mesin belum selesai.",
+      "context": "Sampaikan dengan jujur jika pemeriksaan masih berlangsung atau belum tuntas. Jangan menyatakan pekerjaan selesai sebelum pemeriksaan dan pencatatan yang diwajibkan selesai.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_work_progress"
+      ],
+      "audio_text": "机器检查还没有完成",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "progres",
+        "belum selesai"
+      ]
+    },
+    {
+      "id": "progress_quantity",
+      "situation_id": "work_progress",
+      "function": "menanyakan jumlah hasil produksi",
+      "hanzi": "今天生产了多少？",
+      "pinyin": "Jīntiān shēngchǎn le duōshao?",
+      "meaning": "Hari ini sudah memproduksi berapa banyak?",
+      "context": "Gunakan untuk menanyakan jumlah produksi hari ini. Pastikan jawaban memakai satuan dan data produksi resmi yang berlaku di lokasi.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_work_quantity"
+      ],
+      "audio_text": "今天生产了多少",
+      "level_estimate": 3,
+      "tags": [
+        "produksi",
+        "jumlah",
+        "pertanyaan"
+      ]
+    },
+    {
+      "id": "progress_record_result",
+      "situation_id": "work_progress",
+      "function": "melaporkan bahwa hasil sudah dicatat",
+      "hanzi": "我已经记录了结果。",
+      "pinyin": "Wǒ yǐjīng jìlù le jiéguǒ.",
+      "meaning": "Saya sudah mencatat hasilnya.",
+      "context": "Gunakan setelah hasil benar-benar dicatat pada media atau sistem pencatatan yang ditetapkan perusahaan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_work_handover"
+      ],
+      "audio_text": "我已经记录了结果",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "catatan",
+        "hasil"
+      ]
+    },
+    {
+      "id": "handover_next_shift",
+      "situation_id": "work_handover",
+      "function": "meminta informasi diteruskan kepada rekan shift berikutnya",
+      "hanzi": "请告诉下一班的同事。",
+      "pinyin": "Qǐng gàosu xià yī bān de tóngshì.",
+      "meaning": "Tolong beri tahu rekan shift berikutnya.",
+      "context": "Gunakan untuk meminta informasi diteruskan kepada rekan pada shift berikutnya. Sampaikan juga kondisi yang belum selesai, masalah, dan catatan wajib melalui prosedur serah-terima resmi.",
+      "politeness": "sopan",
+      "variants": [
+        {
+          "hanzi": "我已经告诉下一班的同事了。",
+          "pinyin": "Wǒ yǐjīng gàosu xià yī bān de tóngshì le.",
+          "meaning": "Saya sudah memberi tahu rekan shift berikutnya."
+        }
+      ],
+      "pattern_ids": [
+        "p_work_handover"
+      ],
+      "audio_text": "请告诉下一班的同事",
+      "level_estimate": 3,
+      "tags": [
+        "kerja",
+        "serah-terima",
+        "shift"
+      ]
     }
   ]
 }
