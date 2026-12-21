@@ -2535,6 +2535,174 @@
       "difficulty": 3,
       "feedback_correct": "Meminta foto sebagai bukti pendukung.",
       "feedback_incorrect": "Gunakan: 请提供照片。"
+    },
+    {
+      "id": "d_supplier_price_1",
+      "prompt_hanzi": "你想问这个东西多少钱。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng wèn zhège dōngxi duōshao qián. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin menanyakan harga barang ini. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请问，这个东西多少钱？",
+          "normalized": "请问这个东西多少钱",
+          "note": "Menanyakan harga dengan sopan."
+        }
+      ],
+      "hint": "请问，这个东西多少钱？",
+      "pattern_ids": [
+        "p_supplier_price"
+      ],
+      "chunk_ids": [
+        "supplier_ask_price"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Ini pertanyaan sopan untuk meminta harga.",
+      "feedback_incorrect": "Gunakan: 请问，这个东西多少钱。"
+    },
+    {
+      "id": "d_supplier_quantity_1",
+      "prompt_hanzi": "你们需要买十个。怎么说？",
+      "prompt_pinyin": "Nǐmen xūyào mǎi shí ge. Zěnme shuō?",
+      "prompt_meaning": "Kalian perlu membeli sepuluh buah. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们需要买十个。",
+          "normalized": "我们需要买十个",
+          "note": "Menyampaikan jumlah pembelian."
+        }
+      ],
+      "hint": "我们需要买十个。",
+      "pattern_ids": [
+        "p_negotiate_quantity_price"
+      ],
+      "chunk_ids": [
+        "supplier_purchase_quantity"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Jumlah pembelian dinyatakan dengan jelas.",
+      "feedback_incorrect": "Gunakan: 我们需要买十个。"
+    },
+    {
+      "id": "d_supplier_discount_1",
+      "prompt_hanzi": "如果买十个，你想请对方把价格降低一点。怎么说？",
+      "prompt_pinyin": "Rúguǒ mǎi shí ge, nǐ xiǎng qǐng duìfāng bǎ jiàgé jiàngdī yìdiǎn. Zěnme shuō?",
+      "prompt_meaning": "Jika membeli sepuluh buah, kamu ingin meminta harga sedikit lebih murah. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "如果买十个，价格可以便宜一点吗？",
+          "normalized": "如果买十个价格可以便宜一点吗",
+          "note": "Meminta penyesuaian harga berdasarkan jumlah."
+        }
+      ],
+      "hint": "如果买十个，价格可以便宜一点吗？",
+      "pattern_ids": [
+        "p_negotiate_quantity_price"
+      ],
+      "chunk_ids": [
+        "supplier_request_discount"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Permintaan diskon disampaikan sebagai pertanyaan sopan.",
+      "feedback_incorrect": "Gunakan: 如果买十个，价格可以便宜一点吗。"
+    },
+    {
+      "id": "d_supplier_counteroffer_1",
+      "prompt_hanzi": "对方提出每个九十块钱。请复述价格。",
+      "prompt_pinyin": "Duìfāng tíchū měi ge jiǔshí kuài qián. Qǐng fùshù jiàgé.",
+      "prompt_meaning": "Pihak pemasok menawarkan harga 90 yuan per buah. Ulangi harga tersebut dalam bahasa Mandarin.",
+      "expected_answers": [
+        {
+          "text": "九十块钱一个。",
+          "normalized": "九十块钱一个",
+          "note": "Mengulang harga satuan dengan benar."
+        }
+      ],
+      "hint": "九十块钱一个。",
+      "pattern_ids": [
+        "p_negotiate_quantity_price"
+      ],
+      "chunk_ids": [
+        "supplier_counteroffer_price"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. 九十块钱一个 berarti 90 yuan untuk setiap unit.",
+      "feedback_incorrect": "Gunakan: 九十块钱一个。"
+    },
+    {
+      "id": "d_supplier_agree_1",
+      "prompt_hanzi": "价格已经说清楚了，你同意这个价格。怎么回答？",
+      "prompt_pinyin": "Jiàgé yǐjīng shuō qīngchu le, nǐ tóngyì zhège jiàgé. Zěnme huídá?",
+      "prompt_meaning": "Harga sudah dijelaskan dan kamu menyetujuinya. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "可以，我们同意这个价格。",
+          "normalized": "可以我们同意这个价格",
+          "note": "Menyatakan persetujuan secara eksplisit."
+        }
+      ],
+      "hint": "可以，我们同意这个价格。",
+      "pattern_ids": [
+        "p_confirm_business_terms"
+      ],
+      "chunk_ids": [
+        "supplier_accept_price"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Persetujuan dinyatakan dengan jelas.",
+      "feedback_incorrect": "Gunakan: 可以，我们同意这个价格。"
+    },
+    {
+      "id": "d_supplier_payment_1",
+      "prompt_hanzi": "你想问能不能用现金支付。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng wèn néng bu néng yòng xiànjīn zhīfù. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin bertanya apakah bisa membayar dengan uang tunai. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "可以用现金支付吗？",
+          "normalized": "可以用现金支付吗",
+          "note": "Menanyakan apakah pembayaran tunai diterima."
+        }
+      ],
+      "hint": "可以用现金支付吗？",
+      "pattern_ids": [
+        "p_confirm_business_terms"
+      ],
+      "chunk_ids": [
+        "supplier_ask_payment"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Kamu menanyakan metode pembayaran, bukan menganggapnya sudah disetujui.",
+      "feedback_incorrect": "Gunakan: 可以用现金支付吗。"
+    },
+    {
+      "id": "d_supplier_confirm_1",
+      "prompt_hanzi": "你要确认数量是十个，价格是九十块钱一个。怎么说？",
+      "prompt_pinyin": "Nǐ yào quèrèn shùliàng shì shí ge, jiàgé shì jiǔshí kuài qián yí ge. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin mengonfirmasi jumlah sepuluh buah dan harga 90 yuan per buah. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们确认，数量是十个，价格是九十块钱一个。",
+          "normalized": "我们确认数量是十个价格是九十块钱一个",
+          "note": "Mengonfirmasi jumlah dan harga satuan, bukan total pesanan."
+        }
+      ],
+      "hint": "我们确认，数量是十个，价格是九十块钱一个。",
+      "pattern_ids": [
+        "p_confirm_business_terms"
+      ],
+      "chunk_ids": [
+        "supplier_confirm_terms"
+      ],
+      "response_type": "text",
+      "difficulty": 4,
+      "feedback_correct": "Benar. Jumlah dan harga satuan disebutkan secara terpisah dan jelas.",
+      "feedback_incorrect": "Gunakan: 我们确认，数量是十个，价格是九十块钱一个。"
     }
   ]
 }
