@@ -160,6 +160,46 @@
           "c_extended_introduction"
         ]
       }
+    },
+    {
+      "stage_id": "starter_05",
+      "title": "Komunikasi kerja dasar: instruksi dan laporan sederhana",
+      "objective": "Memahami instruksi pemeriksaan peralatan, mengonfirmasi pemahaman, meminta pengulangan atau tempo bicara lebih lambat, dan melaporkan hasil pemeriksaan atau masalah.",
+      "order": 5,
+      "chunk_ids": [
+        "work_check_equipment",
+        "work_understand",
+        "work_clarify_repeat",
+        "work_speak_slow",
+        "work_finish_check",
+        "work_report_problem"
+      ],
+      "pattern_ids": [
+        "p_work_instruction",
+        "p_work_clarify",
+        "p_work_report"
+      ],
+      "drill_ids": [
+        "d_work_check_1",
+        "d_work_clarify_1",
+        "d_work_slow_1",
+        "d_work_sequence_1",
+        "d_work_finish_1",
+        "d_work_problem_1"
+      ],
+      "conversation_ids": [
+        "c_work_instruction_basic"
+      ],
+      "prerequisites": [
+        "starter_04"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_work_instruction_basic"
+        ]
+      }
     }
   ]
 }
