@@ -4029,6 +4029,128 @@
         "pelanggan",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "customer_clarify_need",
+      "situation_id": "customer_business_resolution",
+      "function": "menggali kebutuhan utama pelanggan",
+      "hanzi": "我们先了解您的需要。",
+      "pinyin": "Wǒmen xiān liǎojiě nín de xūyào.",
+      "meaning": "Kami akan memahami kebutuhan Anda terlebih dahulu.",
+      "context": "Gunakan setelah menerima keluhan atau keberatan, sebelum menawarkan opsi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_understand_priority"
+      ],
+      "audio_text": "我们先了解您的需要",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "kebutuhan"
+      ]
+    },
+    {
+      "id": "customer_offer_options",
+      "situation_id": "customer_business_resolution",
+      "function": "menawarkan opsi penyelesaian",
+      "hanzi": "我们可以提供两个方案。",
+      "pinyin": "Wǒmen kěyǐ tígōng liǎng ge fāng'àn.",
+      "meaning": "Kami dapat menawarkan dua opsi penyelesaian.",
+      "context": "Gunakan hanya jika opsi tersebut benar-benar tersedia untuk dibahas; ini belum berarti persetujuan final.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_offer_options"
+      ],
+      "audio_text": "我们可以提供两个方案",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "opsi"
+      ]
+    },
+    {
+      "id": "customer_compare_option",
+      "situation_id": "customer_business_resolution",
+      "function": "menghubungkan pilihan dengan kebutuhan pelanggan",
+      "hanzi": "我们再选择方案。",
+      "pinyin": "Wǒmen zài xuǎnzé fāng'àn.",
+      "meaning": "Setelah itu kita memilih opsi penyelesaian.",
+      "context": "Pilih opsi setelah kebutuhan dan prioritas pelanggan dipahami.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_understand_priority"
+      ],
+      "audio_text": "我们再选择方案",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "pilihan"
+      ]
+    },
+    {
+      "id": "customer_confirm_terms",
+      "situation_id": "customer_business_resolution",
+      "function": "memastikan biaya dan persyaratan",
+      "hanzi": "请先确认费用和条件。",
+      "pinyin": "Qǐng xiān quèrèn fèiyòng hé tiáojiàn.",
+      "meaning": "Mohon konfirmasikan biaya dan persyaratannya terlebih dahulu.",
+      "context": "Jangan mengarang nominal, syarat kontrak, atau komitmen yang belum disetujui.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_offer_options"
+      ],
+      "audio_text": "请先确认费用和条件",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "biaya",
+        "syarat"
+      ]
+    },
+    {
+      "id": "customer_approval",
+      "situation_id": "customer_business_resolution",
+      "function": "menjelaskan perlunya persetujuan internal",
+      "hanzi": "我们需要经理批准。",
+      "pinyin": "Wǒmen xūyào jīnglǐ pīzhǔn.",
+      "meaning": "Kami memerlukan persetujuan manajer.",
+      "context": "Jangan menyatakan opsi sudah disetujui sebelum otorisasi benar-benar diberikan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_confirm_resolution"
+      ],
+      "audio_text": "我们需要经理批准",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "persetujuan"
+      ]
+    },
+    {
+      "id": "customer_agreed_next_step",
+      "situation_id": "customer_business_resolution",
+      "function": "mengonfirmasi kesepakatan dan tindak lanjut",
+      "hanzi": "双方同意以后，我们再安排处理。",
+      "pinyin": "Shuāngfāng tóngyì yǐhòu, wǒmen zài ānpái chǔlǐ.",
+      "meaning": "Setelah kedua pihak setuju, kami akan mengatur penanganannya.",
+      "context": "Pastikan opsi, syarat, penanggung jawab, dan waktu telah disepakati sebelum pelaksanaan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_confirm_resolution"
+      ],
+      "audio_text": "双方同意以后我们再安排处理",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "kesepakatan",
+        "tindak lanjut"
+      ]
     }
   ]
 }
