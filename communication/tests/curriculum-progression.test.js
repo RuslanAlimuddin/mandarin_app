@@ -345,3 +345,25 @@ const invoiceWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.
 for (const term of ['发票','金额','付款','确认']) assert.ok(invoiceWords.some(word => word.id === term), 'starter_20 dictionary term missing: ' + term);
 assert.ok(invoiceConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 20 conversation lines need pinyin');
 console.log('PASS: starter_20 invoice receipt, amount review, discrepancy reporting, and unconfirmed payment schedule safeguards.');
+
+const complaintStage = stage('starter_21');
+assert.ok(complaintStage && complaintStage.prerequisites.includes('starter_20'), 'starter_21 must follow invoice and payment communication');
+assert.equal(complaintStage.pattern_ids.length, 3);
+assert.equal(complaintStage.chunk_ids.length, 6);
+assert.equal(complaintStage.drill_ids.length, 6);
+assert.equal(complaintStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(complaintStage.completion_criteria.required_conversation_ids.includes('c_business_complaint_response'));
+const complaintConversation = maps.conversations.get('c_business_complaint_response');
+assert.equal(complaintConversation.turns.length, 4, 'complaint dialogue must cover empathy, clarification, review, and follow-up');
+assert.ok(complaintConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('很抱歉') && x.hanzi.includes('我理解')), 'learner must acknowledge discomfort and show empathy');
+assert.ok(complaintConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('具体情况')), 'learner must ask for specific complaint details');
+assert.ok(complaintConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('先了解情况') && x.hanzi.includes('确认后')), 'learner must investigate before giving an answer');
+assert.ok(complaintConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('确认情况后') && x.hanzi.includes('联系你')), 'learner must confirm follow-up after verification');
+assert.ok(complaintConversation.safety_note && /tidak otomatis berarti mengakui kesalahan|sebelum menyimpulkan penyebab|kewenangan perusahaan/i.test(complaintConversation.safety_note), 'complaint handling must distinguish empathy from admitting unverified fault or unauthorized commitments');
+for (const id of complaintStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_21 chunk missing: ' + id);
+for (const id of complaintStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_21 pattern missing: ' + id);
+for (const id of complaintStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_21 drill missing: ' + id);
+const complaintWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['抱歉','理解','具体','情况','处理','确认','联系','投诉','不满','合作']) assert.ok(complaintWords.some(word => word.id === term), 'starter_21 dictionary term missing: ' + term);
+assert.ok(complaintConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin)), 'all stage 21 conversation lines need pinyin');
+console.log('PASS: starter_21 professional complaint response, empathy, fact clarification, and authorized follow-up.');
