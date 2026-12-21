@@ -2422,6 +2422,159 @@
       "prerequisites": [
         "p_negotiate_quantity_price"
       ]
+    },
+    {
+      "id": "p_delivery_status",
+      "title": "Menanyakan status pengiriman dan mengonfirmasi kedatangan",
+      "function": "Meminta informasi apakah barang sudah dikirim dan memastikan perkiraan hari kedatangan tanpa menganggapnya pasti.",
+      "formula": "请问，[货] + 已经 + [送到/到达] + 了吗？；[货] + 明天 + 到吗？",
+      "slots": [
+        {
+          "name": "货",
+          "type": "barang yang sedang dikirim",
+          "examples": [
+            "货"
+          ]
+        },
+        {
+          "name": "时间",
+          "type": "hari kedatangan yang dikonfirmasi",
+          "examples": [
+            "明天",
+            "后天"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请问，货已经送到了吗？",
+          "pinyin": "Qǐngwèn, huò yǐjīng sòng dào le ma?",
+          "meaning": "Permisi, apakah barang sudah diantarkan?"
+        },
+        {
+          "hanzi": "货明天到吗？",
+          "pinyin": "Huò míngtiān dào ma?",
+          "meaning": "Apakah barang tiba besok?"
+        }
+      ],
+      "common_mistakes": [
+        "已经 menanyakan apakah sesuatu sudah terjadi; jangan menggunakannya untuk menyimpulkan barang telah dikirim jika belum ada konfirmasi.",
+        "Bedakan status sudah dikirim dari status sudah tiba."
+      ],
+      "chunk_ids": [
+        "delivery_ask_status",
+        "delivery_confirm_arrival"
+      ],
+      "drill_ids": [
+        "d_delivery_status_1",
+        "d_delivery_arrival_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_confirm_business_terms"
+      ]
+    },
+    {
+      "id": "p_delivery_delay",
+      "title": "Melaporkan keterlambatan dan menjelaskan alasan",
+      "function": "Menyampaikan bahwa pengiriman terlambat dan menyebut alasan yang benar-benar diinformasikan atau diketahui.",
+      "formula": "因为 + [原因]，所以 + [货] + 还没有 + [到]。",
+      "slots": [
+        {
+          "name": "原因",
+          "type": "alasan keterlambatan yang terverifikasi",
+          "examples": [
+            "下雨",
+            "堵车"
+          ]
+        },
+        {
+          "name": "货",
+          "type": "barang yang belum tiba",
+          "examples": [
+            "货"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "因为下雨，所以货还没有到。",
+          "pinyin": "Yīnwèi xiàyǔ, suǒyǐ huò hái méiyǒu dào.",
+          "meaning": "Karena hujan, barang masih belum tiba."
+        },
+        {
+          "hanzi": "因为堵车，所以货还没有到。",
+          "pinyin": "Yīnwèi dǔchē, suǒyǐ huò hái méiyǒu dào.",
+          "meaning": "Karena macet, barang masih belum tiba."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengarang alasan; gunakan hanya alasan yang disampaikan pihak pengiriman atau sudah diverifikasi.",
+        "还没有到 berarti belum tiba, bukan berarti barang hilang."
+      ],
+      "chunk_ids": [
+        "delivery_report_delay",
+        "delivery_explain_weather"
+      ],
+      "drill_ids": [
+        "d_delivery_delay_1",
+        "d_delivery_reason_1"
+      ],
+      "difficulty": 3,
+      "prerequisites": [
+        "p_delivery_status"
+      ]
+    },
+    {
+      "id": "p_delivery_reschedule",
+      "title": "Meminta jadwal kedatangan baru dan pemberitahuan perubahan",
+      "function": "Meminta perkiraan hari kedatangan yang diperbarui dan meminta pemasok memberi tahu jika jadwal berubah lagi.",
+      "formula": "请问，[货] + 预计 + [明天/后天] + 到吗？；如果 + [时间] + 改变，请 + [通知我]。",
+      "slots": [
+        {
+          "name": "perkiraan",
+          "type": "hari perkiraan tiba",
+          "examples": [
+            "明天",
+            "后天"
+          ]
+        },
+        {
+          "name": "pemberitahuan",
+          "type": "permintaan pembaruan jadwal",
+          "examples": [
+            "请通知我"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请问，货预计后天到吗？",
+          "pinyin": "Qǐngwèn, huò yùjì hòutiān dào ma?",
+          "meaning": "Permisi, apakah barang diperkirakan tiba lusa?"
+        },
+        {
+          "hanzi": "如果时间改变，请通知我。",
+          "pinyin": "Rúguǒ shíjiān gǎibiàn, qǐng tōngzhī wǒ.",
+          "meaning": "Jika waktunya berubah, tolong beri tahu saya."
+        }
+      ],
+      "common_mistakes": [
+        "预计 menyatakan perkiraan, bukan jaminan kedatangan.",
+        "Permintaan pemberitahuan tidak menggantikan konfirmasi jadwal terbaru."
+      ],
+      "chunk_ids": [
+        "delivery_request_new_date",
+        "delivery_request_update"
+      ],
+      "drill_ids": [
+        "d_delivery_new_date_1",
+        "d_delivery_update_1"
+      ],
+      "difficulty": 4,
+      "prerequisites": [
+        "p_delivery_delay"
+      ]
     }
   ]
 }
