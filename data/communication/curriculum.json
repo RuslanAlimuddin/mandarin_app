@@ -1400,6 +1400,46 @@
           "c_management_service_evaluation"
         ]
       }
+    },
+    {
+      "stage_id": "starter_36",
+      "title": "Menjawab tantangan manajemen dan menegosiasikan keputusan",
+      "objective": "Menjawab pertanyaan kritis tentang bukti dan keterbatasan data, menanggapi keberatan secara profesional, membandingkan pilihan, serta menegosiasikan sumber daya, waktu, dan target dengan syarat yang jelas tanpa menjanjikan hasil yang belum dapat dipastikan.",
+      "order": 36,
+      "chunk_ids": [
+        "management_answer_challenge",
+        "management_verify_evidence",
+        "management_acknowledge_objection",
+        "management_tradeoff_resources",
+        "management_limit_commitment",
+        "management_negotiate_trial"
+      ],
+      "pattern_ids": [
+        "p_management_defend_evidence",
+        "p_management_respond_objection",
+        "p_management_negotiate_tradeoff"
+      ],
+      "drill_ids": [
+        "d_management_challenge_1",
+        "d_management_sample_limit_1",
+        "d_management_objection_1",
+        "d_management_tradeoff_1",
+        "d_management_commitment_1",
+        "d_management_trial_1"
+      ],
+      "conversation_ids": [
+        "c_management_critical_review"
+      ],
+      "prerequisites": [
+        "starter_35"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_management_critical_review"
+        ]
+      }
     }
   ]
 }
