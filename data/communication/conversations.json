@@ -3518,17 +3518,17 @@
           "meaning": "Tolong kirimkan foto kepada saya.",
           "audio_text": "请把照片发给我",
           "response_input": {
-            "instruction": "Minta pemasok melihat foto dan mengonfirmasi cara penanganan.",
-            "placeholder": "Contoh：请看照片。请确认怎么处理。",
+            "instruction": "Kirimkan foto yang diminta dan minta pemasok mengonfirmasi cara penanganan.",
+            "placeholder": "Contoh：我已经发照片给你了。请确认怎么处理。",
             "hints": [
-              "请看照片。请确认怎么处理。"
+              "我已经发照片给你了。请确认怎么处理。"
             ],
-            "feedback_incorrect": "Minta pemeriksaan bukti dan konfirmasi: 请看照片。请确认怎么处理。",
+            "feedback_incorrect": "Sampaikan bahwa foto sudah dikirim, lalu minta konfirmasi: 我已经发照片给你了。请确认怎么处理。",
             "accepted_answers": [
               {
-                "hanzi": "请看照片。请确认怎么处理。",
-                "pinyin": "Qǐng kàn zhàopiàn. Qǐng quèrèn zěnme bàn.",
-                "meaning": "Silakan lihat fotonya. Tolong konfirmasikan bagaimana menanganinya.",
+                "hanzi": "我已经发照片给你了。请确认怎么处理。",
+                "pinyin": "Wǒ yǐjīng fā zhàopiàn gěi nǐ le. Qǐng quèrèn zěnme bàn.",
+                "meaning": "Saya sudah mengirim foto kepada kamu. Tolong konfirmasikan bagaimana menanganinya.",
                 "followup": {
                   "hanzi": "好的，我会检查。",
                   "pinyin": "Hǎo de, wǒ huì jiǎnchá.",
