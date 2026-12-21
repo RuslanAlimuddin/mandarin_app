@@ -3247,6 +3247,111 @@
       "prerequisites": [
         "p_complaint_clarify"
       ]
+    },
+    {
+      "id": "p_meeting_evaluate_options",
+      "title": "Membandingkan alternatif berdasarkan data dan dampak",
+      "function": "Membandingkan beberapa pilihan dengan mempertimbangkan biaya, hasil, dan bukti yang tersedia.",
+      "formula": "我想比较一下这两个方案。；我们需要根据数据评估效果和成本。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我想比较一下这两个方案。",
+          "pinyin": "Wǒ xiǎng bǐjiào yíxià zhè liǎng ge fāng'àn.",
+          "meaning": "Saya ingin membandingkan kedua rencana ini。"
+        },
+        {
+          "hanzi": "我们需要根据数据评估效果和成本。",
+          "pinyin": "Wǒmen xūyào gēnjù shùjù pínggū xiàoguǒ hé chéngběn.",
+          "meaning": "Kita perlu menilai hasil dan biaya berdasarkan data。"
+        }
+      ],
+      "common_mistakes": [
+        "Gunakan data yang dapat diverifikasi; bedakan fakta dari perkiraan.",
+        "Jangan menyatakan usulan sebagai keputusan final sebelum disepakati."
+      ],
+      "chunk_ids": [
+        "meeting_compare_options",
+        "meeting_cost_effect"
+      ],
+      "drill_ids": [
+        "d_meeting_compare_advanced_1",
+        "d_meeting_cost_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_meeting_opinion"
+      ]
+    },
+    {
+      "id": "p_meeting_prioritize_risk",
+      "title": "Menilai risiko dan menentukan prioritas",
+      "function": "Mengidentifikasi risiko yang belum jelas dan mengusulkan pemeriksaan sebelum keputusan akhir.",
+      "formula": "这个方案的风险还不清楚。；我建议先评估风险，再决定是否采用。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "这个方案的风险还不清楚。",
+          "pinyin": "Zhège fāng'àn de fēngxiǎn hái bù qīngchu.",
+          "meaning": "Risiko rencana ini masih belum jelas。"
+        },
+        {
+          "hanzi": "我建议先评估风险，再决定是否采用。",
+          "pinyin": "Wǒ jiànyì xiān pínggū fēngxiǎn, zài juédìng shìfǒu cǎiyòng.",
+          "meaning": "Saya menyarankan agar kita menilai risiko terlebih dahulu, lalu memutuskan apakah akan menggunakannya。"
+        }
+      ],
+      "common_mistakes": [
+        "Gunakan data yang dapat diverifikasi; bedakan fakta dari perkiraan.",
+        "Jangan menyatakan usulan sebagai keputusan final sebelum disepakati."
+      ],
+      "chunk_ids": [
+        "meeting_risk_assessment",
+        "meeting_risk_priority"
+      ],
+      "drill_ids": [
+        "d_meeting_risk_1",
+        "d_meeting_priority_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_meeting_evaluate_options"
+      ]
+    },
+    {
+      "id": "p_meeting_assign_actions",
+      "title": "Memastikan penanggung jawab, tenggat, dan catatan keputusan",
+      "function": "Memastikan orang yang bertanggung jawab dan batas waktu penyelesaian, lalu mencatat keputusan rapat.",
+      "formula": "请确认负责人和完成期限。；我会把决定记录下来。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请确认负责人和完成期限。",
+          "pinyin": "Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+          "meaning": "Tolong pastikan penanggung jawab dan batas waktu penyelesaiannya。"
+        },
+        {
+          "hanzi": "我会把决定记录下来。",
+          "pinyin": "Wǒ huì bǎ juédìng jìlù xiàlái.",
+          "meaning": "Saya akan mencatat keputusan tersebut。"
+        }
+      ],
+      "common_mistakes": [
+        "Gunakan data yang dapat diverifikasi; bedakan fakta dari perkiraan.",
+        "Jangan menyatakan usulan sebagai keputusan final sebelum disepakati."
+      ],
+      "chunk_ids": [
+        "meeting_owner_deadline",
+        "meeting_record_decision"
+      ],
+      "drill_ids": [
+        "d_meeting_owner_1",
+        "d_meeting_record_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_meeting_prioritize_risk"
+      ]
     }
   ]
 }
