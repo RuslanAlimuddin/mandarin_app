@@ -2106,9 +2106,9 @@
     },
     {
       "id": "d_meeting_opinion_1",
-      "prompt_hanzi": "经理问你对这个计划的看法。你觉得计划很好。怎么回答？",
-      "prompt_pinyin": "Jīnglǐ wèn nǐ duì zhège jìhuà de kànfǎ. Nǐ juéde jìhuà hěn hǎo. Zěnme huídá?",
-      "prompt_meaning": "Manajer meminta pendapatmu tentang rencana ini. Menurutmu rencananya baik. Bagaimana menjawab?",
+      "prompt_hanzi": "经理问你：你觉得这个计划怎么样？你觉得很好。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn nǐ: nǐ juéde zhège jìhuà zěnmeyàng? Nǐ juéde hěn hǎo. Zěnme huídá?",
+      "prompt_meaning": "Manajer bertanya bagaimana pendapatmu tentang rencana ini. Menurutmu rencananya baik. Bagaimana menjawab?",
       "expected_answers": [
         {
           "text": "我觉得这个计划很好",
@@ -2130,9 +2130,9 @@
     },
     {
       "id": "d_meeting_compare_1",
-      "prompt_hanzi": "你觉得另一个办法更好。怎么表达？",
-      "prompt_pinyin": "Nǐ juéde lìng yí ge bànfǎ gèng hǎo. Zěnme biǎodá?",
-      "prompt_meaning": "Menurutmu cara lain lebih baik. Bagaimana mengungkapkannya dengan sopan?",
+      "prompt_hanzi": "你觉得这个办法更好。怎么说？",
+      "prompt_pinyin": "Nǐ juéde zhège bànfǎ gèng hǎo. Zěnme shuō?",
+      "prompt_meaning": "Menurutmu cara ini lebih baik. Bagaimana mengatakannya?",
       "expected_answers": [
         {
           "text": "我觉得这个办法更好",
@@ -2202,9 +2202,9 @@
     },
     {
       "id": "d_meeting_agree_1",
-      "prompt_hanzi": "会议讨论后，你理解并同意这个计划。怎么表达？",
-      "prompt_pinyin": "Huìyì tǎolùn hòu, nǐ lǐjiě bìng tóngyì zhège jìhuà. Zěnme biǎodá?",
-      "prompt_meaning": "Setelah diskusi rapat, kamu memahami dan menyetujui rencana ini. Bagaimana mengungkapkan?",
+      "prompt_hanzi": "你同意这个计划。怎么说？",
+      "prompt_pinyin": "Nǐ tóngyì zhège jìhuà. Zěnme shuō?",
+      "prompt_meaning": "Kamu setuju dengan rencana ini. Bagaimana mengatakannya?",
       "expected_answers": [
         {
           "text": "我同意这个计划",
@@ -2226,9 +2226,9 @@
     },
     {
       "id": "d_meeting_confirm_1",
-      "prompt_hanzi": "经理说明了决定。你想确认顺序是先检查机器，然后记录结果。怎么问？",
-      "prompt_pinyin": "Jīnglǐ shuōmíng le juédìng. Nǐ xiǎng quèrèn shùnxù shì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ. Zěnme wèn?",
-      "prompt_meaning": "Manajer menjelaskan keputusan. Kamu ingin memastikan urutannya memeriksa mesin dahulu, lalu mencatat hasil. Bagaimana bertanya?",
+      "prompt_hanzi": "经理说：先检查机器，然后记录结果。你想确认。怎么问？",
+      "prompt_pinyin": "Jīnglǐ shuō: xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ. Nǐ xiǎng quèrèn. Zěnme wèn?",
+      "prompt_meaning": "Manajer berkata: periksa mesin dahulu, kemudian catat hasilnya. Kamu ingin memastikan urutannya. Bagaimana bertanya?",
       "expected_answers": [
         {
           "text": "我们先检查机器然后记录结果对吗",
