@@ -2953,6 +2953,178 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Cocokkan barang dengan dokumen pesanan dan standar penerimaan perusahaan. Foto hanya bukti pendukung, bukan pengganti pemeriksaan mutu. Jangan menggunakan atau menyetujui barang yang diragukan sebelum pemeriksaan dan persetujuan personel berwenang sesuai prosedur perusahaan."
+    },
+    {
+      "id": "c_supplier_price_negotiation",
+      "situation_id": "supplier_price_negotiation",
+      "title": "Menegosiasikan harga dan mengonfirmasi pesanan",
+      "objective": "Meminta penyesuaian harga berdasarkan jumlah pembelian, menanggapi tawaran balik, menyatakan persetujuan, menanyakan metode pembayaran, dan mengonfirmasi jumlah serta harga satuan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pemasok"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai pembeli"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "这个东西一百块钱一个。",
+          "pinyin": "Zhège dōngxi yì bǎi kuài qián yí ge.",
+          "meaning": "Barang ini harganya 100 yuan per buah.",
+          "audio_text": "这个东西一百块钱一个",
+          "response_input": {
+            "instruction": "Minta harga lebih baik dengan menyebut jumlah pembelian sepuluh buah.",
+            "placeholder": "Contoh：如果买十个，价格可以便宜一点吗？",
+            "hints": [
+              "如果买十个，价格可以便宜一点吗？"
+            ],
+            "feedback_incorrect": "Ajukan permintaan berdasarkan jumlah: 如果买十个，价格可以便宜一点吗？",
+            "accepted_answers": [
+              {
+                "hanzi": "如果买十个，价格可以便宜一点吗？",
+                "pinyin": "Rúguǒ mǎi shí ge, jiàgé kěyǐ piányi yìdiǎn ma?",
+                "meaning": "Jika membeli sepuluh buah, apakah harganya bisa sedikit lebih murah?",
+                "followup": {
+                  "hanzi": "可以，九十块钱一个。",
+                  "pinyin": "Kěyǐ, jiǔshí kuài qián yí ge.",
+                  "meaning": "Bisa, 90 yuan per buah."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "九十块钱一个，可以吗？",
+          "pinyin": "Jiǔshí kuài qián yí ge, kěyǐ ma?",
+          "meaning": "90 yuan per buah, apakah bisa?",
+          "audio_text": "九十块钱一个可以吗",
+          "response_input": {
+            "instruction": "Jika kamu menerima harga satuan tersebut, nyatakan persetujuan dengan jelas.",
+            "placeholder": "Contoh：可以，我们同意这个价格。",
+            "hints": [
+              "可以，我们同意这个价格。"
+            ],
+            "feedback_incorrect": "Nyatakan persetujuan secara eksplisit: 可以，我们同意这个价格。",
+            "accepted_answers": [
+              {
+                "hanzi": "可以，我们同意这个价格。",
+                "pinyin": "Kěyǐ, wǒmen tóngyì zhège jiàgé.",
+                "meaning": "Bisa, kami setuju dengan harga ini.",
+                "followup": {
+                  "hanzi": "好的。",
+                  "pinyin": "Hǎo de.",
+                  "meaning": "Baik."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们需要买多少？",
+          "pinyin": "Nǐmen xūyào mǎi duōshao?",
+          "meaning": "Kalian perlu membeli berapa banyak?",
+          "audio_text": "你们需要买多少",
+          "response_input": {
+            "instruction": "Sampaikan jumlah pembelian sepuluh buah.",
+            "placeholder": "Contoh：我们需要买十个。",
+            "hints": [
+              "我们需要买十个。"
+            ],
+            "feedback_incorrect": "Sebutkan jumlahnya: 我们需要买十个。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要买十个。",
+                "pinyin": "Wǒmen xūyào mǎi shí ge.",
+                "meaning": "Kami perlu membeli sepuluh buah.",
+                "followup": {
+                  "hanzi": "好的，十个。",
+                  "pinyin": "Hǎo de, shí ge.",
+                  "meaning": "Baik, sepuluh buah."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们怎么支付？",
+          "pinyin": "Nǐmen zěnme zhīfù?",
+          "meaning": "Bagaimana kalian akan membayar?",
+          "audio_text": "你们怎么支付",
+          "response_input": {
+            "instruction": "Tanyakan apakah pembayaran tunai dapat diterima.",
+            "placeholder": "Contoh：可以用现金支付吗？",
+            "hints": [
+              "可以用现金支付吗？"
+            ],
+            "feedback_incorrect": "Tanyakan metode pembayaran: 可以用现金支付吗？",
+            "accepted_answers": [
+              {
+                "hanzi": "可以用现金支付吗？",
+                "pinyin": "Kěyǐ yòng xiànjīn zhīfù ma?",
+                "meaning": "Apakah bisa membayar dengan uang tunai?",
+                "followup": {
+                  "hanzi": "可以。",
+                  "pinyin": "Kěyǐ.",
+                  "meaning": "Bisa."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请确认数量和价格。",
+          "pinyin": "Qǐng quèrèn shùliàng hé jiàgé.",
+          "meaning": "Tolong konfirmasi jumlah dan harga.",
+          "audio_text": "请确认数量和价格",
+          "response_input": {
+            "instruction": "Konfirmasikan jumlah sepuluh buah dan harga 90 yuan per buah. Jangan menyebutnya sebagai total seluruh pesanan.",
+            "placeholder": "Contoh：我们确认，数量是十个，价格是九十块钱一个。",
+            "hints": [
+              "我们确认，数量是十个，价格是九十块钱一个。"
+            ],
+            "feedback_incorrect": "Pisahkan jumlah dari harga satuan: 我们确认，数量是十个，价格是九十块钱一个。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们确认，数量是十个，价格是九十块钱一个。",
+                "pinyin": "Wǒmen quèrèn, shùliàng shì shí ge, jiàgé shì jiǔshí kuài qián yí ge.",
+                "meaning": "Kami mengonfirmasi jumlahnya sepuluh buah dan harganya 90 yuan per buah.",
+                "followup": {
+                  "hanzi": "好的，我会确认。",
+                  "pinyin": "Hǎo de, wǒ huì quèrèn.",
+                  "meaning": "Baik, saya akan memastikannya."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_supplier_price",
+        "p_negotiate_quantity_price",
+        "p_confirm_business_terms"
+      ],
+      "chunk_ids": [
+        "supplier_ask_price",
+        "supplier_purchase_quantity",
+        "supplier_request_discount",
+        "supplier_counteroffer_price",
+        "supplier_accept_price",
+        "supplier_ask_payment",
+        "supplier_confirm_terms"
+      ],
+      "estimated_duration": 10,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Angka dan harga dalam dialog adalah contoh latihan, bukan penawaran nyata. Pastikan mata uang, satuan harga (per unit atau total), jumlah, metode pembayaran, pajak/biaya lain, dan ketentuan transaksi dikonfirmasi melalui dokumen atau pihak berwenang perusahaan. Pertanyaan tentang pembayaran tunai tidak berarti metode itu otomatis diterima. Jangan menganggap kesepakatan final sebelum kedua pihak menyetujuinya."
     }
   ]
 }
