@@ -5951,6 +5951,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan ini mengajarkan negosiasi komunikasi, bukan memberi kewenangan komersial. Pahami kebutuhan pelanggan sebelum menawarkan opsi; jangan mengarang biaya, diskon, penggantian, kompensasi, syarat kontrak, atau jadwal. Opsi yang dibahas belum tentu disetujui. Dapatkan persetujuan internal sesuai matriks kewenangan, lalu pastikan kedua pihak menyepakati opsi, biaya/syarat, penanggung jawab, dan waktu tindak lanjut. Jangan menyatakan masalah selesai sebelum hasilnya diverifikasi."
+    },
+    {
+      "id": "c_customer_outcome_followup",
+      "situation_id": "customer_business_closure",
+      "title": "Memverifikasi hasil dan menutup tindak lanjut pelanggan",
+      "objective": "Memastikan tindakan selesai, meminta pelanggan memeriksa hasil, membuka ruang untuk masalah tersisa, mencatat umpan balik, dan menutup tindak lanjut secara bersyarat.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pelanggan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penghubung perusahaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你们已经处理好了吗？",
+          "pinyin": "Nǐmen yǐjīng chǔlǐ hǎo le ma?",
+          "meaning": "Apakah kalian sudah menyelesaikan penanganannya?",
+          "audio_text": "你们已经处理好了吗",
+          "response_input": {
+            "instruction": "Jelaskan status penyelesaian hanya jika tindakan memang sudah selesai.",
+            "placeholder": "Contoh：我们已经完成了处理。",
+            "hints": [
+              "我们已经完成了处理。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们已经完成了处理。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们已经完成了处理。",
+                "pinyin": "Wǒmen yǐjīng wánchéng le chǔlǐ.",
+                "meaning": "Kami sudah menyelesaikan penanganannya.",
+                "followup": {
+                  "hanzi": "请您确认处理结果。",
+                  "pinyin": "Qǐng nín quèrèn chǔlǐ jiéguǒ.",
+                  "meaning": "Mohon konfirmasikan hasil penanganannya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我怎么确认结果？",
+          "pinyin": "Wǒ zěnme quèrèn jiéguǒ?",
+          "meaning": "Bagaimana saya mengonfirmasi hasilnya?",
+          "audio_text": "我怎么确认结果",
+          "response_input": {
+            "instruction": "Minta pelanggan memeriksa hasil yang tersedia.",
+            "placeholder": "Contoh：请您检查结果。",
+            "hints": [
+              "请您检查结果。"
+            ],
+            "feedback_incorrect": "Gunakan: 请您检查结果。",
+            "accepted_answers": [
+              {
+                "hanzi": "请您检查结果。",
+                "pinyin": "Qǐng nín jiǎnchá jiéguǒ.",
+                "meaning": "Mohon periksa hasilnya.",
+                "followup": {
+                  "hanzi": "您对处理结果满意吗？",
+                  "pinyin": "Nín duì chǔlǐ jiéguǒ mǎnyì ma?",
+                  "meaning": "Apakah Anda puas dengan hasil penanganannya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果我发现还有问题呢？",
+          "pinyin": "Rúguǒ wǒ fāxiàn hái yǒu wèntí ne?",
+          "meaning": "Bagaimana jika saya menemukan masalah lain?",
+          "audio_text": "如果我发现还有问题呢",
+          "response_input": {
+            "instruction": "Jangan menutup tindak lanjut; minta pelanggan melaporkan masalah yang masih ada.",
+            "placeholder": "Contoh：如果还有问题，请告诉我们。",
+            "hints": [
+              "如果还有问题，请告诉我们。"
+            ],
+            "feedback_incorrect": "Gunakan: 如果还有问题，请告诉我们。",
+            "accepted_answers": [
+              {
+                "hanzi": "如果还有问题，请告诉我们。",
+                "pinyin": "Rúguǒ hái yǒu wèntí, qǐng gàosu wǒmen.",
+                "meaning": "Jika masih ada masalah, mohon beri tahu kami.",
+                "followup": {
+                  "hanzi": "我们会继续处理。",
+                  "pinyin": "Wǒmen huì jìxù chǔlǐ.",
+                  "meaning": "Kami akan melanjutkan penanganannya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们会记录我的意见吗？",
+          "pinyin": "Nǐmen huì jìlù wǒ de yìjiàn ma?",
+          "meaning": "Apakah kalian akan mencatat pendapat saya?",
+          "audio_text": "你们会记录我的意见吗",
+          "response_input": {
+            "instruction": "Pastikan umpan balik pelanggan dicatat.",
+            "placeholder": "Contoh：我们会记录您的意见。",
+            "hints": [
+              "我们会记录您的意见。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们会记录您的意见。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们会记录您的意见。",
+                "pinyin": "Wǒmen huì jìlù nín de yìjiàn.",
+                "meaning": "Kami akan mencatat pendapat Anda.",
+                "followup": {
+                  "hanzi": "我们会根据反馈继续改进。",
+                  "pinyin": "Wǒmen huì gēnjù fǎnkuì jìxù gǎijìn.",
+                  "meaning": "Kami akan terus melakukan perbaikan berdasarkan umpan balik."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果没有其他问题，可以结束了吗？",
+          "pinyin": "Rúguǒ méiyǒu qítā wèntí, kěyǐ jiéshù le ma?",
+          "meaning": "Jika tidak ada masalah lain, apakah penanganannya dapat ditutup?",
+          "audio_text": "如果没有其他问题可以结束了吗",
+          "response_input": {
+            "instruction": "Tutup penanganan secara bersyarat, setelah hasil diverifikasi dan tidak ada isu tersisa.",
+            "placeholder": "Contoh：如果没有其他问题，我们就结束处理。",
+            "hints": [
+              "如果没有其他问题，我们就结束处理。"
+            ],
+            "feedback_incorrect": "Gunakan: 如果没有其他问题，我们就结束处理。",
+            "accepted_answers": [
+              {
+                "hanzi": "如果没有其他问题，我们就结束处理。",
+                "pinyin": "Rúguǒ méiyǒu qítā wèntí, wǒmen jiù jiéshù chǔlǐ.",
+                "meaning": "Jika tidak ada masalah lain, kita akan menutup penanganan ini.",
+                "followup": {
+                  "hanzi": "感谢您的理解和合作。",
+                  "pinyin": "Gǎnxiè nín de lǐjiě hé hézuò.",
+                  "meaning": "Terima kasih atas pengertian dan kerja sama Anda."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_customer_verify_outcome",
+        "p_customer_collect_feedback",
+        "p_customer_close_followup"
+      ],
+      "chunk_ids": [
+        "customer_confirm_result",
+        "customer_review_outcome",
+        "customer_report_remaining",
+        "customer_record_feedback",
+        "customer_confirm_satisfaction",
+        "customer_close_followup"
+      ],
+      "estimated_duration": 18,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan ini untuk komunikasi layanan, bukan bukti bahwa suatu kasus nyata telah selesai. Nyatakan selesai hanya setelah tindakan dan hasilnya diverifikasi melalui bukti atau prosedur perusahaan. Beri pelanggan kesempatan memeriksa hasil dan menyampaikan masalah tersisa. Catat umpan balik secara akurat; jangan menekan pelanggan untuk menyatakan puas. Jika masih ada masalah, lanjutkan atau eskalasikan tindak lanjut. Penutupan harus mengikuti kriteria dan pencatatan resmi perusahaan."
     }
   ]
 }
