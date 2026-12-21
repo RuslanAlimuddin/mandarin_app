@@ -1040,6 +1040,46 @@
           "c_operational_plan_change"
         ]
       }
+    },
+    {
+      "stage_id": "starter_27",
+      "title": "Mengelola masalah mutu produksi dan tindakan korektif",
+      "objective": "Menyampaikan temuan mutu berdasarkan hasil pemeriksaan, meminta pemeriksaan ulang, mencatat hasil, mengoordinasikan tindak lanjut, dan mengonfirmasi tindakan korektif tanpa membuat keputusan mutu di luar kewenangan.",
+      "order": 27,
+      "chunk_ids": [
+        "quality_result_not_match",
+        "quality_report_finding",
+        "quality_request_recheck",
+        "quality_record_result",
+        "quality_corrective_action",
+        "quality_confirm_followup"
+      ],
+      "pattern_ids": [
+        "p_quality_report_finding",
+        "p_quality_recheck_record",
+        "p_quality_corrective_followup"
+      ],
+      "drill_ids": [
+        "d_quality_result_1",
+        "d_quality_finding_1",
+        "d_quality_recheck_1",
+        "d_quality_record_1",
+        "d_quality_action_1",
+        "d_quality_followup_1"
+      ],
+      "conversation_ids": [
+        "c_production_quality_corrective"
+      ],
+      "prerequisites": [
+        "starter_26"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_production_quality_corrective"
+        ]
+      }
     }
   ]
 }
