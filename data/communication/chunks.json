@@ -4151,6 +4151,130 @@
         "kesepakatan",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "customer_confirm_result",
+      "situation_id": "customer_business_closure",
+      "function": "mengonfirmasi hasil penanganan",
+      "hanzi": "请您确认处理结果。",
+      "pinyin": "Qǐng nín quèrèn chǔlǐ jiéguǒ.",
+      "meaning": "Mohon konfirmasikan hasil penanganannya.",
+      "context": "Gunakan setelah tindakan benar-benar selesai dan hasilnya tersedia untuk diperiksa pelanggan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_verify_outcome"
+      ],
+      "audio_text": "请您确认处理结果",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "verifikasi",
+        "hasil"
+      ]
+    },
+    {
+      "id": "customer_review_outcome",
+      "situation_id": "customer_business_closure",
+      "function": "meminta pelanggan memeriksa hasil",
+      "hanzi": "请您检查结果。",
+      "pinyin": "Qǐng nín jiǎnchá jiéguǒ.",
+      "meaning": "Mohon periksa hasilnya.",
+      "context": "Pastikan pelanggan memiliki informasi atau bukti yang relevan untuk menilai hasil.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_verify_outcome"
+      ],
+      "audio_text": "请您检查结果",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "pemeriksaan"
+      ]
+    },
+    {
+      "id": "customer_report_remaining",
+      "situation_id": "customer_business_closure",
+      "function": "membuka kesempatan melaporkan masalah tersisa",
+      "hanzi": "如果还有问题，请告诉我们。",
+      "pinyin": "Rúguǒ hái yǒu wèntí, qǐng gàosu wǒmen.",
+      "meaning": "Jika masih ada masalah, mohon beri tahu kami.",
+      "context": "Jangan menganggap masalah selesai sebelum pelanggan memiliki kesempatan menyampaikan kekurangan yang masih ada.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_collect_feedback"
+      ],
+      "audio_text": "如果还有问题请告诉我们",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "masalah",
+        "umpan balik"
+      ]
+    },
+    {
+      "id": "customer_record_feedback",
+      "situation_id": "customer_business_closure",
+      "function": "mencatat umpan balik pelanggan",
+      "hanzi": "我们会记录您的意见。",
+      "pinyin": "Wǒmen huì jìlù nín de yìjiàn.",
+      "meaning": "Kami akan mencatat pendapat Anda.",
+      "context": "Catat masukan secara akurat pada kanal atau sistem perusahaan yang berlaku.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_collect_feedback"
+      ],
+      "audio_text": "我们会记录您的意见",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "catatan",
+        "umpan balik"
+      ]
+    },
+    {
+      "id": "customer_confirm_satisfaction",
+      "situation_id": "customer_business_closure",
+      "function": "meminta konfirmasi kepuasan pelanggan",
+      "hanzi": "您对处理结果满意吗？",
+      "pinyin": "Nín duì chǔlǐ jiéguǒ mǎnyì ma?",
+      "meaning": "Apakah Anda puas dengan hasil penanganannya?",
+      "context": "Tanyakan secara netral; jangan menekan pelanggan untuk menyatakan puas.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_close_followup"
+      ],
+      "audio_text": "您对处理结果满意吗",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "kepuasan"
+      ]
+    },
+    {
+      "id": "customer_close_followup",
+      "situation_id": "customer_business_closure",
+      "function": "menutup penanganan setelah tidak ada masalah tersisa",
+      "hanzi": "如果没有其他问题，我们就结束处理。",
+      "pinyin": "Rúguǒ méiyǒu qítā wèntí, wǒmen jiù jiéshù chǔlǐ.",
+      "meaning": "Jika tidak ada masalah lain, kita akan menutup penanganan ini.",
+      "context": "Gunakan hanya jika hasil telah diverifikasi dan tidak ada isu lanjutan yang belum ditangani.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_close_followup"
+      ],
+      "audio_text": "如果没有其他问题我们就结束处理",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "penutupan",
+        "tindak lanjut"
+      ]
     }
   ]
 }
