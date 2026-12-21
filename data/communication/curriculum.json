@@ -840,6 +840,46 @@
           "c_business_complaint_response"
         ]
       }
+    },
+    {
+      "stage_id": "starter_22",
+      "title": "Mengevaluasi alternatif dan menetapkan tindak lanjut rapat",
+      "objective": "Membandingkan alternatif berdasarkan data dan dampak, menilai risiko yang belum jelas, menentukan prioritas evaluasi, serta memastikan penanggung jawab, batas waktu, dan pencatatan keputusan rapat.",
+      "order": 22,
+      "chunk_ids": [
+        "meeting_compare_options",
+        "meeting_cost_effect",
+        "meeting_risk_assessment",
+        "meeting_risk_priority",
+        "meeting_owner_deadline",
+        "meeting_record_decision"
+      ],
+      "pattern_ids": [
+        "p_meeting_evaluate_options",
+        "p_meeting_prioritize_risk",
+        "p_meeting_assign_actions"
+      ],
+      "drill_ids": [
+        "d_meeting_compare_advanced_1",
+        "d_meeting_cost_1",
+        "d_meeting_risk_1",
+        "d_meeting_priority_1",
+        "d_meeting_owner_1",
+        "d_meeting_record_1"
+      ],
+      "conversation_ids": [
+        "c_business_meeting_evaluation"
+      ],
+      "prerequisites": [
+        "starter_21"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_business_meeting_evaluation"
+        ]
+      }
     }
   ]
 }
