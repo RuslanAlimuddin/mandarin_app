@@ -4431,6 +4431,150 @@
       "difficulty": 6,
       "feedback_correct": "Benar. Sampaikan temuan dan tindak lanjut berdasarkan hasil pemeriksaan.",
       "feedback_incorrect": "Gunakan: 请确认处理结果。"
+    },
+    {
+      "id": "d_audit_find_1",
+      "prompt_hanzi": "需要找到以前的检查记录。你怎样说？",
+      "prompt_pinyin": "Xūyào zhǎodào yǐqián de jiǎnchá jìlù. Nǐ zěnyàng shuō?",
+      "prompt_meaning": "Perlu menemukan catatan pemeriksaan sebelumnya. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请先查一下记录。",
+          "normalized": "请先查一下记录",
+          "note": "Meminta pencarian catatan sebelum menarik kesimpulan."
+        }
+      ],
+      "hint": "请先查一下记录。",
+      "pattern_ids": [
+        "p_audit_identify_record"
+      ],
+      "chunk_ids": [
+        "audit_find_record"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Mulailah dari catatan yang dapat diperiksa.",
+      "feedback_incorrect": "Gunakan: 请先查一下记录。"
+    },
+    {
+      "id": "d_audit_number_1",
+      "prompt_hanzi": "怎样确认这份记录是哪一份？",
+      "prompt_pinyin": "Zěnyàng quèrèn zhè fèn jìlù shì nǎ yí fèn?",
+      "prompt_meaning": "Bagaimana memastikan catatan ini yang mana?",
+      "expected_answers": [
+        {
+          "text": "请告诉我记录编号和日期。",
+          "normalized": "请告诉我记录编号和日期",
+          "note": "Nomor dan tanggal membantu mengidentifikasi catatan."
+        }
+      ],
+      "hint": "请告诉我记录编号和日期。",
+      "pattern_ids": [
+        "p_audit_identify_record"
+      ],
+      "chunk_ids": [
+        "audit_confirm_number_date"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Cocokkan nomor dan tanggal catatan.",
+      "feedback_incorrect": "Gunakan: 请告诉我记录编号和日期。"
+    },
+    {
+      "id": "d_audit_version_1",
+      "prompt_hanzi": "使用文件以前，需要确认什么？",
+      "prompt_pinyin": "Shǐyòng wénjiàn yǐqián, xūyào quèrèn shénme?",
+      "prompt_meaning": "Sebelum menggunakan dokumen, apa yang perlu dipastikan?",
+      "expected_answers": [
+        {
+          "text": "请确认文件版本。",
+          "normalized": "请确认文件版本",
+          "note": "Pastikan versi dokumen yang digunakan benar."
+        }
+      ],
+      "hint": "请确认文件版本。",
+      "pattern_ids": [
+        "p_audit_identify_record"
+      ],
+      "chunk_ids": [
+        "audit_confirm_version"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Versi dokumen perlu dipastikan.",
+      "feedback_incorrect": "Gunakan: 请确认文件版本。"
+    },
+    {
+      "id": "d_audit_responsible_1",
+      "prompt_hanzi": "怎样确认记录是谁填写、谁检查？",
+      "prompt_pinyin": "Zěnyàng quèrèn jìlù shì shéi tiánxiě, shéi jiǎnchá?",
+      "prompt_meaning": "Bagaimana memastikan siapa yang mengisi dan memeriksa catatan?",
+      "expected_answers": [
+        {
+          "text": "请确认谁填写、谁检查。",
+          "normalized": "请确认谁填写谁检查",
+          "note": "Telusuri pembuat dan pemeriksa catatan secara terpisah."
+        }
+      ],
+      "hint": "请确认谁填写、谁检查。",
+      "pattern_ids": [
+        "p_audit_trace_source"
+      ],
+      "chunk_ids": [
+        "audit_trace_responsible"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Bedakan pihak yang mengisi dan memeriksa.",
+      "feedback_incorrect": "Gunakan: 请确认谁填写、谁检查。"
+    },
+    {
+      "id": "d_audit_evidence_1",
+      "prompt_hanzi": "审核记录时，还需要什么？",
+      "prompt_pinyin": "Shěnhé jìlù shí, hái xūyào shénme?",
+      "prompt_meaning": "Saat meninjau catatan, apa lagi yang dibutuhkan?",
+      "expected_answers": [
+        {
+          "text": "请提供相关资料。",
+          "normalized": "请提供相关资料",
+          "note": "Minta bukti pendukung yang dapat diperiksa."
+        }
+      ],
+      "hint": "请提供相关资料。",
+      "pattern_ids": [
+        "p_audit_trace_source"
+      ],
+      "chunk_ids": [
+        "audit_request_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Bukti pendukung harus dapat ditelusuri.",
+      "feedback_incorrect": "Gunakan: 请提供相关资料。"
+    },
+    {
+      "id": "d_audit_revision_1",
+      "prompt_hanzi": "修改记录以后，原来的记录怎么办？",
+      "prompt_pinyin": "Xiūgǎi jìlù yǐhòu, yuánlái de jìlù zěnme bàn?",
+      "prompt_meaning": "Setelah catatan diubah, bagaimana dengan catatan aslinya?",
+      "expected_answers": [
+        {
+          "text": "修改以后，请保存原来的记录。",
+          "normalized": "修改以后请保存原来的记录",
+          "note": "Jaga riwayat dokumen agar perubahan dapat ditelusuri."
+        }
+      ],
+      "hint": "修改以后，请保存原来的记录。",
+      "pattern_ids": [
+        "p_audit_control_revision"
+      ],
+      "chunk_ids": [
+        "audit_preserve_revision"
+      ],
+      "response_type": "text",
+      "difficulty": 7,
+      "feedback_correct": "Benar. Jangan menghapus jejak versi sebelumnya.",
+      "feedback_incorrect": "Gunakan: 修改以后，请保存原来的记录。"
     }
   ]
 }
