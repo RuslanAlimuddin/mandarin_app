@@ -1954,6 +1954,155 @@
       "difficulty": 3,
       "feedback_correct": "Tepat. Kamu meminta arahan, bukan mengambil keputusan di luar kewenangan.",
       "feedback_incorrect": "Coba: 请告诉我现在怎么办。"
+    },
+    {
+      "id": "d_delay_status_1",
+      "prompt_hanzi": "经理问今天的任务完成了吗？你还没有完成。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn jīntiān de rènwu wánchéng le ma? Nǐ hái méiyǒu wánchéng. Zěnme huídá?",
+      "prompt_meaning": "Manajer bertanya apakah tugas hari ini sudah selesai. Kamu belum menyelesaikannya. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "今天的任务还没完成",
+          "normalized": "今天的任务还没完成",
+          "note": "Menyampaikan status yang sebenarnya."
+        },
+        {
+          "text": "任务还没完成",
+          "normalized": "任务还没完成",
+          "note": "Versi singkat yang tetap jelas."
+        }
+      ],
+      "hint": "Gunakan 今天的任务还没完成。",
+      "pattern_ids": [
+        "p_report_delay"
+      ],
+      "chunk_ids": [
+        "delay_incomplete"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Status pekerjaan disampaikan dengan jujur.",
+      "feedback_incorrect": "Jangan mengatakan selesai jika belum. Coba: 今天的任务还没完成。"
+    },
+    {
+      "id": "d_delay_notice_1",
+      "prompt_hanzi": "你发现今天可能无法完成任务。你想提前告诉经理。怎么说？",
+      "prompt_pinyin": "Nǐ fāxiàn jīntiān kěnéng méi wánchéng rènwu. Nǐ xiǎng tíqián gàosu jīnglǐ. Zěnme shuō?",
+      "prompt_meaning": "Kamu menyadari tugas mungkin tidak selesai hari ini dan ingin memberi tahu manajer lebih awal. Bagaimana mengatakan?",
+      "expected_answers": [
+        {
+          "text": "我今天可能没完成任务",
+          "normalized": "我今天可能没完成任务",
+          "note": "Memberi peringatan awal tanpa menyatakan hasil yang belum pasti."
+        }
+      ],
+      "hint": "Gunakan 我今天可能没完成任务。",
+      "pattern_ids": [
+        "p_report_delay"
+      ],
+      "chunk_ids": [
+        "delay_early_notice"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Memberi tahu lebih awal memberi kesempatan untuk menyesuaikan rencana.",
+      "feedback_incorrect": "Coba: 我今天可能没完成任务。"
+    },
+    {
+      "id": "d_delay_reason_1",
+      "prompt_hanzi": "经理问为什么时间不够。事实是还有两个任务。怎么解释？",
+      "prompt_pinyin": "Jīnglǐ wèn wèishénme shíjiān bú gòu. Shìshí shì hái yǒu liǎng ge rènwu. Zěnme jiěshì?",
+      "prompt_meaning": "Manajer bertanya mengapa waktu tidak cukup. Faktanya masih ada dua tugas. Bagaimana menjelaskan?",
+      "expected_answers": [
+        {
+          "text": "因为还有两个任务所以时间不够",
+          "normalized": "因为还有两个任务所以时间不够",
+          "note": "Menghubungkan fakta dengan dampaknya."
+        }
+      ],
+      "hint": "Gunakan 因为……所以……",
+      "pattern_ids": [
+        "p_explain_delay"
+      ],
+      "chunk_ids": [
+        "delay_explain_reason"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Alasan dan dampak waktu dihubungkan dengan jelas.",
+      "feedback_incorrect": "Sampaikan fakta, lalu dampaknya: 因为还有两个任务，所以时间不够。"
+    },
+    {
+      "id": "d_delay_estimate_1",
+      "prompt_hanzi": "你已经检查了剩下的工作，并有合理依据认为明天能完成。怎么报告？",
+      "prompt_pinyin": "Nǐ yǐjīng jiǎnchá le shèngxià de gōngzuò, bìng yǒu hélǐ yījù rènwéi míngtiān néng wánchéng. Zěnme bàogào?",
+      "prompt_meaning": "Kamu sudah memeriksa sisa pekerjaan dan punya dasar yang masuk akal bahwa besok bisa selesai. Bagaimana melaporkan perkiraan?",
+      "expected_answers": [
+        {
+          "text": "我预计明天可以完成",
+          "normalized": "我预计明天可以完成",
+          "note": "Perkiraan disampaikan sebagai perkiraan, bukan kepastian mutlak."
+        }
+      ],
+      "hint": "Gunakan 我预计明天可以完成。",
+      "pattern_ids": [
+        "p_estimate_and_negotiate"
+      ],
+      "chunk_ids": [
+        "delay_estimate"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Perkiraan didasarkan pada pemeriksaan, bukan janji kosong.",
+      "feedback_incorrect": "Coba: 我预计明天可以完成。"
+    },
+    {
+      "id": "d_delay_uncertain_1",
+      "prompt_hanzi": "你还没有足够的信息来估计完成时间。怎么诚实地回答？",
+      "prompt_pinyin": "Nǐ hái méiyǒu zúgòu de xìnxī lái gūjì wánchéng shíjiān. Zěnme chéngshí de huídá?",
+      "prompt_meaning": "Kamu belum punya cukup informasi untuk memperkirakan waktu penyelesaian. Bagaimana menjawab dengan jujur?",
+      "expected_answers": [
+        {
+          "text": "我还不知道需要多少时间",
+          "normalized": "我还不知道需要多少时间",
+          "note": "Menyatakan ketidakpastian tanpa mengarang tenggat."
+        }
+      ],
+      "hint": "Gunakan 我还不知道需要多少时间。",
+      "pattern_ids": [
+        "p_estimate_and_negotiate"
+      ],
+      "chunk_ids": [
+        "delay_uncertain"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Jangan memberi perkiraan yang tidak punya dasar.",
+      "feedback_incorrect": "Coba: 我还不知道需要多少时间。"
+    },
+    {
+      "id": "d_delay_request_1",
+      "prompt_hanzi": "今天无法完成任务，你想礼貌地请求明天完成。怎么问经理？",
+      "prompt_pinyin": "Jīntiān méi bànfǎ wánchéng rènwu, nǐ xiǎng lǐmào de qǐngqiú míngtiān wánchéng. Zěnme wèn jīnglǐ?",
+      "prompt_meaning": "Tugas tidak dapat selesai hari ini. Kamu ingin meminta dengan sopan agar dapat diselesaikan besok. Bagaimana bertanya kepada manajer?",
+      "expected_answers": [
+        {
+          "text": "请问明天可以完成吗",
+          "normalized": "请问明天可以完成吗",
+          "note": "Meminta persetujuan untuk penyesuaian tenggat."
+        }
+      ],
+      "hint": "Gunakan 请问明天可以完成吗？",
+      "pattern_ids": [
+        "p_estimate_and_negotiate"
+      ],
+      "chunk_ids": [
+        "delay_request_extension"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Perubahan tenggat diminta, bukan diasumsikan sudah disetujui.",
+      "feedback_incorrect": "Coba: 请问明天可以完成吗？"
     }
   ]
 }
