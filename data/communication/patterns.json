@@ -4340,6 +4340,111 @@
       "prerequisites": [
         "p_customer_manage_expectations"
       ]
+    },
+    {
+      "id": "p_customer_understand_priority",
+      "title": "Menggali kebutuhan dan prioritas pelanggan",
+      "function": "Memastikan masalah utama dan kebutuhan pelanggan sebelum memilih langkah penyelesaian.",
+      "formula": "我们先了解您的需要，再选择方案。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们先了解您的需要。",
+          "pinyin": "Wǒmen xiān liǎojiě nín de xūyào.",
+          "meaning": "Kami akan memahami kebutuhan Anda terlebih dahulu."
+        },
+        {
+          "hanzi": "我们再选择方案。",
+          "pinyin": "Wǒmen zài xuǎnzé fāng'àn.",
+          "meaning": "Setelah itu kami memilih opsi penyelesaian."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menawarkan solusi sebelum memahami kebutuhan utama pelanggan.",
+        "Jangan menganggap prioritas perusahaan otomatis sama dengan prioritas pelanggan."
+      ],
+      "chunk_ids": [
+        "customer_clarify_need",
+        "customer_compare_option"
+      ],
+      "drill_ids": [
+        "d_customer_need_1",
+        "d_customer_priority_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_acknowledge_request"
+      ]
+    },
+    {
+      "id": "p_customer_offer_options",
+      "title": "Menawarkan pilihan penyelesaian",
+      "function": "Menyampaikan bahwa ada beberapa opsi yang dapat dibahas tanpa menyatakan bahwa semuanya sudah disetujui atau pasti tersedia.",
+      "formula": "我们可以提供两个方案。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们可以提供两个方案。",
+          "pinyin": "Wǒmen kěyǐ tígōng liǎng ge fāng'àn.",
+          "meaning": "Kami dapat menawarkan dua opsi."
+        },
+        {
+          "hanzi": "请先确认费用和条件。",
+          "pinyin": "Qǐng xiān quèrèn fèiyòng hé tiáojiàn.",
+          "meaning": "Mohon konfirmasikan biaya dan persyaratannya terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Opsi yang dibahas bukan otomatis penawaran final.",
+        "Jangan menyatakan biaya, diskon, penggantian, atau kompensasi sebelum diverifikasi dan disetujui."
+      ],
+      "chunk_ids": [
+        "customer_offer_options",
+        "customer_confirm_terms"
+      ],
+      "drill_ids": [
+        "d_customer_options_1",
+        "d_customer_terms_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_understand_priority"
+      ]
+    },
+    {
+      "id": "p_customer_confirm_resolution",
+      "title": "Memastikan persetujuan dan langkah tindak lanjut",
+      "function": "Membedakan persetujuan internal dari kesepakatan pelanggan, lalu mengonfirmasi opsi dan waktu pelaksanaan sebelum tindakan dijadwalkan.",
+      "formula": "双方同意以后，我们再安排处理。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们需要经理批准。",
+          "pinyin": "Wǒmen xūyào jīnglǐ pīzhǔn.",
+          "meaning": "Kami memerlukan persetujuan manajer."
+        },
+        {
+          "hanzi": "双方同意以后，我们再安排处理。",
+          "pinyin": "Shuāngfāng tóngyì yǐhòu, wǒmen zài ānpái chǔlǐ.",
+          "meaning": "Setelah kedua pihak setuju, kami akan mengatur penanganannya."
+        }
+      ],
+      "common_mistakes": [
+        "Persetujuan internal tidak sama dengan persetujuan pelanggan.",
+        "Jangan menjanjikan tanggal mulai sebelum kewenangan, sumber daya, dan jadwal dikonfirmasi."
+      ],
+      "chunk_ids": [
+        "customer_approval",
+        "customer_agreed_next_step"
+      ],
+      "drill_ids": [
+        "d_customer_approval_1",
+        "d_customer_agreement_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_offer_options"
+      ]
     }
   ]
 }
