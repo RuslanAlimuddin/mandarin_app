@@ -6122,6 +6122,178 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan ini untuk komunikasi layanan, bukan bukti bahwa suatu kasus nyata telah selesai. Nyatakan selesai hanya setelah tindakan dan hasilnya diverifikasi melalui bukti atau prosedur perusahaan. Beri pelanggan kesempatan memeriksa hasil dan menyampaikan masalah tersisa. Catat umpan balik secara akurat; jangan menekan pelanggan untuk menyatakan puas. Jika masih ada masalah, lanjutkan atau eskalasikan tindak lanjut. Penutupan harus mengikuti kriteria dan pencatatan resmi perusahaan."
+    },
+    {
+      "id": "c_customer_relationship_review",
+      "situation_id": "customer_relationship_improvement",
+      "title": "Meninjau umpan balik dan menyepakati perbaikan berkelanjutan",
+      "objective": "Meninjau umpan balik pelanggan, memeriksa masalah berulang, memastikan penyebab, menyusun rencana perbaikan, lalu mengonfirmasi penanggung jawab dan waktu evaluasi.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Perwakilan pelanggan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penghubung perusahaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "我们上次反映的问题，你们有回顾吗？",
+          "pinyin": "Wǒmen shàng cì fǎnyìng de wèntí, nǐmen yǒu huígù ma?",
+          "meaning": "Apakah kalian sudah meninjau masalah yang kami sampaikan sebelumnya?",
+          "audio_text": "我们上次反映的问题你们有回顾吗",
+          "response_input": {
+            "instruction": "Jelaskan bahwa umpan balik pelanggan perlu ditinjau berdasarkan catatan.",
+            "placeholder": "Contoh：我们需要回顾客户的反馈。",
+            "hints": [
+              "我们需要回顾客户的反馈。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们需要回顾客户的反馈。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要回顾客户的反馈。",
+                "pinyin": "Wǒmen xūyào huígù kèhù de fǎnkuì.",
+                "meaning": "Kita perlu meninjau umpan balik pelanggan.",
+                "followup": {
+                  "hanzi": "问题是否再次出现？",
+                  "pinyin": "Wèntí shìfǒu zàicì chūxiàn?",
+                  "meaning": "Apakah masalah muncul kembali?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这个问题最近又发生了吗？",
+          "pinyin": "Zhège wèntí zuìjìn yòu fāshēng le ma?",
+          "meaning": "Apakah masalah ini terjadi lagi baru-baru ini?",
+          "audio_text": "这个问题最近又发生了吗",
+          "response_input": {
+            "instruction": "Tanyakan apakah masalah yang sama muncul kembali; jangan mengarang statusnya.",
+            "placeholder": "Contoh：问题是否再次出现？",
+            "hints": [
+              "问题是否再次出现？"
+            ],
+            "feedback_incorrect": "Gunakan: 问题是否再次出现？",
+            "accepted_answers": [
+              {
+                "hanzi": "问题是否再次出现？",
+                "pinyin": "Wèntí shìfǒu zàicì chūxiàn?",
+                "meaning": "Apakah masalah muncul kembali?",
+                "followup": {
+                  "hanzi": "我们还需要确认问题的原因。",
+                  "pinyin": "Wǒmen hái xūyào quèrèn wèntí de yuányīn.",
+                  "meaning": "Kita masih perlu memastikan penyebab masalah."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们已经找到原因了吗？",
+          "pinyin": "Nǐmen yǐjīng zhǎodào yuányīn le ma?",
+          "meaning": "Apakah kalian sudah menemukan penyebabnya?",
+          "audio_text": "你们已经找到原因了吗",
+          "response_input": {
+            "instruction": "Nyatakan bahwa penyebab masih perlu dikonfirmasi, bukan menebak.",
+            "placeholder": "Contoh：我们还需要确认问题的原因。",
+            "hints": [
+              "我们还需要确认问题的原因。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们还需要确认问题的原因。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们还需要确认问题的原因。",
+                "pinyin": "Wǒmen hái xūyào quèrèn wèntí de yuányīn.",
+                "meaning": "Kita masih perlu memastikan penyebab masalah.",
+                "followup": {
+                  "hanzi": "我们可以制定改进计划。",
+                  "pinyin": "Wǒmen kěyǐ zhìdìng gǎijìn jìhuà.",
+                  "meaning": "Kita dapat menyusun rencana perbaikan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "下一步准备怎么改进？",
+          "pinyin": "Xià yí bù zhǔnbèi zěnme gǎijìn?",
+          "meaning": "Bagaimana rencana perbaikan selanjutnya?",
+          "audio_text": "下一步准备怎么改进",
+          "response_input": {
+            "instruction": "Usulkan penyusunan rencana perbaikan berdasarkan temuan dan persetujuan yang diperlukan.",
+            "placeholder": "Contoh：我们可以制定改进计划。",
+            "hints": [
+              "我们可以制定改进计划。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们可以制定改进计划。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们可以制定改进计划。",
+                "pinyin": "Wǒmen kěyǐ zhìdìng gǎijìn jìhuà.",
+                "meaning": "Kita dapat menyusun rencana perbaikan.",
+                "followup": {
+                  "hanzi": "请确认负责人。",
+                  "pinyin": "Qǐng quèrèn fùzérén.",
+                  "meaning": "Mohon konfirmasikan penanggung jawab."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁负责，什么时候可以完成？",
+          "pinyin": "Shéi fùzé, shénme shíhou kěyǐ wánchéng?",
+          "meaning": "Siapa yang bertanggung jawab dan kapan dapat diselesaikan?",
+          "audio_text": "谁负责什么时候可以完成",
+          "response_input": {
+            "instruction": "Minta penanggung jawab dan waktu penyelesaian dikonfirmasi oleh pihak pelaksana.",
+            "placeholder": "Contoh：请确认负责人和完成时间。",
+            "hints": [
+              "请确认负责人。",
+              "请确认完成时间。"
+            ],
+            "feedback_incorrect": "Konfirmasikan penanggung jawab dan waktu penyelesaian; jangan membuat janji sendiri.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认负责人和完成时间。",
+                "pinyin": "Qǐng quèrèn fùzérén hé wánchéng shíjiān.",
+                "meaning": "Mohon konfirmasikan penanggung jawab dan waktu penyelesaian.",
+                "followup": {
+                  "hanzi": "确认以后，我们会向您更新进展。",
+                  "pinyin": "Quèrèn yǐhòu, wǒmen huì xiàng nín gēngxīn jìnzhǎn.",
+                  "meaning": "Setelah dikonfirmasi, kami akan memberi Anda pembaruan perkembangan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_customer_review_trends",
+        "p_customer_plan_improvement",
+        "p_customer_assign_review"
+      ],
+      "chunk_ids": [
+        "customer_review_feedback",
+        "customer_identify_repeat",
+        "customer_confirm_cause",
+        "customer_propose_improvement",
+        "customer_assign_owner",
+        "customer_set_review_time"
+      ],
+      "estimated_duration": 20,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan ini untuk komunikasi dan evaluasi layanan, bukan penetapan akar penyebab atau keputusan operasional nyata. Tinjau keluhan berdasarkan catatan yang dapat diperiksa; jangan menyimpulkan masalah berulang dari dugaan. Penyebab harus diverifikasi oleh pihak berwenang. Rencana perbaikan, penanggung jawab, dan tenggat harus disepakati serta memperoleh persetujuan internal yang diperlukan. Jangan menjanjikan hasil atau waktu yang belum dikonfirmasi."
     }
   ]
 }
