@@ -3308,6 +3308,126 @@
         "sumber daya",
         "negosiasi kerja"
       ]
+    },
+    {
+      "id": "plan_change_notice",
+      "situation_id": "operational_plan_change",
+      "function": "menyampaikan bahwa rencana kerja mengalami perubahan",
+      "hanzi": "计划有变化。",
+      "pinyin": "Jìhuà yǒu biànhuà.",
+      "meaning": "Rencana mengalami perubahan.",
+      "context": "Gunakan saat menerima informasi bahwa rencana operasional berubah.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_plan_change_confirm"
+      ],
+      "audio_text": "计划有变化",
+      "level_estimate": 6,
+      "tags": [
+        "perubahan rencana",
+        "perubahan rencana"
+      ]
+    },
+    {
+      "id": "plan_production_adjust",
+      "situation_id": "operational_plan_change",
+      "function": "menyatakan bahwa rencana produksi perlu disesuaikan",
+      "hanzi": "生产计划需要调整。",
+      "pinyin": "Shēngchǎn jìhuà xūyào tiáozhěng.",
+      "meaning": "Rencana produksi perlu disesuaikan.",
+      "context": "Jangan menebak penyebab atau menetapkan jadwal baru sendiri.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_plan_change_confirm"
+      ],
+      "audio_text": "生产计划需要调整",
+      "level_estimate": 6,
+      "tags": [
+        "perubahan rencana",
+        "penyesuaian produksi"
+      ]
+    },
+    {
+      "id": "plan_confirm_sequence",
+      "situation_id": "operational_plan_change",
+      "function": "meminta konfirmasi urutan kerja setelah perubahan",
+      "hanzi": "请确认调整后的工作顺序。",
+      "pinyin": "Qǐng quèrèn tiáozhěng hòu de gōngzuò shùnxù.",
+      "meaning": "Tolong konfirmasikan urutan kerja setelah penyesuaian.",
+      "context": "Pastikan urutan baru dikonfirmasi sebelum diteruskan.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_plan_sequence_adjust"
+      ],
+      "audio_text": "请确认调整后的工作顺序",
+      "level_estimate": 6,
+      "tags": [
+        "perubahan rencana",
+        "urutan kerja"
+      ]
+    },
+    {
+      "id": "plan_repeat_sequence",
+      "situation_id": "operational_plan_change",
+      "function": "mengulang urutan kerja yang telah ditetapkan",
+      "hanzi": "先完成设备检查，再开始生产。",
+      "pinyin": "Xiān wánchéng shèbèi jiǎnchá, zài kāishǐ shēngchǎn.",
+      "meaning": "Selesaikan pemeriksaan peralatan terlebih dahulu, lalu mulai produksi.",
+      "context": "Contoh latihan bahasa; urutan nyata wajib mengikuti SOP dan instruksi teknis.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_plan_sequence_adjust"
+      ],
+      "audio_text": "先完成设备检查再开始生产",
+      "level_estimate": 6,
+      "tags": [
+        "perubahan rencana",
+        "urutan kerja"
+      ]
+    },
+    {
+      "id": "plan_execute_confirmed",
+      "situation_id": "operational_plan_change",
+      "function": "menyatakan akan mengikuti rencana yang telah dikonfirmasi",
+      "hanzi": "我会按照确认的计划执行。",
+      "pinyin": "Wǒ huì ànzhào quèrèn de jìhuà zhíxíng.",
+      "meaning": "Saya akan menjalankan rencana sesuai keputusan yang telah dikonfirmasi.",
+      "context": "Gunakan hanya setelah rencana disetujui pihak berwenang.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_plan_communicate_execute"
+      ],
+      "audio_text": "我会按照确认的计划执行",
+      "level_estimate": 6,
+      "tags": [
+        "perubahan rencana",
+        "pelaksanaan rencana"
+      ]
+    },
+    {
+      "id": "plan_notify_departments",
+      "situation_id": "operational_plan_change",
+      "function": "menyampaikan perubahan kepada departemen dan memastikan waktu mulai",
+      "hanzi": "我会通知各部门，并确认开始时间。",
+      "pinyin": "Wǒ huì tōngzhī gè bùmén, bìng quèrèn kāishǐ shíjiān.",
+      "meaning": "Saya akan memberi tahu semua departemen dan mengonfirmasi waktu mulai.",
+      "context": "Pastikan semua bagian menerima informasi dan waktu mulai yang telah dikonfirmasi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_plan_communicate_execute"
+      ],
+      "audio_text": "我会通知各部门并确认开始时间",
+      "level_estimate": 6,
+      "tags": [
+        "perubahan rencana",
+        "komunikasi antarbagian"
+      ]
     }
   ]
 }
