@@ -1651,6 +1651,165 @@
       "difficulty": 3,
       "feedback_correct": "Tepat. Pastikan informasi penting juga masuk ke catatan serah-terima resmi.",
       "feedback_incorrect": "Gunakan 请告诉下一班的同事。"
+    },
+    {
+      "id": "d_task_goal_1",
+      "prompt_hanzi": "你还不知道这个任务要达到什么结果，怎么问？",
+      "prompt_pinyin": "Nǐ hái bù zhīdào zhège rènwu yào dádào shénme jiéguǒ, zěnme wèn?",
+      "prompt_meaning": "Kamu belum tahu hasil apa yang harus dicapai dari tugas ini. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "这个任务的目标是什么",
+          "normalized": "这个任务的目标是什么",
+          "note": "Menanyakan tujuan tugas."
+        }
+      ],
+      "hint": "Gunakan 这个任务的目标是什么？",
+      "pattern_ids": [
+        "p_task_goal"
+      ],
+      "chunk_ids": [
+        "task_goal_question"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu meminta tujuan tugas secara langsung dan jelas.",
+      "feedback_incorrect": "Tanyakan: 这个任务的目标是什么？"
+    },
+    {
+      "id": "d_task_priority_1",
+      "prompt_hanzi": "今天有几个任务，但你不知道先做哪一个。怎么问？",
+      "prompt_pinyin": "Jīntiān yǒu jǐ ge rènwu, dàn nǐ bù zhīdào xiān zuò nǎ yí ge. Zěnme wèn?",
+      "prompt_meaning": "Hari ini ada beberapa tugas, tetapi kamu tidak tahu mana yang harus dikerjakan lebih dahulu. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "今天先做什么任务",
+          "normalized": "今天先做什么任务",
+          "note": "Menanyakan tugas yang didahulukan hari ini."
+        },
+        {
+          "text": "这两个任务先做哪个",
+          "normalized": "这两个任务先做哪个",
+          "note": "Menanyakan pilihan prioritas dari dua tugas."
+        }
+      ],
+      "hint": "Gunakan 今天先做什么任务？ atau 这两个任务，先做哪个？",
+      "pattern_ids": [
+        "p_task_priority"
+      ],
+      "chunk_ids": [
+        "task_priority_question"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Kamu meminta prioritas, bukan menebak sendiri.",
+      "feedback_incorrect": "Coba: 今天先做什么任务？"
+    },
+    {
+      "id": "d_task_sequence_1",
+      "prompt_hanzi": "主管安排先检查机器，再记录结果。你怎么复述顺序？",
+      "prompt_pinyin": "Zhǔguǎn ānpái xiān jiǎnchá jīqì, zài jìlù jiéguǒ. Nǐ zěnme fùshù shùnxù?",
+      "prompt_meaning": "Atasan mengatur agar mesin diperiksa dahulu, lalu hasil dicatat. Bagaimana mengulang urutannya?",
+      "expected_answers": [
+        {
+          "text": "先检查机器然后记录结果",
+          "normalized": "先检查机器然后记录结果",
+          "note": "Urutan: periksa mesin, kemudian catat hasil."
+        }
+      ],
+      "hint": "Gunakan 先检查机器，然后记录结果。",
+      "pattern_ids": [
+        "p_task_confirm"
+      ],
+      "chunk_ids": [
+        "task_sequence"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Urutan dua tindakan disampaikan dengan jelas.",
+      "feedback_incorrect": "Gunakan 先检查机器，然后记录结果。"
+    },
+    {
+      "id": "d_task_confirm_1",
+      "prompt_hanzi": "你想确认自己理解的工作顺序，怎么问？",
+      "prompt_pinyin": "Nǐ xiǎng quèrèn zìjǐ lǐjiě de gōngzuò shùnxù, zěnme wèn?",
+      "prompt_meaning": "Kamu ingin memastikan urutan kerja yang kamu pahami. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "我先检查机器然后记录结果可以吗",
+          "normalized": "我先检查机器然后记录结果可以吗",
+          "note": "Mengulang urutan lalu meminta konfirmasi."
+        },
+        {
+          "text": "我先做这个任务可以吗",
+          "normalized": "我先做这个任务可以吗",
+          "note": "Meminta konfirmasi untuk mengerjakan tugas ini lebih dahulu."
+        }
+      ],
+      "hint": "Ulangi urutan lalu tambahkan 可以吗？",
+      "pattern_ids": [
+        "p_task_confirm"
+      ],
+      "chunk_ids": [
+        "task_confirm_order"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Konfirmasi ini mengurangi risiko salah memahami urutan.",
+      "feedback_incorrect": "Coba: 我先检查机器，然后记录结果，可以吗？"
+    },
+    {
+      "id": "d_task_time_1",
+      "prompt_hanzi": "你发现这个任务不能很快完成，需要更多时间。怎么报告？",
+      "prompt_pinyin": "Nǐ fāxiàn zhège rènwu bù néng hěn kuài wánchéng, xūyào gèng duō shíjiān. Zěnme bàogào?",
+      "prompt_meaning": "Kamu menyadari tugas ini tidak bisa segera selesai dan membutuhkan lebih banyak waktu. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "这个任务需要更多时间",
+          "normalized": "这个任务需要更多时间",
+          "note": "Melaporkan kebutuhan waktu tambahan."
+        },
+        {
+          "text": "我需要更多时间",
+          "normalized": "我需要更多时间",
+          "note": "Menyatakan bahwa saya membutuhkan lebih banyak waktu."
+        }
+      ],
+      "hint": "Gunakan 这个任务需要更多时间。",
+      "pattern_ids": [
+        "p_task_confirm"
+      ],
+      "chunk_ids": [
+        "task_need_more_time"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Laporkan kebutuhan waktu lebih awal dan jujur.",
+      "feedback_incorrect": "Coba: 这个任务需要更多时间。"
+    },
+    {
+      "id": "d_task_direction_1",
+      "prompt_hanzi": "现在有两个任务，你不确定先做哪一个。请经理决定。怎么说？",
+      "prompt_pinyin": "Xiànzài yǒu liǎng ge rènwu, nǐ bù quèdìng xiān zuò nǎ yí ge. Qǐng jīnglǐ juédìng. Zěnme shuō?",
+      "prompt_meaning": "Sekarang ada dua tugas dan kamu tidak yakin mana yang harus didahulukan. Minta manajer menentukan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "现在有两个任务请告诉我先做哪个",
+          "normalized": "现在有两个任务请告诉我先做哪个",
+          "note": "Meminta penanggung jawab menentukan prioritas."
+        }
+      ],
+      "hint": "Gunakan 现在有两个任务，请告诉我先做哪个。",
+      "pattern_ids": [
+        "p_task_priority"
+      ],
+      "chunk_ids": [
+        "task_request_direction"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Ketika prioritas bertabrakan, minta arahan yang jelas.",
+      "feedback_incorrect": "Coba: 现在有两个任务，请告诉我先做哪个。"
     }
   ]
 }
