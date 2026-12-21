@@ -4275,6 +4275,130 @@
         "penutupan",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "customer_review_feedback",
+      "situation_id": "customer_relationship_improvement",
+      "function": "meninjau umpan balik pelanggan",
+      "hanzi": "我们需要回顾客户的反馈。",
+      "pinyin": "Wǒmen xūyào huígù kèhù de fǎnkuì.",
+      "meaning": "Kita perlu meninjau umpan balik pelanggan.",
+      "context": "Gunakan saat evaluasi berkala dengan merujuk catatan atau masukan yang tersedia.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_review_trends"
+      ],
+      "audio_text": "我们需要回顾客户的反馈",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "evaluasi",
+        "umpan balik"
+      ]
+    },
+    {
+      "id": "customer_identify_repeat",
+      "situation_id": "customer_relationship_improvement",
+      "function": "memeriksa masalah berulang",
+      "hanzi": "问题是否再次出现？",
+      "pinyin": "Wèntí shìfǒu zàicì chūxiàn?",
+      "meaning": "Apakah masalah muncul kembali?",
+      "context": "Tanyakan berdasarkan data atau catatan, bukan asumsi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_review_trends"
+      ],
+      "audio_text": "问题是否再次出现",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "masalah berulang"
+      ]
+    },
+    {
+      "id": "customer_confirm_cause",
+      "situation_id": "customer_relationship_improvement",
+      "function": "memastikan penyebab masalah",
+      "hanzi": "我们还需要确认问题的原因。",
+      "pinyin": "Wǒmen hái xūyào quèrèn wèntí de yuányīn.",
+      "meaning": "Kita masih perlu memastikan penyebab masalah.",
+      "context": "Nyatakan penyebab sebagai belum dipastikan sampai pemeriksaan yang berwenang selesai.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_plan_improvement"
+      ],
+      "audio_text": "我们还需要确认问题的原因",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "verifikasi",
+        "penyebab"
+      ]
+    },
+    {
+      "id": "customer_propose_improvement",
+      "situation_id": "customer_relationship_improvement",
+      "function": "mengusulkan rencana perbaikan",
+      "hanzi": "我们可以制定改进计划。",
+      "pinyin": "Wǒmen kěyǐ zhìdìng gǎijìn jìhuà.",
+      "meaning": "Kita dapat menyusun rencana perbaikan.",
+      "context": "Rencana perlu berdasarkan temuan dan melalui persetujuan internal yang diperlukan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_plan_improvement"
+      ],
+      "audio_text": "我们可以制定改进计划",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "perbaikan",
+        "rencana"
+      ]
+    },
+    {
+      "id": "customer_assign_owner",
+      "situation_id": "customer_relationship_improvement",
+      "function": "mengonfirmasi penanggung jawab",
+      "hanzi": "请确认负责人。",
+      "pinyin": "Qǐng quèrèn fùzérén.",
+      "meaning": "Mohon konfirmasikan penanggung jawab.",
+      "context": "Pastikan orang atau bagian yang bertanggung jawab telah menyetujui tugasnya.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_assign_review"
+      ],
+      "audio_text": "请确认负责人",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "penanggung jawab"
+      ]
+    },
+    {
+      "id": "customer_set_review_time",
+      "situation_id": "customer_relationship_improvement",
+      "function": "mengonfirmasi waktu penyelesaian",
+      "hanzi": "请确认完成时间。",
+      "pinyin": "Qǐng quèrèn wánchéng shíjiān.",
+      "meaning": "Mohon konfirmasikan waktu penyelesaian.",
+      "context": "Gunakan waktu yang telah disepakati pihak pelaksana; jangan menjanjikan tenggat yang belum dikonfirmasi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_customer_assign_review"
+      ],
+      "audio_text": "请确认完成时间",
+      "level_estimate": 7,
+      "tags": [
+        "pelanggan",
+        "waktu",
+        "tindak lanjut"
+      ]
     }
   ]
 }
