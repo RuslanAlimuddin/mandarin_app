@@ -3788,6 +3788,126 @@
         "risiko operasional",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "incident_hear_both",
+      "situation_id": "incident_conflict_communication",
+      "function": "meminta kedua pihak menyampaikan keterangan",
+      "hanzi": "请双方分别说明情况。",
+      "pinyin": "Qǐng shuāngfāng fēnbié shuōmíng qíngkuàng.",
+      "meaning": "Mohon kedua pihak menjelaskan situasi masing-masing.",
+      "context": "Gunakan nada netral dan beri kesempatan kedua pihak menjelaskan.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_incident_neutral_accounts"
+      ],
+      "audio_text": "请双方分别说明情况",
+      "level_estimate": 7,
+      "tags": [
+        "insiden",
+        "komunikasi netral"
+      ]
+    },
+    {
+      "id": "incident_separate_accounts",
+      "situation_id": "incident_conflict_communication",
+      "function": "mendengarkan keterangan kedua pihak",
+      "hanzi": "先听双方的说法。",
+      "pinyin": "Xiān tīng shuāngfāng de shuōfǎ.",
+      "meaning": "Dengarkan keterangan kedua pihak terlebih dahulu.",
+      "context": "Jangan menentukan pihak yang salah sebelum fakta diperiksa.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_incident_neutral_accounts"
+      ],
+      "audio_text": "先听双方的说法",
+      "level_estimate": 7,
+      "tags": [
+        "insiden",
+        "keterangan"
+      ]
+    },
+    {
+      "id": "incident_fact_status",
+      "situation_id": "incident_conflict_communication",
+      "function": "menyatakan fakta belum dikonfirmasi",
+      "hanzi": "目前还没有确认事实。",
+      "pinyin": "Mùqián hái méiyǒu quèrèn shìshí.",
+      "meaning": "Saat ini fakta-faktanya belum dikonfirmasi.",
+      "context": "Gunakan saat informasi dari pihak-pihak terkait belum cocok atau belum diperiksa.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_incident_verify_facts"
+      ],
+      "audio_text": "目前还没有确认事实",
+      "level_estimate": 7,
+      "tags": [
+        "insiden",
+        "verifikasi"
+      ]
+    },
+    {
+      "id": "incident_verify_information",
+      "situation_id": "incident_conflict_communication",
+      "function": "meminta verifikasi informasi terkait",
+      "hanzi": "我们先核实相关信息。",
+      "pinyin": "Wǒmen xiān héshí xiāngguān xìnxī.",
+      "meaning": "Mari kita verifikasi informasi yang terkait terlebih dahulu.",
+      "context": "Verifikasi melalui catatan dan pihak berwenang; jangan menyimpulkan dari rumor.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_incident_verify_facts"
+      ],
+      "audio_text": "我们先核实相关信息",
+      "level_estimate": 7,
+      "tags": [
+        "insiden",
+        "verifikasi"
+      ]
+    },
+    {
+      "id": "incident_unified_update",
+      "situation_id": "incident_conflict_communication",
+      "function": "meminta pembaruan berdasarkan fakta terkonfirmasi",
+      "hanzi": "请统一说明已经确认的情况。",
+      "pinyin": "Qǐng tǒngyī shuōmíng yǐjīng quèrèn de qíngkuàng.",
+      "meaning": "Mohon sampaikan secara konsisten situasi yang sudah dikonfirmasi.",
+      "context": "Pembaruan harus menyebutkan apa yang sudah dan belum terkonfirmasi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_incident_unified_update"
+      ],
+      "audio_text": "请统一说明已经确认的情况",
+      "level_estimate": 7,
+      "tags": [
+        "insiden",
+        "pembaruan informasi"
+      ]
+    },
+    {
+      "id": "incident_confirm_owner",
+      "situation_id": "incident_conflict_communication",
+      "function": "memastikan penanggung jawab komunikasi",
+      "hanzi": "请确认负责人。",
+      "pinyin": "Qǐng quèrèn fùzérén.",
+      "meaning": "Mohon pastikan siapa penanggung jawabnya.",
+      "context": "Pastikan penanggung jawab dan jalur komunikasi ditetapkan oleh pihak berwenang.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_incident_unified_update"
+      ],
+      "audio_text": "请确认负责人",
+      "level_estimate": 7,
+      "tags": [
+        "insiden",
+        "tindak lanjut"
+      ]
     }
   ]
 }
