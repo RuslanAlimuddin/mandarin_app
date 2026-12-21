@@ -358,6 +358,46 @@
           "c_work_task_coordination"
         ]
       }
+    },
+    {
+      "stage_id": "starter_10",
+      "title": "Melaporkan perubahan kondisi dan dampak operasional",
+      "objective": "Melaporkan kejadian yang diamati, menjelaskan dampak yang diketahui terhadap pekerjaan atau produksi, menyatakan penyebab yang belum diketahui tanpa menebak, dan meminta arahan penanggung jawab.",
+      "order": 10,
+      "chunk_ids": [
+        "change_machine_stopped",
+        "change_condition_now",
+        "change_production_impact",
+        "change_work_impact",
+        "change_cause_unknown",
+        "change_request_direction"
+      ],
+      "pattern_ids": [
+        "p_report_change",
+        "p_report_impact",
+        "p_report_unknown_cause"
+      ],
+      "drill_ids": [
+        "d_change_observed_1",
+        "d_change_now_1",
+        "d_change_impact_1",
+        "d_change_impact_2",
+        "d_change_cause_1",
+        "d_change_direction_1"
+      ],
+      "conversation_ids": [
+        "c_work_condition_change"
+      ],
+      "prerequisites": [
+        "starter_09"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_work_condition_change"
+        ]
+      }
     }
   ]
 }
