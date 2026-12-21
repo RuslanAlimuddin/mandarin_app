@@ -215,3 +215,23 @@ for (const id of supplierStage.chunk_ids) assert.ok(maps.chunks.has(id));
 for (const id of supplierStage.pattern_ids) assert.ok(maps.patterns.has(id));
 for (const id of supplierStage.drill_ids) assert.ok(maps.drills.has(id));
 console.log('PASS: starter_14 supplier specification and mismatch communication.');
+
+
+const negotiationStage = stage('starter_15');
+assert.ok(negotiationStage && negotiationStage.prerequisites.includes('starter_14'), 'starter_15 must follow supplier specification checks');
+assert.equal(negotiationStage.pattern_ids.length, 3);
+assert.equal(negotiationStage.chunk_ids.length, 7);
+assert.equal(negotiationStage.drill_ids.length, 7);
+assert.equal(negotiationStage.completion_criteria.minimum_drills_completed, 7, 'all negotiation drills must be mandatory');
+assert.ok(negotiationStage.completion_criteria.required_conversation_ids.includes('c_supplier_price_negotiation'));
+const priceConversation = maps.conversations.get('c_supplier_price_negotiation');
+assert.equal(priceConversation.turns.length, 5, 'supplier price negotiation must include bargaining through final confirmation');
+assert.ok(priceConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('价格可以便宜一点吗')), 'learner must request a quantity-based price adjustment');
+assert.ok(priceConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('同意这个价格')), 'learner must explicitly accept the counteroffer');
+assert.ok(priceConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('现金支付吗')), 'learner must ask whether the proposed payment method is accepted');
+assert.ok(priceConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('数量是十个') && x.hanzi.includes('九十块钱一个')), 'learner must confirm quantity and unit price separately');
+assert.ok(priceConversation.safety_note && /mata uang|per unit|metode pembayaran|kedua pihak/i.test(priceConversation.safety_note), 'transaction examples must distinguish unit price, payment method, and actual agreement');
+for (const id of negotiationStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_15 chunk missing: ' + id);
+for (const id of negotiationStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_15 pattern missing: ' + id);
+for (const id of negotiationStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_15 drill missing: ' + id);
+console.log('PASS: starter_15 supplier pricing, quantity-based negotiation, explicit agreement, payment-method clarification, and final term confirmation.');
