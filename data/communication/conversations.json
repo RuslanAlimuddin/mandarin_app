@@ -3872,6 +3872,150 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Cocokkan faktur dengan pesanan, kontrak, dan persetujuan perusahaan. Penerimaan faktur tidak berarti faktur telah disetujui atau kewajiban pembayaran sudah jatuh tempo. Jangan mengubah nominal, mengonfirmasi pembayaran yang belum terjadi, atau menjanjikan tanggal pembayaran tanpa persetujuan pihak berwenang. Ikuti prosedur keuangan dan otorisasi perusahaan."
+    },
+    {
+      "id": "c_business_complaint_response",
+      "situation_id": "business_complaint",
+      "title": "Menanggapi keluhan mitra bisnis",
+      "objective": "Mengakui ketidaknyamanan dan perasaan mitra, meminta rincian serta harapan penanganan, lalu menyampaikan pemeriksaan dan tindak lanjut setelah fakta dikonfirmasi.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Mitra bisnis yang menyampaikan keluhan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai perwakilan perusahaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "这次合作有些问题，我不太满意。",
+          "pinyin": "Zhè cì hézuò yǒuxiē wèntí, wǒ bú tài mǎnyì.",
+          "meaning": "Ada beberapa masalah dalam kerja sama kali ini. Saya kurang puas.",
+          "audio_text": "这次合作有些问题我不太满意",
+          "response_input": {
+            "instruction": "Akui ketidaknyamanan dan tunjukkan empati. Jangan langsung menyimpulkan siapa yang salah.",
+            "placeholder": "Contoh: 很抱歉给你带来不便。我理解你的感受。",
+            "hints": [
+              "很抱歉给你带来不便。我理解你的感受。"
+            ],
+            "feedback_incorrect": "Tanggapi dengan sopan dan empatik: 很抱歉给你带来不便。我理解你的感受。",
+            "accepted_answers": [
+              {
+                "hanzi": "很抱歉给你带来不便。我理解你的感受。",
+                "pinyin": "Hěn bàoqiàn gěi nǐ dàilái bùbiàn. Wǒ lǐjiě nǐ de gǎnshòu.",
+                "meaning": "Mohon maaf atas ketidaknyamanan ini. Saya memahami perasaanmu.",
+                "followup": {
+                  "hanzi": "请告诉我具体情况。",
+                  "pinyin": "Qǐng gàosu wǒ jùtǐ qíngkuàng.",
+                  "meaning": "Tolong jelaskan situasinya secara rinci."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这件事影响了我们的工作。",
+          "pinyin": "Zhè jiàn shì yǐngxiǎng le wǒmen de gōngzuò.",
+          "meaning": "Hal ini memengaruhi pekerjaan kami.",
+          "audio_text": "这件事影响了我们的工作",
+          "response_input": {
+            "instruction": "Minta rincian spesifik tentang situasi yang dikeluhkan.",
+            "placeholder": "Contoh: 请告诉我具体情况。",
+            "hints": [
+              "请告诉我具体情况。"
+            ],
+            "feedback_incorrect": "Minta penjelasan faktual: 请告诉我具体情况。",
+            "accepted_answers": [
+              {
+                "hanzi": "请告诉我具体情况。",
+                "pinyin": "Qǐng gàosu wǒ jùtǐ qíngkuàng.",
+                "meaning": "Tolong jelaskan situasinya secara rinci.",
+                "followup": {
+                  "hanzi": "你希望我们怎么处理？",
+                  "pinyin": "Nǐ xīwàng wǒmen zěnme chǔlǐ?",
+                  "meaning": "Bagaimana kamu berharap kami menanganinya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我希望你们尽快给我一个答复。",
+          "pinyin": "Wǒ xīwàng nǐmen jǐnkuài gěi wǒ yí ge dáfù.",
+          "meaning": "Saya berharap kalian segera memberikan jawaban.",
+          "audio_text": "我希望你们尽快给我一个答复",
+          "response_input": {
+            "instruction": "Jelaskan bahwa situasi akan diperiksa terlebih dahulu dan jawaban diberikan setelah dikonfirmasi. Jangan menjanjikan tenggat yang belum disetujui.",
+            "placeholder": "Contoh: 我会先了解情况。确认后给你答复。",
+            "hints": [
+              "我会先了解情况。确认后给你答复。"
+            ],
+            "feedback_incorrect": "Jangan menjanjikan hasil atau waktu tanpa kepastian. Gunakan: 我会先了解情况。确认后给你答复。",
+            "accepted_answers": [
+              {
+                "hanzi": "我会先了解情况。确认后给你答复。",
+                "pinyin": "Wǒ huì xiān liǎojiě qíngkuàng. Quèrèn hòu gěi nǐ dáfù.",
+                "meaning": "Saya akan memeriksa situasinya terlebih dahulu. Setelah dikonfirmasi, saya akan memberikan jawaban.",
+                "followup": {
+                  "hanzi": "好的，请确认后联系我。",
+                  "pinyin": "Hǎo de, qǐng quèrèn hòu liánxì wǒ.",
+                  "meaning": "Baik, silakan hubungi saya setelah dikonfirmasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，请确认后联系我。",
+          "pinyin": "Hǎo de, qǐng quèrèn hòu liánxì wǒ.",
+          "meaning": "Baik, silakan hubungi saya setelah dikonfirmasi.",
+          "audio_text": "好的请确认后联系我",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa kamu akan menghubungi mitra setelah situasinya benar-benar dikonfirmasi.",
+            "placeholder": "Contoh: 好的，确认情况后我会联系你。",
+            "hints": [
+              "好的，确认情况后我会联系你。"
+            ],
+            "feedback_incorrect": "Tegaskan tindak lanjut setelah pemeriksaan: 好的，确认情况后我会联系你。",
+            "accepted_answers": [
+              {
+                "hanzi": "好的，确认情况后我会联系你。",
+                "pinyin": "Hǎo de, quèrèn qíngkuàng hòu wǒ huì liánxì nǐ.",
+                "meaning": "Baik, saya akan menghubungimu setelah situasinya dikonfirmasi.",
+                "followup": {
+                  "hanzi": "谢谢你的理解。",
+                  "pinyin": "Xièxie nǐ de lǐjiě.",
+                  "meaning": "Terima kasih atas pengertianmu."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 5,
+      "pattern_ids": [
+        "p_complaint_acknowledge",
+        "p_complaint_clarify",
+        "p_complaint_followup"
+      ],
+      "chunk_ids": [
+        "complaint_apology",
+        "complaint_empathy",
+        "complaint_details",
+        "complaint_preferred_action",
+        "complaint_check_situation",
+        "complaint_confirm_followup"
+      ],
+      "estimated_duration": 8,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Dengarkan keluhan dan catat fakta yang disampaikan. Permintaan maaf atas ketidaknyamanan tidak otomatis berarti mengakui kesalahan atau tanggung jawab hukum. Periksa catatan dan bukti bersama pihak berwenang sebelum menyimpulkan penyebab, menyetujui kompensasi, mengubah kesepakatan, atau menjanjikan tenggat. Berikan jawaban hanya sesuai hasil pemeriksaan dan kewenangan perusahaan."
     }
   ]
 }
