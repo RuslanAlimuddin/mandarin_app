@@ -255,3 +255,25 @@ for (const id of deliveryStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starte
 for (const id of deliveryStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_16 pattern missing: ' + id);
 for (const id of deliveryStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_16 drill missing: ' + id);
 console.log('PASS: starter_16 delivery status, delay explanation, revised arrival estimate, and schedule updates.');
+
+
+const receiptStage = stage('starter_17');
+assert.ok(receiptStage && receiptStage.prerequisites.includes('starter_16'), 'starter_17 must follow delivery scheduling');
+assert.equal(receiptStage.pattern_ids.length, 3);
+assert.equal(receiptStage.chunk_ids.length, 6);
+assert.equal(receiptStage.drill_ids.length, 6);
+assert.equal(receiptStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(receiptStage.completion_criteria.required_conversation_ids.includes('c_supplier_receipt_quantity'));
+const receiptConversation = maps.conversations.get('c_supplier_receipt_quantity');
+assert.equal(receiptConversation.turns.length, 4, 'receipt discrepancy dialogue must cover receipt, comparison, verification, and follow-up');
+assert.ok(receiptConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('收到十件')), 'learner must report actual received quantity');
+assert.ok(receiptConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('少了两件')), 'learner must report a verified shortage');
+assert.ok(receiptConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('已经检查了') && x.hanzi.includes('确认数量')), 'learner must confirm inspection and request quantity verification');
+assert.ok(receiptConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('处理这个问题') && x.hanzi.includes('告诉我结果')), 'learner must request follow-up and its result');
+assert.ok(receiptConversation.safety_note && /jumlah fisik|prosedur penerimaan|pihak berwenang/i.test(receiptConversation.safety_note), 'receipt discrepancies must be checked against records and escalated under company procedure');
+assert.ok(maps.drills.get('d_receipt_short_1').expected_answers[0].text.includes('少了'), 'shortage drill must use the shortage expression');
+assert.ok(maps.drills.get('d_receipt_excess_1').expected_answers[0].text.includes('多了'), 'excess drill must use the excess expression');
+for (const id of receiptStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_17 chunk missing: ' + id);
+for (const id of receiptStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_17 pattern missing: ' + id);
+for (const id of receiptStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_17 drill missing: ' + id);
+console.log('PASS: starter_17 received quantity, shortage/excess distinction, inspection, and supplier follow-up.');
