@@ -3607,6 +3607,111 @@
       "prerequisites": [
         "p_crossdept_responsibility"
       ]
+    },
+    {
+      "id": "p_resource_competing_needs",
+      "title": "Menjelaskan kebutuhan sumber daya yang saling bersaing",
+      "function": "Menjelaskan bahwa beberapa bagian membutuhkan sumber daya yang sama dan menyatakan keterbatasan yang ada.",
+      "formula": "各部门都需要资源；现在资源不足。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "各部门都需要资源。",
+          "pinyin": "Gè bùmén dōu xūyào zīyuán.",
+          "meaning": "Setiap bagian membutuhkan sumber daya."
+        },
+        {
+          "hanzi": "现在资源不足。",
+          "pinyin": "Xiànzài zīyuán bùzú.",
+          "meaning": "Saat ini sumber daya tidak mencukupi."
+        }
+      ],
+      "common_mistakes": [
+        "Jelaskan kebutuhan dan keterbatasan berdasarkan kondisi yang terverifikasi.",
+        "Jangan menjanjikan sumber daya yang belum tersedia."
+      ],
+      "chunk_ids": [
+        "resource_shared_demand",
+        "resource_shortage"
+      ],
+      "drill_ids": [
+        "d_resource_demand_1",
+        "d_resource_shortage_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_crossdept_coordinate"
+      ]
+    },
+    {
+      "id": "p_resource_compare_impact",
+      "title": "Membandingkan dampak dan menentukan dasar prioritas",
+      "function": "Mengusulkan perbandingan dampak pekerjaan sebelum sumber daya dialokasikan.",
+      "formula": "我们需要比较工作的影响；我建议先比较……再安排资源。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们需要比较工作的影响。",
+          "pinyin": "Wǒmen xūyào bǐjiào gōngzuò de yǐngxiǎng.",
+          "meaning": "Kita perlu membandingkan dampak pekerjaan."
+        },
+        {
+          "hanzi": "我建议先比较工作的影响，再安排资源。",
+          "pinyin": "Wǒ jiànyì xiān bǐjiào gōngzuò de yǐngxiǎng, zài ānpái zīyuán.",
+          "meaning": "Saya menyarankan agar kita membandingkan dampak pekerjaan terlebih dahulu, lalu mengatur sumber daya."
+        }
+      ],
+      "common_mistakes": [
+        "Prioritas harus mempertimbangkan dampak, kebutuhan keselamatan, dan data operasional yang sah.",
+        "Jangan menganggap satu departemen otomatis lebih penting tanpa dasar."
+      ],
+      "chunk_ids": [
+        "resource_compare_impact",
+        "resource_recommend_basis"
+      ],
+      "drill_ids": [
+        "d_resource_compare_1",
+        "d_resource_recommend_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_resource_competing_needs"
+      ]
+    },
+    {
+      "id": "p_resource_decision_followup",
+      "title": "Meminta persetujuan alokasi dan menyampaikan hasil keputusan",
+      "function": "Meminta manajer mengonfirmasi alokasi sumber daya dan berkomitmen menyampaikan keputusan kepada bagian terkait.",
+      "formula": "请经理确认……；我会通知各部门。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请经理确认人员和设备的安排。",
+          "pinyin": "Qǐng jīnglǐ quèrèn rényuán hé shèbèi de ānpái.",
+          "meaning": "Mohon manajer mengonfirmasi pengaturan tenaga kerja dan peralatan."
+        },
+        {
+          "hanzi": "我会通知各部门。",
+          "pinyin": "Wǒ huì tōngzhī gè bùmén.",
+          "meaning": "Saya akan memberi tahu setiap departemen."
+        }
+      ],
+      "common_mistakes": [
+        "Alokasi akhir harus dikonfirmasi pihak yang berwenang.",
+        "Bedakan usulan, keputusan yang disetujui, dan pemberitahuan pelaksanaan."
+      ],
+      "chunk_ids": [
+        "resource_authority",
+        "resource_notify"
+      ],
+      "drill_ids": [
+        "d_resource_authority_1",
+        "d_resource_notify_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_resource_compare_impact"
+      ]
     }
   ]
 }
