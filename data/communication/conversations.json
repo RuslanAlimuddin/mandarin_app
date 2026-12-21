@@ -2049,9 +2049,9 @@
                 "pinyin": "Hǎo de, wǒ xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
                 "meaning": "Baik, saya periksa mesin dahulu, lalu mencatat hasilnya.",
                 "followup": {
-                  "hanzi": "对。检查完以后，请记录结果。",
-                  "pinyin": "Duì. Jiǎnchá wán yǐhòu, qǐng jìlù jiéguǒ.",
-                  "meaning": "Betul. Setelah selesai memeriksa, silakan catat hasilnya."
+                  "hanzi": "好的，请记录结果。",
+                  "pinyin": "Hǎo de, qǐng jìlù jiéguǒ.",
+                  "meaning": "Baik, silakan catat hasilnya."
                 }
               },
               {
@@ -2125,9 +2125,9 @@
                 "pinyin": "Kěyǐ.",
                 "meaning": "Bisa.",
                 "followup": {
-                  "hanzi": "好的，请按刚才说的顺序做。",
-                  "pinyin": "Hǎo de, qǐng àn gāngcái shuō de shùnxù zuò.",
-                  "meaning": "Baik, silakan kerjakan sesuai urutan yang tadi dibicarakan."
+                  "hanzi": "好的，请先检查机器，然后记录结果。",
+                  "pinyin": "Hǎo de, qǐng xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ.",
+                  "meaning": "Baik, silakan periksa mesin dahulu, kemudian catat hasilnya."
                 }
               },
               {
@@ -2135,9 +2135,9 @@
                 "pinyin": "Zhège rènwu xūyào gèng duō shíjiān.",
                 "meaning": "Tugas ini membutuhkan lebih banyak waktu.",
                 "followup": {
-                  "hanzi": "我知道了。请告诉我现在的情况。",
-                  "pinyin": "Wǒ zhīdào le. Qǐng gàosu wǒ xiànzài de qíngkuàng.",
-                  "meaning": "Saya mengerti. Tolong beri tahu saya keadaan saat ini."
+                  "hanzi": "我知道了。请告诉我。",
+                  "pinyin": "Wǒ zhīdào le. Qǐng gàosu wǒ.",
+                  "meaning": "Saya mengerti. Tolong beri tahu saya."
                 }
               }
             ]
