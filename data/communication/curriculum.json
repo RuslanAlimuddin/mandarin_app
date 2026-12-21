@@ -680,6 +680,46 @@
           "c_supplier_receipt_quantity"
         ]
       }
+    },
+    {
+      "stage_id": "starter_18",
+      "title": "Melaporkan barang rusak dan meminta pemeriksaan",
+      "objective": "Menjelaskan kerusakan yang terlihat pada kemasan atau barang, menyampaikan bukti foto, meminta pemasok memeriksa dan mengonfirmasi tindak lanjut, serta menahan penggunaan barang yang kondisinya belum dinyatakan layak.",
+      "order": 18,
+      "chunk_ids": [
+        "damage_report_box",
+        "damage_report_goods",
+        "damage_photo_evidence",
+        "damage_request_review",
+        "damage_ask_disposition",
+        "damage_confirm_hold"
+      ],
+      "pattern_ids": [
+        "p_damage_describe",
+        "p_damage_document",
+        "p_damage_request_action"
+      ],
+      "drill_ids": [
+        "d_damage_box_1",
+        "d_damage_goods_1",
+        "d_damage_photo_1",
+        "d_damage_review_1",
+        "d_damage_action_1",
+        "d_damage_hold_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_damaged_goods"
+      ],
+      "prerequisites": [
+        "starter_17"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_damaged_goods"
+        ]
+      }
     }
   ]
 }
