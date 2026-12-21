@@ -1198,6 +1198,166 @@
       "difficulty": 2,
       "feedback_correct": "Benar. Laporkan objek yang bermasalah secara jelas; jangan menebak penyebab kerusakan.",
       "feedback_incorrect": "Coba: 设备有问题。"
+    },
+    {
+      "id": "d_safety_warning_1",
+      "prompt_hanzi": "别人说“小心！这里很危险！”，你怎么回答？",
+      "prompt_pinyin": "Biérén shuō “Xiǎoxīn! Zhèlǐ hěn wēixiǎn!”, nǐ zěnme huídá?",
+      "prompt_meaning": "Orang lain berkata, “Hati-hati! Di sini sangat berbahaya!” Bagaimana kamu merespons?",
+      "expected_answers": [
+        {
+          "text": "我知道了",
+          "normalized": "我知道了",
+          "note": "Saya mengerti."
+        },
+        {
+          "text": "好的",
+          "normalized": "好的",
+          "note": "Baik."
+        }
+      ],
+      "hint": "Akui bahwa kamu mendengar peringatan: 我知道了。",
+      "pattern_ids": [
+        "p_safety_warning"
+      ],
+      "chunk_ids": [
+        "safety_warning"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Benar. Dengarkan peringatan dan ikuti prosedur keselamatan di lokasi.",
+      "feedback_incorrect": "Coba jawab 我知道了。"
+    },
+    {
+      "id": "d_safety_stop_1",
+      "prompt_hanzi": "你要请同事马上停止工作，怎么说？",
+      "prompt_pinyin": "Nǐ yào qǐng tóngshì mǎshàng tíngzhǐ gōngzuò, zěnme shuō?",
+      "prompt_meaning": "Kamu perlu meminta rekan segera menghentikan pekerjaan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请马上停止工作",
+          "normalized": "请马上停止工作",
+          "note": "Tolong segera hentikan pekerjaan."
+        },
+        {
+          "text": "马上停止工作",
+          "normalized": "马上停止工作",
+          "note": "Segera hentikan pekerjaan."
+        }
+      ],
+      "hint": "Gunakan 请 + 马上 + 停止工作。",
+      "pattern_ids": [
+        "p_safety_stop"
+      ],
+      "chunk_ids": [
+        "safety_stop_work"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Ini perintah penghentian yang jelas; ikuti prosedur dan kewenangan keselamatan lokasi.",
+      "feedback_incorrect": "Coba: 请马上停止工作。"
+    },
+    {
+      "id": "d_safety_leave_1",
+      "prompt_hanzi": "这里很危险，你怎么请别人离开？",
+      "prompt_pinyin": "Zhèlǐ hěn wēixiǎn, nǐ zěnme qǐng biérén líkāi?",
+      "prompt_meaning": "Di sini berbahaya. Bagaimana meminta orang lain pergi dari tempat ini?",
+      "expected_answers": [
+        {
+          "text": "请马上离开这里",
+          "normalized": "请马上离开这里",
+          "note": "Tolong segera tinggalkan tempat ini."
+        },
+        {
+          "text": "这里很危险，请马上离开",
+          "normalized": "这里很危险请马上离开",
+          "note": "Di sini berbahaya, tolong segera pergi."
+        }
+      ],
+      "hint": "Gunakan 离开这里 untuk menyatakan meninggalkan tempat ini.",
+      "pattern_ids": [
+        "p_safety_warning",
+        "p_safety_stop"
+      ],
+      "chunk_ids": [
+        "safety_leave"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Benar. Jangan menambahkan arah evakuasi yang tidak kamu ketahui; ikuti petunjuk resmi lokasi.",
+      "feedback_incorrect": "Coba: 请马上离开这里。"
+    },
+    {
+      "id": "d_safety_fire_1",
+      "prompt_hanzi": "你看到火，怎么报告？",
+      "prompt_pinyin": "Nǐ kàndào huǒ, zěnme bàogào?",
+      "prompt_meaning": "Kamu melihat api. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "这里有火",
+          "normalized": "这里有火",
+          "note": "Ada api di sini."
+        }
+      ],
+      "hint": "Sebutkan lokasi dan kejadian: 这里有火。",
+      "pattern_ids": [
+        "p_safety_report"
+      ],
+      "chunk_ids": [
+        "safety_fire"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Laporkan segera melalui kanal darurat resmi; jangan mendekati api.",
+      "feedback_incorrect": "Coba: 这里有火！"
+    },
+    {
+      "id": "d_safety_injury_1",
+      "prompt_hanzi": "有人受伤了，你怎么报告？",
+      "prompt_pinyin": "Yǒu rén shòushāng le, nǐ zěnme bàogào?",
+      "prompt_meaning": "Ada orang terluka. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "有人受伤",
+          "normalized": "有人受伤",
+          "note": "Ada orang yang terluka."
+        }
+      ],
+      "hint": "Gunakan 有人受伤。",
+      "pattern_ids": [
+        "p_safety_report"
+      ],
+      "chunk_ids": [
+        "safety_injury"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Aktifkan prosedur pertolongan darurat lokasi dan jangan bertindak di luar pelatihanmu.",
+      "feedback_incorrect": "Coba: 有人受伤！"
+    },
+    {
+      "id": "d_safety_report_1",
+      "prompt_hanzi": "你要请同事马上报告经理，怎么说？",
+      "prompt_pinyin": "Nǐ yào qǐng tóngshì mǎshàng bàogào jīnglǐ, zěnme shuō?",
+      "prompt_meaning": "Kamu perlu meminta rekan segera melapor kepada manajer. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请马上报告经理",
+          "normalized": "请马上报告经理",
+          "note": "Tolong segera laporkan kepada manajer."
+        }
+      ],
+      "hint": "Gunakan 请马上报告经理。",
+      "pattern_ids": [
+        "p_safety_report"
+      ],
+      "chunk_ids": [
+        "safety_report_manager"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Dalam keadaan darurat, jangan hanya mengandalkan laporan kepada manajer; ikuti sistem tanggap darurat resmi.",
+      "feedback_incorrect": "Coba: 请马上报告经理。"
     }
   ]
 }
