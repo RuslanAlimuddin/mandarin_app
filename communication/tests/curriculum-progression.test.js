@@ -701,3 +701,28 @@ const managementWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_wor
 for (const term of ['根据','数据','实际','结果','达到','目标','与','上个月','相比','问题','减少','我们','建议','继续','执行','这','项','措施','这部分','还','没有','完成','需要','分析','目前','不','能','确认','全部','原因','请','管理','层','计划','和','负责人','以后','会','记录']) assert.ok(managementWords.some(word => word.id === term), 'starter_35 dictionary term missing: ' + term);
 assert.ok(managementEvaluation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 35 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_35 evidence-based management presentation, gaps, recommendations, and decisions.');
+
+
+const criticalReviewStage = stage('starter_36');
+assert.ok(criticalReviewStage && criticalReviewStage.prerequisites.includes('starter_35'), 'starter_36 must follow evidence-based management presentation');
+assert.equal(criticalReviewStage.pattern_ids.length, 3);
+assert.equal(criticalReviewStage.chunk_ids.length, 6);
+assert.equal(criticalReviewStage.drill_ids.length, 6);
+assert.equal(criticalReviewStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(criticalReviewStage.completion_criteria.required_conversation_ids.includes('c_management_critical_review'));
+const criticalReview = maps.conversations.get('c_management_critical_review');
+assert.equal(criticalReview.turns.length, 6, 'stage 36 must cover evidence challenge, data limits, objections, resource tradeoffs, uncertain commitments, and a bounded trial');
+assert.ok(criticalReview.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('现有资料') && x.hanzi.includes('一定效果')));
+assert.ok(criticalReview.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('样本还不够') && x.hanzi.includes('核实')));
+assert.ok(criticalReview.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('理解') && x.hanzi.includes('成本')));
+assert.ok(criticalReview.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('人员没有增加') && x.hanzi.includes('调整时间或目标')));
+assert.ok(criticalReview.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('不能保证')));
+assert.ok(criticalReview.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('试行一个月') && x.hanzi.includes('根据结果决定')));
+assert.ok(/jangan menyatakan data cukup|kompromi antara sumber daya|keputusan akhir berada pada manajemen/i.test(criticalReview.safety_note));
+for (const id of criticalReviewStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_36 chunk missing: ' + id);
+for (const id of criticalReviewStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_36 pattern missing: ' + id);
+for (const id of criticalReviewStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_36 drill missing: ' + id);
+const criticalWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ['现有','资料','说明','措施','效果','样本','不','够','需要','进一步','核实','理解','您','对','成本','担心','人员','没有','增加','调整','时间','或','目标','目前','能','保证','结果','我们','可以','先','试行','一','个','月','再','根据','决定','请','确认','范围','负责','人','评估']) assert.ok(criticalWords.some(word => word.id === term), 'starter_36 dictionary term missing: ' + term);
+assert.ok(criticalReview.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 36 dialogue and follow-up lines need pinyin');
+console.log('PASS: starter_36 critical management Q&A, evidence limits, objections, resource tradeoffs, and bounded trial.');
