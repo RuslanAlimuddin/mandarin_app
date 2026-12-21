@@ -3817,6 +3817,113 @@
       "prerequisites": [
         "p_crossdept_coordinate"
       ]
+    },
+    {
+      "id": "p_quality_report_finding",
+      "title": "Melaporkan hasil pemeriksaan mutu",
+      "function": "Menyampaikan bahwa hasil pemeriksaan tidak sesuai dan menjelaskan temuan yang benar-benar diamati.",
+      "formula": "检查结果不符合要求；发现了……问题。",
+      "slots": [
+        "发现的问题"
+      ],
+      "examples": [
+        {
+          "hanzi": "检查结果不符合要求。",
+          "pinyin": "Jiǎnchá jiéguǒ bù fúhé yāoqiú.",
+          "meaning": "Hasil pemeriksaan tidak memenuhi persyaratan."
+        },
+        {
+          "hanzi": "我们发现了质量问题。",
+          "pinyin": "Wǒmen fāxiàn le zhìliàng wèntí.",
+          "meaning": "Kami menemukan masalah mutu."
+        }
+      ],
+      "common_mistakes": [
+        "Sampaikan hasil berdasarkan catatan atau pemeriksaan yang tersedia.",
+        "Jangan menyimpulkan penyebab sebelum ada verifikasi."
+      ],
+      "chunk_ids": [
+        "quality_result_not_match",
+        "quality_report_finding"
+      ],
+      "drill_ids": [
+        "d_quality_result_1",
+        "d_quality_finding_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_plan_change_confirm"
+      ]
+    },
+    {
+      "id": "p_quality_recheck_record",
+      "title": "Meminta pemeriksaan ulang dan mencatat hasil",
+      "function": "Meminta pemeriksaan ulang oleh petugas berwenang dan memastikan hasilnya dicatat.",
+      "formula": "请再检查一次；请记录检查结果。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请再检查一次。",
+          "pinyin": "Qǐng zài jiǎnchá yí cì.",
+          "meaning": "Tolong periksa sekali lagi."
+        },
+        {
+          "hanzi": "请记录检查结果。",
+          "pinyin": "Qǐng jìlù jiǎnchá jiéguǒ.",
+          "meaning": "Tolong catat hasil pemeriksaan."
+        }
+      ],
+      "common_mistakes": [
+        "Pemeriksaan ulang harus dilakukan oleh personel yang berwenang.",
+        "Catatan harus sesuai hasil nyata, bukan perkiraan."
+      ],
+      "chunk_ids": [
+        "quality_request_recheck",
+        "quality_record_result"
+      ],
+      "drill_ids": [
+        "d_quality_recheck_1",
+        "d_quality_record_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_damage_request_action"
+      ]
+    },
+    {
+      "id": "p_quality_corrective_followup",
+      "title": "Mengonfirmasi tindakan korektif dan tindak lanjut",
+      "function": "Meminta informasi tindakan korektif yang disetujui dan memastikan tindak lanjut telah diperiksa.",
+      "formula": "请确认改进措施；请确认处理结果。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请确认改进措施。",
+          "pinyin": "Qǐng quèrèn gǎijìn cuòshī.",
+          "meaning": "Tolong konfirmasikan tindakan perbaikan."
+        },
+        {
+          "hanzi": "请确认处理结果。",
+          "pinyin": "Qǐng quèrèn chǔlǐ jiéguǒ.",
+          "meaning": "Tolong konfirmasikan hasil penanganannya."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menetapkan tindakan teknis tanpa kewenangan.",
+        "Jangan menyatakan masalah selesai sebelum hasil diverifikasi."
+      ],
+      "chunk_ids": [
+        "quality_corrective_action",
+        "quality_confirm_followup"
+      ],
+      "drill_ids": [
+        "d_quality_action_1",
+        "d_quality_followup_1"
+      ],
+      "difficulty": 6,
+      "prerequisites": [
+        "p_crossdept_coordinate"
+      ]
     }
   ]
 }
