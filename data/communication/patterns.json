@@ -4550,6 +4550,111 @@
       "prerequisites": [
         "p_customer_collect_feedback"
       ]
+    },
+    {
+      "id": "p_customer_review_trends",
+      "title": "Meninjau umpan balik dan masalah berulang",
+      "function": "Meninjau masukan pelanggan dan mengenali apakah masalah yang sama muncul kembali.",
+      "formula": "我们需要回顾客户的反馈。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们需要回顾客户的反馈。",
+          "pinyin": "Wǒmen xūyào huígù kèhù de fǎnkuì.",
+          "meaning": "Kita perlu meninjau umpan balik pelanggan."
+        },
+        {
+          "hanzi": "问题是否再次出现？",
+          "pinyin": "Wèntí shìfǒu zàicì chūxiàn?",
+          "meaning": "Apakah masalah muncul kembali?"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyimpulkan masalah berulang hanya dari satu keluhan; periksa catatan dan rentang waktu yang relevan.",
+        "Pisahkan masukan pelanggan dari penyebab yang sudah terverifikasi."
+      ],
+      "chunk_ids": [
+        "customer_review_feedback",
+        "customer_identify_repeat"
+      ],
+      "drill_ids": [
+        "d_customer_review_trend_1",
+        "d_customer_repeat_issue_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_close_followup"
+      ]
+    },
+    {
+      "id": "p_customer_plan_improvement",
+      "title": "Menyusun rencana perbaikan berbasis temuan",
+      "function": "Menyatakan kebutuhan untuk memastikan penyebab dan menyusun tindakan perbaikan yang dapat ditinjau.",
+      "formula": "我们还需要确认问题的原因。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们还需要确认问题的原因。",
+          "pinyin": "Wǒmen hái xūyào quèrèn wèntí de yuányīn.",
+          "meaning": "Kita masih perlu memastikan penyebab masalah."
+        },
+        {
+          "hanzi": "我们可以制定改进计划。",
+          "pinyin": "Wǒmen kěyǐ zhìdìng gǎijìn jìhuà.",
+          "meaning": "Kita dapat menyusun rencana perbaikan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut dugaan sebagai akar penyebab yang sudah terbukti.",
+        "Rencana perbaikan harus mengikuti temuan, standar, dan persetujuan yang berlaku."
+      ],
+      "chunk_ids": [
+        "customer_confirm_cause",
+        "customer_propose_improvement"
+      ],
+      "drill_ids": [
+        "d_customer_cause_review_1",
+        "d_customer_improvement_plan_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_review_trends"
+      ]
+    },
+    {
+      "id": "p_customer_assign_review",
+      "title": "Menetapkan penanggung jawab dan waktu evaluasi",
+      "function": "Memastikan siapa yang bertanggung jawab dan kapan tindakan akan diperiksa kembali.",
+      "formula": "请确认负责人和完成时间。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请确认负责人。",
+          "pinyin": "Qǐng quèrèn fùzérén.",
+          "meaning": "Mohon konfirmasikan penanggung jawab."
+        },
+        {
+          "hanzi": "请确认完成时间。",
+          "pinyin": "Qǐng quèrèn wánchéng shíjiān.",
+          "meaning": "Mohon konfirmasikan waktu penyelesaian."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menetapkan penanggung jawab atau tenggat tanpa kesepakatan pihak terkait.",
+        "Waktu evaluasi bukan jaminan bahwa hasil perbaikan pasti tercapai."
+      ],
+      "chunk_ids": [
+        "customer_assign_owner",
+        "customer_set_review_time"
+      ],
+      "drill_ids": [
+        "d_customer_owner_1",
+        "d_customer_review_time_1"
+      ],
+      "difficulty": 7,
+      "prerequisites": [
+        "p_customer_plan_improvement"
+      ]
     }
   ]
 }
