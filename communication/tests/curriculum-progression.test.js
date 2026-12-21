@@ -290,7 +290,7 @@ const damageConversation = maps.conversations.get('c_supplier_damaged_goods');
 assert.equal(damageConversation.turns.length, 4, 'damage dialogue must cover observation, photo evidence, review, and hold status');
 assert.ok(damageConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('箱子坏了')), 'learner must report visible packaging damage');
 assert.ok(damageConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('里面的东西坏了') && x.hanzi.includes('拍照')), 'learner must report item damage and photo documentation');
-assert.ok(damageConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('请看照片') && x.hanzi.includes('确认怎么处理')), 'learner must request photo review and handling confirmation');
+assert.ok(damageConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('发照片给你了') && x.hanzi.includes('确认怎么处理')), 'learner must request photo review and handling confirmation');
 assert.ok(damageConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('不能使用')), 'learner must state that damaged goods are not to be used before clearance');
 assert.ok(damageConversation.safety_note && /jangan menebak penyebab|bukan pengganti pemeriksaan fisik|jangan gunakan/i.test(damageConversation.safety_note), 'damage reports must distinguish observation, evidence, and authorized disposition');
 assert.ok(maps.drills.get('d_damage_photo_1').expected_answers[0].text.includes('拍照'), 'photo evidence drill must cover documentation');
