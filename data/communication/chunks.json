@@ -2433,6 +2433,128 @@
         "karantina barang",
         "keselamatan"
       ]
+    },
+    {
+      "id": "delivery_doc_request",
+      "situation_id": "supplier_delivery_document",
+      "function": "meminta pemasok mengirim surat jalan",
+      "hanzi": "请把送货单发给我。",
+      "pinyin": "Qǐng bǎ sònghuòdān fā gěi wǒ.",
+      "meaning": "Tolong kirimkan surat jalan kepada saya.",
+      "context": "Gunakan saat dokumen pengiriman belum tersedia dan perlu diminta kepada pemasok.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_doc_request"
+      ],
+      "audio_text": "请把送货单发给我",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "surat jalan",
+        "dokumen"
+      ]
+    },
+    {
+      "id": "delivery_doc_not_received",
+      "situation_id": "supplier_delivery_document",
+      "function": "menyatakan surat jalan belum diterima",
+      "hanzi": "我还没有收到送货单。",
+      "pinyin": "Wǒ hái méiyǒu shōudào sònghuòdān.",
+      "meaning": "Saya belum menerima surat jalan.",
+      "context": "Nyatakan status sebenarnya; jangan menyamakan dokumen yang belum diterima dengan dokumen yang belum diperiksa.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_doc_request"
+      ],
+      "audio_text": "我还没有收到送货单",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "status dokumen"
+      ]
+    },
+    {
+      "id": "delivery_doc_received",
+      "situation_id": "supplier_delivery_document",
+      "function": "mengonfirmasi surat jalan telah diterima",
+      "hanzi": "我收到了送货单。",
+      "pinyin": "Wǒ shōudào le sònghuòdān.",
+      "meaning": "Saya sudah menerima surat jalan.",
+      "context": "Gunakan hanya setelah dokumen benar-benar diterima.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_doc_request"
+      ],
+      "audio_text": "我收到了送货单",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "penerimaan dokumen"
+      ]
+    },
+    {
+      "id": "delivery_doc_check",
+      "situation_id": "supplier_delivery_document",
+      "function": "meminta pemeriksaan informasi pada surat jalan",
+      "hanzi": "请确认送货单上的资料。",
+      "pinyin": "Qǐng quèrèn sònghuòdān shàng de zīliào.",
+      "meaning": "Tolong periksa informasi pada surat jalan.",
+      "context": "Bandingkan informasi dokumen dengan pesanan dan catatan resmi sebelum menyatakan cocok.",
+      "politeness": "sopan",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_doc_review"
+      ],
+      "audio_text": "请确认送货单上的资料",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "pemeriksaan dokumen"
+      ]
+    },
+    {
+      "id": "delivery_doc_incomplete",
+      "situation_id": "supplier_delivery_document",
+      "function": "melaporkan informasi dokumen belum lengkap",
+      "hanzi": "资料不完整。请确认。",
+      "pinyin": "Zīliào bù wánzhěng. Qǐng quèrèn.",
+      "meaning": "Informasinya belum lengkap. Tolong periksa.",
+      "context": "Laporkan kekurangan yang benar-benar ditemukan dan minta pihak terkait memeriksa atau melengkapi dokumen.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_doc_review"
+      ],
+      "audio_text": "资料不完整请确认",
+      "level_estimate": 4,
+      "tags": [
+        "pemasok",
+        "kelengkapan dokumen"
+      ]
+    },
+    {
+      "id": "delivery_doc_sign_after_check",
+      "situation_id": "supplier_delivery_document",
+      "function": "menyatakan tanda tangan dilakukan setelah pemeriksaan",
+      "hanzi": "我确认后再签字。",
+      "pinyin": "Wǒ quèrèn hòu zài qiānzì.",
+      "meaning": "Saya akan menandatangani setelah memeriksanya.",
+      "context": "Tanda tangan hanya dilakukan setelah pemeriksaan selesai dan sesuai kewenangan serta prosedur perusahaan.",
+      "politeness": "netral",
+      "variants": [],
+      "pattern_ids": [
+        "p_delivery_doc_signoff"
+      ],
+      "audio_text": "我确认后再签字",
+      "level_estimate": 5,
+      "tags": [
+        "pemasok",
+        "tanda tangan",
+        "otorisasi"
+      ]
     }
   ]
 }
