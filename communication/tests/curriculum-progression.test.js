@@ -178,3 +178,23 @@ for (const id of meetingStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter
 for (const id of meetingStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_12 pattern missing: ' + id);
 for (const id of meetingStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_12 drill missing: ' + id);
 console.log('PASS: starter_12 opinions, reasoned suggestions, agreement, and decision confirmation.');
+
+const supplyStage = stage('starter_13');
+assert.ok(supplyStage && supplyStage.prerequisites.includes('starter_12'), 'starter_13 must follow meeting communication');
+assert.equal(supplyStage.pattern_ids.length, 3);
+assert.equal(supplyStage.chunk_ids.length, 6);
+assert.equal(supplyStage.drill_ids.length, 6);
+assert.equal(supplyStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(supplyStage.completion_criteria.required_conversation_ids.includes('c_work_material_supply'));
+const supplyConversation = maps.conversations.get('c_work_material_supply');
+assert.equal(supplyConversation.turns.length, 5, 'material supply practice must cover the complete coordination sequence');
+assert.ok(supplyConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('不知道材料还有多少')), 'learner must not invent stock quantities');
+assert.ok(supplyConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('材料不够')), 'learner must report verified shortage');
+assert.ok(supplyConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('还需要一些材料')), 'learner must state additional material needs');
+assert.ok(supplyConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('订单还没有确认')), 'learner must report order status accurately');
+assert.ok(supplyConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('确认材料什么时候到')), 'learner must request confirmed arrival timing');
+assert.ok(supplyConversation.safety_note && /catatan|berwenang|prosedur/i.test(supplyConversation.safety_note), 'stock and delivery claims must be grounded in records or authorized sources');
+for (const id of supplyStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_13 chunk missing: ' + id);
+for (const id of supplyStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_13 pattern missing: ' + id);
+for (const id of supplyStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_13 drill missing: ' + id);
+console.log('PASS: starter_13 stock accuracy, material shortage, additional needs, order status, and arrival confirmation.');
