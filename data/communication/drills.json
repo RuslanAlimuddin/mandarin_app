@@ -2391,6 +2391,150 @@
       "difficulty": 3,
       "feedback_correct": "Benar. Kamu meminta kepastian, bukan mengarang tanggal.",
       "feedback_incorrect": "Gunakan 请确认材料什么时候到。"
+    },
+    {
+      "id": "d_spec_confirm_1",
+      "prompt_hanzi": "你要请对方确认货物型号。怎么说？",
+      "prompt_pinyin": "",
+      "prompt_meaning": "Kamu ingin meminta pihak lain memastikan model barang. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请确认型号",
+          "normalized": "请确认型号",
+          "note": "Tolong pastikan model barang."
+        }
+      ],
+      "hint": "请确认型号。",
+      "pattern_ids": [
+        "p_confirm_product_spec"
+      ],
+      "chunk_ids": [
+        "spec_confirm_model"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tolong pastikan model barang.",
+      "feedback_incorrect": "Gunakan: 请确认型号。"
+    },
+    {
+      "id": "d_spec_compare_1",
+      "prompt_hanzi": "你要问这个型号和订单是否一样。怎么问？",
+      "prompt_pinyin": "",
+      "prompt_meaning": "Kamu ingin menanyakan apakah model ini sama dengan pesanan. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "这个型号和订单一样吗",
+          "normalized": "这个型号和订单一样吗",
+          "note": "Menanyakan kesesuaian model dengan dokumen pesanan."
+        }
+      ],
+      "hint": "这个型号和订单一样吗。",
+      "pattern_ids": [
+        "p_confirm_product_spec"
+      ],
+      "chunk_ids": [
+        "spec_compare_order"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Menanyakan kesesuaian model dengan dokumen pesanan.",
+      "feedback_incorrect": "Gunakan: 这个型号和订单一样吗。"
+    },
+    {
+      "id": "d_goods_mismatch_1",
+      "prompt_hanzi": "收到的型号和订单不同。怎么报告？",
+      "prompt_pinyin": "",
+      "prompt_meaning": "Model yang diterima berbeda dari pesanan. Bagaimana melaporkan?",
+      "expected_answers": [
+        {
+          "text": "收到的型号和订单不一样",
+          "normalized": "收到的型号和订单不一样",
+          "note": "Melaporkan perbedaan model yang teramati."
+        }
+      ],
+      "hint": "收到的型号和订单不一样。",
+      "pattern_ids": [
+        "p_report_goods_mismatch"
+      ],
+      "chunk_ids": [
+        "goods_model_mismatch"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Melaporkan perbedaan model yang teramati.",
+      "feedback_incorrect": "Gunakan: 收到的型号和订单不一样。"
+    },
+    {
+      "id": "d_goods_size_1",
+      "prompt_hanzi": "检查后，你发现尺寸不符合要求。怎么报告？",
+      "prompt_pinyin": "",
+      "prompt_meaning": "Setelah diperiksa, kamu menemukan ukuran tidak sesuai persyaratan. Bagaimana melaporkan?",
+      "expected_answers": [
+        {
+          "text": "这个尺寸不符合要求",
+          "normalized": "这个尺寸不符合要求",
+          "note": "Melaporkan ukuran yang tidak sesuai acuan."
+        }
+      ],
+      "hint": "这个尺寸不符合要求。",
+      "pattern_ids": [
+        "p_report_goods_mismatch"
+      ],
+      "chunk_ids": [
+        "goods_size_mismatch"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Melaporkan ukuran yang tidak sesuai acuan.",
+      "feedback_incorrect": "Gunakan: 这个尺寸不符合要求。"
+    },
+    {
+      "id": "d_supplier_check_1",
+      "prompt_hanzi": "你要请供应商检查这个问题。怎么说？",
+      "prompt_pinyin": "",
+      "prompt_meaning": "Kamu ingin meminta pemasok memeriksa masalah ini. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请确认这个问题",
+          "normalized": "请确认这个问题",
+          "note": "Meminta klarifikasi kepada pemasok."
+        }
+      ],
+      "hint": "请确认这个问题。",
+      "pattern_ids": [
+        "p_request_supplier_action"
+      ],
+      "chunk_ids": [
+        "supplier_request_check"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Meminta klarifikasi kepada pemasok.",
+      "feedback_incorrect": "Gunakan: 请确认这个问题。"
+    },
+    {
+      "id": "d_supplier_photo_1",
+      "prompt_hanzi": "你需要照片作为记录，请对方提供。怎么说？",
+      "prompt_pinyin": "",
+      "prompt_meaning": "Kamu membutuhkan foto sebagai dokumentasi dan meminta pihak lain memberikannya. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请提供照片",
+          "normalized": "请提供照片",
+          "note": "Meminta foto sebagai bukti pendukung."
+        }
+      ],
+      "hint": "请提供照片。",
+      "pattern_ids": [
+        "p_request_supplier_action"
+      ],
+      "chunk_ids": [
+        "supplier_request_photo"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Meminta foto sebagai bukti pendukung.",
+      "feedback_incorrect": "Gunakan: 请提供照片。"
     }
   ]
 }
