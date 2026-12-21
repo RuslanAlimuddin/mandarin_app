@@ -3182,6 +3182,132 @@
         "lintas departemen",
         "komunikasi kerja"
       ]
+    },
+    {
+      "id": "resource_shared_demand",
+      "situation_id": "resource_priority_negotiation",
+      "function": "menyampaikan bahwa beberapa bagian membutuhkan sumber daya",
+      "hanzi": "各部门都需要资源。",
+      "pinyin": "Gè bùmén dōu xūyào zīyuán.",
+      "meaning": "Setiap bagian membutuhkan sumber daya.",
+      "context": "Gunakan untuk menjelaskan adanya kebutuhan bersama tanpa menghakimi prioritas.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_resource_competing_needs"
+      ],
+      "audio_text": "各部门都需要资源",
+      "level_estimate": 6,
+      "tags": [
+        "prioritas",
+        "sumber daya",
+        "negosiasi kerja"
+      ]
+    },
+    {
+      "id": "resource_shortage",
+      "situation_id": "resource_priority_negotiation",
+      "function": "menyatakan keterbatasan sumber daya",
+      "hanzi": "现在资源不足。",
+      "pinyin": "Xiànzài zīyuán bùzú.",
+      "meaning": "Saat ini sumber daya tidak mencukupi.",
+      "context": "Sampaikan keterbatasan berdasarkan data persediaan atau kapasitas yang terverifikasi.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_resource_competing_needs"
+      ],
+      "audio_text": "现在资源不足",
+      "level_estimate": 6,
+      "tags": [
+        "prioritas",
+        "sumber daya",
+        "negosiasi kerja"
+      ]
+    },
+    {
+      "id": "resource_compare_impact",
+      "situation_id": "resource_priority_negotiation",
+      "function": "mengusulkan perbandingan dampak pekerjaan",
+      "hanzi": "我们需要比较工作的影响。",
+      "pinyin": "Wǒmen xūyào bǐjiào gōngzuò de yǐngxiǎng.",
+      "meaning": "Kita perlu membandingkan dampak pekerjaan.",
+      "context": "Pertimbangkan dampak operasional dan ketentuan keselamatan sebelum mengusulkan prioritas.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_resource_compare_impact"
+      ],
+      "audio_text": "我们需要比较工作的影响",
+      "level_estimate": 6,
+      "tags": [
+        "prioritas",
+        "sumber daya",
+        "negosiasi kerja"
+      ]
+    },
+    {
+      "id": "resource_recommend_basis",
+      "situation_id": "resource_priority_negotiation",
+      "function": "mengusulkan dasar penentuan alokasi",
+      "hanzi": "我建议先比较工作的影响，再安排资源。",
+      "pinyin": "Wǒ jiànyì xiān bǐjiào gōngzuò de yǐngxiǎng, zài ānpái zīyuán.",
+      "meaning": "Saya menyarankan agar kita membandingkan dampak pekerjaan terlebih dahulu, lalu mengatur sumber daya.",
+      "context": "Ini usulan proses pengambilan keputusan, bukan keputusan alokasi final.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_resource_compare_impact"
+      ],
+      "audio_text": "我建议先比较工作的影响再安排资源",
+      "level_estimate": 6,
+      "tags": [
+        "prioritas",
+        "sumber daya",
+        "negosiasi kerja"
+      ]
+    },
+    {
+      "id": "resource_authority",
+      "situation_id": "resource_priority_negotiation",
+      "function": "meminta manajer mengonfirmasi alokasi",
+      "hanzi": "请经理确认人员和设备的安排。",
+      "pinyin": "Qǐng jīnglǐ quèrèn rényuán hé shèbèi de ānpái.",
+      "meaning": "Mohon manajer mengonfirmasi pengaturan tenaga kerja dan peralatan.",
+      "context": "Pastikan keputusan dibuat oleh pejabat yang berwenang.",
+      "politeness": "sopan-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_resource_decision_followup"
+      ],
+      "audio_text": "请经理确认人员和设备的安排",
+      "level_estimate": 6,
+      "tags": [
+        "prioritas",
+        "sumber daya",
+        "negosiasi kerja"
+      ]
+    },
+    {
+      "id": "resource_notify",
+      "situation_id": "resource_priority_negotiation",
+      "function": "menyampaikan bahwa keputusan akan diberitahukan kepada bagian terkait",
+      "hanzi": "我会通知各部门。",
+      "pinyin": "Wǒ huì tōngzhī gè bùmén.",
+      "meaning": "Saya akan memberi tahu setiap departemen.",
+      "context": "Sampaikan keputusan yang sudah dikonfirmasi; jangan menyebarkan usulan sebagai keputusan final.",
+      "politeness": "netral-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_resource_decision_followup"
+      ],
+      "audio_text": "我会通知各部门",
+      "level_estimate": 6,
+      "tags": [
+        "prioritas",
+        "sumber daya",
+        "negosiasi kerja"
+      ]
     }
   ]
 }
