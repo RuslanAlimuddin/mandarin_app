@@ -1810,6 +1810,150 @@
       "difficulty": 3,
       "feedback_correct": "Tepat. Ketika prioritas bertabrakan, minta arahan yang jelas.",
       "feedback_incorrect": "Coba: 现在有两个任务，请告诉我先做哪个。"
+    },
+    {
+      "id": "d_change_observed_1",
+      "prompt_hanzi": "你刚才看到机器停止工作了。怎么报告？",
+      "prompt_pinyin": "Nǐ gāngcái kàndào jīqì tíngzhǐ gōngzuò le. Zěnme bàogào?",
+      "prompt_meaning": "Kamu baru saja melihat mesin berhenti bekerja. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "刚才机器停止工作了",
+          "normalized": "刚才机器停止工作了",
+          "note": "Melaporkan kejadian yang diamati."
+        }
+      ],
+      "hint": "Sebutkan waktu dan kejadian: 刚才机器停止工作了。",
+      "pattern_ids": [
+        "p_report_change"
+      ],
+      "chunk_ids": [
+        "change_machine_stopped"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu melaporkan kejadian yang diamati tanpa menebak penyebab.",
+      "feedback_incorrect": "Gunakan 刚才机器停止工作了。"
+    },
+    {
+      "id": "d_change_now_1",
+      "prompt_hanzi": "工作情况和刚才不一样了。你怎么告诉经理？",
+      "prompt_pinyin": "Gōngzuò qíngkuàng hé gāngcái bù yíyàng le. Nǐ zěnme gàosu jīnglǐ?",
+      "prompt_meaning": "Kondisi kerja sudah berbeda dari tadi. Bagaimana memberi tahu manajer?",
+      "expected_answers": [
+        {
+          "text": "现在情况变了",
+          "normalized": "现在情况变了",
+          "note": "Menyatakan bahwa kondisi sekarang berubah."
+        }
+      ],
+      "hint": "Gunakan 现在情况变了。",
+      "pattern_ids": [
+        "p_report_change"
+      ],
+      "chunk_ids": [
+        "change_condition_now"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Setelah itu jelaskan fakta perubahan yang kamu ketahui.",
+      "feedback_incorrect": "Coba: 现在情况变了。"
+    },
+    {
+      "id": "d_change_impact_1",
+      "prompt_hanzi": "这个问题已经影响生产。你怎么报告？",
+      "prompt_pinyin": "Zhège wèntí yǐjīng yǐngxiǎng shēngchǎn. Nǐ zěnme bàogào?",
+      "prompt_meaning": "Masalah ini sudah memengaruhi produksi. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "这个问题影响生产",
+          "normalized": "这个问题影响生产",
+          "note": "Menyampaikan dampak terhadap produksi."
+        }
+      ],
+      "hint": "Gunakan 这个问题影响生产。",
+      "pattern_ids": [
+        "p_report_impact"
+      ],
+      "chunk_ids": [
+        "change_production_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyebut dampak operasional yang diketahui.",
+      "feedback_incorrect": "Gunakan 这个问题影响生产。"
+    },
+    {
+      "id": "d_change_impact_2",
+      "prompt_hanzi": "这个问题影响你的工作。怎么说？",
+      "prompt_pinyin": "Zhège wèntí yǐngxiǎng nǐ de gōngzuò. Zěnme shuō?",
+      "prompt_meaning": "Masalah ini memengaruhi pekerjaanmu. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "这个问题影响工作",
+          "normalized": "这个问题影响工作",
+          "note": "Menyampaikan dampak terhadap pekerjaan."
+        }
+      ],
+      "hint": "Gunakan 这个问题影响工作。",
+      "pattern_ids": [
+        "p_report_impact"
+      ],
+      "chunk_ids": [
+        "change_work_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Dampak disampaikan secara ringkas dan jelas.",
+      "feedback_incorrect": "Coba: 这个问题影响工作。"
+    },
+    {
+      "id": "d_change_cause_1",
+      "prompt_hanzi": "经理问你机器为什么停止工作，但你还不知道原因。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn nǐ jīqì wèishénme tíngzhǐ gōngzuò, dàn nǐ hái bù zhīdào yuányīn. Zěnme huídá?",
+      "prompt_meaning": "Manajer bertanya mengapa mesin berhenti bekerja, tetapi kamu belum tahu penyebabnya. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "我不知道原因",
+          "normalized": "我不知道原因",
+          "note": "Jujur menyatakan penyebab belum diketahui."
+        }
+      ],
+      "hint": "Jangan menebak. Katakan 我不知道原因。",
+      "pattern_ids": [
+        "p_report_unknown_cause"
+      ],
+      "chunk_ids": [
+        "change_cause_unknown"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Tidak mengarang penyebab adalah bagian penting dari laporan yang akurat.",
+      "feedback_incorrect": "Jawab dengan jujur: 我不知道原因。"
+    },
+    {
+      "id": "d_change_direction_1",
+      "prompt_hanzi": "情况变了，你不知道下一步应该做什么。怎么请经理给你指示？",
+      "prompt_pinyin": "Qíngkuàng biàn le, nǐ bù zhīdào xià yí bù yīnggāi zuò shénme. Zěnme qǐng jīnglǐ gěi nǐ zhǐshì?",
+      "prompt_meaning": "Kondisi berubah dan kamu tidak tahu langkah berikutnya. Bagaimana meminta arahan manajer?",
+      "expected_answers": [
+        {
+          "text": "请告诉我现在怎么办",
+          "normalized": "请告诉我现在怎么办",
+          "note": "Meminta arahan untuk langkah berikutnya."
+        }
+      ],
+      "hint": "Gunakan 请告诉我现在怎么办。",
+      "pattern_ids": [
+        "p_report_unknown_cause"
+      ],
+      "chunk_ids": [
+        "change_request_direction"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Tepat. Kamu meminta arahan, bukan mengambil keputusan di luar kewenangan.",
+      "feedback_incorrect": "Coba: 请告诉我现在怎么办。"
     }
   ]
 }
