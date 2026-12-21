@@ -1029,6 +1029,170 @@
           "note": "Balasan lengkap dan alami: baik, sampai besok."
         }
       ]
+    },
+    {
+      "id": "d_work_check_1",
+      "prompt_hanzi": "主管说“请先检查设备。”你怎么回答？",
+      "prompt_pinyin": "Zhǔguǎn shuō “Qǐng xiān jiǎnchá shèbèi.” Nǐ zěnme huídá?",
+      "prompt_meaning": "Atasan berkata, “Tolong periksa peralatan terlebih dahulu.” Bagaimana kamu menjawab jika sudah paham?",
+      "expected_answers": [
+        {
+          "text": "我明白了",
+          "normalized": "我明白了",
+          "note": "Saya mengerti."
+        },
+        {
+          "text": "好的，我明白了",
+          "normalized": "好的我明白了",
+          "note": "Baik, saya mengerti."
+        }
+      ],
+      "hint": "Konfirmasikan pemahaman hanya jika instruksi sudah jelas: 我明白了。",
+      "pattern_ids": [
+        "p_work_instruction"
+      ],
+      "chunk_ids": [
+        "work_understand"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Tepat. Pastikan kamu benar-benar memahami instruksi sebelum mengonfirmasi.",
+      "feedback_incorrect": "Gunakan 我明白了 atau 好的，我明白了。"
+    },
+    {
+      "id": "d_work_clarify_1",
+      "prompt_hanzi": "工作指示不清楚时，你怎么请对方再说一次？",
+      "prompt_pinyin": "Gōngzuò zhǐshì bù qīngchu shí, nǐ zěnme qǐng duìfāng zài shuō yí cì?",
+      "prompt_meaning": "Jika instruksi kerja belum kamu pahami, bagaimana meminta lawan bicara mengulanginya?",
+      "expected_answers": [
+        {
+          "text": "不好意思，我不太明白，请再说一遍",
+          "normalized": "不好意思我不太明白请再说一遍",
+          "note": "Maaf, saya kurang paham. Tolong ulangi sekali lagi."
+        },
+        {
+          "text": "我不太明白，请再说一遍",
+          "normalized": "我不太明白请再说一遍",
+          "note": "Saya kurang paham, tolong ulangi sekali lagi."
+        }
+      ],
+      "hint": "Awali dengan 不好意思, jelaskan 我不太明白, lalu minta 请再说一遍。",
+      "pattern_ids": [
+        "p_work_clarify"
+      ],
+      "chunk_ids": [
+        "work_clarify_repeat"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Benar. Meminta instruksi diulang lebih baik daripada berpura-pura sudah paham.",
+      "feedback_incorrect": "Coba: 不好意思，我不太明白。请再说一遍。"
+    },
+    {
+      "id": "d_work_slow_1",
+      "prompt_hanzi": "你想请同事说慢一点，怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng qǐng tóngshì shuō màn yìdiǎn, zěnme shuō?",
+      "prompt_meaning": "Kamu ingin meminta rekan kerja berbicara lebih pelan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请说慢一点",
+          "normalized": "请说慢一点",
+          "note": "Tolong bicara sedikit lebih pelan."
+        }
+      ],
+      "hint": "Gunakan 请 + 说 + 慢一点。",
+      "pattern_ids": [
+        "p_work_clarify"
+      ],
+      "chunk_ids": [
+        "work_speak_slow"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Tepat. Ini permintaan sopan untuk memperlambat tempo bicara.",
+      "feedback_incorrect": "Gunakan 请说慢一点。"
+    },
+    {
+      "id": "d_work_sequence_1",
+      "prompt_hanzi": "Lengkapi instruksi: 请___检查设备。",
+      "prompt_pinyin": "Qǐng ___ jiǎnchá shèbèi.",
+      "prompt_meaning": "Lengkapi: Tolong periksa peralatan terlebih dahulu.",
+      "expected_answers": [
+        {
+          "text": "先",
+          "normalized": "先",
+          "note": "先 menandai tindakan yang dilakukan lebih dahulu."
+        }
+      ],
+      "hint": "Kata yang berarti “terlebih dahulu” adalah 先。",
+      "pattern_ids": [
+        "p_work_instruction"
+      ],
+      "chunk_ids": [
+        "work_check_equipment"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Benar. 先 ditempatkan sebelum tindakan yang harus dilakukan lebih dahulu.",
+      "feedback_incorrect": "Gunakan 先: 请先检查设备。"
+    },
+    {
+      "id": "d_work_finish_1",
+      "prompt_hanzi": "检查结束后，你怎么报告？",
+      "prompt_pinyin": "Jiǎnchá jiéshù hòu, nǐ zěnme bàogào?",
+      "prompt_meaning": "Setelah pemeriksaan selesai, bagaimana kamu melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "我检查完了",
+          "normalized": "我检查完了",
+          "note": "Saya sudah selesai memeriksa."
+        },
+        {
+          "text": "检查完了",
+          "normalized": "检查完了",
+          "note": "Pemeriksaan sudah selesai."
+        }
+      ],
+      "hint": "Gunakan kata kerja 检查 diikuti 完了 untuk menyatakan tindakan selesai.",
+      "pattern_ids": [
+        "p_work_report"
+      ],
+      "chunk_ids": [
+        "work_finish_check"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Tepat. Kalimat ini menyatakan pemeriksaan selesai, bukan bahwa peralatan sudah diperbaiki.",
+      "feedback_incorrect": "Coba: 我检查完了。"
+    },
+    {
+      "id": "d_work_problem_1",
+      "prompt_hanzi": "你发现设备有问题，怎么报告？",
+      "prompt_pinyin": "Nǐ fāxiàn shèbèi yǒu wèntí, zěnme bàogào?",
+      "prompt_meaning": "Kamu menemukan masalah pada peralatan. Bagaimana melaporkannya?",
+      "expected_answers": [
+        {
+          "text": "设备有问题",
+          "normalized": "设备有问题",
+          "note": "Peralatan bermasalah."
+        },
+        {
+          "text": "机器有问题",
+          "normalized": "机器有问题",
+          "note": "Mesin bermasalah."
+        }
+      ],
+      "hint": "Sebutkan objek yang bermasalah, lalu 有问题。",
+      "pattern_ids": [
+        "p_work_report"
+      ],
+      "chunk_ids": [
+        "work_report_problem"
+      ],
+      "response_type": "text",
+      "difficulty": 2,
+      "feedback_correct": "Benar. Laporkan objek yang bermasalah secara jelas; jangan menebak penyebab kerusakan.",
+      "feedback_incorrect": "Coba: 设备有问题。"
     }
   ]
 }
