@@ -4385,6 +4385,177 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Seluruh angka dalam dialog ini adalah contoh fiktif untuk latihan bahasa. Dalam laporan nyata, verifikasi periode, satuan, target, hasil aktual, dan perhitungan selisih dari catatan resmi. Jangan menyatakan dugaan sebagai penyebab yang terbukti. Rekomendasi bukan persetujuan untuk mengubah prosedur, target, atau langkah teknis; ikuti kewenangan dan prosedur perusahaan."
+    },
+    {
+      "id": "c_cross_department_coordination",
+      "situation_id": "cross_department_coordination",
+      "title": "Mengoordinasikan perbedaan informasi antarbagian",
+      "objective": "Mengklarifikasi informasi yang berbeda, memastikan bagian penanggung jawab, menghubungi pihak terkait, menyepakati langkah bersama, dan meminta perkiraan waktu serta hasil tindak lanjut.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai koordinator"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "生产部门说材料还没有到，仓库说已经收到了。",
+          "pinyin": "Shēngchǎn bùmén shuō cáiliào hái méiyǒu dào, cāngkù shuō yǐjīng shōudào le.",
+          "meaning": "Bagian produksi mengatakan bahan belum tiba, sedangkan gudang mengatakan sudah menerimanya.",
+          "audio_text": "生产部门说材料还没有到仓库说已经收到了",
+          "response_input": {
+            "instruction": "Sampaikan secara netral bahwa informasi yang diterima berbeda.",
+            "placeholder": "Contoh：我们收到的信息不一样。",
+            "hints": [
+              "我们收到的信息不一样。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们收到的信息不一样。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们收到的信息不一样。",
+                "pinyin": "Wǒmen shōudào de xìnxī bù yíyàng.",
+                "meaning": "Informasi yang kami terima tidak sama.",
+                "followup": {
+                  "hanzi": "请先确认情况。",
+                  "pinyin": "Qǐng xiān quèrèn qíngkuàng.",
+                  "meaning": "Tolong pastikan situasinya terlebih dahulu。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那应该由谁来核对？",
+          "pinyin": "Nà yīnggāi yóu shéi lái héduì?",
+          "meaning": "Lalu siapa yang seharusnya mencocokkan informasi tersebut?",
+          "audio_text": "那应该由谁来核对",
+          "response_input": {
+            "instruction": "Tanyakan bagian mana yang bertanggung jawab.",
+            "placeholder": "Contoh：这件事由哪个部门负责？",
+            "hints": [
+              "这件事由哪个部门负责？"
+            ],
+            "feedback_incorrect": "Gunakan: 这件事由哪个部门负责？",
+            "accepted_answers": [
+              {
+                "hanzi": "这件事由哪个部门负责？",
+                "pinyin": "Zhè jiàn shì yóu nǎ ge bùmén fùzé?",
+                "meaning": "Bagian mana yang bertanggung jawab atas hal ini?",
+                "followup": {
+                  "hanzi": "请联系仓库和采购部门。",
+                  "pinyin": "Qǐng liánxì cāngkù hé cǎigòu bùmén.",
+                  "meaning": "Silakan hubungi bagian gudang dan pembelian。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你打算怎么确认？",
+          "pinyin": "Nǐ dǎsuàn zěnme quèrèn?",
+          "meaning": "Bagaimana rencanamu untuk memastikannya?",
+          "audio_text": "你打算怎么确认",
+          "response_input": {
+            "instruction": "Sampaikan rencana menghubungi gudang dan pembelian untuk memastikan informasi.",
+            "placeholder": "Contoh：我会联系仓库和采购部门确认。",
+            "hints": [
+              "我会联系仓库和采购部门确认。"
+            ],
+            "feedback_incorrect": "Gunakan: 我会联系仓库和采购部门确认。",
+            "accepted_answers": [
+              {
+                "hanzi": "我会联系仓库和采购部门确认。",
+                "pinyin": "Wǒ huì liánxì cāngkù hé cǎigòu bùmén quèrèn.",
+                "meaning": "Saya akan menghubungi bagian gudang dan pembelian untuk memastikan.",
+                "followup": {
+                  "hanzi": "确认以后，我们再安排下一步。",
+                  "pinyin": "Quèrèn yǐhòu, wǒmen zài ānpái xià yí bù.",
+                  "meaning": "Setelah dipastikan, kita atur langkah berikutnya。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "确认以后，下一步怎么安排？",
+          "pinyin": "Quèrèn yǐhòu, xià yí bù zěnme ānpái?",
+          "meaning": "Setelah dipastikan, bagaimana mengatur langkah berikutnya?",
+          "audio_text": "确认以后下一步怎么安排",
+          "response_input": {
+            "instruction": "Usulkan memastikan masalah dahulu lalu mengatur penanganan bersama.",
+            "placeholder": "Contoh：我们先确认问题，再一起安排处理。",
+            "hints": [
+              "我们先确认问题，再一起安排处理。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们先确认问题，再一起安排处理。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们先确认问题，再一起安排处理。",
+                "pinyin": "Wǒmen xiān quèrèn wèntí, zài yìqǐ ānpái chǔlǐ.",
+                "meaning": "Kita pastikan masalahnya terlebih dahulu, lalu bersama-sama mengatur penanganannya.",
+                "followup": {
+                  "hanzi": "请告诉我预计完成时间。",
+                  "pinyin": "Qǐng gàosu wǒ yùjì wánchéng shíjiān.",
+                  "meaning": "Tolong beri tahu saya perkiraan waktu penyelesaiannya。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的。各部门确认后，请告诉我预计完成时间和结果。",
+          "pinyin": "Hǎo de. Gè bùmén quèrèn hòu, qǐng gàosu wǒ yùjì wánchéng shíjiān hé jiéguǒ.",
+          "meaning": "Baik. Setelah tiap bagian melakukan konfirmasi, beri tahu saya perkiraan waktu penyelesaian dan hasilnya.",
+          "audio_text": "好的各部门确认后请告诉我预计完成时间和结果",
+          "response_input": {
+            "instruction": "Minta perkiraan waktu penyelesaian yang dikonfirmasi bagian terkait.",
+            "placeholder": "Contoh：请告诉我预计完成时间。",
+            "hints": [
+              "请告诉我预计完成时间。"
+            ],
+            "feedback_incorrect": "Gunakan: 请告诉我预计完成时间。",
+            "accepted_answers": [
+              {
+                "hanzi": "请告诉我预计完成时间。",
+                "pinyin": "Qǐng gàosu wǒ yùjì wánchéng shíjiān.",
+                "meaning": "Tolong beri tahu saya perkiraan waktu penyelesaiannya。",
+                "followup": {
+                  "hanzi": "确认后，请通知我结果。",
+                  "pinyin": "Quèrèn hòu, qǐng tōngzhī wǒ jiéguǒ.",
+                  "meaning": "Setelah dikonfirmasi, tolong beri tahu saya hasilnya。"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 6,
+      "pattern_ids": [
+        "p_crossdept_clarify",
+        "p_crossdept_responsibility",
+        "p_crossdept_coordinate"
+      ],
+      "chunk_ids": [
+        "crossdept_info_diff",
+        "crossdept_verify",
+        "crossdept_owner",
+        "crossdept_contact",
+        "crossdept_joint_plan",
+        "crossdept_timeline"
+      ],
+      "estimated_duration": 12,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Skenario ini adalah latihan komunikasi, bukan instruksi operasional. Jangan menyimpulkan siapa yang salah sebelum catatan diperiksa. Pastikan bagian yang berwenang menetapkan penanggung jawab dan tindakan. Perkiraan waktu harus dikonfirmasi oleh bagian pelaksana. Untuk masalah keselamatan, mutu, atau peralatan, ikuti SOP dan kewenangan perusahaan."
     }
   ]
 }
