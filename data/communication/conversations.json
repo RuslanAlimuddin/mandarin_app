@@ -5753,6 +5753,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan ini mengajarkan komunikasi pelanggan, bukan penetapan status operasional atau janji pemulihan. Sampaikan hanya dampak dan perkembangan yang telah diverifikasi serta disetujui untuk dibagikan. Jangan menebak penyebab, waktu pemulihan, kompensasi, atau hasil penanganan. Penerimaan permintaan tidak berarti persetujuan. Pastikan penanggung jawab, saluran, dan waktu pembaruan mengikuti kewenangan serta prosedur perusahaan."
+    },
+    {
+      "id": "c_customer_resolution_agreement",
+      "situation_id": "customer_business_resolution",
+      "title": "Menegosiasikan solusi dengan pelanggan setelah gangguan",
+      "objective": "Menggali kebutuhan pelanggan, menawarkan opsi, membahas biaya dan syarat, memastikan persetujuan internal, lalu mengonfirmasi kesepakatan kedua pihak serta tindak lanjut.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pelanggan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penghubung perusahaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "我们对处理结果还有意见。",
+          "pinyin": "Wǒmen duì chǔlǐ jiéguǒ hái yǒu yìjiàn.",
+          "meaning": "Kami masih memiliki keberatan mengenai hasil penanganan.",
+          "audio_text": "我们对处理结果还有意见",
+          "response_input": {
+            "instruction": "Tanggapi dengan sopan dan ajak pelanggan menjelaskan kebutuhannya sebelum menawarkan solusi.",
+            "placeholder": "Contoh：我们先了解您的需要。",
+            "hints": [
+              "我们先了解您的需要。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们先了解您的需要。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们先了解您的需要。",
+                "pinyin": "Wǒmen xiān liǎojiě nín de xūyào.",
+                "meaning": "Kami akan memahami kebutuhan Anda terlebih dahulu.",
+                "followup": {
+                  "hanzi": "请告诉我们您的主要问题。",
+                  "pinyin": "Qǐng gàosu wǒmen nín de zhǔyào wèntí.",
+                  "meaning": "Mohon beri tahu kami masalah utama Anda."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们有什么解决方案？",
+          "pinyin": "Nǐmen yǒu shénme jiějué fāng'àn?",
+          "meaning": "Opsi penyelesaian apa yang kalian miliki?",
+          "audio_text": "你们有什么解决方案",
+          "response_input": {
+            "instruction": "Sampaikan bahwa ada dua opsi yang dapat dibahas, tanpa menjanjikan bahwa keduanya sudah disetujui.",
+            "placeholder": "Contoh：我们可以提供两个方案。",
+            "hints": [
+              "我们可以提供两个方案。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们可以提供两个方案。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们可以提供两个方案。",
+                "pinyin": "Wǒmen kěyǐ tígōng liǎng ge fāng'àn.",
+                "meaning": "Kami dapat menawarkan dua opsi.",
+                "followup": {
+                  "hanzi": "我们会说明每个方案的条件。",
+                  "pinyin": "Wǒmen huì shuōmíng měi ge fāng'àn de tiáojiàn.",
+                  "meaning": "Kami akan menjelaskan syarat setiap opsi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我希望先解决这个问题。",
+          "pinyin": "Wǒ xīwàng xiān jiějué zhège wèntí.",
+          "meaning": "Saya berharap masalah ini diselesaikan terlebih dahulu.",
+          "audio_text": "我希望先解决这个问题",
+          "response_input": {
+            "instruction": "Hubungkan pemilihan opsi dengan kebutuhan utama pelanggan.",
+            "placeholder": "Contoh：我们再选择方案。",
+            "hints": [
+              "我们再选择方案。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们再选择方案。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们再选择方案。",
+                "pinyin": "Wǒmen zài xuǎnzé fāng'àn.",
+                "meaning": "Setelah itu kita memilih opsi penyelesaian.",
+                "followup": {
+                  "hanzi": "我们先确认您的需要。",
+                  "pinyin": "Wǒmen xiān quèrèn nín de xūyào.",
+                  "meaning": "Kami akan memastikan kebutuhan Anda terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "方案的费用和条件是什么？",
+          "pinyin": "Fāng'àn de fèiyòng hé tiáojiàn shì shénme?",
+          "meaning": "Apa biaya dan persyaratan dari opsi tersebut?",
+          "audio_text": "方案的费用和条件是什么",
+          "response_input": {
+            "instruction": "Jelaskan bahwa biaya dan persyaratan harus dikonfirmasi, bukan ditebak.",
+            "placeholder": "Contoh：请先确认费用和条件。",
+            "hints": [
+              "请先确认费用和条件。"
+            ],
+            "feedback_incorrect": "Gunakan: 请先确认费用和条件。",
+            "accepted_answers": [
+              {
+                "hanzi": "请先确认费用和条件。",
+                "pinyin": "Qǐng xiān quèrèn fèiyòng hé tiáojiàn.",
+                "meaning": "Mohon konfirmasikan biaya dan persyaratannya terlebih dahulu.",
+                "followup": {
+                  "hanzi": "我们确认以后再答复您。",
+                  "pinyin": "Wǒmen quèrèn yǐhòu zài dáfù nín.",
+                  "meaning": "Kami akan menjawab setelah melakukan konfirmasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "经理批准以后，可以开始处理吗？",
+          "pinyin": "Jīnglǐ pīzhǔn yǐhòu, kěyǐ kāishǐ chǔlǐ ma?",
+          "meaning": "Setelah manajer menyetujui, apakah penanganan dapat dimulai?",
+          "audio_text": "经理批准以后可以开始处理吗",
+          "response_input": {
+            "instruction": "Tegaskan bahwa persetujuan internal diperlukan sebelum menjanjikan pelaksanaan.",
+            "placeholder": "Contoh：我们需要经理批准。",
+            "hints": [
+              "我们需要经理批准。"
+            ],
+            "feedback_incorrect": "Gunakan: 我们需要经理批准。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要经理批准。",
+                "pinyin": "Wǒmen xūyào jīnglǐ pīzhǔn.",
+                "meaning": "Kami memerlukan persetujuan manajer.",
+                "followup": {
+                  "hanzi": "批准以后，我们再安排时间。",
+                  "pinyin": "Pīzhǔn yǐhòu, wǒmen zài ānpái shíjiān.",
+                  "meaning": "Setelah disetujui, kami akan mengatur waktunya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果双方同意这个方案呢？",
+          "pinyin": "Rúguǒ shuāngfāng tóngyì zhège fāng'àn ne?",
+          "meaning": "Bagaimana jika kedua pihak menyetujui opsi ini?",
+          "audio_text": "如果双方同意这个方案呢",
+          "response_input": {
+            "instruction": "Konfirmasikan bahwa pengaturan penanganan dilakukan setelah kedua pihak menyetujui opsi.",
+            "placeholder": "Contoh：双方同意以后，我们再安排处理。",
+            "hints": [
+              "双方同意以后，我们再安排处理。"
+            ],
+            "feedback_incorrect": "Gunakan: 双方同意以后，我们再安排处理。",
+            "accepted_answers": [
+              {
+                "hanzi": "双方同意以后，我们再安排处理。",
+                "pinyin": "Shuāngfāng tóngyì yǐhòu, wǒmen zài ānpái chǔlǐ.",
+                "meaning": "Setelah kedua pihak setuju, kami akan mengatur penanganannya.",
+                "followup": {
+                  "hanzi": "我们会确认方案和时间。",
+                  "pinyin": "Wǒmen huì quèrèn fāng'àn hé shíjiān.",
+                  "meaning": "Kami akan mengonfirmasi opsi dan waktunya."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 7,
+      "pattern_ids": [
+        "p_customer_understand_priority",
+        "p_customer_offer_options",
+        "p_customer_confirm_resolution"
+      ],
+      "chunk_ids": [
+        "customer_clarify_need",
+        "customer_offer_options",
+        "customer_compare_option",
+        "customer_confirm_terms",
+        "customer_approval",
+        "customer_agreed_next_step"
+      ],
+      "estimated_duration": 20,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan ini mengajarkan negosiasi komunikasi, bukan memberi kewenangan komersial. Pahami kebutuhan pelanggan sebelum menawarkan opsi; jangan mengarang biaya, diskon, penggantian, kompensasi, syarat kontrak, atau jadwal. Opsi yang dibahas belum tentu disetujui. Dapatkan persetujuan internal sesuai matriks kewenangan, lalu pastikan kedua pihak menyepakati opsi, biaya/syarat, penanggung jawab, dan waktu tindak lanjut. Jangan menyatakan masalah selesai sebelum hasilnya diverifikasi."
     }
   ]
 }
