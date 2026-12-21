@@ -720,6 +720,46 @@
           "c_supplier_damaged_goods"
         ]
       }
+    },
+    {
+      "stage_id": "starter_19",
+      "title": "Memeriksa dokumen penerimaan dan surat jalan",
+      "objective": "Meminta surat jalan, mengonfirmasi dokumen telah diterima, memeriksa informasi yang tercantum, melaporkan informasi yang belum lengkap atau tidak sesuai, dan menunda tanda tangan sampai pemeriksaan serta kewenangan penandatanganan dipastikan.",
+      "order": 19,
+      "chunk_ids": [
+        "delivery_doc_request",
+        "delivery_doc_not_received",
+        "delivery_doc_received",
+        "delivery_doc_check",
+        "delivery_doc_incomplete",
+        "delivery_doc_sign_after_check"
+      ],
+      "pattern_ids": [
+        "p_delivery_doc_request",
+        "p_delivery_doc_review",
+        "p_delivery_doc_signoff"
+      ],
+      "drill_ids": [
+        "d_delivery_doc_request_1",
+        "d_delivery_doc_status_1",
+        "d_delivery_doc_received_1",
+        "d_delivery_doc_review_1",
+        "d_delivery_doc_incomplete_1",
+        "d_delivery_doc_signoff_1"
+      ],
+      "conversation_ids": [
+        "c_supplier_delivery_document"
+      ],
+      "prerequisites": [
+        "starter_18"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_supplier_delivery_document"
+        ]
+      }
     }
   ]
 }
