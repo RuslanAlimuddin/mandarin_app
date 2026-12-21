@@ -2247,6 +2247,150 @@
       "difficulty": 3,
       "feedback_correct": "Mengulang urutan keputusan untuk memastikan kesepahaman.",
       "feedback_incorrect": "Coba: 我们先检查机器然后记录结果对吗。"
+    },
+    {
+      "id": "d_material_quantity_1",
+      "prompt_hanzi": "你想知道材料的数量。怎么问？",
+      "prompt_pinyin": "Nǐ xiǎng zhīdào cáiliào de shùliàng. Zěnme wèn?",
+      "prompt_meaning": "Kamu ingin mengetahui jumlah bahan. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "材料还有多少",
+          "normalized": "材料还有多少",
+          "note": "Menanyakan jumlah bahan yang masih tersedia."
+        }
+      ],
+      "hint": "材料还有多少？",
+      "pattern_ids": [
+        "p_check_material_quantity"
+      ],
+      "chunk_ids": [
+        "material_stock_question"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Pertanyaan ini meminta jumlah persediaan aktual.",
+      "feedback_incorrect": "Gunakan 材料还有多少？"
+    },
+    {
+      "id": "d_material_unknown_1",
+      "prompt_hanzi": "经理问你还剩多少材料，但你还没有检查记录。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn nǐ hái shèng duōshao cáiliào, dàn nǐ hái méiyǒu jiǎnchá jìlù. Zěnme huídá?",
+      "prompt_meaning": "Manajer bertanya berapa bahan yang tersisa, tetapi kamu belum memeriksa catatan. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "我还不知道材料还有多少",
+          "normalized": "我还不知道材料还有多少",
+          "note": "Menyatakan ketidakpastian tanpa mengarang angka."
+        }
+      ],
+      "hint": "我还不知道材料还有多少。",
+      "pattern_ids": [
+        "p_check_material_quantity"
+      ],
+      "chunk_ids": [
+        "material_stock_unknown"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Jangan menyebut angka sebelum memeriksa data.",
+      "feedback_incorrect": "Jawab jujur: 我还不知道材料还有多少。"
+    },
+    {
+      "id": "d_material_shortage_1",
+      "prompt_hanzi": "检查以后，你发现这些材料不够。怎么报告？",
+      "prompt_pinyin": "Jiǎnchá yǐhòu, nǐ fāxiàn zhèxiē cáiliào bú gòu. Zěnme bàogào?",
+      "prompt_meaning": "Setelah memeriksa, kamu menemukan bahan-bahan ini tidak cukup. Bagaimana melaporkan?",
+      "expected_answers": [
+        {
+          "text": "这些材料不够",
+          "normalized": "这些材料不够",
+          "note": "Melaporkan kekurangan bahan yang sudah diperiksa."
+        }
+      ],
+      "hint": "这些材料不够。",
+      "pattern_ids": [
+        "p_report_material_shortage"
+      ],
+      "chunk_ids": [
+        "material_shortage"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Sampaikan kondisi yang sudah diperiksa.",
+      "feedback_incorrect": "Gunakan 这些材料不够。"
+    },
+    {
+      "id": "d_material_need_1",
+      "prompt_hanzi": "你要说明生产还需要一些材料。怎么说？",
+      "prompt_pinyin": "Nǐ yào shuōmíng shēngchǎn hái xūyào yìxiē cáiliào. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin menjelaskan bahwa produksi masih membutuhkan sejumlah bahan. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们还需要一些材料",
+          "normalized": "我们还需要一些材料",
+          "note": "Menyatakan kebutuhan bahan tambahan."
+        }
+      ],
+      "hint": "我们还需要一些材料。",
+      "pattern_ids": [
+        "p_report_material_shortage"
+      ],
+      "chunk_ids": [
+        "material_need_more"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu menyampaikan bahwa bahan tambahan masih diperlukan.",
+      "feedback_incorrect": "Gunakan 我们还需要一些材料。"
+    },
+    {
+      "id": "d_material_order_1",
+      "prompt_hanzi": "你要确认订单是否已经确定。怎么问？",
+      "prompt_pinyin": "Nǐ yào quèrèn dìngdān shìfǒu yǐjīng quèdìng. Zěnme wèn?",
+      "prompt_meaning": "Kamu ingin memastikan apakah pesanan sudah dikonfirmasi. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "订单已经确认了吗",
+          "normalized": "订单已经确认了吗",
+          "note": "Menanyakan status konfirmasi pesanan."
+        }
+      ],
+      "hint": "订单已经确认了吗？",
+      "pattern_ids": [
+        "p_confirm_material_supply"
+      ],
+      "chunk_ids": [
+        "material_order_status"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Pertanyaan ini tidak mengasumsikan pesanan sudah disetujui.",
+      "feedback_incorrect": "Gunakan 订单已经确认了吗？"
+    },
+    {
+      "id": "d_material_arrival_1",
+      "prompt_hanzi": "你需要知道材料什么时候到，请负责人确认。怎么说？",
+      "prompt_pinyin": "Nǐ xūyào zhīdào cáiliào shénme shíhou dào, qǐng fùzérén quèrèn. Zěnme shuō?",
+      "prompt_meaning": "Kamu perlu mengetahui kapan bahan tiba dan meminta penanggung jawab memastikannya. Bagaimana mengatakan?",
+      "expected_answers": [
+        {
+          "text": "请确认材料什么时候到",
+          "normalized": "请确认材料什么时候到",
+          "note": "Meminta kepastian waktu kedatangan bahan."
+        }
+      ],
+      "hint": "请确认材料什么时候到。",
+      "pattern_ids": [
+        "p_confirm_material_supply"
+      ],
+      "chunk_ids": [
+        "material_confirm_arrival"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Benar. Kamu meminta kepastian, bukan mengarang tanggal.",
+      "feedback_incorrect": "Gunakan 请确认材料什么时候到。"
     }
   ]
 }
