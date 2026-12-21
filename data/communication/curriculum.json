@@ -1080,6 +1080,46 @@
           "c_production_quality_corrective"
         ]
       }
+    },
+    {
+      "stage_id": "starter_28",
+      "title": "Mengelola audit, ketertelusuran, dan dokumentasi operasional",
+      "objective": "Menemukan catatan yang relevan, memeriksa nomor, tanggal, dan versi dokumen, menelusuri pihak yang mencatat serta memverifikasi, meminta bukti pendukung, dan menjaga riwayat perubahan tanpa mengubah atau mengarang catatan lama.",
+      "order": 28,
+      "chunk_ids": [
+        "audit_find_record",
+        "audit_confirm_number_date",
+        "audit_confirm_version",
+        "audit_trace_responsible",
+        "audit_request_evidence",
+        "audit_preserve_revision"
+      ],
+      "pattern_ids": [
+        "p_audit_identify_record",
+        "p_audit_trace_source",
+        "p_audit_control_revision"
+      ],
+      "drill_ids": [
+        "d_audit_find_1",
+        "d_audit_number_1",
+        "d_audit_version_1",
+        "d_audit_responsible_1",
+        "d_audit_evidence_1",
+        "d_audit_revision_1"
+      ],
+      "conversation_ids": [
+        "c_operational_record_traceability"
+      ],
+      "prerequisites": [
+        "starter_27"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_operational_record_traceability"
+        ]
+      }
     }
   ]
 }
