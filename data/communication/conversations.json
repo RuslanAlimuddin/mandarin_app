@@ -2344,8 +2344,7 @@
             "instruction": "Jawab sesuai status pekerjaan yang sebenarnya. Jangan menyatakan selesai jika belum.",
             "placeholder": "Contoh: 今天的任务还没完成。",
             "hints": [
-              "今天的任务还没完成。",
-              "我今天可能没完成任务。"
+              "今天的任务还没完成。"
             ],
             "feedback_incorrect": "Sampaikan status sebenarnya secara langsung.",
             "accepted_answers": [
@@ -2357,16 +2356,6 @@
                   "hanzi": "为什么还没完成？",
                   "pinyin": "Wèishénme hái méi wánchéng?",
                   "meaning": "Mengapa masih belum selesai?"
-                }
-              },
-              {
-                "hanzi": "我今天可能没完成任务。",
-                "pinyin": "Wǒ jīntiān kěnéng méi wánchéng rènwu.",
-                "meaning": "Hari ini mungkin saya belum menyelesaikan tugas.",
-                "followup": {
-                  "hanzi": "为什么可能不能完成？",
-                  "pinyin": "Wèishénme kěnéng méi wánchéng?",
-                  "meaning": "Mengapa mungkin tidak bisa selesai?"
                 }
               }
             ]
@@ -2401,10 +2390,10 @@
         },
         {
           "speaker": "A",
-          "hanzi": "你预计什么时候可以完成？",
-          "pinyin": "Nǐ yùjì shénme shíhou kěyǐ wánchéng?",
-          "meaning": "Kapan kamu memperkirakan bisa menyelesaikannya?",
-          "audio_text": "你预计什么时候可以完成",
+          "hanzi": "你预计明天可以完成吗？",
+          "pinyin": "Nǐ yùjì míngtiān kěyǐ wánchéng ma?",
+          "meaning": "Apakah kamu memperkirakan bisa menyelesaikannya besok?",
+          "audio_text": "你预计明天可以完成吗",
           "response_input": {
             "instruction": "Berikan perkiraan hanya jika sudah punya dasar. Jika belum, katakan bahwa kamu belum tahu berapa lama waktu yang dibutuhkan.",
             "placeholder": "Contoh: 我预计明天可以完成。 / 我还不知道需要多少时间。",
@@ -2429,9 +2418,9 @@
                 "pinyin": "Wǒ hái bù zhīdào xūyào duōshao shíjiān.",
                 "meaning": "Saya masih belum tahu membutuhkan waktu berapa lama.",
                 "followup": {
-                  "hanzi": "请先确认时间，再告诉我。",
-                  "pinyin": "Qǐng xiān quèrèn shíjiān, zài gàosu wǒ.",
-                  "meaning": "Tolong pastikan waktunya dahulu, lalu beri tahu saya."
+                  "hanzi": "请先看一下时间，再告诉我。",
+                  "pinyin": "Qǐng xiān kàn yíxià shíjiān, zài gàosu wǒ.",
+                  "meaning": "Tolong periksa waktunya dahulu, lalu beri tahu saya."
                 }
               }
             ]
