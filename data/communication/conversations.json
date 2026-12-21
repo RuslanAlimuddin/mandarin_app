@@ -5431,7 +5431,7 @@
         {
           "speaker": "A",
           "hanzi": "双方的说法不一样，我们应该怎么办？",
-          "pinyin": "Shuāngfāng de shuōfǎ bù yíyàng, wǒmen yīnggāi zěnme bàn?",
+          "pinyin": "Shuāngfāng de shuōfǎ bú yíyàng, wǒmen yīnggāi zěnme bàn?",
           "meaning": "Keterangan kedua pihak berbeda. Apa yang sebaiknya kita lakukan?",
           "audio_text": "双方的说法不一样，我们应该怎么办",
           "response_input": {
@@ -5463,16 +5463,16 @@
           "audio_text": "目前我们能确定事实吗",
           "response_input": {
             "instruction": "Nyatakan bahwa fakta belum dikonfirmasi.",
-            "placeholder": "Contoh：目前还没有确认事实。",
+            "placeholder": "Contoh：目前还不能确认事实。",
             "hints": [
-              "目前还没有确认事实。"
+              "目前还不能确认事实。"
             ],
-            "feedback_incorrect": "Gunakan: 目前还没有确认事实。",
+            "feedback_incorrect": "Gunakan: 目前还不能确认事实。",
             "accepted_answers": [
               {
-                "hanzi": "目前还没有确认事实。",
-                "pinyin": "Mùqián hái méiyǒu quèrèn shìshí.",
-                "meaning": "Saat ini fakta-faktanya belum dikonfirmasi.",
+                "hanzi": "目前还不能确认事实。",
+                "pinyin": "Mùqián hái bù néng quèrèn shìshí.",
+                "meaning": "Saat ini kita belum dapat memastikan fakta.",
                 "followup": {
                   "hanzi": "原因和经过还需要核实。",
                   "pinyin": "Yuányīn hé jīngguò hái xūyào héshí.",
