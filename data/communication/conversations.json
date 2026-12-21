@@ -3296,6 +3296,150 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Jadwal besok dan lusa dalam dialog merupakan contoh latihan. Bedakan status sudah dikirim, sedang dalam perjalanan, dan sudah diterima. Gunakan alasan keterlambatan hanya jika dikonfirmasi; jangan mengarang status atau tanggal. 预计 berarti perkiraan, bukan jaminan. Perbarui rencana operasional berdasarkan informasi resmi pemasok atau petugas pengiriman."
+    },
+    {
+      "id": "c_supplier_receipt_quantity",
+      "situation_id": "supplier_receipt_quantity",
+      "title": "Menerima kiriman dan melaporkan selisih jumlah",
+      "objective": "Mengonfirmasi penerimaan, menyebut jumlah aktual, melaporkan kekurangan, dan meminta pemasok memeriksa serta menangani selisih.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Pemasok"
+        },
+        {
+          "id": "B",
+          "label": "Kamu sebagai penerima barang"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你们收到货了吗？",
+          "pinyin": "Nǐmen shōudào huò le ma?",
+          "meaning": "Apakah kalian sudah menerima barang?",
+          "audio_text": "你们收到货了吗",
+          "response_input": {
+            "instruction": "Jawab bahwa barang sudah diterima dan sebutkan jumlah yang benar-benar dihitung.",
+            "placeholder": "Contoh：收到了。我们收到十件。",
+            "hints": [
+              "收到了。我们收到十件。"
+            ],
+            "feedback_incorrect": "Sebutkan penerimaan dan jumlah aktual: 收到了。我们收到十件。",
+            "accepted_answers": [
+              {
+                "hanzi": "收到了。我们收到十件。",
+                "pinyin": "Shōudào le. Wǒmen shōudào shí jiàn.",
+                "meaning": "Sudah diterima. Kami menerima sepuluh unit.",
+                "followup": {
+                  "hanzi": "订单是十二件。",
+                  "pinyin": "Dìngdān shì shí'èr jiàn.",
+                  "meaning": "Pesanan berjumlah dua belas unit."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "订单是十二件。数量对吗？",
+          "pinyin": "Dìngdān shì shí'èr jiàn. Shùliàng duì ma?",
+          "meaning": "Pesanan berjumlah dua belas unit. Apakah jumlahnya sesuai?",
+          "audio_text": "订单是十二件数量对吗",
+          "response_input": {
+            "instruction": "Laporkan bahwa jumlah yang diterima kurang dua unit.",
+            "placeholder": "Contoh：不对。我们少了两件。",
+            "hints": [
+              "不对。我们少了两件。"
+            ],
+            "feedback_incorrect": "Laporkan kekurangannya: 不对。我们少了两件。",
+            "accepted_answers": [
+              {
+                "hanzi": "不对。我们少了两件。",
+                "pinyin": "Bú duì. Wǒmen shǎo le liǎng jiàn.",
+                "meaning": "Tidak sesuai. Kami kekurangan dua unit.",
+                "followup": {
+                  "hanzi": "你们检查了吗？",
+                  "pinyin": "Nǐmen jiǎnchá le ma?",
+                  "meaning": "Apakah kalian sudah memeriksanya?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们检查了吗？",
+          "pinyin": "Nǐmen jiǎnchá le ma?",
+          "meaning": "Apakah kalian sudah memeriksanya?",
+          "audio_text": "你们检查了吗",
+          "response_input": {
+            "instruction": "Nyatakan bahwa barang sudah diperiksa dan jumlahnya tidak sesuai. Minta konfirmasi jumlah.",
+            "placeholder": "Contoh：我们已经检查了。数量不对。请确认数量。",
+            "hints": [
+              "我们已经检查了。数量不对。请确认数量。"
+            ],
+            "feedback_incorrect": "Nyatakan hasil pemeriksaan dan minta konfirmasi: 我们已经检查了。数量不对。请确认数量。",
+            "accepted_answers": [
+              {
+                "hanzi": "我们已经检查了。数量不对。请确认数量。",
+                "pinyin": "Wǒmen yǐjīng jiǎnchá le. Shùliàng bú duì. Qǐng quèrèn shùliàng.",
+                "meaning": "Kami sudah memeriksa. Jumlahnya tidak sesuai. Tolong konfirmasi jumlahnya.",
+                "followup": {
+                  "hanzi": "好的，我会再确认。",
+                  "pinyin": "Hǎo de, wǒ huì zài quèrèn.",
+                  "meaning": "Baik, saya akan memeriksa kembali."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，我会再确认。",
+          "pinyin": "Hǎo de, wǒ huì zài quèrèn.",
+          "meaning": "Baik, saya akan memeriksa kembali.",
+          "audio_text": "好的我会再确认",
+          "response_input": {
+            "instruction": "Minta pemasok menangani masalah dan memberi tahu hasilnya.",
+            "placeholder": "Contoh：请处理这个问题。请告诉我结果。",
+            "hints": [
+              "请处理这个问题。请告诉我结果。"
+            ],
+            "feedback_incorrect": "Minta tindak lanjut dan hasilnya: 请处理这个问题。请告诉我结果。",
+            "accepted_answers": [
+              {
+                "hanzi": "请处理这个问题。请告诉我结果。",
+                "pinyin": "Qǐng chǔlǐ zhège wèntí. Qǐng gàosu wǒ jiéguǒ.",
+                "meaning": "Tolong tangani masalah ini. Tolong beri tahu saya hasilnya.",
+                "followup": {
+                  "hanzi": "好的，我会处理。",
+                  "pinyin": "Hǎo de, wǒ huì chǔlǐ.",
+                  "meaning": "Baik, saya akan menanganinya."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 4,
+      "pattern_ids": [
+        "p_receipt_quantity",
+        "p_compare_received_quantity",
+        "p_report_quantity_discrepancy"
+      ],
+      "chunk_ids": [
+        "receipt_ask_status",
+        "receipt_state_quantity",
+        "receipt_report_short",
+        "receipt_report_excess",
+        "receipt_confirm_checked",
+        "receipt_request_action"
+      ],
+      "estimated_duration": 8,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Contoh angka hanya untuk latihan. Cocokkan jumlah fisik dengan pesanan, surat jalan, dan prosedur penerimaan perusahaan; catat selisih serta bukti yang diperlukan. Kekurangan atau kelebihan harus dilaporkan kepada pihak berwenang. Jangan otomatis menyetujui penggunaan, pengembalian, atau penggantian barang sebelum pemeriksaan dan persetujuan sesuai prosedur."
     }
   ]
 }
