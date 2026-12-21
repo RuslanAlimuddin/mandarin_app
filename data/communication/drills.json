@@ -3999,6 +3999,150 @@
       "difficulty": 6,
       "feedback_correct": "Benar. Pastikan informasi, penanggung jawab, dan langkah bersama sebelum menyatakan masalah selesai.",
       "feedback_incorrect": "Gunakan: 请告诉我预计完成时间。"
+    },
+    {
+      "id": "d_resource_demand_1",
+      "prompt_hanzi": "多个部门都有资源需求。怎样说明？",
+      "prompt_pinyin": "Duō ge bùmén dōu yǒu zīyuán xūqiú. Zěnyàng shuōmíng?",
+      "prompt_meaning": "Beberapa departemen sama-sama membutuhkan sumber daya. Bagaimana menyampaikannya?",
+      "expected_answers": [
+        {
+          "text": "各部门都需要资源。",
+          "normalized": "各部门都需要资源",
+          "note": "Menjelaskan keterbatasan sumber daya dan proses penetapan prioritas secara profesional."
+        }
+      ],
+      "hint": "各部门都需要资源。",
+      "pattern_ids": [
+        "p_resource_competing_needs"
+      ],
+      "chunk_ids": [
+        "resource_shared_demand"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
+      "feedback_incorrect": "Gunakan: 各部门都需要资源。"
+    },
+    {
+      "id": "d_resource_shortage_1",
+      "prompt_hanzi": "现在资源不够，请说明资源有限。",
+      "prompt_pinyin": "Xiànzài zīyuán bù gòu, qǐng shuōmíng zīyuán yǒuxiàn.",
+      "prompt_meaning": "Sumber daya saat ini tidak cukup. Nyatakan bahwa sumber daya terbatas.",
+      "expected_answers": [
+        {
+          "text": "现在资源不足。",
+          "normalized": "现在资源不足",
+          "note": "Menjelaskan keterbatasan sumber daya dan proses penetapan prioritas secara profesional."
+        }
+      ],
+      "hint": "现在资源不足。",
+      "pattern_ids": [
+        "p_resource_competing_needs"
+      ],
+      "chunk_ids": [
+        "resource_shortage"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
+      "feedback_incorrect": "Gunakan: 现在资源不足。"
+    },
+    {
+      "id": "d_resource_compare_1",
+      "prompt_hanzi": "安排以前，需要比较不同工作的影响。怎么说？",
+      "prompt_pinyin": "Ānpái yǐqián, xūyào bǐjiào bùtóng gōngzuò de yǐngxiǎng. Zěnme shuō?",
+      "prompt_meaning": "Sebelum mengatur alokasi, bandingkan dampak pekerjaan yang berbeda. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我们需要比较工作的影响。",
+          "normalized": "我们需要比较工作的影响",
+          "note": "Menjelaskan keterbatasan sumber daya dan proses penetapan prioritas secara profesional."
+        }
+      ],
+      "hint": "我们需要比较工作的影响。",
+      "pattern_ids": [
+        "p_resource_compare_impact"
+      ],
+      "chunk_ids": [
+        "resource_compare_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
+      "feedback_incorrect": "Gunakan: 我们需要比较工作的影响。"
+    },
+    {
+      "id": "d_resource_recommend_1",
+      "prompt_hanzi": "提出先比较影响，再安排资源的建议。",
+      "prompt_pinyin": "Tíchū xiān bǐjiào yǐngxiǎng, zài ānpái zīyuán de jiànyì.",
+      "prompt_meaning": "Usulkan agar dampak dibandingkan dahulu, baru sumber daya dialokasikan.",
+      "expected_answers": [
+        {
+          "text": "我建议先比较工作的影响，再安排资源。",
+          "normalized": "我建议先比较工作的影响再安排资源",
+          "note": "Menjelaskan keterbatasan sumber daya dan proses penetapan prioritas secara profesional."
+        }
+      ],
+      "hint": "我建议先比较工作的影响，再安排资源。",
+      "pattern_ids": [
+        "p_resource_compare_impact"
+      ],
+      "chunk_ids": [
+        "resource_recommend_basis"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
+      "feedback_incorrect": "Gunakan: 我建议先比较工作的影响，再安排资源。"
+    },
+    {
+      "id": "d_resource_authority_1",
+      "prompt_hanzi": "最终安排需要经理确认。怎么说？",
+      "prompt_pinyin": "Zuìzhōng ānpái xūyào jīnglǐ quèrèn. Zěnme shuō?",
+      "prompt_meaning": "Pengaturan akhir perlu dikonfirmasi manajer. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "请经理确认人员和设备的安排。",
+          "normalized": "请经理确认人员和设备的安排",
+          "note": "Menjelaskan keterbatasan sumber daya dan proses penetapan prioritas secara profesional."
+        }
+      ],
+      "hint": "请经理确认人员和设备的安排。",
+      "pattern_ids": [
+        "p_resource_decision_followup"
+      ],
+      "chunk_ids": [
+        "resource_authority"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
+      "feedback_incorrect": "Gunakan: 请经理确认人员和设备的安排。"
+    },
+    {
+      "id": "d_resource_notify_1",
+      "prompt_hanzi": "决定确认以后，你会通知各部门。怎么说？",
+      "prompt_pinyin": "Juédìng quèrèn yǐhòu, nǐ huì tōngzhī gè bùmén. Zěnme shuō?",
+      "prompt_meaning": "Setelah keputusan dikonfirmasi, kamu akan memberi tahu setiap departemen. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我会通知各部门。",
+          "normalized": "我会通知各部门",
+          "note": "Menjelaskan keterbatasan sumber daya dan proses penetapan prioritas secara profesional."
+        }
+      ],
+      "hint": "我会通知各部门。",
+      "pattern_ids": [
+        "p_resource_decision_followup"
+      ],
+      "chunk_ids": [
+        "resource_notify"
+      ],
+      "response_type": "text",
+      "difficulty": 6,
+      "feedback_correct": "Benar. Dasarkan prioritas pada dampak dan minta persetujuan pejabat yang berwenang.",
+      "feedback_incorrect": "Gunakan: 我会通知各部门。"
     }
   ]
 }
