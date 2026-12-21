@@ -293,3 +293,24 @@ assert.ok(machineChunks.find(x=>x.id==='machine_sound_abnormal').context.include
 assert.ok(machineConversation.turns[0].response_input.accepted_answers.every(x=>x.hanzi.includes('机器')),'machine report answers must name the affected machine');
 assert.ok(machineConversation.turns[2].hanzi.includes('不要自己修理'),'dialogue must explicitly discourage unauthorized self-repair');
 assert.ok(!machineConversation.turns.flatMap(x=>(x.response_input?.accepted_answers||[]).map(a=>a.hanzi)).join('').match(/拆卸|电气|维修|复位/),'beginner machine dialogue must not teach technical repair or operating procedures');
+
+const handoverStage=JSON.parse(read('../../data/communication/curriculum.json')).stages.find(x=>x.stage_id==='starter_08');
+const handoverPatterns=JSON.parse(read('../../data/communication/patterns.json')).items;
+const handoverChunks=JSON.parse(read('../../data/communication/chunks.json')).items;
+const handoverDrills=JSON.parse(read('../../data/communication/drills.json')).items;
+const handoverWords=JSON.parse(read('../../data/app_words.json'));
+const handoverConversation=conversations.items.find(x=>x.id==='c_shift_handover_basic');
+assert.ok(handoverStage,'starter_08 shift handover stage must exist');
+assert.deepEqual(handoverStage.prerequisites,['starter_07'],'shift handover must follow machine reporting');
+assert.equal(handoverStage.drill_ids.length,6,'shift handover stage must have six drills');
+assert.equal(handoverStage.completion_criteria.minimum_drills_completed,6,'all six handover drills must be required');
+for(const id of handoverStage.pattern_ids)assert.ok(handoverPatterns.some(x=>x.id===id),'missing handover pattern '+id);
+for(const id of handoverStage.chunk_ids)assert.ok(handoverChunks.some(x=>x.id===id),'missing handover chunk '+id);
+for(const id of handoverStage.drill_ids)assert.ok(handoverDrills.some(x=>x.id===id),'missing handover drill '+id);
+assert.ok(handoverConversation,'shift handover dialogue must exist');
+assert.equal(handoverConversation.turns.length,4,'handover dialogue must cover progress, records, quantity and next shift');
+for(const turn of handoverConversation.turns.filter(x=>x.response_input))assert.ok(turn.response_input.accepted_answers.every(x=>x.followup?.hanzi),'every accepted handover response must have contextual follow-up');
+for(const word of ["今天","工作","已经","完成","机器","检查","还","没有","正在","生产","多少","记录","结果","交给","班","下","一","同事","告诉","经理","好","我们","的","了","现在","先","看","知道","不","然后"])assert.ok(handoverWords.some(x=>x.simplified===word),'handover content must use dictionary word '+word);
+assert.ok(handoverChunks.find(x=>x.id==='progress_not_completed').context.includes('Jangan menyatakan pekerjaan selesai'),'incomplete work must not be reported as completed');
+assert.ok(handoverChunks.find(x=>x.id==='handover_next_shift').context.includes('prosedur serah-terima resmi'),'dialogue must reinforce formal shift handover records');
+assert.ok(!handoverConversation.turns.flatMap(x=>(x.response_input?.accepted_answers||[]).map(a=>a.hanzi)).join('').match(/交接|产量|班长|设备维护/),'beginner dialogue must not introduce untaught specialist vocabulary');
