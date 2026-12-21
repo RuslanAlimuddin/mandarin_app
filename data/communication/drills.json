@@ -2103,6 +2103,150 @@
       "difficulty": 3,
       "feedback_correct": "Tepat. Perubahan tenggat diminta, bukan diasumsikan sudah disetujui.",
       "feedback_incorrect": "Coba: 请问明天可以完成吗？"
+    },
+    {
+      "id": "d_meeting_opinion_1",
+      "prompt_hanzi": "经理问你对这个计划的看法。你觉得计划很好。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn nǐ duì zhège jìhuà de kànfǎ. Nǐ juéde jìhuà hěn hǎo. Zěnme huídá?",
+      "prompt_meaning": "Manajer meminta pendapatmu tentang rencana ini. Menurutmu rencananya baik. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "我觉得这个计划很好",
+          "normalized": "我觉得这个计划很好",
+          "note": "Menyampaikan pendapat sebagai penilaian pribadi."
+        }
+      ],
+      "hint": "Gunakan 我觉得这个计划很好。",
+      "pattern_ids": [
+        "p_meeting_opinion"
+      ],
+      "chunk_ids": [
+        "meeting_opinion"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Menyampaikan pendapat sebagai penilaian pribadi.",
+      "feedback_incorrect": "Coba: 我觉得这个计划很好。"
+    },
+    {
+      "id": "d_meeting_compare_1",
+      "prompt_hanzi": "你觉得另一个办法更好。怎么表达？",
+      "prompt_pinyin": "Nǐ juéde lìng yí ge bànfǎ gèng hǎo. Zěnme biǎodá?",
+      "prompt_meaning": "Menurutmu cara lain lebih baik. Bagaimana mengungkapkannya dengan sopan?",
+      "expected_answers": [
+        {
+          "text": "我觉得这个办法更好",
+          "normalized": "我觉得这个办法更好",
+          "note": "Membandingkan cara tanpa menyerang pendapat orang lain."
+        }
+      ],
+      "hint": "Gunakan 我觉得这个办法更好。",
+      "pattern_ids": [
+        "p_meeting_opinion"
+      ],
+      "chunk_ids": [
+        "meeting_compare"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Membandingkan cara tanpa menyerang pendapat orang lain.",
+      "feedback_incorrect": "Coba: 我觉得这个办法更好。"
+    },
+    {
+      "id": "d_meeting_suggestion_1",
+      "prompt_hanzi": "你想建议先检查机器，然后记录结果。怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng jiànyì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ. Zěnme shuō?",
+      "prompt_meaning": "Kamu ingin mengusulkan pemeriksaan mesin dahulu, kemudian mencatat hasil. Bagaimana mengatakan?",
+      "expected_answers": [
+        {
+          "text": "我建议先检查机器然后记录结果",
+          "normalized": "我建议先检查机器然后记录结果",
+          "note": "Usulan disampaikan sebagai bahan pembahasan."
+        }
+      ],
+      "hint": "Gunakan 我建议先检查机器然后记录结果。",
+      "pattern_ids": [
+        "p_meeting_suggestion_reason"
+      ],
+      "chunk_ids": [
+        "meeting_suggestion"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Usulan disampaikan sebagai bahan pembahasan.",
+      "feedback_incorrect": "Coba: 我建议先检查机器然后记录结果。"
+    },
+    {
+      "id": "d_meeting_reason_1",
+      "prompt_hanzi": "经理问你为什么支持这个计划。你觉得这个办法更好。怎么回答？",
+      "prompt_pinyin": "Jīnglǐ wèn nǐ wèishénme zhīchí zhège jìhuà. Nǐ juéde zhège bànfǎ gèng hǎo. Zěnme huídá?",
+      "prompt_meaning": "Manajer bertanya mengapa kamu mendukung rencana ini. Menurutmu cara ini lebih baik. Bagaimana menjawab?",
+      "expected_answers": [
+        {
+          "text": "因为这个办法更好所以我支持这个计划",
+          "normalized": "因为这个办法更好所以我支持这个计划",
+          "note": "Menghubungkan alasan dengan dukungan."
+        }
+      ],
+      "hint": "Gunakan 因为这个办法更好所以我支持这个计划。",
+      "pattern_ids": [
+        "p_meeting_suggestion_reason"
+      ],
+      "chunk_ids": [
+        "meeting_reason"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Menghubungkan alasan dengan dukungan.",
+      "feedback_incorrect": "Coba: 因为这个办法更好所以我支持这个计划。"
+    },
+    {
+      "id": "d_meeting_agree_1",
+      "prompt_hanzi": "会议讨论后，你理解并同意这个计划。怎么表达？",
+      "prompt_pinyin": "Huìyì tǎolùn hòu, nǐ lǐjiě bìng tóngyì zhège jìhuà. Zěnme biǎodá?",
+      "prompt_meaning": "Setelah diskusi rapat, kamu memahami dan menyetujui rencana ini. Bagaimana mengungkapkan?",
+      "expected_answers": [
+        {
+          "text": "我同意这个计划",
+          "normalized": "我同意这个计划",
+          "note": "Persetujuan diberikan setelah memahami rencana."
+        }
+      ],
+      "hint": "Gunakan 我同意这个计划。",
+      "pattern_ids": [
+        "p_meeting_agree_confirm"
+      ],
+      "chunk_ids": [
+        "meeting_agree"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Persetujuan diberikan setelah memahami rencana.",
+      "feedback_incorrect": "Coba: 我同意这个计划。"
+    },
+    {
+      "id": "d_meeting_confirm_1",
+      "prompt_hanzi": "经理说明了决定。你想确认顺序是先检查机器，然后记录结果。怎么问？",
+      "prompt_pinyin": "Jīnglǐ shuōmíng le juédìng. Nǐ xiǎng quèrèn shùnxù shì xiān jiǎnchá jīqì, ránhòu jìlù jiéguǒ. Zěnme wèn?",
+      "prompt_meaning": "Manajer menjelaskan keputusan. Kamu ingin memastikan urutannya memeriksa mesin dahulu, lalu mencatat hasil. Bagaimana bertanya?",
+      "expected_answers": [
+        {
+          "text": "我们先检查机器然后记录结果对吗",
+          "normalized": "我们先检查机器然后记录结果对吗",
+          "note": "Mengulang urutan keputusan untuk memastikan kesepahaman."
+        }
+      ],
+      "hint": "Gunakan 我们先检查机器然后记录结果对吗。",
+      "pattern_ids": [
+        "p_meeting_agree_confirm"
+      ],
+      "chunk_ids": [
+        "meeting_confirm_decision"
+      ],
+      "response_type": "text",
+      "difficulty": 3,
+      "feedback_correct": "Mengulang urutan keputusan untuk memastikan kesepahaman.",
+      "feedback_incorrect": "Coba: 我们先检查机器然后记录结果对吗。"
     }
   ]
 }
