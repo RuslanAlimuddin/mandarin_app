@@ -5385,6 +5385,126 @@
         "rekonsiliasi data",
         "verifikasi laporan"
       ]
+    },
+    {
+      "id": "trend_state_change",
+      "situation_id": "operational_trend_analysis",
+      "function": "Menyampaikan analisis tren operasional secara terukur.",
+      "hanzi": "生产数据有所增加。",
+      "pinyin": "Shēngchǎn shùjù yǒusuǒ zēngjiā.",
+      "meaning": "Data produksi mengalami peningkatan.",
+      "context": "Analisis laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_trend_compare_evidence"
+      ],
+      "audio_text": "生产数据有所增加",
+      "level_estimate": 9,
+      "tags": [
+        "analisis tren",
+        "laporan operasional"
+      ]
+    },
+    {
+      "id": "trend_compare_period",
+      "situation_id": "operational_trend_analysis",
+      "function": "Menyampaikan analisis tren operasional secara terukur.",
+      "hanzi": "与上个月相比，产量有所增加。",
+      "pinyin": "Yǔ shàng ge yuè bǐjiào, chǎnliàng yǒusuǒ zēngjiā.",
+      "meaning": "Dibandingkan bulan lalu, produksi meningkat.",
+      "context": "Analisis laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_trend_compare_evidence"
+      ],
+      "audio_text": "与上个月相比产量有所增加",
+      "level_estimate": 9,
+      "tags": [
+        "analisis tren",
+        "laporan operasional"
+      ]
+    },
+    {
+      "id": "trend_separate_fact_opinion",
+      "situation_id": "operational_trend_analysis",
+      "function": "Menyampaikan analisis tren operasional secara terukur.",
+      "hanzi": "数据表明产量有所增加。",
+      "pinyin": "Shùjù biǎomíng chǎnliàng yǒusuǒ zēngjiā.",
+      "meaning": "Data menunjukkan produksi meningkat.",
+      "context": "Analisis laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_trend_separate_fact_inference"
+      ],
+      "audio_text": "数据表明产量有所增加",
+      "level_estimate": 9,
+      "tags": [
+        "analisis tren",
+        "laporan operasional"
+      ]
+    },
+    {
+      "id": "trend_explain_uncertain_cause",
+      "situation_id": "operational_trend_analysis",
+      "function": "Menyampaikan analisis tren operasional secara terukur.",
+      "hanzi": "原因还需要进一步检查。",
+      "pinyin": "Yuányīn hái xūyào jìnyíbù jiǎnchá.",
+      "meaning": "Penyebabnya masih perlu diperiksa lebih lanjut.",
+      "context": "Analisis laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_trend_separate_fact_inference"
+      ],
+      "audio_text": "原因还需要进一步检查",
+      "level_estimate": 9,
+      "tags": [
+        "analisis tren",
+        "laporan operasional"
+      ]
+    },
+    {
+      "id": "trend_assess_operational_impact",
+      "situation_id": "operational_trend_analysis",
+      "function": "Menyampaikan analisis tren operasional secara terukur.",
+      "hanzi": "这可能影响生产目标。",
+      "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn mùbiāo.",
+      "meaning": "Hal ini mungkin memengaruhi target produksi.",
+      "context": "Analisis laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_trend_recommend_with_limits"
+      ],
+      "audio_text": "这可能影响生产目标",
+      "level_estimate": 9,
+      "tags": [
+        "analisis tren",
+        "laporan operasional"
+      ]
+    },
+    {
+      "id": "trend_present_recommendation",
+      "situation_id": "operational_trend_analysis",
+      "function": "Menyampaikan analisis tren operasional secara terukur.",
+      "hanzi": "我建议进一步检查成本变化。",
+      "pinyin": "Wǒ jiànyì jìnyíbù jiǎnchá chéngběn biànhuà.",
+      "meaning": "Saya menyarankan pemeriksaan lebih lanjut terhadap perubahan biaya.",
+      "context": "Analisis laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_trend_recommend_with_limits"
+      ],
+      "audio_text": "我建议进一步检查成本变化",
+      "level_estimate": 9,
+      "tags": [
+        "analisis tren",
+        "laporan operasional"
+      ]
     }
   ]
 }
