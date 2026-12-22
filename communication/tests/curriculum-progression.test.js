@@ -960,3 +960,27 @@ assert.ok(failedActionEscalation.turns.every(turn => turn.pinyin && turn.respons
 const failedActionEscalationWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["失败","无效","仍然","再次","重复","问题","原因","证据","风险","影响","升级","报告","主管","管理","部门","负责人","决定","批准","方案","选择","调整","重新","计划","措施","行动","检查","验证","结果","目标","数据","记录","现场","安全","质量","生产","设备","时间","资源","成本","需要","申请","支持","协助","联系","会议","说明","提出","建议","继续","跟踪","确认","解决","完成","之前","之后","如果","那么","可能","必须","按照","程序","规定","紧急","立即","暂停","范围","评估","比较","改善","效果","复发","状态","当前","期限","责任","分配","沟通","反馈","总结","补充","调查","不足","无法","达到","一致","相关","已经","尚未","因为","所以","我们","请","是否","如何","先","再","同时","进一步","备用","恢复","关闭","开放","案例","审查","遗留","持续","存在","提供","资料","讨论","确定","执行","负责","必要","正式","条件","控制","处理","更新","版本","依据","判断","潜在","后续","复查","安排","授权","同样","消除"]) assert.ok(failedActionEscalationWords.some(word => word.id === term), 'starter_46 dictionary term missing: ' + term);
 console.log('PASS: starter_46 reopens ineffective corrective actions, assesses residual risk, and escalates decisions through authorized channels.');
+
+
+const caseClosureStage = stage('starter_47');
+assert.ok(caseClosureStage && caseClosureStage.prerequisites.includes('starter_46'));
+assert.equal(caseClosureStage.pattern_ids.length, 3);
+assert.equal(caseClosureStage.chunk_ids.length, 6);
+assert.equal(caseClosureStage.drill_ids.length, 6);
+assert.equal(caseClosureStage.completion_criteria.minimum_drills_completed, 6);
+const caseClosure = maps.conversations.get('c_close_case_prevent_recurrence');
+assert.equal(caseClosure.turns.length, 6);
+assert.ok(caseClosure.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('检查结果有记录')));
+assert.ok(caseClosure.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('符合要求') && x.hanzi.includes('关闭问题')));
+assert.ok(caseClosure.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('暂时不能关闭')));
+assert.ok(caseClosure.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('核实的事实')));
+assert.ok(caseClosure.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('更新操作程序')));
+assert.ok(caseClosure.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('负责人') && x.hanzi.includes('检查日期')));
+assert.ok(/kriteria penerimaan|bukti|risiko|persetujuan|SOP/i.test(caseClosure.safety_note));
+for (const id of caseClosureStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of caseClosureStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of caseClosureStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(caseClosure.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const caseClosureWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["问题","处理","结果","检查","记录","报告","说明","实际","相关","证据","只有","符合","要求","才能","关闭","还有","完成","事项","暂时","为了","避免","同样","再次","发生","需要","更新","操作","程序","改进","措施","负责人","日期","最终","验收","风险","剩余","期限","总结","经验","事实","已经","核实","不要","未经","证实","原因","结论","防止","安排","培训","定期","是否","有效","后续","工作","可以","确认","真的","解决","如果","我们","怎么","怎样","谁","负责","和","附","在","中","把","成","要","根据","必须","提交","批准","安全","质量","生产","现场","数据","目标","计划","责任","部门","主管","决定","反馈","持续","预防","评估","资源","时间","支持","复查","跟踪","之前","之后","同时","可能","按照","规定","执行","必要","行动","审查","变化","通知","交接","教训","过程","标准","指标","合格","项目","客户","员工","管理","文件","签字","保持","监测","频率","周期","稳定","控制","沟通","清楚","准确","完整","保存","依据","条件","改善","流程","版本","发布","生效","所有","人员","参加","会议","分享","验证","确定","学习"]) assert.ok(caseClosureWords.some(word => word.id === term), 'starter_47 dictionary term missing: ' + term);
+console.log('PASS: starter_47 requires evidence-based acceptance, transparent open items, and assigned recurrence-prevention actions.');
