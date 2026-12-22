@@ -6861,6 +6861,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan komunikasi lintas budaya dan jabatan, bukan klaim bahwa semua anggota kelompok memiliki gaya yang sama. Jangan menganggap perbedaan nada atau gaya sebagai bukti niat buruk; klarifikasi fakta dan maksud terlebih dahulu. Hormati kedua pihak, akui kesalahan komunikasi yang benar-benar terjadi, dan sepakati instruksi, waktu, penanggung jawab, serta tindak lanjut yang jelas. Dalam situasi keselamatan kerja, instruksi resmi dan prosedur perusahaan tetap menjadi acuan."
+    },
+    {
+      "id": "c_professional_workplace_disagreement",
+      "situation_id": "professional_workplace_disagreement",
+      "title": "Menyampaikan keberatan dan mencari penyelesaian dalam konflik kerja",
+      "objective": "Mengakui target, menyampaikan fakta dan risiko yang belum terverifikasi, mengutarakan keberatan tanpa menyerang pribadi, mengusulkan alternatif, meminta penilaian penanggung jawab, dan mencatat tindak lanjut.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Atasan atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "这项工作今天必须完成，先按原计划继续。",
+          "pinyin": "Zhè xiàng gōngzuò jīntiān bìxū wánchéng, xiān àn yuán jìhuà jìxù.",
+          "meaning": "Pekerjaan ini harus selesai hari ini. Lanjutkan sesuai rencana semula.",
+          "audio_text": "这项工作今天必须完成先按原计划继续",
+          "response_input": {
+            "instruction": "Akui target kerja, lalu siapkan klarifikasi.",
+            "placeholder": "我理解今天要完成任务。",
+            "hints": [
+              "我理解今天要完成任务。"
+            ],
+            "feedback_incorrect": "Jangan menyerang pribadi atau menganggap dugaan sebagai fakta. Jelaskan status yang diketahui, minta penilaian penanggung jawab, dan ikuti prosedur resmi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我理解今天要完成任务。",
+                "pinyin": "Wǒ lǐjiě jīntiān yào wánchéng rènwu.",
+                "meaning": "Saya memahami bahwa tugas harus diselesaikan hari ini.",
+                "followup": {
+                  "hanzi": "但目前检查结果还没有确认。",
+                  "pinyin": "Dàn mùqián jiǎnchá jiéguǒ hái méiyǒu quèrèn.",
+                  "meaning": "Namun, hasil pemeriksaan saat ini belum dikonfirmasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "时间很紧，先做再说。",
+          "pinyin": "Shíjiān hěn jǐn, xiān zuò zài shuō.",
+          "meaning": "Waktunya sempit. Kerjakan dahulu, nanti dibicarakan.",
+          "audio_text": "时间很紧先做再说",
+          "response_input": {
+            "instruction": "Sampaikan fakta yang belum terverifikasi dan risiko yang dikhawatirkan.",
+            "placeholder": "目前检查结果还没有确认，继续工作可能有安全风险。",
+            "hints": [
+              "目前检查结果还没有确认，继续工作可能有安全风险。"
+            ],
+            "feedback_incorrect": "Jangan menyerang pribadi atau menganggap dugaan sebagai fakta. Jelaskan status yang diketahui, minta penilaian penanggung jawab, dan ikuti prosedur resmi.",
+            "accepted_answers": [
+              {
+                "hanzi": "目前检查结果还没有确认，继续工作可能有安全风险。",
+                "pinyin": "Mùqián jiǎnchá jiéguǒ hái méiyǒu quèrèn, jìxù gōngzuò kěnéng yǒu ānquán fēngxiǎn.",
+                "meaning": "Hasil pemeriksaan belum dikonfirmasi; melanjutkan pekerjaan mungkin memiliki risiko keselamatan.",
+                "followup": {
+                  "hanzi": "我想先确认具体情况。",
+                  "pinyin": "Wǒ xiǎng xiān quèrèn jùtǐ qíngkuàng.",
+                  "meaning": "Saya ingin memastikan situasi konkretnya terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你是在反对我的安排吗？",
+          "pinyin": "Nǐ shì zài fǎnduì wǒ de ānpái ma?",
+          "meaning": "Apakah kamu sedang menentang pengaturan saya?",
+          "audio_text": "你是在反对我的安排吗",
+          "response_input": {
+            "instruction": "Jelaskan tujuan keberatan dengan sopan dan fokus pada fakta.",
+            "placeholder": "我提出问题，是希望先确认事实和风险。",
+            "hints": [
+              "我提出问题，是希望先确认事实和风险。"
+            ],
+            "feedback_incorrect": "Jangan menyerang pribadi atau menganggap dugaan sebagai fakta. Jelaskan status yang diketahui, minta penilaian penanggung jawab, dan ikuti prosedur resmi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我提出问题，是希望先确认事实和风险。",
+                "pinyin": "Wǒ tíchū wèntí, shì xīwàng xiān quèrèn shìshí hé fēngxiǎn.",
+                "meaning": "Saya mengangkat masalah ini karena ingin memastikan fakta dan risikonya.",
+                "followup": {
+                  "hanzi": "我也希望工作能够顺利完成。",
+                  "pinyin": "Wǒ yě xīwàng gōngzuò nénggòu shùnlì wánchéng.",
+                  "meaning": "Saya juga berharap pekerjaan dapat diselesaikan dengan lancar."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你建议怎么安排？",
+          "pinyin": "Nà nǐ jiànyì zěnme ānpái?",
+          "meaning": "Lalu, bagaimana usulan pengaturan darimu?",
+          "audio_text": "那你建议怎么安排",
+          "response_input": {
+            "instruction": "Tawarkan alternatif dan minta penilaian pihak berwenang.",
+            "placeholder": "我建议先安排已经确认安全的工作，同时联系负责人评估。",
+            "hints": [
+              "我建议先安排已经确认安全的工作，同时联系负责人评估。"
+            ],
+            "feedback_incorrect": "Jangan menyerang pribadi atau menganggap dugaan sebagai fakta. Jelaskan status yang diketahui, minta penilaian penanggung jawab, dan ikuti prosedur resmi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先安排已经确认安全的工作，同时联系负责人评估。",
+                "pinyin": "Wǒ jiànyì xiān ānpái yǐjīng quèrèn ānquán de gōngzuò, tóngshí liánxì fùzérén pínggū.",
+                "meaning": "Saya menyarankan pekerjaan yang sudah dipastikan aman diatur dahulu sambil menghubungi penanggung jawab untuk menilai.",
+                "followup": {
+                  "hanzi": "这样可以先处理其他工作。",
+                  "pinyin": "Zhèyàng kěyǐ xiān chǔlǐ qítā gōngzuò.",
+                  "meaning": "Dengan demikian, pekerjaan lain dapat ditangani dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "应该由谁来确认？",
+          "pinyin": "Yīnggāi yóu shéi lái quèrèn?",
+          "meaning": "Siapa yang seharusnya melakukan konfirmasi?",
+          "audio_text": "应该由谁来确认",
+          "response_input": {
+            "instruction": "Minta penegasan penanggung jawab dan ikuti prosedur resmi lokasi.",
+            "placeholder": "请确认由哪位负责人评估，并按照现场程序处理。",
+            "hints": [
+              "请确认由哪位负责人评估，并按照现场程序处理。"
+            ],
+            "feedback_incorrect": "Jangan menyerang pribadi atau menganggap dugaan sebagai fakta. Jelaskan status yang diketahui, minta penilaian penanggung jawab, dan ikuti prosedur resmi.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认由哪位负责人评估，并按照现场程序处理。",
+                "pinyin": "Qǐng quèrèn yóu nǎ wèi fùzérén pínggū, bìng ànzhào xiànchǎng chéngxù chǔlǐ.",
+                "meaning": "Mohon pastikan siapa penanggung jawab yang menilai, lalu tangani sesuai prosedur di lokasi.",
+                "followup": {
+                  "hanzi": "如果发现危险，请立即报告并按程序处理。",
+                  "pinyin": "Rúguǒ fāxiàn wēixiǎn, qǐng lìjí bàogào bìng àn chéngxù chǔlǐ.",
+                  "meaning": "Jika ditemukan bahaya, segera laporkan dan tangani sesuai prosedur."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，请你处理这件事，并告诉我结果。",
+          "pinyin": "Hǎo, qǐng nǐ chǔlǐ zhè jiàn shì, bìng gàosu wǒ jiéguǒ.",
+          "meaning": "Baik, tolong tangani hal ini dan beri tahu saya hasilnya.",
+          "audio_text": "好请你处理这件事并告诉我结果",
+          "response_input": {
+            "instruction": "Konfirmasi tindak lanjut yang dapat ditelusuri.",
+            "placeholder": "好的，我会记录决定、负责人和时间，再向您汇报。",
+            "hints": [
+              "好的，我会记录决定、负责人和时间，再向您汇报。"
+            ],
+            "feedback_incorrect": "Jangan menyerang pribadi atau menganggap dugaan sebagai fakta. Jelaskan status yang diketahui, minta penilaian penanggung jawab, dan ikuti prosedur resmi.",
+            "accepted_answers": [
+              {
+                "hanzi": "好的，我会记录决定、负责人和时间，再向您汇报。",
+                "pinyin": "Hǎo de, wǒ huì jìlù juédìng, fùzérén hé shíjiān, zài xiàng nín huìbào.",
+                "meaning": "Baik, saya akan mencatat keputusan, penanggung jawab, dan waktunya, lalu melaporkannya kepada Anda.",
+                "followup": {
+                  "hanzi": "谢谢您的理解。",
+                  "pinyin": "Xièxie nín de lǐjiě.",
+                  "meaning": "Terima kasih atas pengertian Anda."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_conflict_state_facts",
+        "p_conflict_express_concern",
+        "p_conflict_propose_escalation"
+      ],
+      "chunk_ids": [
+        "conflict_understand_target",
+        "conflict_state_unverified",
+        "conflict_express_concern",
+        "conflict_propose_safe_option",
+        "conflict_request_authority",
+        "conflict_confirm_record"
+      ],
+      "estimated_duration": 30,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Ini latihan bahasa, bukan pengganti SOP, penilaian teknis, atau kewenangan perusahaan. Jangan menganggap diri sendiri berwenang menghentikan, mengizinkan, atau mengubah operasi jika kewenangan itu tidak diberikan. Nyatakan fakta yang benar-benar diamati dan risiko sebagai hal yang perlu dinilai oleh penanggung jawab yang kompeten. Jika ada bahaya langsung, ikuti prosedur keselamatan dan eskalasi resmi di lokasi, termasuk tindakan darurat yang diwajibkan. Jangan menunda pelaporan bahaya demi menyelesaikan percakapan atau latihan bahasa."
     }
   ]
 }
