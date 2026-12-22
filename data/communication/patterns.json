@@ -5387,6 +5387,93 @@
       "prerequisites": [
         "p_coordination_assign_actions"
       ]
+    },
+    {
+      "id": "p_data_reconcile_difference",
+      "title": "Mengidentifikasi perbedaan laporan",
+      "function": "Menyatakan perbedaan angka tanpa langsung memilih salah satunya.",
+      "formula": "两个部门的报告数据不一致。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "两个部门的报告数据不一致。",
+          "pinyin": "Liǎng ge bùmén de bàogào shùjù bù yízhì.",
+          "meaning": "Data laporan kedua departemen tidak selaras."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan langsung menyimpulkan siapa yang salah."
+      ],
+      "chunk_ids": [
+        "data_identify_difference"
+      ],
+      "drill_ids": [
+        "d_data_difference_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_coordination_track_resolution"
+      ]
+    },
+    {
+      "id": "p_data_verify_basis",
+      "title": "Memeriksa sumber dan dasar pengukuran",
+      "function": "Meminta sumber asli dan memastikan tanggal, periode, satuan serta definisi sebanding.",
+      "formula": "请确认日期、期间和单位是否一致。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请提供原始记录和数据来源。",
+          "pinyin": "Qǐng tígōng yuánshǐ jìlù hé shùjù láiyuán.",
+          "meaning": "Mohon berikan catatan asli dan sumber data."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan membandingkan periode atau satuan yang berbeda."
+      ],
+      "chunk_ids": [
+        "data_check_source",
+        "data_compare_basis"
+      ],
+      "drill_ids": [
+        "d_data_source_1",
+        "d_data_basis_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_data_reconcile_difference"
+      ]
+    },
+    {
+      "id": "p_data_confirm_revision",
+      "title": "Mengonfirmasi koreksi dan versi laporan",
+      "function": "Memisahkan data terverifikasi dari yang belum pasti, meminta koreksi pemilik data, dan mencatat versi yang disetujui.",
+      "formula": "请更正记录，确认后发送最新版本。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "数据还没有核实，暂时不要采用。",
+          "pinyin": "Shùjù hái méiyǒu héshí, zànshí bú yào cǎiyòng.",
+          "meaning": "Data belum diverifikasi, untuk sementara jangan digunakan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengubah angka tanpa persetujuan pemilik data."
+      ],
+      "chunk_ids": [
+        "data_request_verification",
+        "data_mark_unverified",
+        "data_publish_correction"
+      ],
+      "drill_ids": [
+        "d_data_verify_1",
+        "d_data_unverified_1",
+        "d_data_revision_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_data_verify_basis"
+      ]
     }
   ]
 }
