@@ -1600,6 +1600,46 @@
           "c_coordinate_sudden_workplan_change"
         ]
       }
+    },
+    {
+      "stage_id": "starter_41",
+      "title": "Mengoordinasikan hambatan kerja lintas departemen",
+      "objective": "Mengidentifikasi hambatan yang melibatkan beberapa departemen, meminta informasi dan dukungan yang relevan, memperjelas penanggung jawab serta batas waktu, menyepakati pembagian tindakan, dan memantau umpan balik sampai masalah terselesaikan.",
+      "order": 41,
+      "chunk_ids": [
+        "coordination_state_blocker",
+        "coordination_request_information",
+        "coordination_assign_owner",
+        "coordination_agree_deadline",
+        "coordination_confirm_support",
+        "coordination_track_feedback"
+      ],
+      "pattern_ids": [
+        "p_coordination_identify_blocker",
+        "p_coordination_assign_actions",
+        "p_coordination_track_resolution"
+      ],
+      "drill_ids": [
+        "d_coordination_blocker_1",
+        "d_coordination_info_1",
+        "d_coordination_owner_1",
+        "d_coordination_deadline_1",
+        "d_coordination_support_1",
+        "d_coordination_feedback_1"
+      ],
+      "conversation_ids": [
+        "c_cross_department_blocker_coordination"
+      ],
+      "prerequisites": [
+        "starter_40"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_cross_department_blocker_coordination"
+        ]
+      }
     }
   ]
 }
