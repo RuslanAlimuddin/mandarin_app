@@ -1440,6 +1440,46 @@
           "c_management_critical_review"
         ]
       }
+    },
+    {
+      "stage_id": "starter_37",
+      "title": "Mengatasi salah paham dan perbedaan gaya komunikasi",
+      "objective": "Meminta klarifikasi sebelum menyimpulkan, membedakan gaya bicara dari niat, mengakui penyampaian yang kurang jelas, serta menyepakati cara koordinasi yang saling menghormati.",
+      "order": 37,
+      "chunk_ids": [
+        "crosscultural_clarify_intent",
+        "crosscultural_request_repeat",
+        "crosscultural_separate_tone_intent",
+        "crosscultural_acknowledge_misunderstanding",
+        "crosscultural_listen_first",
+        "crosscultural_agree_communication"
+      ],
+      "pattern_ids": [
+        "p_crosscultural_clarify_meaning",
+        "p_crosscultural_repair_misunderstanding",
+        "p_crosscultural_agree_norms"
+      ],
+      "drill_ids": [
+        "d_crosscultural_clarify_1",
+        "d_crosscultural_repeat_1",
+        "d_crosscultural_intent_1",
+        "d_crosscultural_apologize_1",
+        "d_crosscultural_listen_1",
+        "d_crosscultural_agree_1"
+      ],
+      "conversation_ids": [
+        "c_crosscultural_workplace_misunderstanding"
+      ],
+      "prerequisites": [
+        "starter_36"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_crosscultural_workplace_misunderstanding"
+        ]
+      }
     }
   ]
 }
