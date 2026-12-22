@@ -5072,6 +5072,111 @@
       "prerequisites": [
         "p_conflict_express_concern"
       ]
+    },
+    {
+      "id": "p_capacity_report_gap",
+      "title": "Melaporkan progres dan kesenjangan target",
+      "function": "Menyampaikan capaian aktual, pekerjaan tersisa, dan keterbatasan berdasarkan informasi yang tersedia.",
+      "formula": "目前已经完成……，还剩……。按照现在的进度，……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前已经完成了六项任务，还有四项。",
+          "pinyin": "Mùqián yǐjīng wánchéng le liù xiàng rènwu, hái yǒu sì xiàng.",
+          "meaning": "Saat ini enam tugas sudah selesai dan masih ada empat."
+        },
+        {
+          "hanzi": "按照现在的进度，今天可能无法全部完成。",
+          "pinyin": "Ànzhào xiànzài de jìndù, jīntiān kěnéng wúfǎ quánbù wánchéng.",
+          "meaning": "Dengan progres saat ini, semuanya mungkin tidak dapat diselesaikan hari ini."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyamakan perkiraan dengan hasil pasti.",
+        "Gunakan angka yang benar-benar berasal dari data kerja."
+      ],
+      "chunk_ids": [
+        "capacity_report_progress",
+        "capacity_state_limit"
+      ],
+      "drill_ids": [
+        "d_capacity_progress_1",
+        "d_capacity_limit_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_conflict_state_facts"
+      ]
+    },
+    {
+      "id": "p_capacity_estimate_options",
+      "title": "Memperkirakan waktu dan konsekuensi pilihan",
+      "function": "Menjelaskan bahwa penambahan sumber daya atau perubahan tenggat dapat mengubah estimasi, dengan menyebutkan asumsi yang perlu dikonfirmasi.",
+      "formula": "如果……，预计需要……；如果……，可能……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "如果增加两名人员，预计还需要四个小时。",
+          "pinyin": "Rúguǒ zēngjiā liǎng míng rényuán, yùjì hái xūyào sì ge xiǎoshí.",
+          "meaning": "Jika menambah dua orang, diperkirakan masih memerlukan empat jam."
+        },
+        {
+          "hanzi": "如果人手不变，我们需要调整完成时间。",
+          "pinyin": "Rúguǒ rénshǒu bú biàn, wǒmen xūyào tiáozhěng wánchéng shíjiān.",
+          "meaning": "Jika jumlah personel tidak berubah, kita perlu menyesuaikan waktu penyelesaian."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menjanjikan estimasi sebagai kepastian.",
+        "Jelaskan asumsi seperti ketersediaan personel, peralatan, dan waktu kerja."
+      ],
+      "chunk_ids": [
+        "capacity_estimate_time",
+        "capacity_offer_priority"
+      ],
+      "drill_ids": [
+        "d_capacity_estimate_1",
+        "d_capacity_options_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_capacity_report_gap"
+      ]
+    },
+    {
+      "id": "p_capacity_negotiate_priority",
+      "title": "Menegosiasikan prioritas dan meminta keputusan",
+      "function": "Menawarkan urutan kerja yang realistis, menjelaskan dampak pilihan, dan meminta atasan menetapkan prioritas serta persetujuan perubahan.",
+      "formula": "我建议先完成……，然后……。请确认是否调整……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我建议先完成最重要的任务，然后处理其他工作。",
+          "pinyin": "Wǒ jiànyì xiān wánchéng zuì zhòngyào de rènwu, ránhòu chǔlǐ qítā gōngzuò.",
+          "meaning": "Saya menyarankan menyelesaikan tugas paling penting terlebih dahulu, kemudian menangani pekerjaan lainnya."
+        },
+        {
+          "hanzi": "请确认是否调整交付时间，或者增加人员支持。",
+          "pinyin": "Qǐng quèrèn shìfǒu tiáozhěng jiāofù shíjiān, huòzhě zēngjiā rényuán zhīchí.",
+          "meaning": "Mohon konfirmasi apakah waktu penyerahan disesuaikan atau dukungan personel ditambah."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengubah target atau tenggat sepihak.",
+        "Pastikan prioritas, penanggung jawab, dan keputusan akhir dikonfirmasi."
+      ],
+      "chunk_ids": [
+        "capacity_request_tradeoff",
+        "capacity_confirm_decision"
+      ],
+      "drill_ids": [
+        "d_capacity_priority_1",
+        "d_capacity_confirm_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_capacity_estimate_options"
+      ]
     }
   ]
 }
