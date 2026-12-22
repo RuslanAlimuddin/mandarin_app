@@ -1720,6 +1720,46 @@
           "c_present_operational_trend_analysis"
         ]
       }
+    },
+    {
+      "stage_id": "starter_44",
+      "title": "Menyusun rencana perbaikan operasional berbasis analisis",
+      "objective": "Menerjemahkan analisis operasional menjadi rencana yang dapat dilaksanakan dan dievaluasi: menetapkan kondisi awal serta target terukur, memprioritaskan tindakan, mengonfirmasi penanggung jawab dan tenggat, menilai sumber daya serta risiko, memperoleh persetujuan, dan mengevaluasi hasil berdasarkan bukti.",
+      "order": 44,
+      "chunk_ids": [
+        "improvement_state_baseline",
+        "improvement_set_target",
+        "improvement_prioritize_action",
+        "improvement_confirm_owner",
+        "improvement_check_resources",
+        "improvement_review_result"
+      ],
+      "pattern_ids": [
+        "p_improvement_define_target",
+        "p_improvement_assign_actions",
+        "p_improvement_review_risk"
+      ],
+      "drill_ids": [
+        "d_improvement_baseline_1",
+        "d_improvement_target_1",
+        "d_improvement_priority_1",
+        "d_improvement_owner_1",
+        "d_improvement_resources_1",
+        "d_improvement_review_1"
+      ],
+      "conversation_ids": [
+        "c_operational_improvement_plan"
+      ],
+      "prerequisites": [
+        "starter_43"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_operational_improvement_plan"
+        ]
+      }
     }
   ]
 }
