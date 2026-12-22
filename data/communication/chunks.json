@@ -4646,6 +4646,126 @@
         "uji coba",
         "evaluasi"
       ]
+    },
+    {
+      "id": "crosscultural_clarify_intent",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "function": "memastikan maksud lawan bicara",
+      "hanzi": "我想确认你的意思。",
+      "pinyin": "Wǒ xiǎng quèrèn nǐ de yìsi.",
+      "meaning": "Saya ingin memastikan maksudmu.",
+      "context": "Klarifikasi secara netral sebelum menilai nada atau niat.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crosscultural_clarify_meaning"
+      ],
+      "audio_text": "我想确认你的意思",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "klarifikasi"
+      ]
+    },
+    {
+      "id": "crosscultural_request_repeat",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "function": "meminta penjelasan diulang",
+      "hanzi": "请再说一次，我想听完再解释。",
+      "pinyin": "Qǐng zài shuō yí cì, wǒ xiǎng tīng wán zài jiěshì.",
+      "meaning": "Tolong katakan sekali lagi. Saya ingin mendengarkan sampai selesai sebelum menjelaskan.",
+      "context": "Jangan memotong pembicaraan; dengarkan sampai selesai.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crosscultural_clarify_meaning"
+      ],
+      "audio_text": "请再说一次我想听完再解释",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "mendengarkan"
+      ]
+    },
+    {
+      "id": "crosscultural_separate_tone_intent",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "function": "memisahkan gaya bicara dari dugaan niat",
+      "hanzi": "可能是沟通方式不同，不一定是谁做错了。",
+      "pinyin": "Kěnéng shì gōutōng fāngshì bù tóng, bù yídìng shì shéi zuò cuò le.",
+      "meaning": "Mungkin cara komunikasinya berbeda; belum tentu ada pihak yang bersalah.",
+      "context": "Ini kemungkinan yang perlu diperiksa, bukan kesimpulan tentang kelompok tertentu.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crosscultural_repair_misunderstanding"
+      ],
+      "audio_text": "可能是沟通方式不同不一定是谁做错了",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "perbedaan-gaya"
+      ]
+    },
+    {
+      "id": "crosscultural_acknowledge_misunderstanding",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "function": "mengakui penyampaian yang kurang jelas",
+      "hanzi": "我刚才表达得不够清楚，抱歉。",
+      "pinyin": "Wǒ gāngcái biǎodá de bú gòu qīngchu, bàoqiàn.",
+      "meaning": "Penjelasan saya tadi kurang jelas. Maaf.",
+      "context": "Akui kekurangan penyampaian lalu jelaskan ulang.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crosscultural_repair_misunderstanding"
+      ],
+      "audio_text": "我刚才表达得不够清楚抱歉",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "perbaikan"
+      ]
+    },
+    {
+      "id": "crosscultural_listen_first",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "function": "mendengarkan pandangan pihak lain",
+      "hanzi": "我们可以先听对方的看法，再讨论解决办法。",
+      "pinyin": "Wǒmen kěyǐ xiān tīng duìfāng de kànfǎ, zài tǎolùn jiějué bànfǎ.",
+      "meaning": "Kita dapat mendengarkan pandangan pihak lain terlebih dahulu, lalu membahas solusinya.",
+      "context": "Cari fakta yang disepakati sebelum menentukan solusi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crosscultural_agree_norms"
+      ],
+      "audio_text": "我们可以先听对方的看法再讨论解决办法",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "kolaborasi"
+      ]
+    },
+    {
+      "id": "crosscultural_agree_communication",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "function": "menyepakati instruksi dan waktu yang jelas",
+      "hanzi": "以后请把时间和工作要求说得更明确。",
+      "pinyin": "Yǐhòu qǐng bǎ shíjiān hé gōngzuò yāoqiú shuō de gèng míngquè.",
+      "meaning": "Ke depannya, mohon sampaikan waktu dan persyaratan kerja dengan lebih jelas.",
+      "context": "Konfirmasi instruksi, penanggung jawab, dan tenggat.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_crosscultural_agree_norms"
+      ],
+      "audio_text": "以后请把时间和工作要求说得更明确",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "koordinasi"
+      ]
     }
   ]
 }
