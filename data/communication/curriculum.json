@@ -1760,6 +1760,46 @@
           "c_operational_improvement_plan"
         ]
       }
+    },
+    {
+      "stage_id": "starter_45",
+      "title": "Memantau pelaksanaan dan menangani penyimpangan rencana perbaikan",
+      "objective": "Memantau progres terhadap jadwal dan target, melaporkan status berbasis bukti, mengenali penyimpangan, memverifikasi penyebab, mengoordinasikan tindakan korektif dengan penanggung jawab, serta menilai efektivitas dan melakukan eskalasi sesuai prosedur.",
+      "order": 45,
+      "chunk_ids": [
+        "monitor_state_progress",
+        "monitor_report_evidence",
+        "monitor_identify_deviation",
+        "monitor_verify_cause",
+        "monitor_update_owner",
+        "monitor_review_effect"
+      ],
+      "pattern_ids": [
+        "p_monitor_progress_status",
+        "p_monitor_handle_deviation",
+        "p_monitor_track_corrective_action"
+      ],
+      "drill_ids": [
+        "d_monitor_status_1",
+        "d_monitor_evidence_1",
+        "d_monitor_deviation_1",
+        "d_monitor_cause_1",
+        "d_monitor_owner_1",
+        "d_monitor_effect_1"
+      ],
+      "conversation_ids": [
+        "c_monitor_corrective_actions"
+      ],
+      "prerequisites": [
+        "starter_44"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_monitor_corrective_actions"
+        ]
+      }
     }
   ]
 }
