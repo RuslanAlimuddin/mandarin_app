@@ -7455,6 +7455,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Perubahan instruksi harus dikonfirmasi kepada pihak berwenang sebelum dilaksanakan. Dialog ini tidak menggantikan SOP, izin kerja, penilaian risiko, atau prosedur keselamatan dan mutu perusahaan. Jangan memulai atau melanjutkan pekerjaan jika kondisi lapangan belum aman atau instruksi bertentangan dengan prosedur; laporkan kepada penanggung jawab sesuai jalur resmi. Pastikan versi rencana terbaru diterima pihak terdampak dan perubahan dicatat."
+    },
+    {
+      "id": "c_cross_department_blocker_coordination",
+      "situation_id": "cross_department_blocker",
+      "title": "Mengkoordinasikan hambatan lintas departemen",
+      "objective": "Melaporkan hambatan, meminta informasi dari departemen terkait, memperjelas penanggung jawab, menyepakati waktu dan dukungan, serta memantau hasil penanganan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Koordinator atau atasan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "目前生产进度受到影响。",
+          "pinyin": "Mùqián shēngchǎn jìndù shòudào yǐngxiǎng.",
+          "meaning": "Saat ini progres produksi terdampak.",
+          "audio_text": "目前生产进度受到影响",
+          "response_input": {
+            "instruction": "Sampaikan hambatan yang diketahui secara faktual.",
+            "placeholder": "目前材料还没有到现场。",
+            "hints": [
+              "目前材料还没有到现场。"
+            ],
+            "feedback_incorrect": "Klarifikasi fakta dan informasi dari departemen terkait. Sepakati penanggung jawab serta waktu yang realistis, lalu pantau pembaruan sampai masalah benar-benar ditangani.",
+            "accepted_answers": [
+              {
+                "hanzi": "目前材料还没有到现场。",
+                "pinyin": "Mùqián cáiliào hái méiyǒu dào xiànchǎng.",
+                "meaning": "Saat ini material belum tiba di lokasi.",
+                "followup": {
+                  "hanzi": "我正在联系相关部门了解情况。",
+                  "pinyin": "Wǒ zhèngzài liánxì xiāngguān bùmén liǎojiě qíngkuàng.",
+                  "meaning": "Saya sedang menghubungi departemen terkait untuk mengetahui kondisinya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "设备部门还在检查。",
+          "pinyin": "Shèbèi bùmén hái zài jiǎnchá.",
+          "meaning": "Departemen peralatan masih melakukan pemeriksaan.",
+          "audio_text": "设备部门还在检查",
+          "response_input": {
+            "instruction": "Minta informasi yang diperlukan dan perkembangan pemeriksaan.",
+            "placeholder": "请问设备检查的情况怎么样？",
+            "hints": [
+              "请问设备检查的情况怎么样？"
+            ],
+            "feedback_incorrect": "Klarifikasi fakta dan informasi dari departemen terkait. Sepakati penanggung jawab serta waktu yang realistis, lalu pantau pembaruan sampai masalah benar-benar ditangani.",
+            "accepted_answers": [
+              {
+                "hanzi": "请问设备检查的情况怎么样？",
+                "pinyin": "Qǐngwèn shèbèi jiǎnchá de qíngkuàng zěnmeyàng?",
+                "meaning": "Bagaimana perkembangan pemeriksaan peralatan?",
+                "followup": {
+                  "hanzi": "有结果以后，请及时告诉我们。",
+                  "pinyin": "Yǒu jiéguǒ yǐhòu, qǐng jíshí gàosu wǒmen.",
+                  "meaning": "Setelah ada hasil, mohon segera beri tahu kami."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "材料和设备的问题需要一起处理。",
+          "pinyin": "Cáiliào hé shèbèi de wèntí xūyào yìqǐ chǔlǐ.",
+          "meaning": "Masalah material dan peralatan perlu ditangani bersama.",
+          "audio_text": "材料和设备的问题需要一起处理",
+          "response_input": {
+            "instruction": "Pastikan penanggung jawab setiap tindakan.",
+            "placeholder": "请确认这项工作由谁负责。",
+            "hints": [
+              "请确认这项工作由谁负责。"
+            ],
+            "feedback_incorrect": "Klarifikasi fakta dan informasi dari departemen terkait. Sepakati penanggung jawab serta waktu yang realistis, lalu pantau pembaruan sampai masalah benar-benar ditangani.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认这项工作由谁负责。",
+                "pinyin": "Qǐng quèrèn zhè xiàng gōngzuò yóu shéi fùzé.",
+                "meaning": "Mohon konfirmasi siapa yang bertanggung jawab atas pekerjaan ini.",
+                "followup": {
+                  "hanzi": "我们需要明确各自的工作内容。",
+                  "pinyin": "Wǒmen xūyào míngquè gèzì de gōngzuò nèiróng.",
+                  "meaning": "Kita perlu memperjelas tugas masing-masing."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "客户还在等待交付。",
+          "pinyin": "Kèhù hái zài děngdài jiāofù.",
+          "meaning": "Pelanggan masih menunggu penyerahan.",
+          "audio_text": "客户还在等待交付",
+          "response_input": {
+            "instruction": "Ajak pihak terkait menyepakati waktu dan pengaturan realistis.",
+            "placeholder": "我们先确定完成时间和工作安排。",
+            "hints": [
+              "我们先确定完成时间和工作安排。"
+            ],
+            "feedback_incorrect": "Klarifikasi fakta dan informasi dari departemen terkait. Sepakati penanggung jawab serta waktu yang realistis, lalu pantau pembaruan sampai masalah benar-benar ditangani.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们先确定完成时间和工作安排。",
+                "pinyin": "Wǒmen xiān quèdìng wánchéng shíjiān hé gōngzuò ānpái.",
+                "meaning": "Mari tetapkan waktu penyelesaian dan pengaturan kerja terlebih dahulu.",
+                "followup": {
+                  "hanzi": "如果时间有变化，请及时报告。",
+                  "pinyin": "Rúguǒ shíjiān yǒu biànhuà, qǐng jíshí bàogào.",
+                  "meaning": "Jika waktunya berubah, mohon segera laporkan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们需要其他部门的支持。",
+          "pinyin": "Wǒmen xūyào qítā bùmén de zhīchí.",
+          "meaning": "Kita membutuhkan dukungan departemen lain.",
+          "audio_text": "我们需要其他部门的支持",
+          "response_input": {
+            "instruction": "Minta dukungan yang diperlukan secara jelas.",
+            "placeholder": "请相关部门提供必要的支持。",
+            "hints": [
+              "请相关部门提供必要的支持。"
+            ],
+            "feedback_incorrect": "Klarifikasi fakta dan informasi dari departemen terkait. Sepakati penanggung jawab serta waktu yang realistis, lalu pantau pembaruan sampai masalah benar-benar ditangani.",
+            "accepted_answers": [
+              {
+                "hanzi": "请相关部门提供必要的支持。",
+                "pinyin": "Qǐng xiāngguān bùmén tígōng bìyào de zhīchí.",
+                "meaning": "Mohon departemen terkait memberikan dukungan yang diperlukan.",
+                "followup": {
+                  "hanzi": "我们会一起讨论解决方案。",
+                  "pinyin": "Wǒmen huì yìqǐ tǎolùn jiějué fāng'àn.",
+                  "meaning": "Kita akan bersama-sama membahas solusi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请更新处理结果。",
+          "pinyin": "Qǐng gēngxīn chǔlǐ jiéguǒ.",
+          "meaning": "Mohon perbarui hasil penanganannya.",
+          "audio_text": "请更新处理结果",
+          "response_input": {
+            "instruction": "Konfirmasi pemantauan dan umpan balik sampai hambatan tertangani.",
+            "placeholder": "有情况，请及时告诉我们。",
+            "hints": [
+              "有情况，请及时告诉我们。"
+            ],
+            "feedback_incorrect": "Klarifikasi fakta dan informasi dari departemen terkait. Sepakati penanggung jawab serta waktu yang realistis, lalu pantau pembaruan sampai masalah benar-benar ditangani.",
+            "accepted_answers": [
+              {
+                "hanzi": "有情况，请及时告诉我们。",
+                "pinyin": "Yǒu qíngkuàng, qǐng jíshí gàosu wǒmen.",
+                "meaning": "Jika ada perkembangan, mohon segera beri tahu kami.",
+                "followup": {
+                  "hanzi": "我会记录结果，并报告剩余的问题。",
+                  "pinyin": "Wǒ huì jìlù jiéguǒ, bìng bàogào shèngyú de wèntí.",
+                  "meaning": "Saya akan mencatat hasil dan melaporkan masalah yang masih tersisa."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_coordination_identify_blocker",
+        "p_coordination_assign_actions",
+        "p_coordination_track_resolution"
+      ],
+      "chunk_ids": [
+        "coordination_state_blocker",
+        "coordination_request_information",
+        "coordination_assign_owner",
+        "coordination_agree_deadline",
+        "coordination_confirm_support",
+        "coordination_track_feedback"
+      ],
+      "estimated_duration": 35,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Gunakan fakta yang telah dikonfirmasi dan jangan menyalahkan departemen sebelum penyebab diketahui. Penanggung jawab, batas waktu, dan dukungan harus disepakati oleh pihak yang berwenang. Dialog ini tidak menggantikan SOP, prosedur keselamatan, standar mutu, atau jalur eskalasi perusahaan. Jangan menjanjikan waktu penyelesaian tanpa data; laporkan risiko keselamatan atau mutu melalui jalur resmi."
     }
   ]
 }
