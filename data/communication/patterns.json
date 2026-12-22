@@ -5684,6 +5684,111 @@
       "prerequisites": [
         "p_improvement_assign_actions"
       ]
+    },
+    {
+      "id": "p_monitor_progress_status",
+      "title": "Melaporkan progres dan status pelaksanaan",
+      "function": "Menyampaikan progres aktual terhadap rencana, status pekerjaan, dan bukti pendukung secara ringkas.",
+      "formula": "目前……已经……，但是……尚未……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前，这项工作已经完成。",
+          "pinyin": "Mùqián, zhè xiàng gōngzuò yǐjīng wánchéng.",
+          "meaning": "Saat ini, pekerjaan ini sudah selesai."
+        },
+        {
+          "hanzi": "但是，另一项工作尚未完成。",
+          "pinyin": "Dànshì, lìng yí xiàng gōngzuò shàngwèi wánchéng.",
+          "meaning": "Namun, pekerjaan lainnya belum selesai."
+        }
+      ],
+      "common_mistakes": [
+        "Bedakan progres aktual dari rencana atau perkiraan.",
+        "Sertakan periode dan bukti; jangan hanya menyebut 'lancar'."
+      ],
+      "chunk_ids": [
+        "monitor_state_progress",
+        "monitor_report_evidence"
+      ],
+      "drill_ids": [
+        "d_monitor_status_1",
+        "d_monitor_evidence_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_improvement_assign_actions"
+      ]
+    },
+    {
+      "id": "p_monitor_handle_deviation",
+      "title": "Menjelaskan penyimpangan dan mengusulkan tindakan korektif",
+      "function": "Membandingkan hasil dengan target, menjelaskan penyimpangan yang terverifikasi, dan mengusulkan pemeriksaan penyebab serta tindakan korektif.",
+      "formula": "实际结果与目标有差异，需要……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "实际结果与目标有差异。",
+          "pinyin": "Shíjì jiéguǒ yǔ mùbiāo yǒu chāyì.",
+          "meaning": "Hasil aktual berbeda dari target."
+        },
+        {
+          "hanzi": "我们需要核实原因并采取纠正措施。",
+          "pinyin": "Wǒmen xūyào héshí yuányīn bìng cǎiqǔ jiūzhèng cuòshī.",
+          "meaning": "Kita perlu memverifikasi penyebab dan mengambil tindakan korektif."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyimpulkan penyebab sebelum diverifikasi.",
+        "Tindakan korektif harus sesuai kewenangan, risiko, dan prosedur."
+      ],
+      "chunk_ids": [
+        "monitor_identify_deviation",
+        "monitor_verify_cause"
+      ],
+      "drill_ids": [
+        "d_monitor_deviation_1",
+        "d_monitor_cause_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_separate_fact_inference"
+      ]
+    },
+    {
+      "id": "p_monitor_track_corrective_action",
+      "title": "Memantau tindak lanjut dan menilai efektivitas koreksi",
+      "function": "Mengonfirmasi pemilik tindakan dan tenggat, memperbarui pihak terkait, serta memeriksa apakah tindakan benar-benar mengurangi penyimpangan.",
+      "formula": "请……，并在……之后检查结果。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请负责人更新执行状态。",
+          "pinyin": "Qǐng fùzérén gēngxīn zhíxíng zhuàngtài.",
+          "meaning": "Mohon penanggung jawab memperbarui status pelaksanaan."
+        },
+        {
+          "hanzi": "完成以后，我们要检查结果是否有效。",
+          "pinyin": "Wánchéng yǐhòu, wǒmen yào jiǎnchá jiéguǒ shìfǒu yǒuxiào.",
+          "meaning": "Setelah selesai, kita perlu memeriksa apakah hasilnya efektif."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menutup tindakan hanya karena sudah dilaporkan selesai.",
+        "Periksa bukti pelaksanaan dan hasil setelah tindakan."
+      ],
+      "chunk_ids": [
+        "monitor_update_owner",
+        "monitor_review_effect"
+      ],
+      "drill_ids": [
+        "d_monitor_owner_1",
+        "d_monitor_effect_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_monitor_handle_deviation"
+      ]
     }
   ]
 }
