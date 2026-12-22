@@ -7257,6 +7257,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Angka dalam dialog adalah contoh latihan, bukan standar produktivitas. Dalam pekerjaan nyata, gunakan data aktual dan aturan perusahaan. Estimasi bukan jaminan; perhitungkan kompetensi personel, ketersediaan alat, waktu kerja, mutu, dan keselamatan. Jangan mengurangi pemeriksaan mutu atau prosedur keselamatan untuk mengejar target. Perubahan tenggat, prioritas, atau sumber daya harus dikonfirmasi oleh pihak yang berwenang."
+    },
+    {
+      "id": "c_coordinate_sudden_workplan_change",
+      "situation_id": "sudden_workplan_change",
+      "title": "Mengkoordinasikan perubahan rencana kerja yang mendadak",
+      "objective": "Mengklarifikasi ruang lingkup perubahan, menilai dampak, meminta konfirmasi urutan dan waktu kerja, memberi tahu departemen terkait, mencatat keputusan, serta memeriksa kondisi lapangan sebelum pelaksanaan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Atasan atau koordinator"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "刚才的工作计划有变化。",
+          "pinyin": "Gāngcái de gōngzuò jìhuà yǒu biànhuà.",
+          "meaning": "Rencana kerja tadi mengalami perubahan.",
+          "audio_text": "刚才的工作计划有变化",
+          "response_input": {
+            "instruction": "Klarifikasi bagian pekerjaan yang berubah sebelum bertindak.",
+            "placeholder": "我先确认一下，这次具体调整哪些工作？",
+            "hints": [
+              "我先确认一下，这次具体调整哪些工作？"
+            ],
+            "feedback_incorrect": "Klarifikasi perubahan sebelum bertindak, periksa dampak dan kondisi lapangan, lalu pastikan semua pihak memakai pengaturan yang telah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我先确认一下，这次具体调整哪些工作？",
+                "pinyin": "Wǒ xiān quèrèn yíxià, zhè cì jùtǐ tiáozhěng nǎxiē gōngzuò?",
+                "meaning": "Saya konfirmasi dahulu, pekerjaan apa saja yang disesuaikan kali ini?",
+                "followup": {
+                  "hanzi": "其他工作还按照原来的计划进行吗？",
+                  "pinyin": "Qítā gōngzuò hái ànzhào yuánlái de jìhuà jìnxíng ma?",
+                  "meaning": "Apakah pekerjaan lainnya tetap sesuai rencana semula?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "现在需要先处理客户的交付任务。",
+          "pinyin": "Xiànzài xūyào xiān chǔlǐ kèhù de jiāofù rènwu.",
+          "meaning": "Sekarang perlu menangani tugas penyerahan kepada pelanggan terlebih dahulu.",
+          "audio_text": "现在需要先处理客户的交付任务",
+          "response_input": {
+            "instruction": "Jelaskan kemungkinan dampak dan pemeriksaan yang diperlukan.",
+            "placeholder": "这项调整可能影响交付时间。",
+            "hints": [
+              "这项调整可能影响交付时间。"
+            ],
+            "feedback_incorrect": "Klarifikasi perubahan sebelum bertindak, periksa dampak dan kondisi lapangan, lalu pastikan semua pihak memakai pengaturan yang telah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "这项调整可能影响交付时间。",
+                "pinyin": "Zhè xiàng tiáozhěng kěnéng yǐngxiǎng jiāofù shíjiān.",
+                "meaning": "Penyesuaian ini mungkin memengaruhi waktu penyerahan.",
+                "followup": {
+                  "hanzi": "我们需要先检查设备和材料的情况。",
+                  "pinyin": "Wǒmen xūyào xiān jiǎnchá shèbèi hé cáiliào de qíngkuàng.",
+                  "meaning": "Kita perlu memeriksa kondisi peralatan dan material terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你觉得应该怎么安排？",
+          "pinyin": "Nǐ juéde yīnggāi zěnme ānpái?",
+          "meaning": "Menurutmu bagaimana sebaiknya pengaturannya?",
+          "audio_text": "你觉得应该怎么安排",
+          "response_input": {
+            "instruction": "Minta konfirmasi urutan kerja dan waktu penyelesaian yang baru.",
+            "placeholder": "请确认新的工作顺序和完成时间。",
+            "hints": [
+              "请确认新的工作顺序和完成时间。"
+            ],
+            "feedback_incorrect": "Klarifikasi perubahan sebelum bertindak, periksa dampak dan kondisi lapangan, lalu pastikan semua pihak memakai pengaturan yang telah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认新的工作顺序和完成时间。",
+                "pinyin": "Qǐng quèrèn xīn de gōngzuò shùnxù hé wánchéng shíjiān.",
+                "meaning": "Mohon konfirmasi urutan kerja dan waktu penyelesaian yang baru.",
+                "followup": {
+                  "hanzi": "我会按照确认后的安排执行。",
+                  "pinyin": "Wǒ huì ànzhào quèrèn hòu de ānpái zhíxíng.",
+                  "meaning": "Saya akan menjalankan pengaturan setelah dikonfirmasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，你负责通知其他部门。",
+          "pinyin": "Hǎo, nǐ fùzé tōngzhī qítā bùmén.",
+          "meaning": "Baik, kamu bertanggung jawab memberi tahu departemen lain.",
+          "audio_text": "好你负责通知其他部门",
+          "response_input": {
+            "instruction": "Jelaskan bagaimana menyampaikan perubahan kepada pihak terkait.",
+            "placeholder": "我会通知相关部门，并说明调整内容。",
+            "hints": [
+              "我会通知相关部门，并说明调整内容。"
+            ],
+            "feedback_incorrect": "Klarifikasi perubahan sebelum bertindak, periksa dampak dan kondisi lapangan, lalu pastikan semua pihak memakai pengaturan yang telah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我会通知相关部门，并说明调整内容。",
+                "pinyin": "Wǒ huì tōngzhī xiāngguān bùmén, bìng shuōmíng tiáozhěng nèiróng.",
+                "meaning": "Saya akan memberi tahu departemen terkait dan menjelaskan isi penyesuaian.",
+                "followup": {
+                  "hanzi": "请大家使用同一份工作安排。",
+                  "pinyin": "Qǐng dàjiā shǐyòng tóng yí fèn gōngzuò ānpái.",
+                  "meaning": "Mohon semua menggunakan pengaturan kerja yang sama."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请把新的安排记录下来。",
+          "pinyin": "Qǐng bǎ xīn de ānpái jìlù xiàlái.",
+          "meaning": "Mohon catat pengaturan yang baru.",
+          "audio_text": "请把新的安排记录下来",
+          "response_input": {
+            "instruction": "Konfirmasi pencatatan dan cara menangani perubahan berikutnya.",
+            "placeholder": "我会记录这次调整和后续安排。",
+            "hints": [
+              "我会记录这次调整和后续安排。"
+            ],
+            "feedback_incorrect": "Klarifikasi perubahan sebelum bertindak, periksa dampak dan kondisi lapangan, lalu pastikan semua pihak memakai pengaturan yang telah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "我会记录这次调整和后续安排。",
+                "pinyin": "Wǒ huì jìlù zhè cì tiáozhěng hé hòuxù ānpái.",
+                "meaning": "Saya akan mencatat penyesuaian ini dan pengaturan selanjutnya.",
+                "followup": {
+                  "hanzi": "如果情况再有变化，我会及时报告。",
+                  "pinyin": "Rúguǒ qíngkuàng zài yǒu biànhuà, wǒ huì jíshí bàogào.",
+                  "meaning": "Jika kondisi berubah lagi, saya akan segera melaporkannya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "明白。开始之前，请再确认现场情况。",
+          "pinyin": "Míngbai. Kāishǐ zhīqián, qǐng zài quèrèn xiànchǎng qíngkuàng.",
+          "meaning": "Baik. Sebelum mulai, mohon periksa kembali kondisi lapangan.",
+          "audio_text": "明白开始之前请再确认现场情况",
+          "response_input": {
+            "instruction": "Konfirmasi langkah awal dan eskalasi bila ada masalah keselamatan atau mutu.",
+            "placeholder": "收到，我会先核对现场情况，再按确认的安排继续工作。",
+            "hints": [
+              "收到，我会先核对现场情况，再按确认的安排继续工作。"
+            ],
+            "feedback_incorrect": "Klarifikasi perubahan sebelum bertindak, periksa dampak dan kondisi lapangan, lalu pastikan semua pihak memakai pengaturan yang telah dikonfirmasi.",
+            "accepted_answers": [
+              {
+                "hanzi": "收到，我会先核对现场情况，再按确认的安排继续工作。",
+                "pinyin": "Shōudào, wǒ huì xiān héduì xiànchǎng qíngkuàng, zài àn quèrèn de ānpái jìxù gōngzuò.",
+                "meaning": "Diterima. Saya akan memeriksa kondisi lapangan terlebih dahulu, lalu melanjutkan sesuai pengaturan yang dikonfirmasi.",
+                "followup": {
+                  "hanzi": "如有安全或质量问题，我会先报告负责人。",
+                  "pinyin": "Rú yǒu ānquán huò zhìliàng wèntí, wǒ huì xiān bàogào fùzérén.",
+                  "meaning": "Jika ada masalah keselamatan atau mutu, saya akan melapor kepada penanggung jawab."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_change_clarify_scope",
+        "p_change_assess_impact",
+        "p_change_confirm_execution"
+      ],
+      "chunk_ids": [
+        "change_clarify_update",
+        "change_compare_plan",
+        "change_assess_impact",
+        "change_confirm_priority",
+        "change_notify_team",
+        "change_record_followup"
+      ],
+      "estimated_duration": 35,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Perubahan instruksi harus dikonfirmasi kepada pihak berwenang sebelum dilaksanakan. Dialog ini tidak menggantikan SOP, izin kerja, penilaian risiko, atau prosedur keselamatan dan mutu perusahaan. Jangan memulai atau melanjutkan pekerjaan jika kondisi lapangan belum aman atau instruksi bertentangan dengan prosedur; laporkan kepada penanggung jawab sesuai jalur resmi. Pastikan versi rencana terbaru diterima pihak terdampak dan perubahan dicatat."
     }
   ]
 }
