@@ -5871,6 +5871,150 @@
       "difficulty": 8,
       "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
       "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
+    },
+    {
+      "id": "d_conflict_target_1",
+      "prompt_hanzi": "主管说今天必须完成任务，你先怎么回应？",
+      "prompt_pinyin": "Zhǔguǎn shuō jīntiān bìxū wánchéng rènwu, nǐ xiān zěnme huíyìng?",
+      "prompt_meaning": "Atasan mengatakan tugas harus selesai hari ini. Bagaimana kamu merespons?",
+      "expected_answers": [
+        {
+          "text": "我理解今天要完成任务。",
+          "normalized": "我理解今天要完成任务",
+          "note": "Akui target kerja tanpa langsung menyetujui instruksi yang belum jelas."
+        }
+      ],
+      "hint": "Akui target kerja tanpa langsung menyetujui instruksi yang belum jelas.",
+      "pattern_ids": [
+        "p_conflict_express_concern"
+      ],
+      "chunk_ids": [
+        "conflict_understand_target"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
+      "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
+    },
+    {
+      "id": "d_conflict_fact_1",
+      "prompt_hanzi": "检查结果目前是什么状态？",
+      "prompt_pinyin": "Jiǎnchá jiéguǒ mùqián shì shénme zhuàngtài?",
+      "prompt_meaning": "Bagaimana status hasil pemeriksaan saat ini?",
+      "expected_answers": [
+        {
+          "text": "目前检查结果还没有确认。",
+          "normalized": "目前检查结果还没有确认",
+          "note": "Nyatakan status yang belum terverifikasi."
+        }
+      ],
+      "hint": "Nyatakan status yang belum terverifikasi.",
+      "pattern_ids": [
+        "p_conflict_state_facts"
+      ],
+      "chunk_ids": [
+        "conflict_state_unverified"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
+      "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
+    },
+    {
+      "id": "d_conflict_concern_1",
+      "prompt_hanzi": "你为什么担心现在继续工作？",
+      "prompt_pinyin": "Nǐ wèishénme dānxīn xiànzài jìxù gōngzuò?",
+      "prompt_meaning": "Mengapa kamu khawatir jika pekerjaan dilanjutkan?",
+      "expected_answers": [
+        {
+          "text": "我担心现在继续工作可能有安全风险。",
+          "normalized": "我担心现在继续工作可能有安全风险",
+          "note": "Jelaskan risiko sebagai kekhawatiran yang perlu dinilai."
+        }
+      ],
+      "hint": "Jelaskan risiko sebagai kekhawatiran yang perlu dinilai.",
+      "pattern_ids": [
+        "p_conflict_express_concern"
+      ],
+      "chunk_ids": [
+        "conflict_express_concern"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
+      "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
+    },
+    {
+      "id": "d_conflict_option_1",
+      "prompt_hanzi": "你有什么建议？",
+      "prompt_pinyin": "Nǐ yǒu shénme jiànyì?",
+      "prompt_meaning": "Apa usulanmu?",
+      "expected_answers": [
+        {
+          "text": "我建议先安排已经确认安全的工作。",
+          "normalized": "我建议先安排已经确认安全的工作",
+          "note": "Usulkan pekerjaan alternatif yang sudah dinyatakan aman."
+        }
+      ],
+      "hint": "Usulkan pekerjaan alternatif yang sudah dinyatakan aman.",
+      "pattern_ids": [
+        "p_conflict_propose_escalation"
+      ],
+      "chunk_ids": [
+        "conflict_propose_safe_option"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
+      "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
+    },
+    {
+      "id": "d_conflict_authority_1",
+      "prompt_hanzi": "谁应该评估情况？",
+      "prompt_pinyin": "Shéi yīnggāi pínggū qíngkuàng?",
+      "prompt_meaning": "Siapa yang seharusnya menilai situasi?",
+      "expected_answers": [
+        {
+          "text": "请确认由哪位负责人评估，并按照现场程序处理。",
+          "normalized": "请确认由哪位负责人评估并按照现场程序处理",
+          "note": "Minta penanggung jawab dan ikuti prosedur resmi."
+        }
+      ],
+      "hint": "Minta penanggung jawab dan ikuti prosedur resmi.",
+      "pattern_ids": [
+        "p_conflict_propose_escalation"
+      ],
+      "chunk_ids": [
+        "conflict_request_authority"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
+      "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
+    },
+    {
+      "id": "d_conflict_record_1",
+      "prompt_hanzi": "讨论结束后，你要记录什么？",
+      "prompt_pinyin": "Tǎolùn jiéshù hòu, nǐ yào jìlù shénme?",
+      "prompt_meaning": "Setelah pembahasan selesai, apa yang perlu dicatat?",
+      "expected_answers": [
+        {
+          "text": "好的，我会记录决定、负责人和时间，再向您汇报。",
+          "normalized": "好的我会记录决定负责人和时间再向您汇报",
+          "note": "Catat keputusan, penanggung jawab, dan waktunya."
+        }
+      ],
+      "hint": "Catat keputusan, penanggung jawab, dan waktunya.",
+      "pattern_ids": [
+        "p_conflict_propose_escalation"
+      ],
+      "chunk_ids": [
+        "conflict_confirm_record"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
+      "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
     }
   ]
 }
