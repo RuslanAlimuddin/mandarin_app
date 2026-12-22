@@ -821,3 +821,28 @@ assert.ok(workplanChange.turns.every(turn => turn.pinyin && turn.response_input.
 const workplanChangeWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["计划","变化","现在","工作","已经","开始","任务","需要","调整","顺序","影响","时间","材料","设备","人员","客户","确认","要求","原来","安排","继续","暂停","检查","风险","质量","安全","负责人","通知","相关","部门","说明","原因","决定","记录","完成","以后","根据","信息","请","问","是否","可以","今天","明天","先","再","然后","如果","可能","按照","执行","收到","理解","具体","什么","哪些","部分","全部","剩余","日期","预计","负责","谁","何时","地点","交付","生产","现场","报告","更新","会议","讨论","建议","方案","结果","工作量","优先","联系","大家","一起","重新","分配","资源","尚未","处理","之前","之后","同时","明确","内容","主管","实施","避免","误解","错误","操作","程序","标准","必须","遵守","改变","立即","停止","恢复","实际","状态","项目","步骤","同意","正在","取消","增加","减少","机器","沟通","清楚","哪里","为什么","怎么","出现","延误","向","来","等","到","告诉","做","要","有","问题","及时"]) assert.ok(workplanChangeWords.some(word => word.id === term), 'starter_40 dictionary term missing: ' + term);
 console.log('PASS: starter_40 clarify changes, assess impact, coordinate stakeholders, and confirm updated workplan.');
+
+
+const crossDepartmentStage = stage('starter_41');
+assert.ok(crossDepartmentStage && crossDepartmentStage.prerequisites.includes('starter_40'));
+assert.equal(crossDepartmentStage.pattern_ids.length, 3);
+assert.equal(crossDepartmentStage.chunk_ids.length, 6);
+assert.equal(crossDepartmentStage.drill_ids.length, 6);
+assert.equal(crossDepartmentStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(crossDepartmentStage.completion_criteria.required_conversation_ids.includes('c_cross_department_blocker_coordination'));
+const crossDepartmentConversation = maps.conversations.get('c_cross_department_blocker_coordination');
+assert.equal(crossDepartmentConversation.turns.length, 6);
+assert.ok(crossDepartmentConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('材料还没有到现场')));
+assert.ok(crossDepartmentConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('设备检查的情况怎么样')));
+assert.ok(crossDepartmentConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('由谁负责')));
+assert.ok(crossDepartmentConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('确定完成时间')));
+assert.ok(crossDepartmentConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('提供必要的支持')));
+assert.ok(crossDepartmentConversation.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('有情况')));
+assert.ok(/jangan menyalahkan|jangan menjanjikan waktu|SOP/i.test(crossDepartmentConversation.safety_note));
+for (const id of crossDepartmentStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of crossDepartmentStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of crossDepartmentStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(crossDepartmentConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const crossDepartmentWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["部门","进度","问题","影响","材料","设备","人员","确认","负责","联系","安排","时间","报告","需要","帮助","提供","信息","等待","完成","工作","客户","交付","原因","解决","一起","讨论","决定","计划","会议","参加","回复","收到","更新","情况","目前","已经","还","没有","可以","是否","请","谁","先","再","然后","相关","同事","主管","支持","检查","记录","结果","及时","通知","延误","生产","质量","安全","现场","任务","优先","资源","部分","全部","剩余","请求","建议","说明","明确","今天","明天","之前","之后","根据","实际","如果","可能","我们","你们","他们","双方","意见","同意","处理","责任","项目","各自","现在","准备","开始","继续","暂停","停止","结束","具体","内容","方案","困难","正在","尚未","告诉","请问","能否","给","我","把","和","向","等","到","因为","所以","但是","那么","这","那","所有","由","合作","沟通","反馈","进行","尽快","马上","同时","以后","昨天","上午","下午","小时","天","先后","一些","或","与","及","并","也","都","会","能","要","应该","必须","希望","谢谢","明白","知道","理解","哪","项","其他"]) assert.ok(crossDepartmentWords.some(word => word.id === term), 'starter_41 dictionary term missing: ' + term);
+console.log('PASS: starter_41 cross-department blocker coordination, ownership, deadlines, and feedback.');
