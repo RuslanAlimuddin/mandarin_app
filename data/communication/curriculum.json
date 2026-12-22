@@ -1680,6 +1680,46 @@
           "c_reconcile_department_reports"
         ]
       }
+    },
+    {
+      "stage_id": "starter_43",
+      "title": "Menganalisis tren operasional dan menjelaskan kesimpulan berbasis bukti",
+      "objective": "Membandingkan tren operasional antarperiode, memisahkan fakta tercatat dari interpretasi, menguji dugaan penyebab dengan bukti, menjelaskan dampak terhadap target atau proses, dan menyampaikan rekomendasi beserta batas kepastiannya.",
+      "order": 43,
+      "chunk_ids": [
+        "trend_state_change",
+        "trend_compare_period",
+        "trend_separate_fact_opinion",
+        "trend_explain_uncertain_cause",
+        "trend_assess_operational_impact",
+        "trend_present_recommendation"
+      ],
+      "pattern_ids": [
+        "p_trend_compare_evidence",
+        "p_trend_separate_fact_inference",
+        "p_trend_recommend_with_limits"
+      ],
+      "drill_ids": [
+        "d_trend_change_1",
+        "d_trend_compare_1",
+        "d_trend_fact_1",
+        "d_trend_cause_1",
+        "d_trend_impact_1",
+        "d_trend_recommend_1"
+      ],
+      "conversation_ids": [
+        "c_present_operational_trend_analysis"
+      ],
+      "prerequisites": [
+        "starter_42"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_present_operational_trend_analysis"
+        ]
+      }
     }
   ]
 }
