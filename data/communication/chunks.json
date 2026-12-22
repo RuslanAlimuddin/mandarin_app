@@ -4766,6 +4766,126 @@
         "komunikasi",
         "koordinasi"
       ]
+    },
+    {
+      "id": "conflict_understand_target",
+      "situation_id": "professional_workplace_disagreement",
+      "function": "mengakui target kerja sebelum mengajukan klarifikasi",
+      "hanzi": "我理解今天要完成任务。",
+      "pinyin": "Wǒ lǐjiě jīntiān yào wánchéng rènwu.",
+      "meaning": "Saya memahami bahwa tugas harus diselesaikan hari ini.",
+      "context": "Mengawali perbedaan pendapat dengan menunjukkan bahwa tujuan kerja dipahami.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_conflict_express_concern"
+      ],
+      "audio_text": "我理解今天要完成任务",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "konflik kerja"
+      ]
+    },
+    {
+      "id": "conflict_state_unverified",
+      "situation_id": "professional_workplace_disagreement",
+      "function": "menyatakan hasil pemeriksaan belum dikonfirmasi",
+      "hanzi": "目前检查结果还没有确认。",
+      "pinyin": "Mùqián jiǎnchá jiéguǒ hái méiyǒu quèrèn.",
+      "meaning": "Saat ini hasil pemeriksaan belum dikonfirmasi.",
+      "context": "Membedakan status yang diketahui dari asumsi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_conflict_state_facts"
+      ],
+      "audio_text": "目前检查结果还没有确认",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "konflik kerja"
+      ]
+    },
+    {
+      "id": "conflict_express_concern",
+      "situation_id": "professional_workplace_disagreement",
+      "function": "menyampaikan kekhawatiran atas risiko yang belum dinilai",
+      "hanzi": "我担心现在继续工作可能有安全风险。",
+      "pinyin": "Wǒ dānxīn xiànzài jìxù gōngzuò kěnéng yǒu ānquán fēngxiǎn.",
+      "meaning": "Saya khawatir melanjutkan pekerjaan sekarang mungkin memiliki risiko keselamatan.",
+      "context": "Mengutarakan keberatan dengan fokus pada risiko, bukan menyerang orang.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_conflict_express_concern"
+      ],
+      "audio_text": "我担心现在继续工作可能有安全风险",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "konflik kerja"
+      ]
+    },
+    {
+      "id": "conflict_propose_safe_option",
+      "situation_id": "professional_workplace_disagreement",
+      "function": "mengusulkan alternatif yang sudah dipastikan aman",
+      "hanzi": "我建议先安排已经确认安全的工作。",
+      "pinyin": "Wǒ jiànyì xiān ānpái yǐjīng quèrèn ānquán de gōngzuò.",
+      "meaning": "Saya menyarankan pekerjaan yang sudah dipastikan aman diatur terlebih dahulu.",
+      "context": "Menawarkan langkah alternatif tanpa mengambil alih kewenangan penilaian.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_conflict_propose_escalation"
+      ],
+      "audio_text": "我建议先安排已经确认安全的工作",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "konflik kerja"
+      ]
+    },
+    {
+      "id": "conflict_request_authority",
+      "situation_id": "professional_workplace_disagreement",
+      "function": "memastikan penanggung jawab dan prosedur penilaian",
+      "hanzi": "请确认由哪位负责人评估，并按照现场程序处理。",
+      "pinyin": "Qǐng quèrèn yóu nǎ wèi fùzérén pínggū, bìng ànzhào xiànchǎng chéngxù chǔlǐ.",
+      "meaning": "Mohon pastikan siapa penanggung jawab yang menilai, lalu tangani sesuai prosedur di lokasi.",
+      "context": "Meminta kejelasan otoritas dan mengikuti prosedur resmi lokasi kerja.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_conflict_propose_escalation"
+      ],
+      "audio_text": "请确认由哪位负责人评估并按照现场程序处理",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "konflik kerja"
+      ]
+    },
+    {
+      "id": "conflict_confirm_record",
+      "situation_id": "professional_workplace_disagreement",
+      "function": "mencatat keputusan, penanggung jawab, dan tindak lanjut",
+      "hanzi": "好的，我会记录决定、负责人和时间，再向您汇报。",
+      "pinyin": "Hǎo de, wǒ huì jìlù juédìng, fùzérén hé shíjiān, zài xiàng nín huìbào.",
+      "meaning": "Baik, saya akan mencatat keputusan, penanggung jawab, dan waktunya, lalu melaporkannya kepada Anda.",
+      "context": "Menutup pembahasan dengan tindak lanjut yang dapat ditelusuri.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_conflict_propose_escalation"
+      ],
+      "audio_text": "好的我会记录决定负责人和时间再向您汇报",
+      "level_estimate": 8,
+      "tags": [
+        "komunikasi",
+        "konflik kerja"
+      ]
     }
   ]
 }
