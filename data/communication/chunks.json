@@ -5505,6 +5505,126 @@
         "analisis tren",
         "laporan operasional"
       ]
+    },
+    {
+      "id": "improvement_state_baseline",
+      "situation_id": "operational_improvement_planning",
+      "function": "Menyatakan kondisi awal yang menjadi dasar target perbaikan.",
+      "hanzi": "目前的基准是每班完成十项检查。",
+      "pinyin": "Mùqián de jīzhǔn shì měi bān wánchéng shí xiàng jiǎnchá.",
+      "meaning": "Kondisi awal saat ini adalah menyelesaikan sepuluh pemeriksaan per shift.",
+      "context": "Menyusun rencana perbaikan dari analisis operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_improvement_define_target"
+      ],
+      "audio_text": "目前的基准是每班完成十项检查",
+      "level_estimate": 9,
+      "tags": [
+        "rencana perbaikan",
+        "kondisi awal"
+      ]
+    },
+    {
+      "id": "improvement_set_target",
+      "situation_id": "operational_improvement_planning",
+      "function": "Menetapkan target perbaikan beserta batas waktunya.",
+      "hanzi": "我们的目标是在月底前减少延误。",
+      "pinyin": "Wǒmen de mùbiāo shì zài yuèdǐ qián jiǎnshǎo yánwù.",
+      "meaning": "Target kita adalah mengurangi keterlambatan sebelum akhir bulan.",
+      "context": "Menyusun rencana perbaikan dari analisis operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_improvement_define_target"
+      ],
+      "audio_text": "我们的目标是在月底前减少延误",
+      "level_estimate": 9,
+      "tags": [
+        "target",
+        "indikator"
+      ]
+    },
+    {
+      "id": "improvement_prioritize_action",
+      "situation_id": "operational_improvement_planning",
+      "function": "Menentukan urutan tindakan berdasarkan prioritas.",
+      "hanzi": "我们应该先处理最重要的问题。",
+      "pinyin": "Wǒmen yīnggāi xiān chǔlǐ zuì zhòngyào de wèntí.",
+      "meaning": "Kita sebaiknya menangani masalah yang paling penting terlebih dahulu.",
+      "context": "Menyusun rencana perbaikan dari analisis operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_improvement_assign_actions"
+      ],
+      "audio_text": "我们应该先处理最重要的问题",
+      "level_estimate": 9,
+      "tags": [
+        "prioritas",
+        "tindakan"
+      ]
+    },
+    {
+      "id": "improvement_confirm_owner",
+      "situation_id": "operational_improvement_planning",
+      "function": "Mengonfirmasi penanggung jawab dan tenggat tindakan.",
+      "hanzi": "请确认负责人和完成期限。",
+      "pinyin": "Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+      "meaning": "Mohon konfirmasi penanggung jawab dan tenggat penyelesaian.",
+      "context": "Menyusun rencana perbaikan dari analisis operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_improvement_assign_actions"
+      ],
+      "audio_text": "请确认负责人和完成期限",
+      "level_estimate": 9,
+      "tags": [
+        "penanggung jawab",
+        "tenggat"
+      ]
+    },
+    {
+      "id": "improvement_check_resources",
+      "situation_id": "operational_improvement_planning",
+      "function": "Memastikan kebutuhan sumber daya dan risiko sebelum pelaksanaan.",
+      "hanzi": "实施以前，我们需要确认资源和风险。",
+      "pinyin": "Shíshī yǐqián, wǒmen xūyào quèrèn zīyuán hé fēngxiǎn.",
+      "meaning": "Sebelum pelaksanaan, kita perlu memastikan sumber daya dan risiko.",
+      "context": "Menyusun rencana perbaikan dari analisis operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_improvement_review_risk"
+      ],
+      "audio_text": "实施以前我们需要确认资源和风险",
+      "level_estimate": 9,
+      "tags": [
+        "sumber daya",
+        "risiko"
+      ]
+    },
+    {
+      "id": "improvement_review_result",
+      "situation_id": "operational_improvement_planning",
+      "function": "Mengevaluasi efektivitas tindakan berdasarkan hasil.",
+      "hanzi": "完成以后，我们要根据结果评估效果。",
+      "pinyin": "Wánchéng yǐhòu, wǒmen yào gēnjù jiéguǒ pínggū xiàoguǒ.",
+      "meaning": "Setelah selesai, kita perlu menilai efektivitas berdasarkan hasil.",
+      "context": "Menyusun rencana perbaikan dari analisis operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_improvement_review_risk"
+      ],
+      "audio_text": "完成以后我们要根据结果评估效果",
+      "level_estimate": 9,
+      "tags": [
+        "evaluasi",
+        "hasil"
+      ]
     }
   ]
 }
