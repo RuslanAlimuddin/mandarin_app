@@ -869,3 +869,23 @@ assert.ok(dataReconciliation.turns.every(turn => turn.pinyin && turn.response_in
 const dataReconciliationWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["部门","报告","数据","不","一致","数字","什么","不同","请","确认","来源","日期","统计","口径","提供","原始","记录","单位","是否","负责","核实","期间","准确","仓库","生产","可能","还","没有","暂时","采用","更正","发送","版本","应该","先","检查","比较","要","如果","怎么办","以后","怎样","更新","内容","会","说明","目前","我们","不要","需要"]) assert.ok(dataReconciliationWords.some(word => word.id === term), 'starter_42 dictionary term missing: ' + term);
 console.log('PASS: starter_42 reconcile department reports using source, period, unit, verification, and approved revisions.');
+
+const operationalTrendStage = stage('starter_43');
+assert.ok(operationalTrendStage && operationalTrendStage.prerequisites.includes('starter_42'));
+assert.equal(operationalTrendStage.pattern_ids.length, 3);
+assert.equal(operationalTrendStage.chunk_ids.length, 6);
+assert.equal(operationalTrendStage.drill_ids.length, 6);
+assert.equal(operationalTrendStage.completion_criteria.minimum_drills_completed, 6);
+const operationalTrend = maps.conversations.get('c_present_operational_trend_analysis');
+assert.equal(operationalTrend.turns.length, 6);
+assert.ok(operationalTrend.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('上个月') && x.hanzi.includes('产量')));
+assert.ok(operationalTrend.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('原因还需要进一步检查')));
+assert.ok(operationalTrend.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('不能确定最终原因')));
+assert.ok(/sebab-akibat|bukti belum cukup|keputusan manajemen/i.test(operationalTrend.safety_note));
+for (const id of operationalTrendStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of operationalTrendStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of operationalTrendStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(operationalTrend.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const operationalTrendWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["趋势","变化","增加","减少","原因","影响","结果","比较","数据","报告","分析","说明","事实","解释","结论","建议","证据","支持","可能","因为","所以","与","比","上升","下降","稳定","明显","主要","期间","同期","上个月","确认","需要","进一步","检查","来源","记录","不同","相同","单位","数量","生产","质量","成本","效率","部门","管理","会议","请","根据","目前","发现","但是","还","确定","预计","实际","目标","差异","比例","平均","整体","部分","问题","措施","改善","计划","负责","时间","风险","合理","是否","如果","请问","为什么","如何","告诉","大家","我们","可以","先","再","提供","综合","评价","达到","未","完成","超出","低于","高于","保持","持续","显示","表明","证明","推测","判断","详细","简要","重点","对比"]) assert.ok(operationalTrendWords.some(word => word.id === term), 'starter_43 dictionary term missing: ' + term);
+console.log('PASS: starter_43 operational trend analysis separates evidence, inference, impact, and recommendations.');
