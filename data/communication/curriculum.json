@@ -1840,6 +1840,46 @@
           "c_escalate_failed_corrective_action"
         ]
       }
+    },
+    {
+      "stage_id": "starter_47",
+      "title": "Menyusun laporan penutupan dan mencegah masalah berulang",
+      "order": 47,
+      "objective": "Menyusun laporan akhir yang merangkum masalah, tindakan yang disetujui dan dilaksanakan, bukti hasil, kriteria penerimaan, risiko atau pekerjaan yang masih terbuka, serta keputusan penutupan. Mengubah pelajaran yang telah diverifikasi menjadi perbaikan prosedur, pelatihan, dan pemantauan pencegahan; kasus tidak boleh ditutup jika kriteria wajib belum terpenuhi.",
+      "chunk_ids": [
+        "closure_summarize_case",
+        "closure_report_verified_result",
+        "closure_check_acceptance",
+        "closure_disclose_open_risk",
+        "closure_capture_lessons",
+        "closure_assign_prevention"
+      ],
+      "pattern_ids": [
+        "p_closure_report_evidence",
+        "p_closure_confirm_acceptance",
+        "p_closure_apply_lessons"
+      ],
+      "drill_ids": [
+        "d_closure_summary_1",
+        "d_closure_evidence_1",
+        "d_closure_acceptance_1",
+        "d_closure_open_items_1",
+        "d_closure_lessons_1",
+        "d_closure_prevention_1"
+      ],
+      "conversation_ids": [
+        "c_close_case_prevent_recurrence"
+      ],
+      "prerequisites": [
+        "starter_46"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_close_case_prevent_recurrence"
+        ]
+      }
     }
   ]
 }
