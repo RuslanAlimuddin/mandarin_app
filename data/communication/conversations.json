@@ -8841,6 +8841,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Penutupan administratif tidak boleh menggantikan verifikasi teknis. Tutup kasus hanya setelah kriteria penerimaan yang disetujui terpenuhi dan bukti tersedia. Catat semua pekerjaan yang belum selesai, risiko tersisa, pemilik, tenggat, serta jalur eskalasi; jangan menyembunyikan item terbuka. Pelajaran harus berasal dari fakta yang diverifikasi, bukan dugaan. Perubahan SOP, instruksi kerja, izin, atau materi pelatihan harus ditinjau dan disetujui sesuai kewenangan. Pastikan pelatihan, komunikasi perubahan, dan pemeriksaan efektivitas pencegahan memiliki penanggung jawab serta jadwal. Risiko keselamatan atau kualitas kritis tetap mengikuti prosedur pengendalian dan pelaporan resmi."
+    },
+    {
+      "id": "c_present_briefing_defend_recommendation",
+      "situation_id": "executive_briefing_and_challenge",
+      "title": "Memaparkan rekomendasi dan menjawab pertanyaan kritis",
+      "objective": "Menyampaikan ringkasan sesuai kebutuhan manajemen, mendukung kesimpulan dengan bukti, membedakan fakta dan penyebab yang belum terverifikasi, menanggapi ketidaksetujuan, menyesuaikan tingkat detail, serta meminta keputusan yang berwenang.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Direktur atau mitra bisnis"
+        },
+        {
+          "id": "B",
+          "label": "Pemapar proyek"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "管理层最关心这个项目的什么？",
+          "pinyin": "Guǎnlǐcéng zuì guānxīn zhège xiàngmù de shénme?",
+          "meaning": "Apa yang paling diperhatikan manajemen dari proyek ini?",
+          "audio_text": "管理层最关心这个项目的什么",
+          "response_input": {
+            "instruction": "Jawab sebagai pemapar profesional. Sesuaikan detail dengan pertanyaan, gunakan bukti, akui hal yang belum terverifikasi, dan jangan menganggap rekomendasi sebagai keputusan.",
+            "placeholder": "针对管理层的需要，我先说明结论和主要风险。",
+            "hints": [
+              "针对管理层的需要，我先说明结论和主要风险。"
+            ],
+            "feedback_incorrect": "Jangan mengarang data atau menyatakan dugaan sebagai fakta. Jawab pertanyaan yang diajukan, jelaskan batas informasi, dan minta keputusan dari pihak berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "针对管理层的需要，我先说明结论和主要风险。",
+                "pinyin": "Zhēnduì guǎnlǐcéng de xūyào, wǒ xiān shuōmíng jiélùn hé zhǔyào fēngxiǎn.",
+                "meaning": "Sesuai kebutuhan manajemen, saya jelaskan kesimpulan dan risiko utama。",
+                "followup": {
+                  "hanzi": "您能先简要说明主要数据吗？",
+                  "pinyin": "Nín néng xiān jiǎnyào shuōmíng zhǔyào shùjù ma?",
+                  "meaning": "Bisakah Anda menjelaskan data utama secara singkat terlebih dahulu?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "目前有什么证据支持你的结论？",
+          "pinyin": "Mùqián yǒu shénme zhèngjù zhīchí nǐ de jiélùn?",
+          "meaning": "Bukti apa yang mendukung kesimpulan Anda saat ini?",
+          "audio_text": "目前有什么证据支持你的结论",
+          "response_input": {
+            "instruction": "Jawab sebagai pemapar profesional. Sesuaikan detail dengan pertanyaan, gunakan bukti, akui hal yang belum terverifikasi, dan jangan menganggap rekomendasi sebagai keputusan.",
+            "placeholder": "根据目前的数据，我们可以确认成本有所增加。",
+            "hints": [
+              "根据目前的数据，我们可以确认成本有所增加。"
+            ],
+            "feedback_incorrect": "Jangan mengarang data atau menyatakan dugaan sebagai fakta. Jawab pertanyaan yang diajukan, jelaskan batas informasi, dan minta keputusan dari pihak berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "根据目前的数据，我们可以确认成本有所增加。",
+                "pinyin": "Gēnjù mùqián de shùjù, wǒmen kěyǐ quèrèn chéngběn yǒusuǒ zēngjiā.",
+                "meaning": "Berdasarkan data saat ini, kita dapat memastikan biaya meningkat。",
+                "followup": {
+                  "hanzi": "这个变化的主要原因已经确定了吗？",
+                  "pinyin": "Zhège biànhuà de zhǔyào yuányīn yǐjīng quèdìng le ma?",
+                  "meaning": "Apakah penyebab utama perubahan ini sudah dipastikan?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果原因还不清楚，你为什么提出这个建议？",
+          "pinyin": "Rúguǒ yuányīn hái bù qīngchu, nǐ wèishénme tíchū zhège jiànyì?",
+          "meaning": "Jika penyebab belum jelas, mengapa Anda mengajukan rekomendasi ini?",
+          "audio_text": "如果原因还不清楚你为什么提出这个建议",
+          "response_input": {
+            "instruction": "Jawab sebagai pemapar profesional. Sesuaikan detail dengan pertanyaan, gunakan bukti, akui hal yang belum terverifikasi, dan jangan menganggap rekomendasi sebagai keputusan.",
+            "placeholder": "但是，增加的主要原因还需要进一步核实。",
+            "hints": [
+              "但是，增加的主要原因还需要进一步核实。"
+            ],
+            "feedback_incorrect": "Jangan mengarang data atau menyatakan dugaan sebagai fakta. Jawab pertanyaan yang diajukan, jelaskan batas informasi, dan minta keputusan dari pihak berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "但是，增加的主要原因还需要进一步核实。",
+                "pinyin": "Dànshì, zēngjiā de zhǔyào yuányīn hái xūyào jìnyíbù héshí.",
+                "meaning": "Namun, penyebab utama kenaikan masih perlu diverifikasi lebih lanjut。",
+                "followup": {
+                  "hanzi": "那么，你的建议有哪些依据和限制？",
+                  "pinyin": "Nàme, nǐ de jiànyì yǒu nǎxiē yījù hé xiànzhì?",
+                  "meaning": "Lalu, apa dasar dan keterbatasan rekomendasi Anda?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我不同意你的结论，你怎么回应？",
+          "pinyin": "Wǒ bù tóngyì nǐ de jiélùn, nǐ zěnme huíyìng?",
+          "meaning": "Saya tidak setuju dengan kesimpulan Anda; bagaimana Anda menanggapi?",
+          "audio_text": "我不同意你的结论你怎么回应",
+          "response_input": {
+            "instruction": "Jawab sebagai pemapar profesional. Sesuaikan detail dengan pertanyaan, gunakan bukti, akui hal yang belum terverifikasi, dan jangan menganggap rekomendasi sebagai keputusan.",
+            "placeholder": "您提出的问题很重要。我会说明目前的依据和限制。",
+            "hints": [
+              "您提出的问题很重要。我会说明目前的依据和限制。"
+            ],
+            "feedback_incorrect": "Jangan mengarang data atau menyatakan dugaan sebagai fakta. Jawab pertanyaan yang diajukan, jelaskan batas informasi, dan minta keputusan dari pihak berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "您提出的问题很重要。我会说明目前的依据和限制。",
+                "pinyin": "Nín tíchū de wèntí hěn zhòngyào. Wǒ huì shuōmíng mùqián de yījù hé xiànzhì.",
+                "meaning": "Pertanyaan Anda penting. Saya akan menjelaskan dasar dan keterbatasan saat ini。",
+                "followup": {
+                  "hanzi": "你可以提供更详细的数据吗？",
+                  "pinyin": "Nǐ kěyǐ tígōng gèng xiángxì de shùjù ma?",
+                  "meaning": "Bisakah Anda memberikan data yang lebih terperinci?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可以。你还需要补充哪些信息？",
+          "pinyin": "Kěyǐ. Nǐ hái xūyào bǔchōng nǎxiē xìnxī?",
+          "meaning": "Bisa. Informasi apa lagi yang perlu Anda tambahkan?",
+          "audio_text": "可以你还需要补充哪些信息",
+          "response_input": {
+            "instruction": "Jawab sebagai pemapar profesional. Sesuaikan detail dengan pertanyaan, gunakan bukti, akui hal yang belum terverifikasi, dan jangan menganggap rekomendasi sebagai keputusan.",
+            "placeholder": "如果需要，我可以再补充具体数据。",
+            "hints": [
+              "如果需要，我可以再补充具体数据。"
+            ],
+            "feedback_incorrect": "Jangan mengarang data atau menyatakan dugaan sebagai fakta. Jawab pertanyaan yang diajukan, jelaskan batas informasi, dan minta keputusan dari pihak berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "如果需要，我可以再补充具体数据。",
+                "pinyin": "Rúguǒ xūyào, wǒ kěyǐ zài bǔchōng jùtǐ shùjù.",
+                "meaning": "Jika diperlukan, saya dapat menambahkan data terperinci。",
+                "followup": {
+                  "hanzi": "请说明两个方案的差别和风险。",
+                  "pinyin": "Qǐng shuōmíng liǎng ge fāng'àn de chābié hé fēngxiǎn.",
+                  "meaning": "Mohon jelaskan perbedaan dan risiko kedua opsi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你建议下一步怎么做？需要我们决定什么？",
+          "pinyin": "Nǐ jiànyì xià yí bù zěnme zuò? Xūyào wǒmen juédìng shénme?",
+          "meaning": "Apa saran langkah berikutnya? Apa yang perlu kami putuskan?",
+          "audio_text": "你建议下一步怎么做需要我们决定什么",
+          "response_input": {
+            "instruction": "Jawab sebagai pemapar profesional. Sesuaikan detail dengan pertanyaan, gunakan bukti, akui hal yang belum terverifikasi, dan jangan menganggap rekomendasi sebagai keputusan.",
+            "placeholder": "我建议先比较两个方案，再请管理层决定。",
+            "hints": [
+              "我建议先比较两个方案，再请管理层决定。"
+            ],
+            "feedback_incorrect": "Jangan mengarang data atau menyatakan dugaan sebagai fakta. Jawab pertanyaan yang diajukan, jelaskan batas informasi, dan minta keputusan dari pihak berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先比较两个方案，再请管理层决定。",
+                "pinyin": "Wǒ jiànyì xiān bǐjiào liǎng ge fāng'àn, zài qǐng guǎnlǐcéng juédìng.",
+                "meaning": "Saya menyarankan membandingkan dua opsi dahulu, lalu meminta manajemen memutuskan。",
+                "followup": {
+                  "hanzi": "请把比较结果和需要批准的事项写进报告。",
+                  "pinyin": "Qǐng bǎ bǐjiào jiéguǒ hé xūyào pīzhǔn de shìxiàng xiě jìn bàogào.",
+                  "meaning": "Mohon masukkan hasil perbandingan dan hal yang perlu disetujui ke dalam laporan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_briefing_tailor_audience",
+        "p_briefing_evidence_caveat",
+        "p_briefing_handle_challenge"
+      ],
+      "chunk_ids": [
+        "briefing_frame_audience",
+        "briefing_present_key_evidence",
+        "briefing_state_assumptions",
+        "briefing_answer_challenge",
+        "briefing_adapt_detail",
+        "briefing_request_decision"
+      ],
+      "estimated_duration": 60,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Angka dan contoh dalam latihan tidak boleh dianggap sebagai data proyek nyata. Gunakan data yang sumber, periode, satuan, dan definisinya dapat diperiksa. Bedakan fakta, interpretasi, asumsi, estimasi, dan rekomendasi; jangan menyatakan hubungan sebab-akibat tanpa verifikasi. Sesuaikan rincian dengan audiens tanpa mengubah makna atau menyembunyikan risiko. Jangan membagikan informasi rahasia kepada pihak yang tidak berwenang. Rekomendasi bukan keputusan: anggaran, jadwal, sumber daya, kontrak, dan perubahan operasional hanya boleh dijanjikan atau disetujui oleh pemegang kewenangan. Jika bukti belum cukup, katakan secara jelas dan jelaskan langkah verifikasi berikutnya."
     }
   ]
 }
