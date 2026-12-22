@@ -6879,6 +6879,150 @@
       "difficulty": 9,
       "feedback_correct": "Benar. Efektivitas harus dievaluasi berdasarkan hasil.",
       "feedback_incorrect": "Bandingkan hasil terukur dengan kondisi awal dan target."
+    },
+    {
+      "id": "d_monitor_status_1",
+      "prompt_hanzi": "目前，这项工作的状态怎么样？",
+      "prompt_pinyin": "Mùqián, zhè xiàng gōngzuò de zhuàngtài zěnmeyàng?",
+      "prompt_meaning": "Bagaimana status pekerjaan ini saat ini?",
+      "expected_answers": [
+        {
+          "text": "目前，这项工作已经完成。",
+          "normalized": "目前这项工作已经完成",
+          "note": "Sampaikan status aktual secara langsung."
+        }
+      ],
+      "hint": "Gunakan status pekerjaan yang benar-benar terverifikasi.",
+      "pattern_ids": [
+        "p_monitor_progress_status"
+      ],
+      "chunk_ids": [
+        "monitor_state_progress"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Benar. Status disampaikan secara jelas.",
+      "feedback_incorrect": "Nyatakan status aktual, bukan perkiraan."
+    },
+    {
+      "id": "d_monitor_evidence_1",
+      "prompt_hanzi": "我们怎样确认工作已经执行？",
+      "prompt_pinyin": "Wǒmen zěnyàng quèrèn gōngzuò yǐjīng zhíxíng?",
+      "prompt_meaning": "Bagaimana memastikan pekerjaan benar-benar telah dilaksanakan?",
+      "expected_answers": [
+        {
+          "text": "请提供执行记录和相关数据。",
+          "normalized": "请提供执行记录和相关数据",
+          "note": "Periksa catatan pelaksanaan dan data pendukung."
+        }
+      ],
+      "hint": "Mintalah bukti yang dapat diperiksa.",
+      "pattern_ids": [
+        "p_monitor_progress_status"
+      ],
+      "chunk_ids": [
+        "monitor_report_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Klaim progres harus didukung bukti.",
+      "feedback_incorrect": "Minta catatan pelaksanaan dan data terkait."
+    },
+    {
+      "id": "d_monitor_deviation_1",
+      "prompt_hanzi": "实际结果与目标一样吗？",
+      "prompt_pinyin": "Shíjì jiéguǒ yǔ mùbiāo yíyàng ma?",
+      "prompt_meaning": "Apakah hasil aktual sama dengan target?",
+      "expected_answers": [
+        {
+          "text": "实际结果与目标有差异。",
+          "normalized": "实际结果与目标有差异",
+          "note": "Nyatakan perbedaan tanpa langsung mengarang penyebab."
+        }
+      ],
+      "hint": "Jelaskan apakah hasil aktual berbeda dari target.",
+      "pattern_ids": [
+        "p_monitor_handle_deviation"
+      ],
+      "chunk_ids": [
+        "monitor_identify_deviation"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Benar. Penyimpangan diidentifikasi secara terpisah dari penyebabnya.",
+      "feedback_incorrect": "Bandingkan hasil aktual dengan target."
+    },
+    {
+      "id": "d_monitor_cause_1",
+      "prompt_hanzi": "发现偏差以后，下一步应该做什么？",
+      "prompt_pinyin": "Fāxiàn piānchā yǐhòu, xià yí bù yīnggāi zuò shénme?",
+      "prompt_meaning": "Setelah menemukan penyimpangan, apa langkah berikutnya?",
+      "expected_answers": [
+        {
+          "text": "我们需要核实原因并采取纠正措施。",
+          "normalized": "我们需要核实原因并采取纠正措施",
+          "note": "Verifikasi penyebab sebelum tindakan korektif."
+        }
+      ],
+      "hint": "Jangan menyimpulkan penyebab tanpa pemeriksaan.",
+      "pattern_ids": [
+        "p_monitor_handle_deviation"
+      ],
+      "chunk_ids": [
+        "monitor_verify_cause"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Verifikasi mendahului koreksi.",
+      "feedback_incorrect": "Verifikasi penyebab dan tentukan tindakan korektif sesuai kewenangan."
+    },
+    {
+      "id": "d_monitor_owner_1",
+      "prompt_hanzi": "谁需要更新执行情况？",
+      "prompt_pinyin": "Shéi xūyào gēngxīn zhíxíng qíngkuàng?",
+      "prompt_meaning": "Siapa yang perlu memperbarui kondisi pelaksanaan?",
+      "expected_answers": [
+        {
+          "text": "请负责人更新执行状态。",
+          "normalized": "请负责人更新执行状态",
+          "note": "Penanggung jawab memperbarui status tindakan."
+        }
+      ],
+      "hint": "Minta pembaruan dari penanggung jawab yang telah disepakati.",
+      "pattern_ids": [
+        "p_monitor_track_corrective_action"
+      ],
+      "chunk_ids": [
+        "monitor_update_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Benar. Status perlu diperbarui oleh penanggung jawab.",
+      "feedback_incorrect": "Minta penanggung jawab memperbarui status pelaksanaan."
+    },
+    {
+      "id": "d_monitor_effect_1",
+      "prompt_hanzi": "怎样确认纠正措施有效？",
+      "prompt_pinyin": "Zěnyàng quèrèn jiūzhèng cuòshī yǒuxiào?",
+      "prompt_meaning": "Bagaimana memastikan tindakan korektif efektif?",
+      "expected_answers": [
+        {
+          "text": "完成以后，我们要检查结果是否有效。",
+          "normalized": "完成以后我们要检查结果是否有效",
+          "note": "Periksa hasil setelah tindakan dilaksanakan."
+        }
+      ],
+      "hint": "Jangan menutup tindakan hanya berdasarkan laporan selesai.",
+      "pattern_ids": [
+        "p_monitor_track_corrective_action"
+      ],
+      "chunk_ids": [
+        "monitor_review_effect"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Efektivitas perlu diperiksa dengan hasil nyata.",
+      "feedback_incorrect": "Periksa hasil setelah pelaksanaan dan bandingkan dengan target."
     }
   ]
 }
