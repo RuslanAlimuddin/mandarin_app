@@ -8247,6 +8247,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Angka pada contoh hanya ilustrasi, bukan target perusahaan. Tetapkan target dari data dasar yang tervalidasi dan indikator yang konsisten. Prioritas harus mempertimbangkan dampak, risiko, keselamatan, kualitas, dan ketergantungan. Penanggung jawab, tenggat, anggaran, serta sumber daya hanya dapat dikomitmenkan setelah disepakati dan disetujui pihak berwenang. Jangan menjalankan tindakan yang melanggar SOP, izin kerja, standar mutu, atau prosedur keselamatan. Nilai efektivitas dari hasil terukur dibandingkan kondisi awal dan target; bila bukti belum cukup, nyatakan keterbatasannya."
+    },
+    {
+      "id": "c_monitor_corrective_actions",
+      "situation_id": "operational_action_monitoring",
+      "title": "Memantau progres dan menangani penyimpangan rencana perbaikan",
+      "objective": "Melaporkan progres berbasis bukti, membandingkan hasil aktual dengan target, memverifikasi penyebab penyimpangan, mengonfirmasi penanggung jawab tindak korektif, dan mengevaluasi efektivitasnya.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Koordinator pelaksanaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "计划执行到目前为止，进度怎么样？",
+          "pinyin": "Jìhuà zhíxíng dào mùqián wéizhǐ, jìndù zěnmeyàng?",
+          "meaning": "Sampai saat ini, bagaimana progres pelaksanaan rencana?",
+          "audio_text": "计划执行到目前为止进度怎么样",
+          "response_input": {
+            "instruction": "Jelaskan status pekerjaan yang telah selesai dan yang belum.",
+            "placeholder": "目前，这项工作已经完成。",
+            "hints": [
+              "目前，这项工作已经完成。"
+            ],
+            "feedback_incorrect": "Sampaikan status berdasarkan bukti, pisahkan penyimpangan dari dugaan penyebab, dan pastikan tindak lanjut sesuai kewenangan serta prosedur.",
+            "accepted_answers": [
+              {
+                "hanzi": "目前，这项工作已经完成。",
+                "pinyin": "Mùqián, zhè xiàng gōngzuò yǐjīng wánchéng.",
+                "meaning": "Saat ini, pekerjaan ini sudah selesai.",
+                "followup": {
+                  "hanzi": "另一项工作尚未完成。",
+                  "pinyin": "Lìng yí xiàng gōngzuò shàngwèi wánchéng.",
+                  "meaning": "Pekerjaan lainnya belum selesai."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们怎样确认这些工作已经执行？",
+          "pinyin": "Wǒmen zěnyàng quèrèn zhèxiē gōngzuò yǐjīng zhíxíng?",
+          "meaning": "Bagaimana memastikan pekerjaan-pekerjaan ini telah dilaksanakan?",
+          "audio_text": "我们怎样确认这些工作已经执行",
+          "response_input": {
+            "instruction": "Sebutkan bukti pelaksanaan yang perlu diperiksa.",
+            "placeholder": "请提供执行记录和相关数据。",
+            "hints": [
+              "请提供执行记录和相关数据。"
+            ],
+            "feedback_incorrect": "Sampaikan status berdasarkan bukti, pisahkan penyimpangan dari dugaan penyebab, dan pastikan tindak lanjut sesuai kewenangan serta prosedur.",
+            "accepted_answers": [
+              {
+                "hanzi": "请提供执行记录和相关数据。",
+                "pinyin": "Qǐng tígōng zhíxíng jìlù hé xiāngguān shùjù.",
+                "meaning": "Mohon berikan catatan pelaksanaan dan data terkait.",
+                "followup": {
+                  "hanzi": "我们要按照记录检查实际结果。",
+                  "pinyin": "Wǒmen yào ànzhào jìlù jiǎnchá shíjì jiéguǒ.",
+                  "meaning": "Kita perlu memeriksa hasil aktual berdasarkan catatan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "实际结果符合目标吗？",
+          "pinyin": "Shíjì jiéguǒ fúhé mùbiāo ma?",
+          "meaning": "Apakah hasil aktual sesuai target?",
+          "audio_text": "实际结果符合目标吗",
+          "response_input": {
+            "instruction": "Nyatakan penyimpangan secara faktual.",
+            "placeholder": "实际结果与目标有差异。",
+            "hints": [
+              "实际结果与目标有差异。"
+            ],
+            "feedback_incorrect": "Sampaikan status berdasarkan bukti, pisahkan penyimpangan dari dugaan penyebab, dan pastikan tindak lanjut sesuai kewenangan serta prosedur.",
+            "accepted_answers": [
+              {
+                "hanzi": "实际结果与目标有差异。",
+                "pinyin": "Shíjì jiéguǒ yǔ mùbiāo yǒu chāyì.",
+                "meaning": "Hasil aktual berbeda dari target.",
+                "followup": {
+                  "hanzi": "我们需要先确认差异的数据。",
+                  "pinyin": "Wǒmen xūyào xiān quèrèn chāyì de shùjù.",
+                  "meaning": "Kita perlu memastikan data perbedaannya terlebih dahulu."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们知道偏差的原因了吗？",
+          "pinyin": "Wǒmen zhīdào piānchā de yuányīn le ma?",
+          "meaning": "Apakah kita sudah mengetahui penyebab penyimpangan?",
+          "audio_text": "我们知道偏差的原因了吗",
+          "response_input": {
+            "instruction": "Jangan mengklaim sebab sebelum diverifikasi.",
+            "placeholder": "我们需要核实原因并采取纠正措施。",
+            "hints": [
+              "我们需要核实原因并采取纠正措施。"
+            ],
+            "feedback_incorrect": "Sampaikan status berdasarkan bukti, pisahkan penyimpangan dari dugaan penyebab, dan pastikan tindak lanjut sesuai kewenangan serta prosedur.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要核实原因并采取纠正措施。",
+                "pinyin": "Wǒmen xūyào héshí yuányīn bìng cǎiqǔ jiūzhèng cuòshī.",
+                "meaning": "Kita perlu memverifikasi penyebab dan mengambil tindakan korektif.",
+                "followup": {
+                  "hanzi": "如果证据不足，就继续检查。",
+                  "pinyin": "Rúguǒ zhèngjù bùzú, jiù jìxù jiǎnchá.",
+                  "meaning": "Jika bukti belum cukup, lanjutkan pemeriksaan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁负责更新行动状态？",
+          "pinyin": "Shéi fùzé gēngxīn xíngdòng zhuàngtài?",
+          "meaning": "Siapa yang bertanggung jawab memperbarui status tindakan?",
+          "audio_text": "谁负责更新行动状态",
+          "response_input": {
+            "instruction": "Konfirmasi pembaruan dari penanggung jawab.",
+            "placeholder": "请负责人更新执行状态。",
+            "hints": [
+              "请负责人更新执行状态。"
+            ],
+            "feedback_incorrect": "Sampaikan status berdasarkan bukti, pisahkan penyimpangan dari dugaan penyebab, dan pastikan tindak lanjut sesuai kewenangan serta prosedur.",
+            "accepted_answers": [
+              {
+                "hanzi": "请负责人更新执行状态。",
+                "pinyin": "Qǐng fùzérén gēngxīn zhíxíng zhuàngtài.",
+                "meaning": "Mohon penanggung jawab memperbarui status pelaksanaan.",
+                "followup": {
+                  "hanzi": "我们也要通知相关部门。",
+                  "pinyin": "Wǒmen yě yào tōngzhī xiāngguān bùmén.",
+                  "meaning": "Kita juga perlu memberi tahu departemen terkait."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "完成纠正措施以后，怎样确认效果？",
+          "pinyin": "Wánchéng jiūzhèng cuòshī yǐhòu, zěnyàng quèrèn xiàoguǒ?",
+          "meaning": "Setelah tindakan korektif selesai, bagaimana memastikan efektivitasnya?",
+          "audio_text": "完成纠正措施以后怎样确认效果",
+          "response_input": {
+            "instruction": "Periksa hasil, catat bukti, dan lanjutkan jika belum efektif.",
+            "placeholder": "完成以后，我们要检查结果是否有效。",
+            "hints": [
+              "完成以后，我们要检查结果是否有效。"
+            ],
+            "feedback_incorrect": "Sampaikan status berdasarkan bukti, pisahkan penyimpangan dari dugaan penyebab, dan pastikan tindak lanjut sesuai kewenangan serta prosedur.",
+            "accepted_answers": [
+              {
+                "hanzi": "完成以后，我们要检查结果是否有效。",
+                "pinyin": "Wánchéng yǐhòu, wǒmen yào jiǎnchá jiéguǒ shìfǒu yǒuxiào.",
+                "meaning": "Setelah selesai, kita perlu memeriksa apakah hasilnya efektif.",
+                "followup": {
+                  "hanzi": "如果问题仍然存在，就调整计划并继续跟踪。",
+                  "pinyin": "Rúguǒ wèntí réngrán cúnzài, jiù tiáozhěng jìhuà bìng jìxù gēnzōng.",
+                  "meaning": "Jika masalah masih ada, sesuaikan rencana dan lanjutkan pemantauan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_monitor_progress_status",
+        "p_monitor_handle_deviation",
+        "p_monitor_track_corrective_action"
+      ],
+      "chunk_ids": [
+        "monitor_state_progress",
+        "monitor_report_evidence",
+        "monitor_identify_deviation",
+        "monitor_verify_cause",
+        "monitor_update_owner",
+        "monitor_review_effect"
+      ],
+      "estimated_duration": 45,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Gunakan catatan dan data yang dapat diverifikasi; bedakan pekerjaan selesai, sedang berjalan, dan belum dimulai. Bandingkan periode, indikator, dan satuan yang sama. Jangan menyimpulkan penyebab sebelum pemeriksaan. Tindakan korektif harus disetujui pihak berwenang dan mengikuti SOP, izin kerja, ketentuan keselamatan, serta standar kualitas. Jangan menutup tindakan hanya karena status dilaporkan selesai; periksa bukti dan efektivitas hasilnya. Jika risiko keselamatan atau kualitas kritis muncul, ikuti jalur eskalasi resmi."
     }
   ]
 }
