@@ -5625,6 +5625,132 @@
         "evaluasi",
         "hasil"
       ]
+    },
+    {
+      "id": "monitor_state_progress",
+      "situation_id": "operational_action_monitoring",
+      "function": "Menyampaikan status progres pelaksanaan terhadap rencana.",
+      "hanzi": "目前，这项工作已经完成。",
+      "pinyin": "Mùqián, zhè xiàng gōngzuò yǐjīng wánchéng.",
+      "meaning": "Saat ini, pekerjaan ini sudah selesai.",
+      "context": "Rapat pemantauan rencana perbaikan operasional.",
+      "politeness": "formal-profesional",
+      "variants": [
+        {
+          "hanzi": "另一项工作尚未完成。",
+          "pinyin": "Lìng yí xiàng gōngzuò shàngwèi wánchéng.",
+          "meaning": "Pekerjaan lainnya belum selesai."
+        }
+      ],
+      "pattern_ids": [
+        "p_monitor_progress_status"
+      ],
+      "audio_text": "目前这项工作已经完成",
+      "level_estimate": 9,
+      "tags": [
+        "progres",
+        "status"
+      ]
+    },
+    {
+      "id": "monitor_report_evidence",
+      "situation_id": "operational_action_monitoring",
+      "function": "Meminta dan menyampaikan bukti pelaksanaan yang dapat diperiksa.",
+      "hanzi": "请提供执行记录和相关数据。",
+      "pinyin": "Qǐng tígōng zhíxíng jìlù hé xiāngguān shùjù.",
+      "meaning": "Mohon berikan catatan pelaksanaan dan data terkait.",
+      "context": "Rapat pemantauan rencana perbaikan operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_monitor_progress_status"
+      ],
+      "audio_text": "请提供执行记录和相关数据",
+      "level_estimate": 9,
+      "tags": [
+        "bukti",
+        "catatan"
+      ]
+    },
+    {
+      "id": "monitor_identify_deviation",
+      "situation_id": "operational_action_monitoring",
+      "function": "Menjelaskan perbedaan hasil aktual terhadap target.",
+      "hanzi": "实际结果与目标有差异。",
+      "pinyin": "Shíjì jiéguǒ yǔ mùbiāo yǒu chāyì.",
+      "meaning": "Hasil aktual berbeda dari target.",
+      "context": "Rapat pemantauan rencana perbaikan operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_monitor_handle_deviation"
+      ],
+      "audio_text": "实际结果与目标有差异",
+      "level_estimate": 9,
+      "tags": [
+        "penyimpangan",
+        "target"
+      ]
+    },
+    {
+      "id": "monitor_verify_cause",
+      "situation_id": "operational_action_monitoring",
+      "function": "Meminta verifikasi penyebab sebelum menentukan koreksi.",
+      "hanzi": "我们需要核实原因并采取纠正措施。",
+      "pinyin": "Wǒmen xūyào héshí yuányīn bìng cǎiqǔ jiūzhèng cuòshī.",
+      "meaning": "Kita perlu memverifikasi penyebab dan mengambil tindakan korektif.",
+      "context": "Rapat pemantauan rencana perbaikan operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_monitor_handle_deviation"
+      ],
+      "audio_text": "我们需要核实原因并采取纠正措施",
+      "level_estimate": 9,
+      "tags": [
+        "verifikasi",
+        "koreksi"
+      ]
+    },
+    {
+      "id": "monitor_update_owner",
+      "situation_id": "operational_action_monitoring",
+      "function": "Meminta penanggung jawab memperbarui status tindakan.",
+      "hanzi": "请负责人更新执行状态。",
+      "pinyin": "Qǐng fùzérén gēngxīn zhíxíng zhuàngtài.",
+      "meaning": "Mohon penanggung jawab memperbarui status pelaksanaan.",
+      "context": "Rapat pemantauan rencana perbaikan operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_monitor_track_corrective_action"
+      ],
+      "audio_text": "请负责人更新执行状态",
+      "level_estimate": 9,
+      "tags": [
+        "penanggung jawab",
+        "pembaruan"
+      ]
+    },
+    {
+      "id": "monitor_review_effect",
+      "situation_id": "operational_action_monitoring",
+      "function": "Memeriksa efektivitas tindakan berdasarkan hasil.",
+      "hanzi": "完成以后，我们要检查结果是否有效。",
+      "pinyin": "Wánchéng yǐhòu, wǒmen yào jiǎnchá jiéguǒ shìfǒu yǒuxiào.",
+      "meaning": "Setelah selesai, kita perlu memeriksa apakah hasilnya efektif.",
+      "context": "Rapat pemantauan rencana perbaikan operasional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_monitor_track_corrective_action"
+      ],
+      "audio_text": "完成以后我们要检查结果是否有效",
+      "level_estimate": 9,
+      "tags": [
+        "efektivitas",
+        "evaluasi"
+      ]
     }
   ]
 }
