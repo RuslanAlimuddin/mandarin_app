@@ -4886,6 +4886,133 @@
         "komunikasi",
         "konflik kerja"
       ]
+    },
+    {
+      "id": "capacity_report_progress",
+      "situation_id": "capacity_target_negotiation",
+      "function": "melaporkan jumlah pekerjaan yang telah selesai",
+      "hanzi": "目前已经完成了六项任务，还有四项。",
+      "pinyin": "Mùqián yǐjīng wánchéng le liù xiàng rènwu, hái yǒu sì xiàng.",
+      "meaning": "Saat ini enam tugas sudah selesai dan masih ada empat.",
+      "context": "Melaporkan progres menggunakan angka yang dapat diperiksa.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_capacity_report_gap"
+      ],
+      "audio_text": "目前已经完成了六项任务还有四项",
+      "level_estimate": 8,
+      "tags": [
+        "target kerja",
+        "negosiasi prioritas",
+        "pelaporan"
+      ]
+    },
+    {
+      "id": "capacity_state_limit",
+      "situation_id": "capacity_target_negotiation",
+      "function": "menjelaskan keterbatasan terhadap tenggat",
+      "hanzi": "按照现在的进度，今天可能无法全部完成。",
+      "pinyin": "Ànzhào xiànzài de jìndù, jīntiān kěnéng wúfǎ quánbù wánchéng.",
+      "meaning": "Dengan progres saat ini, semuanya mungkin tidak dapat diselesaikan hari ini.",
+      "context": "Menjelaskan risiko tenggat tanpa menyatakan dugaan sebagai kepastian.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_capacity_report_gap"
+      ],
+      "audio_text": "按照现在的进度今天可能无法全部完成",
+      "level_estimate": 8,
+      "tags": [
+        "target kerja",
+        "negosiasi prioritas",
+        "pelaporan"
+      ]
+    },
+    {
+      "id": "capacity_estimate_time",
+      "situation_id": "capacity_target_negotiation",
+      "function": "menyampaikan estimasi dengan asumsi sumber daya",
+      "hanzi": "如果增加两名人员，预计还需要四个小时。",
+      "pinyin": "Rúguǒ zēngjiā liǎng míng rényuán, yùjì hái xūyào sì ge xiǎoshí.",
+      "meaning": "Jika menambah dua orang, diperkirakan masih memerlukan empat jam.",
+      "context": "Menyatakan perkiraan waktu dan syarat yang mendasarinya.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_capacity_estimate_options"
+      ],
+      "audio_text": "如果增加两名人员预计还需要四个小时",
+      "level_estimate": 8,
+      "tags": [
+        "target kerja",
+        "negosiasi prioritas",
+        "pelaporan"
+      ]
+    },
+    {
+      "id": "capacity_offer_priority",
+      "situation_id": "capacity_target_negotiation",
+      "function": "menawarkan urutan kerja berdasarkan kepentingan",
+      "hanzi": "我建议先完成最重要的任务，然后处理其他工作。",
+      "pinyin": "Wǒ jiànyì xiān wánchéng zuì zhòngyào de rènwu, ránhòu chǔlǐ qítā gōngzuò.",
+      "meaning": "Saya menyarankan menyelesaikan tugas paling penting dahulu, kemudian menangani pekerjaan lainnya.",
+      "context": "Menawarkan urutan kerja, bukan mengubah prioritas secara sepihak.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_capacity_estimate_options",
+        "p_capacity_negotiate_priority"
+      ],
+      "audio_text": "我建议先完成最重要的任务然后处理其他工作",
+      "level_estimate": 8,
+      "tags": [
+        "target kerja",
+        "negosiasi prioritas",
+        "pelaporan"
+      ]
+    },
+    {
+      "id": "capacity_request_tradeoff",
+      "situation_id": "capacity_target_negotiation",
+      "function": "meminta keputusan antara penambahan sumber daya atau perubahan tenggat",
+      "hanzi": "请确认是否调整交付时间，或者增加人员支持。",
+      "pinyin": "Qǐng quèrèn shìfǒu tiáozhěng jiāofù shíjiān, huòzhě zēngjiā rényuán zhīchí.",
+      "meaning": "Mohon konfirmasi apakah waktu penyerahan disesuaikan atau dukungan personel ditambah.",
+      "context": "Menjelaskan pilihan yang membutuhkan keputusan atasan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_capacity_negotiate_priority"
+      ],
+      "audio_text": "请确认是否调整交付时间或者增加人员支持",
+      "level_estimate": 8,
+      "tags": [
+        "target kerja",
+        "negosiasi prioritas",
+        "pelaporan"
+      ]
+    },
+    {
+      "id": "capacity_confirm_decision",
+      "situation_id": "capacity_target_negotiation",
+      "function": "mengulang keputusan dan mencatat tindak lanjut",
+      "hanzi": "好的，我会按照确认后的优先顺序安排，并汇报进度。",
+      "pinyin": "Hǎo de, wǒ huì ànzhào quèrèn hòu de yōuxiān shùnxù ānpái, bìng huìbào jìndù.",
+      "meaning": "Baik, saya akan mengatur pekerjaan sesuai urutan prioritas yang telah dikonfirmasi dan melaporkan progres.",
+      "context": "Mengonfirmasi keputusan dan pelaporan berikutnya.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_capacity_negotiate_priority"
+      ],
+      "audio_text": "好的我会按照确认后的优先顺序安排并汇报进度",
+      "level_estimate": 8,
+      "tags": [
+        "target kerja",
+        "negosiasi prioritas",
+        "pelaporan"
+      ]
     }
   ]
 }
