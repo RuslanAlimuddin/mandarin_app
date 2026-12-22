@@ -4971,6 +4971,107 @@
       "prerequisites": [
         "p_management_negotiate_tradeoff"
       ]
+    },
+    {
+      "id": "p_conflict_state_facts",
+      "title": "Menyatakan fakta dan status yang belum terverifikasi",
+      "function": "Memisahkan instruksi, fakta yang diketahui, dan hal yang belum diperiksa.",
+      "formula": "目前……还没有确认。根据现有情况，……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前检查结果还没有确认。",
+          "pinyin": "Mùqián jiǎnchá jiéguǒ hái méiyǒu quèrèn.",
+          "meaning": "Saat ini hasil pemeriksaan belum dikonfirmasi."
+        },
+        {
+          "hanzi": "根据目前的情况，继续工作可能有风险。",
+          "pinyin": "Gēnjù mùqián de qíngkuàng, jìxù gōngzuò kěnéng yǒu fēngxiǎn.",
+          "meaning": "Berdasarkan kondisi saat ini, melanjutkan pekerjaan mungkin memiliki risiko."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyampaikan dugaan sebagai fakta yang sudah terbukti.",
+        "Jelaskan apa yang sudah diperiksa dan apa yang belum dikonfirmasi."
+      ],
+      "chunk_ids": [
+        "conflict_state_unverified"
+      ],
+      "drill_ids": [
+        "d_conflict_fact_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_crosscultural_repair_misunderstanding"
+      ]
+    },
+    {
+      "id": "p_conflict_express_concern",
+      "title": "Menyampaikan keberatan dengan alasan yang spesifik",
+      "function": "Mengungkapkan kekhawatiran tanpa menyerang pribadi.",
+      "formula": "我担心……可能……，所以想先确认……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我担心现在继续工作可能有安全风险。",
+          "pinyin": "Wǒ dānxīn xiànzài jìxù gōngzuò kěnéng yǒu ānquán fēngxiǎn.",
+          "meaning": "Saya khawatir melanjutkan pekerjaan sekarang mungkin memiliki risiko keselamatan."
+        },
+        {
+          "hanzi": "我提出问题，是希望先确认事实和风险。",
+          "pinyin": "Wǒ tíchū wèntí, shì xīwàng xiān quèrèn shìshí hé fēngxiǎn.",
+          "meaning": "Saya mengangkat masalah ini karena ingin memastikan fakta dan risikonya terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyerang karakter atau jabatan lawan bicara.",
+        "Sebutkan risiko yang relevan dan hindari klaim teknis di luar kewenangan."
+      ],
+      "chunk_ids": [
+        "conflict_express_concern"
+      ],
+      "drill_ids": [
+        "d_conflict_concern_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_conflict_state_facts"
+      ]
+    },
+    {
+      "id": "p_conflict_propose_escalation",
+      "title": "Mengusulkan alternatif dan meminta penilaian penanggung jawab",
+      "function": "Mengusulkan pekerjaan alternatif yang sudah dinyatakan aman, meminta penilaian pihak berwenang, dan mengonfirmasi tindak lanjut.",
+      "formula": "我建议先……，同时请……确认……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我建议先安排已经确认安全的工作，同时联系负责人评估。",
+          "pinyin": "Wǒ jiànyì xiān ānpái yǐjīng quèrèn ānquán de gōngzuò, tóngshí liánxì fùzérén pínggū.",
+          "meaning": "Saya menyarankan pekerjaan yang sudah dipastikan aman diatur dahulu sambil menghubungi penanggung jawab untuk menilai."
+        },
+        {
+          "hanzi": "请确认由哪位负责人评估，并按照现场程序处理。",
+          "pinyin": "Qǐng quèrèn yóu nǎ wèi fùzérén pínggū, bìng ànzhào xiànchǎng chéngxù chǔlǐ.",
+          "meaning": "Mohon pastikan siapa penanggung jawab yang menilai, lalu tangani sesuai prosedur di lokasi."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap diri sendiri berwenang mengubah operasi jika kewenangan itu tidak diberikan.",
+        "Jika ada bahaya langsung, ikuti prosedur keselamatan dan eskalasi resmi."
+      ],
+      "chunk_ids": [
+        "conflict_propose_safe_option",
+        "conflict_request_authority"
+      ],
+      "drill_ids": [
+        "d_conflict_option_1",
+        "d_conflict_authority_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_conflict_express_concern"
+      ]
     }
   ]
 }
