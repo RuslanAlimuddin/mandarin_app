@@ -4866,6 +4866,111 @@
         "p_management_explain_gap",
         "p_management_recommend_decision"
       ]
+    },
+    {
+      "id": "p_crosscultural_clarify_meaning",
+      "title": "Meminta klarifikasi sebelum menyimpulkan",
+      "function": "Memastikan maksud lawan bicara dan meminta penjelasan tambahan dengan sopan.",
+      "formula": "我想确认你的意思。请再说一次……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我想确认你的意思。",
+          "pinyin": "Wǒ xiǎng quèrèn nǐ de yìsi.",
+          "meaning": "Saya ingin memastikan maksudmu."
+        },
+        {
+          "hanzi": "请再说一次，我想听完再解释。",
+          "pinyin": "Qǐng zài shuō yí cì, wǒ xiǎng tīng wán zài jiěshì.",
+          "meaning": "Tolong katakan sekali lagi. Saya ingin mendengarkan sampai selesai sebelum menjelaskan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap gaya bicara berbeda sebagai niat buruk tanpa klarifikasi.",
+        "Dengarkan sampai selesai sebelum menanggapi."
+      ],
+      "chunk_ids": [
+        "crosscultural_clarify_intent",
+        "crosscultural_request_repeat"
+      ],
+      "drill_ids": [
+        "d_crosscultural_clarify_1",
+        "d_crosscultural_repeat_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_management_respond_objection"
+      ]
+    },
+    {
+      "id": "p_crosscultural_repair_misunderstanding",
+      "title": "Memperbaiki salah paham secara profesional",
+      "function": "Memisahkan maksud dari cara penyampaian, mengakui ketidakjelasan, dan menjelaskan ulang.",
+      "formula": "可能是沟通方式不同。我刚才表达得不够清楚，抱歉。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "可能是沟通方式不同，不一定是谁做错了。",
+          "pinyin": "Kěnéng shì gōutōng fāngshì bù tóng, bù yídìng shì shéi zuò cuò le.",
+          "meaning": "Mungkin cara komunikasinya berbeda; belum tentu ada pihak yang bersalah."
+        },
+        {
+          "hanzi": "我刚才表达得不够清楚，抱歉。",
+          "pinyin": "Wǒ gāngcái biǎodá de bú gòu qīngchu, bàoqiàn.",
+          "meaning": "Penjelasan saya tadi kurang jelas. Maaf."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menggeneralisasi kebiasaan berdasarkan budaya atau kebangsaan.",
+        "Akui kekurangan komunikasi yang benar-benar terjadi."
+      ],
+      "chunk_ids": [
+        "crosscultural_separate_tone_intent",
+        "crosscultural_acknowledge_misunderstanding"
+      ],
+      "drill_ids": [
+        "d_crosscultural_intent_1",
+        "d_crosscultural_apologize_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_management_respond_objection"
+      ]
+    },
+    {
+      "id": "p_crosscultural_agree_norms",
+      "title": "Menyepakati cara komunikasi dan koordinasi",
+      "function": "Mendengarkan pandangan kedua pihak lalu menyepakati instruksi, waktu, dan tindak lanjut.",
+      "formula": "我们可以先……，再……。以后请把……说得更明确。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们可以先听对方的看法，再讨论解决办法。",
+          "pinyin": "Wǒmen kěyǐ xiān tīng duìfāng de kànfǎ, zài tǎolùn jiějué bànfǎ.",
+          "meaning": "Kita dapat mendengarkan pandangan pihak lain terlebih dahulu, lalu membahas solusinya."
+        },
+        {
+          "hanzi": "以后请把时间和工作要求说得更明确。",
+          "pinyin": "Yǐhòu qǐng bǎ shíjiān hé gōngzuò yāoqiú shuō de gèng míngquè.",
+          "meaning": "Ke depannya, mohon sampaikan waktu dan persyaratan kerja dengan lebih jelas."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengandalkan asumsi tentang kebiasaan kelompok tertentu.",
+        "Pastikan kesepakatan mencakup siapa melakukan apa dan kapan."
+      ],
+      "chunk_ids": [
+        "crosscultural_listen_first",
+        "crosscultural_agree_communication"
+      ],
+      "drill_ids": [
+        "d_crosscultural_listen_1",
+        "d_crosscultural_agree_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_management_negotiate_tradeoff"
+      ]
     }
   ]
 }
