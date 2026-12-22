@@ -889,3 +889,27 @@ assert.ok(operationalTrend.turns.every(turn => turn.pinyin && turn.response_inpu
 const operationalTrendWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["趋势","变化","增加","减少","原因","影响","结果","比较","数据","报告","分析","说明","事实","解释","结论","建议","证据","支持","可能","因为","所以","与","比","上升","下降","稳定","明显","主要","期间","同期","上个月","确认","需要","进一步","检查","来源","记录","不同","相同","单位","数量","生产","质量","成本","效率","部门","管理","会议","请","根据","目前","发现","但是","还","确定","预计","实际","目标","差异","比例","平均","整体","部分","问题","措施","改善","计划","负责","时间","风险","合理","是否","如果","请问","为什么","如何","告诉","大家","我们","可以","先","再","提供","综合","评价","达到","未","完成","超出","低于","高于","保持","持续","显示","表明","证明","推测","判断","详细","简要","重点","对比"]) assert.ok(operationalTrendWords.some(word => word.id === term), 'starter_43 dictionary term missing: ' + term);
 console.log('PASS: starter_43 operational trend analysis separates evidence, inference, impact, and recommendations.');
+
+
+const operationalImprovementStage = stage('starter_44');
+assert.ok(operationalImprovementStage && operationalImprovementStage.prerequisites.includes('starter_43'));
+assert.equal(operationalImprovementStage.pattern_ids.length, 3);
+assert.equal(operationalImprovementStage.chunk_ids.length, 6);
+assert.equal(operationalImprovementStage.drill_ids.length, 6);
+assert.equal(operationalImprovementStage.completion_criteria.minimum_drills_completed, 6);
+const operationalImprovement = maps.conversations.get('c_operational_improvement_plan');
+assert.equal(operationalImprovement.turns.length, 6);
+assert.ok(operationalImprovement.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('目前的基准')));
+assert.ok(operationalImprovement.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('目标') && x.hanzi.includes('月底前')));
+assert.ok(operationalImprovement.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('最重要的问题')));
+assert.ok(operationalImprovement.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('负责人') && x.hanzi.includes('完成期限')));
+assert.ok(operationalImprovement.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('资源') && x.hanzi.includes('风险')));
+assert.ok(operationalImprovement.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('根据结果评估效果')));
+assert.ok(/ilustrasi|disetujui|SOP|keselamatan/i.test(operationalImprovement.safety_note));
+for (const id of operationalImprovementStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of operationalImprovementStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of operationalImprovementStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(operationalImprovement.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const operationalImprovementWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["基准","优先","目标","负责人","期限","资源","风险","计划","检查","结果","改善","措施","完成","确认","安排","数据","成本","生产","质量","安全","批准","报告","变化","时间","需要","影响","进一步","目前","根据","可能","如果","先","再","是否","我们","请","说明","负责","具体","之前","之后","评估","阶段","行动","步骤","标准","实际","记录","比较","减少","增加","效果","支持","决定","管理","预算","申请","提出","建议","调整","定期","验证"]) assert.ok(operationalImprovementWords.some(word => word.id === term), 'starter_44 dictionary term missing: ' + term);
+console.log('PASS: starter_44 converts evidence-based analysis into measurable, approved, risk-aware improvement plans and outcome reviews.');
