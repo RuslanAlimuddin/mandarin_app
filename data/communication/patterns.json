@@ -5177,6 +5177,111 @@
       "prerequisites": [
         "p_capacity_estimate_options"
       ]
+    },
+    {
+      "id": "p_change_clarify_scope",
+      "title": "Mengklarifikasi perubahan dan ruang lingkup instruksi",
+      "function": "Memastikan bagian rencana yang berubah dan pekerjaan yang tetap berjalan.",
+      "formula": "请问这次具体调整什么？其他工作还按照原来的计划吗？",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请问这次具体调整哪些工作？",
+          "pinyin": "Qǐngwèn zhè cì jùtǐ tiáozhěng nǎxiē gōngzuò?",
+          "meaning": "Pekerjaan apa saja yang disesuaikan kali ini?"
+        },
+        {
+          "hanzi": "其他工作还按照原来的计划进行吗？",
+          "pinyin": "Qítā gōngzuò hái ànzhào yuánlái de jìhuà jìnxíng ma?",
+          "meaning": "Apakah pekerjaan lainnya tetap sesuai rencana semula?"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap seluruh rencana berubah jika hanya sebagian yang disebutkan.",
+        "Pastikan waktu mulai berlakunya instruksi baru."
+      ],
+      "chunk_ids": [
+        "change_clarify_update",
+        "change_compare_plan"
+      ],
+      "drill_ids": [
+        "d_change_clarify_1",
+        "d_change_compare_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_capacity_negotiate_priority"
+      ]
+    },
+    {
+      "id": "p_change_assess_impact",
+      "title": "Menilai dampak perubahan terhadap pekerjaan berjalan",
+      "function": "Menjelaskan kemungkinan dampak pada waktu, mutu, sumber daya, dan koordinasi.",
+      "formula": "这项调整可能影响……，我们需要先检查……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "这项调整可能影响交付时间。",
+          "pinyin": "Zhè xiàng tiáozhěng kěnéng yǐngxiǎng jiāofù shíjiān.",
+          "meaning": "Penyesuaian ini mungkin memengaruhi waktu penyerahan."
+        },
+        {
+          "hanzi": "我们需要先检查设备和材料的情况。",
+          "pinyin": "Wǒmen xūyào xiān jiǎnchá shèbèi hé cáiliào de qíngkuàng.",
+          "meaning": "Kita perlu memeriksa kondisi peralatan dan material terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan dampak sebagai kepastian sebelum pemeriksaan.",
+        "Jangan melewati pemeriksaan keselamatan atau mutu demi mempercepat perubahan."
+      ],
+      "chunk_ids": [
+        "change_assess_impact",
+        "change_confirm_priority"
+      ],
+      "drill_ids": [
+        "d_change_impact_stage40",
+        "d_change_priority_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_change_clarify_scope"
+      ]
+    },
+    {
+      "id": "p_change_confirm_execution",
+      "title": "Mengonfirmasi pelaksanaan dan menyebarkan informasi terbaru",
+      "function": "Mengulangi keputusan, memberi tahu tim terkait, dan mencatat perubahan.",
+      "formula": "确认以后，我会……，并通知……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "确认以后，我会按照新的安排执行。",
+          "pinyin": "Quèrèn yǐhòu, wǒ huì ànzhào xīn de ānpái zhíxíng.",
+          "meaning": "Setelah dikonfirmasi, saya akan menjalankan pengaturan baru."
+        },
+        {
+          "hanzi": "我会通知相关部门，并记录这次调整。",
+          "pinyin": "Wǒ huì tōngzhī xiāngguān bùmén, bìng jìlù zhè cì tiáozhěng.",
+          "meaning": "Saya akan memberi tahu departemen terkait dan mencatat penyesuaian ini."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebarkan perubahan yang belum disetujui.",
+        "Pastikan pihak terdampak menerima versi instruksi yang sama."
+      ],
+      "chunk_ids": [
+        "change_notify_team",
+        "change_record_followup"
+      ],
+      "drill_ids": [
+        "d_change_notify_1",
+        "d_change_record_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_change_assess_impact"
+      ]
     }
   ]
 }
