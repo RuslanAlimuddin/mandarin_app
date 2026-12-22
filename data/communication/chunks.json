@@ -5139,6 +5139,132 @@
         "koordinasi kerja",
         "konfirmasi instruksi"
       ]
+    },
+    {
+      "id": "coordination_state_blocker",
+      "situation_id": "cross_department_blocker",
+      "function": "melaporkan hambatan berdasarkan kondisi saat ini",
+      "hanzi": "目前材料还没有到现场。",
+      "pinyin": "Mùqián cáiliào hái méiyǒu dào xiànchǎng.",
+      "meaning": "Saat ini material belum tiba di lokasi.",
+      "context": "Sampaikan keadaan yang diketahui tanpa menyalahkan pihak lain.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_coordination_identify_blocker"
+      ],
+      "audio_text": "目前材料还没有到现场",
+      "level_estimate": 8,
+      "tags": [
+        "koordinasi lintas departemen",
+        "hambatan operasional",
+        "tindak lanjut"
+      ]
+    },
+    {
+      "id": "coordination_request_information",
+      "situation_id": "cross_department_blocker",
+      "function": "meminta informasi perkembangan pemeriksaan peralatan",
+      "hanzi": "请问设备检查的情况怎么样？",
+      "pinyin": "Qǐngwèn shèbèi jiǎnchá de qíngkuàng zěnmeyàng?",
+      "meaning": "Bagaimana perkembangan pemeriksaan peralatan?",
+      "context": "Meminta informasi yang diperlukan untuk menentukan langkah berikutnya.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_coordination_identify_blocker"
+      ],
+      "audio_text": "请问设备检查的情况怎么样",
+      "level_estimate": 8,
+      "tags": [
+        "koordinasi lintas departemen",
+        "hambatan operasional",
+        "tindak lanjut"
+      ]
+    },
+    {
+      "id": "coordination_assign_owner",
+      "situation_id": "cross_department_blocker",
+      "function": "memastikan penanggung jawab tindakan",
+      "hanzi": "请确认这项工作由谁负责。",
+      "pinyin": "Qǐng quèrèn zhè xiàng gōngzuò yóu shéi fùzé.",
+      "meaning": "Mohon konfirmasi siapa yang bertanggung jawab atas pekerjaan ini.",
+      "context": "Membuat tanggung jawab setiap tindakan menjadi jelas.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_coordination_assign_actions"
+      ],
+      "audio_text": "请确认这项工作由谁负责",
+      "level_estimate": 8,
+      "tags": [
+        "koordinasi lintas departemen",
+        "hambatan operasional",
+        "tindak lanjut"
+      ]
+    },
+    {
+      "id": "coordination_agree_deadline",
+      "situation_id": "cross_department_blocker",
+      "function": "menetapkan waktu penyelesaian dan pengaturan kerja",
+      "hanzi": "我们先确定完成时间和工作安排。",
+      "pinyin": "Wǒmen xiān quèdìng wánchéng shíjiān hé gōngzuò ānpái.",
+      "meaning": "Mari tetapkan waktu penyelesaian dan pengaturan kerja terlebih dahulu.",
+      "context": "Menyepakati waktu yang realistis dengan pihak pelaksana.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_coordination_assign_actions"
+      ],
+      "audio_text": "我们先确定完成时间和工作安排",
+      "level_estimate": 8,
+      "tags": [
+        "koordinasi lintas departemen",
+        "hambatan operasional",
+        "tindak lanjut"
+      ]
+    },
+    {
+      "id": "coordination_confirm_support",
+      "situation_id": "cross_department_blocker",
+      "function": "meminta dukungan dari departemen terkait",
+      "hanzi": "请相关部门提供必要的支持。",
+      "pinyin": "Qǐng xiāngguān bùmén tígōng bìyào de zhīchí.",
+      "meaning": "Mohon departemen terkait memberikan dukungan yang diperlukan.",
+      "context": "Meminta bantuan secara spesifik dan melalui jalur koordinasi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_coordination_track_resolution"
+      ],
+      "audio_text": "请相关部门提供必要的支持",
+      "level_estimate": 8,
+      "tags": [
+        "koordinasi lintas departemen",
+        "hambatan operasional",
+        "tindak lanjut"
+      ]
+    },
+    {
+      "id": "coordination_track_feedback",
+      "situation_id": "cross_department_blocker",
+      "function": "meminta pembaruan perkembangan",
+      "hanzi": "有情况，请及时告诉我们。",
+      "pinyin": "Yǒu qíngkuàng, qǐng jíshí gàosu wǒmen.",
+      "meaning": "Jika ada perkembangan, mohon segera beri tahu kami.",
+      "context": "Memastikan tindak lanjut dan umpan balik tidak terputus.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_coordination_track_resolution"
+      ],
+      "audio_text": "有情况请及时告诉我们",
+      "level_estimate": 8,
+      "tags": [
+        "koordinasi lintas departemen",
+        "hambatan operasional",
+        "tindak lanjut"
+      ]
     }
   ]
 }
