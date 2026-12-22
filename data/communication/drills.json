@@ -7023,6 +7023,150 @@
       "difficulty": 9,
       "feedback_correct": "Tepat. Efektivitas perlu diperiksa dengan hasil nyata.",
       "feedback_incorrect": "Periksa hasil setelah pelaksanaan dan bandingkan dengan target."
+    },
+    {
+      "id": "d_escalation_reopen_1",
+      "prompt_hanzi": "如果纠正措施完成后问题仍然存在，应该怎么办？",
+      "prompt_pinyin": "Rúguǒ jiūzhèng cuòshī wánchéng hòu wèntí réngrán cúnzài, yīnggāi zěnme bàn?",
+      "prompt_meaning": "Jika masalah masih ada setelah tindakan korektif selesai, apa yang harus dilakukan?",
+      "expected_answers": [
+        {
+          "text": "如果问题仍然存在，我们需要重新检查原因。",
+          "normalized": "如果问题仍然存在我们需要重新检查原因",
+          "note": "Jawaban model berdasarkan situasi."
+        }
+      ],
+      "hint": "Sampaikan fakta dan bukti; ikuti jalur keputusan resmi.",
+      "pattern_ids": [
+        "p_escalation_reopen_failed_action"
+      ],
+      "chunk_ids": [
+        "escalation_reopen_case"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
+      "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "d_escalation_recurrence_1",
+      "prompt_hanzi": "怎样报告同一个问题再次出现？",
+      "prompt_pinyin": "Zěnyàng bàogào tóng yí ge wèntí zàicì chūxiàn?",
+      "prompt_meaning": "Bagaimana melaporkan masalah yang sama muncul kembali?",
+      "expected_answers": [
+        {
+          "text": "同样的问题再次发生了。",
+          "normalized": "同样的问题再次发生了",
+          "note": "Jawaban model berdasarkan situasi."
+        }
+      ],
+      "hint": "Sampaikan fakta dan bukti; ikuti jalur keputusan resmi.",
+      "pattern_ids": [
+        "p_escalation_reopen_failed_action"
+      ],
+      "chunk_ids": [
+        "escalation_report_recurrence"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
+      "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "d_escalation_risk_1",
+      "prompt_hanzi": "怎样说明尚未消除的安全风险？",
+      "prompt_pinyin": "Zěnyàng shuōmíng shàngwèi xiāochú de ānquán fēngxiǎn?",
+      "prompt_meaning": "Bagaimana menjelaskan risiko keselamatan yang belum dihilangkan?",
+      "expected_answers": [
+        {
+          "text": "根据现场记录，目前仍有安全风险。",
+          "normalized": "根据现场记录目前仍有安全风险",
+          "note": "Jawaban model berdasarkan situasi."
+        }
+      ],
+      "hint": "Sampaikan fakta dan bukti; ikuti jalur keputusan resmi.",
+      "pattern_ids": [
+        "p_escalation_present_risk_options"
+      ],
+      "chunk_ids": [
+        "escalation_assess_residual_risk"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
+      "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "d_escalation_evidence_1",
+      "prompt_hanzi": "升级报告前，需要收集什么？",
+      "prompt_pinyin": "Shēngjí bàogào qián, xūyào shōují shénme?",
+      "prompt_meaning": "Apa yang perlu dikumpulkan sebelum laporan eskalasi?",
+      "expected_answers": [
+        {
+          "text": "请提供相关数据和检查记录。",
+          "normalized": "请提供相关数据和检查记录",
+          "note": "Jawaban model berdasarkan situasi."
+        }
+      ],
+      "hint": "Sampaikan fakta dan bukti; ikuti jalur keputusan resmi.",
+      "pattern_ids": [
+        "p_escalation_present_risk_options"
+      ],
+      "chunk_ids": [
+        "escalation_prepare_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
+      "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "d_escalation_request_1",
+      "prompt_hanzi": "怎样请主管决定下一步方案？",
+      "prompt_pinyin": "Zěnyàng qǐng zhǔguǎn juédìng xià yí bù fāng'àn?",
+      "prompt_meaning": "Bagaimana meminta atasan memutuskan rencana berikutnya?",
+      "expected_answers": [
+        {
+          "text": "我们可以提出两个方案，请主管决定。",
+          "normalized": "我们可以提出两个方案请主管决定",
+          "note": "Jawaban model berdasarkan situasi."
+        }
+      ],
+      "hint": "Sampaikan fakta dan bukti; ikuti jalur keputusan resmi.",
+      "pattern_ids": [
+        "p_escalation_present_risk_options"
+      ],
+      "chunk_ids": [
+        "escalation_request_decision"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
+      "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "d_escalation_followup_1",
+      "prompt_hanzi": "决定以后，应该明确哪些事项？",
+      "prompt_pinyin": "Juédìng yǐhòu, yīnggāi míngquè nǎxiē shìxiàng?",
+      "prompt_meaning": "Setelah keputusan dibuat, hal apa yang harus diperjelas?",
+      "expected_answers": [
+        {
+          "text": "请明确负责人和完成时间。",
+          "normalized": "请明确负责人和完成时间",
+          "note": "Jawaban model berdasarkan situasi."
+        }
+      ],
+      "hint": "Sampaikan fakta dan bukti; ikuti jalur keputusan resmi.",
+      "pattern_ids": [
+        "p_escalation_confirm_authorized_decision"
+      ],
+      "chunk_ids": [
+        "escalation_confirm_followup"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
+      "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
     }
   ]
 }
