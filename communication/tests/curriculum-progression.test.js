@@ -935,3 +935,28 @@ assert.ok(actionMonitoring.turns.every(turn => turn.pinyin && turn.response_inpu
 const actionMonitoringWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["进度","执行","偏差","报告","原因","措施","纠正","跟踪","检查","证据","记录","状态","完成","计划","目标","实际","比较","确认","责任","负责人","期限","风险","安全","质量","影响","调整","更新","通知","部门","支持","资源","申请","批准","结果","评估","有效","改善","问题","发现","处理","解决","重新","核实","说明","及时","已经","尚未","正在","由于","因此","可能","必须","需要","安排","下次","日期","标准","数据","现场","设备","生产","成本","会议","主管","联系","反馈","持续","审查","变化","恢复","正常","如果","那么","是否","为什么","怎么办","先","再","之后","同时","目前","按照","差异","超过","低于","符合","暂停","提交","采取","行动"]) assert.ok(actionMonitoringWords.some(word => word.id === term), 'starter_45 dictionary term missing: ' + term);
 console.log('PASS: starter_45 monitors evidence-based progress, verifies deviations, tracks corrective action, and checks effectiveness.');
+
+
+
+const failedActionEscalationStage = stage('starter_46');
+assert.ok(failedActionEscalationStage && failedActionEscalationStage.prerequisites.includes('starter_45'));
+assert.equal(failedActionEscalationStage.pattern_ids.length, 3);
+assert.equal(failedActionEscalationStage.chunk_ids.length, 6);
+assert.equal(failedActionEscalationStage.drill_ids.length, 6);
+assert.equal(failedActionEscalationStage.completion_criteria.minimum_drills_completed, 6);
+const failedActionEscalation = maps.conversations.get('c_escalate_failed_corrective_action');
+assert.equal(failedActionEscalation.turns.length, 6);
+assert.ok(failedActionEscalation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('问题仍然存在')));
+assert.ok(failedActionEscalation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('重新检查原因')));
+assert.ok(failedActionEscalation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('安全风险')));
+assert.ok(failedActionEscalation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('请主管决定')));
+assert.ok(failedActionEscalation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('按照程序批准')));
+assert.ok(failedActionEscalation.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('负责人') && x.hanzi.includes('完成时间')));
+assert.ok(/kewenangan|persetujuan|SOP|keselamatan|eskalasi/i.test(failedActionEscalation.safety_note));
+for (const id of failedActionEscalationStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of failedActionEscalationStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of failedActionEscalationStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(failedActionEscalation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const failedActionEscalationWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["失败","无效","仍然","再次","重复","问题","原因","证据","风险","影响","升级","报告","主管","管理","部门","负责人","决定","批准","方案","选择","调整","重新","计划","措施","行动","检查","验证","结果","目标","数据","记录","现场","安全","质量","生产","设备","时间","资源","成本","需要","申请","支持","协助","联系","会议","说明","提出","建议","继续","跟踪","确认","解决","完成","之前","之后","如果","那么","可能","必须","按照","程序","规定","紧急","立即","暂停","范围","评估","比较","改善","效果","复发","状态","当前","期限","责任","分配","沟通","反馈","总结","补充","调查","不足","无法","达到","一致","相关","已经","尚未","因为","所以","我们","请","是否","如何","先","再","同时","进一步","备用","恢复","关闭","开放","案例","审查","遗留","持续","存在","提供","资料","讨论","确定","执行","负责","必要","正式","条件","控制","处理","更新","版本","依据","判断","潜在","后续","复查","安排","授权","同样","消除"]) assert.ok(failedActionEscalationWords.some(word => word.id === term), 'starter_46 dictionary term missing: ' + term);
+console.log('PASS: starter_46 reopens ineffective corrective actions, assesses residual risk, and escalates decisions through authorized channels.');
