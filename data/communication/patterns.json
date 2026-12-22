@@ -5789,6 +5789,111 @@
       "prerequisites": [
         "p_monitor_handle_deviation"
       ]
+    },
+    {
+      "id": "p_escalation_reopen_failed_action",
+      "title": "Membuka kembali tindakan korektif yang tidak efektif",
+      "function": "Melaporkan masalah yang masih ada atau berulang dan meminta pemeriksaan ulang.",
+      "formula": "如果……仍然存在，我们需要重新检查……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "如果问题仍然存在，我们需要重新检查原因。",
+          "pinyin": "Rúguǒ wèntí réngrán cúnzài, wǒmen xūyào chóngxīn jiǎnchá yuányīn.",
+          "meaning": "Jika masalah masih ada, kita perlu memeriksa kembali penyebabnya。"
+        },
+        {
+          "hanzi": "同样的问题再次发生了。",
+          "pinyin": "Tóngyàng de wèntí zàicì fāshēng le.",
+          "meaning": "Masalah yang sama terjadi lagi。"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan tindakan berhasil hanya karena sudah dilaksanakan.",
+        "Bedakan bukti, dugaan penyebab, dan keputusan yang memerlukan persetujuan."
+      ],
+      "chunk_ids": [
+        "escalation_reopen_case",
+        "escalation_report_recurrence"
+      ],
+      "drill_ids": [
+        "d_escalation_reopen_1",
+        "d_escalation_recurrence_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_monitor_track_corrective_action"
+      ]
+    },
+    {
+      "id": "p_escalation_present_risk_options",
+      "title": "Menyampaikan risiko tersisa dan pilihan tindak lanjut",
+      "function": "Menyajikan bukti, risiko, dan opsi yang memerlukan keputusan pihak berwenang.",
+      "formula": "根据……，目前仍有……风险。我们建议……，请确认……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "根据现场记录，目前仍有安全风险。",
+          "pinyin": "Gēnjù xiànchǎng jìlù, mùqián réng yǒu ānquán fēngxiǎn.",
+          "meaning": "Berdasarkan catatan lapangan, saat ini masih ada risiko keselamatan。"
+        },
+        {
+          "hanzi": "我们可以提出两个方案，请主管决定。",
+          "pinyin": "Wǒmen kěyǐ tíchū liǎng ge fāng'àn, qǐng zhǔguǎn juédìng.",
+          "meaning": "Kita dapat mengajukan dua opsi; mohon atasan mengambil keputusan。"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan tindakan berhasil hanya karena sudah dilaksanakan.",
+        "Bedakan bukti, dugaan penyebab, dan keputusan yang memerlukan persetujuan."
+      ],
+      "chunk_ids": [
+        "escalation_assess_residual_risk",
+        "escalation_prepare_evidence"
+      ],
+      "drill_ids": [
+        "d_escalation_risk_1",
+        "d_escalation_evidence_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_separate_fact_inference"
+      ]
+    },
+    {
+      "id": "p_escalation_confirm_authorized_decision",
+      "title": "Meminta dan mengonfirmasi keputusan eskalasi",
+      "function": "Meminta keputusan pihak berwenang dan mencatat pemilik, tenggat, serta kriteria tindak lanjut.",
+      "formula": "请……确认……，并明确……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请主管确认下一步方案。",
+          "pinyin": "Qǐng zhǔguǎn quèrèn xià yí bù fāng'àn.",
+          "meaning": "Mohon atasan mengonfirmasi rencana langkah berikutnya。"
+        },
+        {
+          "hanzi": "请明确负责人和完成时间。",
+          "pinyin": "Qǐng míngquè fùzérén hé wánchéng shíjiān.",
+          "meaning": "Mohon tetapkan penanggung jawab dan waktu penyelesaian。"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan tindakan berhasil hanya karena sudah dilaksanakan.",
+        "Bedakan bukti, dugaan penyebab, dan keputusan yang memerlukan persetujuan."
+      ],
+      "chunk_ids": [
+        "escalation_request_decision",
+        "escalation_confirm_followup"
+      ],
+      "drill_ids": [
+        "d_escalation_request_1",
+        "d_escalation_followup_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_improvement_assign_actions"
+      ]
     }
   ]
 }
