@@ -5579,6 +5579,111 @@
       "prerequisites": [
         "p_trend_separate_fact_inference"
       ]
+    },
+    {
+      "id": "p_improvement_define_target",
+      "title": "Menetapkan target perbaikan yang terukur",
+      "function": "Mengubah temuan analisis menjadi target yang memiliki kondisi awal, ukuran, dan batas waktu yang dapat diverifikasi.",
+      "formula": "目前的基准是……，我们的目标是……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前的基准是每班完成十项检查。",
+          "pinyin": "Mùqián de jīzhǔn shì měi bān wánchéng shí xiàng jiǎnchá.",
+          "meaning": "Kondisi awal saat ini adalah menyelesaikan sepuluh pemeriksaan per shift."
+        },
+        {
+          "hanzi": "我们的目标是在月底前减少延误。",
+          "pinyin": "Wǒmen de mùbiāo shì zài yuèdǐ qián jiǎnshǎo yánwù.",
+          "meaning": "Target kita adalah mengurangi keterlambatan sebelum akhir bulan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menetapkan target tanpa kondisi awal dan cara pengukuran.",
+        "Jangan menganggap target sebagai hasil yang sudah tercapai."
+      ],
+      "chunk_ids": [
+        "improvement_state_baseline",
+        "improvement_set_target"
+      ],
+      "drill_ids": [
+        "d_improvement_baseline_1",
+        "d_improvement_target_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_recommend_with_limits"
+      ]
+    },
+    {
+      "id": "p_improvement_assign_actions",
+      "title": "Memprioritaskan tindakan dan menetapkan penanggung jawab",
+      "function": "Mengurutkan tindakan berdasarkan dampak dan risiko, lalu mengonfirmasi penanggung jawab, sumber daya, dan tenggat yang disepakati.",
+      "formula": "我们先……，由……负责，并在……之前完成。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "我们应该先处理最重要的问题。",
+          "pinyin": "Wǒmen yīnggāi xiān chǔlǐ zuì zhòngyào de wèntí.",
+          "meaning": "Kita sebaiknya menangani masalah yang paling penting terlebih dahulu."
+        },
+        {
+          "hanzi": "请确认负责人和完成期限。",
+          "pinyin": "Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+          "meaning": "Mohon konfirmasi penanggung jawab dan tenggat penyelesaian."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menunjuk penanggung jawab tanpa persetujuan atau kewenangan.",
+        "Jangan menjanjikan tenggat sebelum kapasitas dan ketergantungan diperiksa."
+      ],
+      "chunk_ids": [
+        "improvement_prioritize_action",
+        "improvement_confirm_owner"
+      ],
+      "drill_ids": [
+        "d_improvement_priority_1",
+        "d_improvement_owner_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_improvement_define_target"
+      ]
+    },
+    {
+      "id": "p_improvement_review_risk",
+      "title": "Menilai sumber daya, risiko, dan hasil perbaikan",
+      "function": "Memeriksa kebutuhan sumber daya dan risiko, meminta persetujuan yang diperlukan, lalu menilai hasil terhadap target sebelum menyesuaikan tindakan.",
+      "formula": "实施以前，需要……；完成以后，我们要……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "实施以前，我们需要确认资源和风险。",
+          "pinyin": "Shíshī yǐqián, wǒmen xūyào quèrèn zīyuán hé fēngxiǎn.",
+          "meaning": "Sebelum pelaksanaan, kita perlu memastikan sumber daya dan risiko."
+        },
+        {
+          "hanzi": "完成以后，我们要根据结果评估效果。",
+          "pinyin": "Wánchéng yǐhòu, wǒmen yào gēnjù jiéguǒ pínggū xiàoguǒ.",
+          "meaning": "Setelah selesai, kita perlu menilai efektivitas berdasarkan hasil."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap sumber daya atau anggaran telah disetujui.",
+        "Jangan menyatakan perbaikan efektif sebelum hasil dibandingkan dengan kondisi awal."
+      ],
+      "chunk_ids": [
+        "improvement_check_resources",
+        "improvement_review_result"
+      ],
+      "drill_ids": [
+        "d_improvement_resources_1",
+        "d_improvement_review_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_improvement_assign_actions"
+      ]
     }
   ]
 }
