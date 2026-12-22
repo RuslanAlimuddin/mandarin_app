@@ -749,3 +749,27 @@ for (const id of crossCulturalStage.drill_ids) assert.ok(maps.drills.has(id), 's
 const crossWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["我","想","确认","你","的","意思","请","再","说","一次","听","完","解释","可能","沟通","方式","不同","不","一定","是","谁","做","错","了","刚才","表达","得","够","清楚","抱歉","我们","可以","先","对方","看法","讨论","解决","办法","以后","把","时间","和","工作","要求","更","明确","如果","有","问题","及时","提醒","没有","了解","具体","情况","一起","尊重","觉得","只是","安排","开始"]) assert.ok(crossWords.some(word => word.id === term), 'starter_37 dictionary term missing: ' + term);
 console.log('PASS: starter_37 cross-cultural clarification, misunderstanding repair, and explicit coordination.');
+
+
+const professionalConflictStage = stage('starter_38');
+assert.ok(professionalConflictStage && professionalConflictStage.prerequisites.includes('starter_37'));
+assert.equal(professionalConflictStage.pattern_ids.length, 3);
+assert.equal(professionalConflictStage.chunk_ids.length, 6);
+assert.equal(professionalConflictStage.drill_ids.length, 6);
+assert.equal(professionalConflictStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(professionalConflictStage.completion_criteria.required_conversation_ids.includes('c_professional_workplace_disagreement'));
+const professionalConflict = maps.conversations.get('c_professional_workplace_disagreement');
+assert.equal(professionalConflict.turns.length, 6);
+assert.ok(professionalConflict.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('检查结果还没有确认')));
+assert.ok(professionalConflict.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('确认事实和风险')));
+assert.ok(professionalConflict.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('已经确认安全的工作')));
+assert.ok(professionalConflict.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('负责人评估') && x.hanzi.includes('现场程序')));
+assert.ok(professionalConflict.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('记录决定') && x.hanzi.includes('负责人')));
+assert.ok(/bukan pengganti SOP|jangan menganggap diri sendiri berwenang|bahaya langsung/i.test(professionalConflict.safety_note));
+for (const id of professionalConflictStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of professionalConflictStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of professionalConflictStage.drill_ids) assert.ok(maps.drills.has(id));
+const professionalConflictWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["目前","检查","结果","还","没有","确认","根据","情况","继续","工作","可能","有","风险","我","担心","现在","安全","建议","先","安排","已经","同时","联系","负责人","评估","请","由","哪","位","并","按照","现场","程序","处理","记录","决定","时间","再","向","您","汇报","理解","今天","要","完成","任务","提出","问题","是","希望","事实","也","能够","顺利","其他","如果","发现","危险","立即","报告","谢谢","具体","做","什么","谁","应该","来","件","事","告诉","对","反","方","的","很","紧","必须","原","计划","那","怎么","好","吗","主管","意见","不同","同意","说明","清楚","请问","是否","可以","信息","合作","执行","调整","优先","部分","人员","需要","这","项","按","想","把","等","到","之前","负责","目标","收到","影响","尊重","沟通","原因","明确","不","反对"]) assert.ok(professionalConflictWords.some(word => word.id === term), 'starter_38 dictionary term missing: ' + term);
+assert.ok(professionalConflict.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+console.log('PASS: starter_38 respectful disagreement, evidence-based concerns, authority-aware escalation, and documented follow-up.');
