@@ -1880,6 +1880,46 @@
           "c_close_case_prevent_recurrence"
         ]
       }
+    },
+    {
+      "stage_id": "starter_48",
+      "title": "Memaparkan rekomendasi dan menjawab pertanyaan kritis",
+      "order": 48,
+      "objective": "Menyusun paparan profesional yang sesuai kebutuhan audiens, menyajikan bukti utama secara ringkas, membedakan fakta dari asumsi dan estimasi, menjawab keberatan secara tenang, menyesuaikan tingkat detail, serta meminta keputusan yang tepat tanpa melampaui kewenangan.",
+      "chunk_ids": [
+        "briefing_frame_audience",
+        "briefing_present_key_evidence",
+        "briefing_state_assumptions",
+        "briefing_answer_challenge",
+        "briefing_adapt_detail",
+        "briefing_request_decision"
+      ],
+      "pattern_ids": [
+        "p_briefing_tailor_audience",
+        "p_briefing_evidence_caveat",
+        "p_briefing_handle_challenge"
+      ],
+      "drill_ids": [
+        "d_briefing_audience_1",
+        "d_briefing_evidence_1",
+        "d_briefing_assumption_1",
+        "d_briefing_challenge_1",
+        "d_briefing_adapt_1",
+        "d_briefing_decision_1"
+      ],
+      "conversation_ids": [
+        "c_present_briefing_defend_recommendation"
+      ],
+      "prerequisites": [
+        "starter_47"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_present_briefing_defend_recommendation"
+        ]
+      }
     }
   ]
 }
