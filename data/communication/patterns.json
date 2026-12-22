@@ -5894,6 +5894,114 @@
       "prerequisites": [
         "p_improvement_assign_actions"
       ]
+    },
+    {
+      "id": "p_closure_report_evidence",
+      "title": "Merangkum kasus dan hasil berdasarkan bukti",
+      "function": "Menyusun ringkasan masalah, tindakan, hasil terverifikasi, dan bukti pendukung.",
+      "formula": "本次问题是……。采取了……措施，结果显示……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "本次问题已经处理，检查结果有记录。",
+          "pinyin": "Běn cì wèntí yǐjīng chǔlǐ, jiǎnchá jiéguǒ yǒu jìlù.",
+          "meaning": "Masalah kali ini telah ditangani dan hasil pemeriksaan tercatat."
+        },
+        {
+          "hanzi": "报告中要说明实际结果和相关证据。",
+          "pinyin": "Bàogào zhōng yào shuōmíng shíjì jiéguǒ hé xiāngguān zhèngjù.",
+          "meaning": "Laporan harus menjelaskan hasil aktual dan bukti terkait."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan berhasil tanpa hasil pemeriksaan yang dapat diverifikasi.",
+        "Jangan menutup kasus jika kriteria wajib belum terpenuhi atau pekerjaan terbuka disembunyikan.",
+        "Perubahan prosedur dan pelatihan harus ditinjau serta disetujui."
+      ],
+      "chunk_ids": [
+        "closure_summarize_case",
+        "closure_report_verified_result"
+      ],
+      "drill_ids": [
+        "d_closure_summary_1",
+        "d_closure_evidence_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_escalation_present_risk_options"
+      ]
+    },
+    {
+      "id": "p_closure_confirm_acceptance",
+      "title": "Memastikan kriteria penerimaan dan status penutupan",
+      "function": "Memeriksa bukti terhadap kriteria penerimaan dan menyatakan apakah kasus dapat ditutup.",
+      "formula": "只有……符合要求，才能……。如果……，就不能……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "只有检查结果符合要求，才能关闭问题。",
+          "pinyin": "Zhǐyǒu jiǎnchá jiéguǒ fúhé yāoqiú, cái néng guānbì wèntí.",
+          "meaning": "Hanya jika hasil pemeriksaan memenuhi persyaratan, masalah dapat ditutup."
+        },
+        {
+          "hanzi": "还有未完成的事项，暂时不能关闭。",
+          "pinyin": "Hái yǒu wèi wánchéng de shìxiàng, zànshí bù néng guānbì.",
+          "meaning": "Masih ada hal yang belum selesai, jadi untuk sementara belum dapat ditutup."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan berhasil tanpa hasil pemeriksaan yang dapat diverifikasi.",
+        "Jangan menutup kasus jika kriteria wajib belum terpenuhi atau pekerjaan terbuka disembunyikan.",
+        "Perubahan prosedur dan pelatihan harus ditinjau serta disetujui."
+      ],
+      "chunk_ids": [
+        "closure_check_acceptance",
+        "closure_disclose_open_risk"
+      ],
+      "drill_ids": [
+        "d_closure_acceptance_1",
+        "d_closure_open_items_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_escalation_confirm_authorized_decision"
+      ]
+    },
+    {
+      "id": "p_closure_apply_lessons",
+      "title": "Mengubah pelajaran menjadi tindakan pencegahan",
+      "function": "Mencatat pelajaran yang didukung bukti lalu menetapkan perbaikan sistem dan pemantauan.",
+      "formula": "为了避免……再次发生，我们需要……，并由……负责。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "为了避免同样的问题再次发生，我们需要更新操作程序。",
+          "pinyin": "Wèile bìmiǎn tóngyàng de wèntí zàicì fāshēng, wǒmen xūyào gēngxīn cāozuò chéngxù.",
+          "meaning": "Untuk mencegah masalah yang sama terulang, kita perlu memperbarui prosedur operasi."
+        },
+        {
+          "hanzi": "请明确改进措施的负责人和检查日期。",
+          "pinyin": "Qǐng míngquè gǎijìn cuòshī de fùzérén hé jiǎnchá rìqī.",
+          "meaning": "Mohon tetapkan penanggung jawab dan tanggal pemeriksaan tindakan perbaikan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyatakan berhasil tanpa hasil pemeriksaan yang dapat diverifikasi.",
+        "Jangan menutup kasus jika kriteria wajib belum terpenuhi atau pekerjaan terbuka disembunyikan.",
+        "Perubahan prosedur dan pelatihan harus ditinjau serta disetujui."
+      ],
+      "chunk_ids": [
+        "closure_capture_lessons",
+        "closure_assign_prevention"
+      ],
+      "drill_ids": [
+        "d_closure_lessons_1",
+        "d_closure_prevention_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_escalation_reopen_failed_action"
+      ]
     }
   ]
 }
