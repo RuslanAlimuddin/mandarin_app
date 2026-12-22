@@ -5282,6 +5282,111 @@
       "prerequisites": [
         "p_change_assess_impact"
       ]
+    },
+    {
+      "id": "p_coordination_identify_blocker",
+      "title": "Mengidentifikasi hambatan dan meminta informasi lintas departemen",
+      "function": "Menjelaskan hambatan berdasarkan keadaan yang diketahui dan meminta data atau konfirmasi dari departemen terkait.",
+      "formula": "目前……还没有……，请问……的情况怎么样？",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "目前材料还没有到现场。",
+          "pinyin": "Mùqián cáiliào hái méiyǒu dào xiànchǎng.",
+          "meaning": "Saat ini material belum tiba di lokasi."
+        },
+        {
+          "hanzi": "请问设备检查的情况怎么样？",
+          "pinyin": "Qǐngwèn shèbèi jiǎnchá de qíngkuàng zěnmeyàng?",
+          "meaning": "Bagaimana perkembangan pemeriksaan peralatan?"
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyalahkan departemen lain sebelum penyebab diketahui.",
+        "Bedakan fakta yang terkonfirmasi dari informasi yang masih ditunggu."
+      ],
+      "chunk_ids": [
+        "coordination_state_blocker",
+        "coordination_request_information"
+      ],
+      "drill_ids": [
+        "d_coordination_blocker_1",
+        "d_coordination_info_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_change_clarify_scope"
+      ]
+    },
+    {
+      "id": "p_coordination_assign_actions",
+      "title": "Menyepakati penanggung jawab dan batas waktu tindakan",
+      "function": "Memastikan siapa yang menangani setiap tindakan, dukungan apa yang diperlukan, dan kapan pembaruan diberikan.",
+      "formula": "请确认……由谁负责，什么时候可以完成？",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请确认这项工作由谁负责。",
+          "pinyin": "Qǐng quèrèn zhè xiàng gōngzuò yóu shéi fùzé.",
+          "meaning": "Mohon konfirmasi siapa yang bertanggung jawab atas pekerjaan ini."
+        },
+        {
+          "hanzi": "我们先确定完成时间和工作安排。",
+          "pinyin": "Wǒmen xiān quèdìng wánchéng shíjiān hé gōngzuò ānpái.",
+          "meaning": "Mari kita tetapkan waktu penyelesaian dan pengaturan kerja terlebih dahulu."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap orang yang dihubungi otomatis menjadi penanggung jawab.",
+        "Pastikan batas waktu disepakati oleh pihak yang menerima tugas."
+      ],
+      "chunk_ids": [
+        "coordination_assign_owner",
+        "coordination_agree_deadline"
+      ],
+      "drill_ids": [
+        "d_coordination_owner_1",
+        "d_coordination_deadline_1"
+      ],
+      "difficulty": 8,
+      "prerequisites": [
+        "p_coordination_identify_blocker"
+      ]
+    },
+    {
+      "id": "p_coordination_track_resolution",
+      "title": "Mengonfirmasi dukungan dan memantau penyelesaian",
+      "function": "Meminta dukungan yang dibutuhkan, menyepakati koordinasi bersama, dan meminta pembaruan sampai hambatan terselesaikan.",
+      "formula": "请……提供支持，并及时更新……的进度。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "请相关部门提供必要的支持。",
+          "pinyin": "Qǐng xiāngguān bùmén tígōng bìyào de zhīchí.",
+          "meaning": "Mohon departemen terkait memberikan dukungan yang diperlukan."
+        },
+        {
+          "hanzi": "有情况，请及时告诉我们。",
+          "pinyin": "Yǒu qíngkuàng, qǐng jíshí gàosu wǒmen.",
+          "meaning": "Jika ada perkembangan, mohon segera beri tahu kami."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap masalah selesai hanya karena pesan sudah dikirim.",
+        "Catat hasil, hambatan tersisa, dan tindakan berikutnya."
+      ],
+      "chunk_ids": [
+        "coordination_confirm_support",
+        "coordination_track_feedback"
+      ],
+      "drill_ids": [
+        "d_coordination_support_1",
+        "d_coordination_feedback_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_coordination_assign_actions"
+      ]
     }
   ]
 }
