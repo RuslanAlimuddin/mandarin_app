@@ -6591,6 +6591,150 @@
       "difficulty": 9,
       "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
       "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
+    },
+    {
+      "id": "d_trend_change_1",
+      "prompt_hanzi": "生产数据有什么变化？",
+      "prompt_pinyin": "Shēngchǎn shùjù yǒu shénme biànhuà?",
+      "prompt_meaning": "Jawab berdasarkan analisis tren operasional.",
+      "expected_answers": [
+        {
+          "text": "生产数据有所增加。",
+          "normalized": "生产数据有所增加",
+          "note": "Pisahkan data dan interpretasi."
+        }
+      ],
+      "hint": "Gunakan indikator, periode, bukti, dan batas kepastian.",
+      "pattern_ids": [
+        "p_trend_compare_evidence"
+      ],
+      "chunk_ids": [
+        "trend_state_change"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
+      "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
+    },
+    {
+      "id": "d_trend_compare_1",
+      "prompt_hanzi": "与上个月相比，产量怎么样？",
+      "prompt_pinyin": "Yǔ shàng ge yuè bǐjiào, chǎnliàng zěnmeyàng?",
+      "prompt_meaning": "Jawab berdasarkan analisis tren operasional.",
+      "expected_answers": [
+        {
+          "text": "与上个月相比，产量有所增加。",
+          "normalized": "与上个月相比产量有所增加",
+          "note": "Pisahkan data dan interpretasi."
+        }
+      ],
+      "hint": "Gunakan indikator, periode, bukti, dan batas kepastian.",
+      "pattern_ids": [
+        "p_trend_compare_evidence"
+      ],
+      "chunk_ids": [
+        "trend_compare_period"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
+      "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
+    },
+    {
+      "id": "d_trend_fact_1",
+      "prompt_hanzi": "数据表明什么？",
+      "prompt_pinyin": "Shùjù biǎomíng shénme?",
+      "prompt_meaning": "Jawab berdasarkan analisis tren operasional.",
+      "expected_answers": [
+        {
+          "text": "数据表明产量有所增加。",
+          "normalized": "数据表明产量有所增加",
+          "note": "Pisahkan data dan interpretasi."
+        }
+      ],
+      "hint": "Gunakan indikator, periode, bukti, dan batas kepastian.",
+      "pattern_ids": [
+        "p_trend_separate_fact_inference"
+      ],
+      "chunk_ids": [
+        "trend_separate_fact_opinion"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
+      "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
+    },
+    {
+      "id": "d_trend_cause_1",
+      "prompt_hanzi": "增加的原因已经确定了吗？",
+      "prompt_pinyin": "Zēngjiā de yuányīn yǐjīng quèdìng le ma?",
+      "prompt_meaning": "Jawab berdasarkan analisis tren operasional.",
+      "expected_answers": [
+        {
+          "text": "原因还需要进一步检查。",
+          "normalized": "原因还需要进一步检查",
+          "note": "Pisahkan data dan interpretasi."
+        }
+      ],
+      "hint": "Gunakan indikator, periode, bukti, dan batas kepastian.",
+      "pattern_ids": [
+        "p_trend_separate_fact_inference"
+      ],
+      "chunk_ids": [
+        "trend_explain_uncertain_cause"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
+      "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
+    },
+    {
+      "id": "d_trend_impact_1",
+      "prompt_hanzi": "这个变化可能有什么影响？",
+      "prompt_pinyin": "Zhège biànhuà kěnéng yǒu shénme yǐngxiǎng?",
+      "prompt_meaning": "Jawab berdasarkan analisis tren operasional.",
+      "expected_answers": [
+        {
+          "text": "这可能影响生产目标。",
+          "normalized": "这可能影响生产目标",
+          "note": "Pisahkan data dan interpretasi."
+        }
+      ],
+      "hint": "Gunakan indikator, periode, bukti, dan batas kepastian.",
+      "pattern_ids": [
+        "p_trend_recommend_with_limits"
+      ],
+      "chunk_ids": [
+        "trend_assess_operational_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
+      "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
+    },
+    {
+      "id": "d_trend_recommend_1",
+      "prompt_hanzi": "你有什么建议？",
+      "prompt_pinyin": "Nǐ yǒu shénme jiànyì?",
+      "prompt_meaning": "Jawab berdasarkan analisis tren operasional.",
+      "expected_answers": [
+        {
+          "text": "我建议进一步检查成本变化。",
+          "normalized": "我建议进一步检查成本变化",
+          "note": "Pisahkan data dan interpretasi."
+        }
+      ],
+      "hint": "Gunakan indikator, periode, bukti, dan batas kepastian.",
+      "pattern_ids": [
+        "p_trend_recommend_with_limits"
+      ],
+      "chunk_ids": [
+        "trend_present_recommendation"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
+      "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
     }
   ]
 }
