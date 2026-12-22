@@ -5727,6 +5727,150 @@
       "difficulty": 8,
       "feedback_correct": "Tepat. Jawaban mempertimbangkan bukti, keberatan, dan batas kewenangan.",
       "feedback_incorrect": "Gunakan pola yang ditunjukkan, lalu sesuaikan dengan fakta dan keputusan yang benar-benar tersedia."
+    },
+    {
+      "id": "d_crosscultural_clarify_1",
+      "prompt_hanzi": "你想先确认对方的意思，怎么说？",
+      "prompt_pinyin": "Nǐ xiǎng xiān quèrèn duìfāng de yìsi, zěnme shuō?",
+      "prompt_meaning": "Kamu ingin memastikan maksud pihak lain terlebih dahulu. Bagaimana mengatakannya?",
+      "expected_answers": [
+        {
+          "text": "我想确认你的意思。",
+          "normalized": "我想确认你的意思",
+          "note": "Klarifikasi tanpa langsung menilai niat atau nada."
+        }
+      ],
+      "hint": "Klarifikasi tanpa langsung menilai niat atau nada.",
+      "pattern_ids": [
+        "p_crosscultural_clarify_meaning"
+      ],
+      "chunk_ids": [
+        "crosscultural_clarify_intent"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
+      "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
+    },
+    {
+      "id": "d_crosscultural_repeat_1",
+      "prompt_hanzi": "你没有听清楚，怎样请对方再说一次？",
+      "prompt_pinyin": "Nǐ méiyǒu tīng qīngchu, zěnyàng qǐng duìfāng zài shuō yí cì?",
+      "prompt_meaning": "Kamu belum mendengar dengan jelas. Bagaimana meminta lawan bicara mengulang?",
+      "expected_answers": [
+        {
+          "text": "请再说一次，我想听完再解释。",
+          "normalized": "请再说一次我想听完再解释",
+          "note": "Dengarkan sampai selesai sebelum menjawab."
+        }
+      ],
+      "hint": "Dengarkan sampai selesai sebelum menjawab.",
+      "pattern_ids": [
+        "p_crosscultural_clarify_meaning"
+      ],
+      "chunk_ids": [
+        "crosscultural_request_repeat"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
+      "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
+    },
+    {
+      "id": "d_crosscultural_intent_1",
+      "prompt_hanzi": "双方的沟通方式不同，怎样避免马上责怪对方？",
+      "prompt_pinyin": "Shuāngfāng de gōutōng fāngshì bù tóng, zěnyàng bìmiǎn mǎshàng zéguài duìfāng?",
+      "prompt_meaning": "Cara komunikasi kedua pihak berbeda. Bagaimana menghindari langsung menyalahkan?",
+      "expected_answers": [
+        {
+          "text": "可能是沟通方式不同，不一定是谁做错了。",
+          "normalized": "可能是沟通方式不同不一定是谁做错了",
+          "note": "Nyatakan kemungkinan, bukan stereotip atau kepastian."
+        }
+      ],
+      "hint": "Nyatakan kemungkinan, bukan stereotip atau kepastian.",
+      "pattern_ids": [
+        "p_crosscultural_repair_misunderstanding"
+      ],
+      "chunk_ids": [
+        "crosscultural_separate_tone_intent"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
+      "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
+    },
+    {
+      "id": "d_crosscultural_apologize_1",
+      "prompt_hanzi": "如果自己的表达不够清楚，怎样回应？",
+      "prompt_pinyin": "Rúguǒ zìjǐ de biǎodá bú gòu qīngchu, zěnyàng huíyìng?",
+      "prompt_meaning": "Jika penyampaian sendiri kurang jelas, bagaimana merespons?",
+      "expected_answers": [
+        {
+          "text": "我刚才表达得不够清楚，抱歉。",
+          "normalized": "我刚才表达得不够清楚抱歉",
+          "note": "Akui kekurangan yang memang terjadi, lalu perjelas maksud."
+        }
+      ],
+      "hint": "Akui kekurangan yang memang terjadi, lalu perjelas maksud.",
+      "pattern_ids": [
+        "p_crosscultural_repair_misunderstanding"
+      ],
+      "chunk_ids": [
+        "crosscultural_acknowledge_misunderstanding"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
+      "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
+    },
+    {
+      "id": "d_crosscultural_listen_1",
+      "prompt_hanzi": "讨论解决办法以前，应该先做什么？",
+      "prompt_pinyin": "Tǎolùn jiějué bànfǎ yǐqián, yīnggāi xiān zuò shénme?",
+      "prompt_meaning": "Apa yang dilakukan sebelum membahas solusi?",
+      "expected_answers": [
+        {
+          "text": "我们可以先听对方的看法，再讨论解决办法。",
+          "normalized": "我们可以先听对方的看法再讨论解决办法",
+          "note": "Dengarkan pandangan kedua pihak sebelum memilih solusi."
+        }
+      ],
+      "hint": "Dengarkan pandangan kedua pihak sebelum memilih solusi.",
+      "pattern_ids": [
+        "p_crosscultural_agree_norms"
+      ],
+      "chunk_ids": [
+        "crosscultural_listen_first"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
+      "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
+    },
+    {
+      "id": "d_crosscultural_agree_1",
+      "prompt_hanzi": "怎样让以后的工作安排更清楚？",
+      "prompt_pinyin": "Zěnyàng ràng yǐhòu de gōngzuò ānpái gèng qīngchu?",
+      "prompt_meaning": "Bagaimana membuat pengaturan kerja berikutnya lebih jelas?",
+      "expected_answers": [
+        {
+          "text": "以后请把时间和工作要求说得更明确。",
+          "normalized": "以后请把时间和工作要求说得更明确",
+          "note": "Sebutkan waktu dan persyaratan kerja secara eksplisit."
+        }
+      ],
+      "hint": "Sebutkan waktu dan persyaratan kerja secara eksplisit.",
+      "pattern_ids": [
+        "p_crosscultural_agree_norms"
+      ],
+      "chunk_ids": [
+        "crosscultural_agree_communication"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Kamu mengklarifikasi maksud, mendengar pihak lain, dan menyepakati langkah konkret.",
+      "feedback_incorrect": "Hindari menyimpulkan niat. Klarifikasi, dengarkan sampai selesai, lalu sepakati instruksi yang jelas."
     }
   ]
 }
