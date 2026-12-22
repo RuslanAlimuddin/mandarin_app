@@ -8049,6 +8049,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Jangan menyatakan sebab-akibat hanya dari perubahan yang terjadi bersamaan. Bandingkan periode, definisi indikator, dan satuan yang setara. Pisahkan fakta tercatat, interpretasi, dan dugaan; nyatakan jika bukti belum cukup. Dampak potensial bukan hasil yang sudah terbukti. Rekomendasi tidak menggantikan keputusan manajemen atau prosedur operasional resmi."
+    },
+    {
+      "id": "c_operational_improvement_plan",
+      "situation_id": "operational_improvement_planning",
+      "title": "Menyusun rencana perbaikan operasional berbasis analisis",
+      "objective": "Mengubah hasil analisis menjadi rencana yang memiliki kondisi awal, target terukur, prioritas, penanggung jawab, tenggat, kebutuhan sumber daya, risiko, persetujuan, dan evaluasi hasil.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Koordinator perbaikan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "根据上次的分析，我们应该怎样制定改进计划？",
+          "pinyin": "Gēnjù shàng cì de fēnxī, wǒmen yīnggāi zěnyàng zhìdìng gǎijìn jìhuà?",
+          "meaning": "Berdasarkan analisis sebelumnya, bagaimana kita menyusun rencana perbaikan?",
+          "audio_text": "根据上次的分析我们应该怎样制定改进计划",
+          "response_input": {
+            "instruction": "Jelaskan dasar rencana dan kondisi awalnya.",
+            "placeholder": "我们先确认目前的基准。",
+            "hints": [
+              "我们先确认目前的基准。"
+            ],
+            "feedback_incorrect": "Gunakan kondisi awal yang terukur sebagai dasar, jangan langsung mengklaim perbaikan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们先确认目前的基准。",
+                "pinyin": "Wǒmen xiān quèrèn mùqián de jīzhǔn.",
+                "meaning": "Kita pastikan kondisi awal saat ini terlebih dahulu",
+                "followup": {
+                  "hanzi": "这样才能比较改进结果。",
+                  "pinyin": "Zhèyàng cái néng bǐjiào gǎijìn jiéguǒ.",
+                  "meaning": "Dengan begitu kita dapat membandingkan hasil perbaikan"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "怎样设定一个清楚的目标？",
+          "pinyin": "Zěnyàng shèdìng yí ge qīngchu de mùbiāo?",
+          "meaning": "Bagaimana menetapkan target yang jelas?",
+          "audio_text": "怎样设定一个清楚的目标",
+          "response_input": {
+            "instruction": "Sampaikan target dan batas waktunya.",
+            "placeholder": "我们的目标是在月底前减少延误。",
+            "hints": [
+              "我们的目标是在月底前减少延误。"
+            ],
+            "feedback_incorrect": "Target harus jelas dan dapat diukur dalam periode yang ditentukan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们的目标是在月底前减少延误。",
+                "pinyin": "Wǒmen de mùbiāo shì zài yuèdǐ qián jiǎnshǎo yánwù.",
+                "meaning": "Target kita adalah mengurangi keterlambatan sebelum akhir bulan",
+                "followup": {
+                  "hanzi": "还要确认具体的衡量标准。",
+                  "pinyin": "Hái yào quèrèn jùtǐ de héngliáng biāozhǔn.",
+                  "meaning": "Kita juga perlu memastikan standar pengukuran yang spesifik"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果有几项行动，应该先做哪一项？",
+          "pinyin": "Rúguǒ yǒu jǐ xiàng xíngdòng, yīnggāi xiān zuò nǎ yí xiàng?",
+          "meaning": "Jika ada beberapa tindakan, mana yang harus dilakukan lebih dahulu?",
+          "audio_text": "如果有几项行动应该先做哪一项",
+          "response_input": {
+            "instruction": "Jelaskan prinsip penentuan prioritas.",
+            "placeholder": "我们应该先处理最重要的问题。",
+            "hints": [
+              "我们应该先处理最重要的问题。"
+            ],
+            "feedback_incorrect": "Prioritaskan berdasarkan dampak, risiko, dan ketergantungan; jangan sekadar memilih yang paling mudah.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们应该先处理最重要的问题。",
+                "pinyin": "Wǒmen yīnggāi xiān chǔlǐ zuì zhòngyào de wèntí.",
+                "meaning": "Kita sebaiknya menangani masalah yang paling penting terlebih dahulu",
+                "followup": {
+                  "hanzi": "请说明这样安排的原因。",
+                  "pinyin": "Qǐng shuōmíng zhèyàng ānpái de yuányīn.",
+                  "meaning": "Mohon jelaskan alasan pengaturan seperti ini"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁负责这些行动，什么时候完成？",
+          "pinyin": "Shéi fùzé zhèxiē xíngdòng, shénme shíhou wánchéng?",
+          "meaning": "Siapa yang bertanggung jawab atas tindakan ini dan kapan selesai?",
+          "audio_text": "谁负责这些行动什么时候完成",
+          "response_input": {
+            "instruction": "Konfirmasikan penanggung jawab dan tenggat melalui persetujuan.",
+            "placeholder": "请确认负责人和完成期限。",
+            "hints": [
+              "请确认负责人和完成期限。"
+            ],
+            "feedback_incorrect": "Penanggung jawab dan tenggat harus disepakati oleh pihak yang berwenang.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认负责人和完成期限。",
+                "pinyin": "Qǐng quèrèn fùzérén hé wánchéng qīxiàn.",
+                "meaning": "Mohon konfirmasi penanggung jawab dan tenggat penyelesaian",
+                "followup": {
+                  "hanzi": "还需要确认需要哪些资源。",
+                  "pinyin": "Hái xūyào quèrèn xūyào nǎxiē zīyuán.",
+                  "meaning": "Kita juga perlu memastikan sumber daya apa yang dibutuhkan"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "实施以前，还要考虑什么？",
+          "pinyin": "Shíshī yǐqián, hái yào kǎolǜ shénme?",
+          "meaning": "Sebelum pelaksanaan, apa lagi yang perlu dipertimbangkan?",
+          "audio_text": "实施以前还要考虑什么",
+          "response_input": {
+            "instruction": "Sebutkan pemeriksaan kelayakan dan risiko.",
+            "placeholder": "我们需要确认资源和风险。",
+            "hints": [
+              "我们需要确认资源和风险。"
+            ],
+            "feedback_incorrect": "Periksa sumber daya, risiko, keselamatan, kualitas, serta persetujuan yang diperlukan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要确认资源和风险。",
+                "pinyin": "Wǒmen xūyào quèrèn zīyuán hé fēngxiǎn.",
+                "meaning": "Kita perlu memastikan sumber daya dan risiko",
+                "followup": {
+                  "hanzi": "需要预算时，先申请批准。",
+                  "pinyin": "Xūyào yùsuàn shí, xiān shēnqǐng pīzhǔn.",
+                  "meaning": "Jika memerlukan anggaran, ajukan persetujuan terlebih dahulu"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "行动完成以后，怎样评估计划？",
+          "pinyin": "Xíngdòng wánchéng yǐhòu, zěnyàng pínggū jìhuà?",
+          "meaning": "Setelah tindakan selesai, bagaimana mengevaluasi rencana?",
+          "audio_text": "行动完成以后怎样评估计划",
+          "response_input": {
+            "instruction": "Jelaskan evaluasi hasil dan penyesuaian berdasarkan bukti.",
+            "placeholder": "我们要根据结果评估效果。",
+            "hints": [
+              "我们要根据结果评估效果。"
+            ],
+            "feedback_incorrect": "Bandingkan hasil aktual dengan kondisi awal dan target; sesuaikan tindakan jika bukti menunjukkan perlu.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们要根据结果评估效果。",
+                "pinyin": "Wǒmen yào gēnjù jiéguǒ pínggū xiàoguǒ.",
+                "meaning": "Kita perlu menilai efektivitas berdasarkan hasil",
+                "followup": {
+                  "hanzi": "如果没有达到目标，就调整措施。",
+                  "pinyin": "Rúguǒ méiyǒu dádào mùbiāo, jiù tiáozhěng cuòshī.",
+                  "meaning": "Jika target belum tercapai, sesuaikan tindakan"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_improvement_define_target",
+        "p_improvement_assign_actions",
+        "p_improvement_review_risk"
+      ],
+      "chunk_ids": [
+        "improvement_state_baseline",
+        "improvement_set_target",
+        "improvement_prioritize_action",
+        "improvement_confirm_owner",
+        "improvement_check_resources",
+        "improvement_review_result"
+      ],
+      "estimated_duration": 45,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Angka pada contoh hanya ilustrasi, bukan target perusahaan. Tetapkan target dari data dasar yang tervalidasi dan indikator yang konsisten. Prioritas harus mempertimbangkan dampak, risiko, keselamatan, kualitas, dan ketergantungan. Penanggung jawab, tenggat, anggaran, serta sumber daya hanya dapat dikomitmenkan setelah disepakati dan disetujui pihak berwenang. Jangan menjalankan tindakan yang melanggar SOP, izin kerja, standar mutu, atau prosedur keselamatan. Nilai efektivitas dari hasil terukur dibandingkan kondisi awal dan target; bila bukti belum cukup, nyatakan keterbatasannya."
     }
   ]
 }
