@@ -7851,6 +7851,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Jangan memilih angka berdasarkan perkiraan, merata-ratakan data dengan periode atau satuan berbeda, atau mengubah catatan tanpa persetujuan pemilik data. Periksa sumber asli, tanggal, periode, satuan, dan definisi indikator. Tandai data yang belum terverifikasi; catat sumber, alasan koreksi, penanggung jawab, dan versi yang disetujui. Ikuti tata kelola data dan jalur persetujuan resmi perusahaan."
+    },
+    {
+      "id": "c_present_operational_trend_analysis",
+      "situation_id": "operational_trend_analysis",
+      "title": "Mempresentasikan analisis tren produksi dan biaya",
+      "objective": "Menyampaikan perubahan antarperiode, memisahkan fakta dari dugaan penyebab, menjelaskan dampak potensial, dan mengusulkan pemeriksaan lanjutan tanpa mengklaim kepastian yang belum didukung.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Analis laporan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "与上个月相比，产量有什么变化？",
+          "pinyin": "Yǔ shàng ge yuè bǐjiào, chǎnliàng yǒu shénme biànhuà?",
+          "meaning": "Dibandingkan bulan lalu, bagaimana perubahan produksi?",
+          "audio_text": "与上个月相比产量有什么变化",
+          "response_input": {
+            "instruction": "Jawab berdasarkan data dan jelaskan tingkat kepastiannya.",
+            "placeholder": "与上个月相比，产量有所增加。",
+            "hints": [
+              "与上个月相比，产量有所增加。"
+            ],
+            "feedback_incorrect": "Pisahkan fakta terukur dari dugaan. Jelaskan batas kepastian dan usulkan pemeriksaan berbasis bukti.",
+            "accepted_answers": [
+              {
+                "hanzi": "与上个月相比，产量有所增加。",
+                "pinyin": "Yǔ shàng ge yuè bǐjiào, chǎnliàng yǒusuǒ zēngjiā.",
+                "meaning": "Dibandingkan bulan lalu, produksi meningkat",
+                "followup": {
+                  "hanzi": "成本也有所上升。",
+                  "pinyin": "Chéngběn yě yǒusuǒ shàngshēng.",
+                  "meaning": "Biaya juga mengalami kenaikan"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这些数据说明什么？",
+          "pinyin": "Zhèxiē shùjù shuōmíng shénme?",
+          "meaning": "Apa yang dijelaskan data ini?",
+          "audio_text": "这些数据说明什么",
+          "response_input": {
+            "instruction": "Jawab berdasarkan data dan jelaskan tingkat kepastiannya.",
+            "placeholder": "数据表明产量有所增加。",
+            "hints": [
+              "数据表明产量有所增加。"
+            ],
+            "feedback_incorrect": "Pisahkan fakta terukur dari dugaan. Jelaskan batas kepastian dan usulkan pemeriksaan berbasis bukti.",
+            "accepted_answers": [
+              {
+                "hanzi": "数据表明产量有所增加。",
+                "pinyin": "Shùjù biǎomíng chǎnliàng yǒusuǒ zēngjiā.",
+                "meaning": "Data menunjukkan produksi meningkat",
+                "followup": {
+                  "hanzi": "这是目前可以确认的变化。",
+                  "pinyin": "Zhè shì mùqián kěyǐ quèrèn de biànhuà.",
+                  "meaning": "Inilah perubahan yang saat ini dapat dikonfirmasi"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "产量增加的原因是什么？",
+          "pinyin": "Chǎnliàng zēngjiā de yuányīn shì shénme?",
+          "meaning": "Apa penyebab kenaikan produksi?",
+          "audio_text": "产量增加的原因是什么",
+          "response_input": {
+            "instruction": "Jawab berdasarkan data dan jelaskan tingkat kepastiannya.",
+            "placeholder": "原因还需要进一步检查。",
+            "hints": [
+              "原因还需要进一步检查。"
+            ],
+            "feedback_incorrect": "Pisahkan fakta terukur dari dugaan. Jelaskan batas kepastian dan usulkan pemeriksaan berbasis bukti.",
+            "accepted_answers": [
+              {
+                "hanzi": "原因还需要进一步检查。",
+                "pinyin": "Yuányīn hái xūyào jìnyíbù jiǎnchá.",
+                "meaning": "Penyebabnya masih perlu diperiksa lebih lanjut",
+                "followup": {
+                  "hanzi": "目前还没有足够证据。",
+                  "pinyin": "Mùqián hái méiyǒu zúgòu zhèngjù.",
+                  "meaning": "Saat ini belum ada bukti yang cukup"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "成本上升可能带来什么影响？",
+          "pinyin": "Chéngběn shàngshēng kěnéng dàilái shénme yǐngxiǎng?",
+          "meaning": "Apa dampak yang mungkin ditimbulkan kenaikan biaya?",
+          "audio_text": "成本上升可能带来什么影响",
+          "response_input": {
+            "instruction": "Jawab berdasarkan data dan jelaskan tingkat kepastiannya.",
+            "placeholder": "这可能影响生产目标。",
+            "hints": [
+              "这可能影响生产目标。"
+            ],
+            "feedback_incorrect": "Pisahkan fakta terukur dari dugaan. Jelaskan batas kepastian dan usulkan pemeriksaan berbasis bukti.",
+            "accepted_answers": [
+              {
+                "hanzi": "这可能影响生产目标。",
+                "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn mùbiāo.",
+                "meaning": "Hal ini mungkin memengaruhi target produksi",
+                "followup": {
+                  "hanzi": "我们还需要比较整体数据。",
+                  "pinyin": "Wǒmen hái xūyào bǐjiào zhěngtǐ shùjù.",
+                  "meaning": "Kita masih perlu membandingkan data secara keseluruhan"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "下一步应该做什么？",
+          "pinyin": "Xià yíbù yīnggāi zuò shénme?",
+          "meaning": "Apa langkah berikutnya?",
+          "audio_text": "下一步应该做什么",
+          "response_input": {
+            "instruction": "Jawab berdasarkan data dan jelaskan tingkat kepastiannya.",
+            "placeholder": "我建议进一步检查成本变化。",
+            "hints": [
+              "我建议进一步检查成本变化。"
+            ],
+            "feedback_incorrect": "Pisahkan fakta terukur dari dugaan. Jelaskan batas kepastian dan usulkan pemeriksaan berbasis bukti.",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议进一步检查成本变化。",
+                "pinyin": "Wǒ jiànyì jìnyíbù jiǎnchá chéngběn biànhuà.",
+                "meaning": "Saya menyarankan pemeriksaan lebih lanjut atas perubahan biaya",
+                "followup": {
+                  "hanzi": "也要确认相关部门的数据。",
+                  "pinyin": "Yě yào quèrèn xiāngguān bùmén de shùjù.",
+                  "meaning": "Data departemen terkait juga perlu dikonfirmasi"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可以现在确定最终原因吗？",
+          "pinyin": "Kěyǐ xiànzài quèdìng zuìzhōng yuányīn ma?",
+          "meaning": "Bisakah penyebab akhir dipastikan sekarang?",
+          "audio_text": "可以现在确定最终原因吗",
+          "response_input": {
+            "instruction": "Jawab berdasarkan data dan jelaskan tingkat kepastiannya.",
+            "placeholder": "目前还不能确定最终原因。",
+            "hints": [
+              "目前还不能确定最终原因。"
+            ],
+            "feedback_incorrect": "Pisahkan fakta terukur dari dugaan. Jelaskan batas kepastian dan usulkan pemeriksaan berbasis bukti.",
+            "accepted_answers": [
+              {
+                "hanzi": "目前还不能确定最终原因。",
+                "pinyin": "Mùqián hái bù néng quèdìng zuìzhōng yuányīn.",
+                "meaning": "Saat ini penyebab akhir belum dapat dipastikan",
+                "followup": {
+                  "hanzi": "我们会根据进一步检查的结果更新分析。",
+                  "pinyin": "Wǒmen huì gēnjù jìnyíbù jiǎnchá de jiéguǒ gēngxīn fēnxī.",
+                  "meaning": "Kita akan memperbarui analisis berdasarkan hasil pemeriksaan lanjutan"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_trend_compare_evidence",
+        "p_trend_separate_fact_inference",
+        "p_trend_recommend_with_limits"
+      ],
+      "chunk_ids": [
+        "trend_state_change",
+        "trend_compare_period",
+        "trend_separate_fact_opinion",
+        "trend_explain_uncertain_cause",
+        "trend_assess_operational_impact",
+        "trend_present_recommendation"
+      ],
+      "estimated_duration": 40,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Jangan menyatakan sebab-akibat hanya dari perubahan yang terjadi bersamaan. Bandingkan periode, definisi indikator, dan satuan yang setara. Pisahkan fakta tercatat, interpretasi, dan dugaan; nyatakan jika bukti belum cukup. Dampak potensial bukan hasil yang sudah terbukti. Rekomendasi tidak menggantikan keputusan manajemen atau prosedur operasional resmi."
     }
   ]
 }
