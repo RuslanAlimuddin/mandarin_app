@@ -1480,6 +1480,46 @@
           "c_crosscultural_workplace_misunderstanding"
         ]
       }
+    },
+    {
+      "stage_id": "starter_38",
+      "title": "Menyampaikan keberatan dan menangani konflik kerja secara profesional",
+      "objective": "Menyampaikan keberatan berdasarkan fakta, meminta klarifikasi atas instruksi yang belum jelas, mengusulkan alternatif, meminta penilaian penanggung jawab, serta mengonfirmasi keputusan dan tindak lanjut secara profesional.",
+      "order": 38,
+      "chunk_ids": [
+        "conflict_understand_target",
+        "conflict_state_unverified",
+        "conflict_express_concern",
+        "conflict_propose_safe_option",
+        "conflict_request_authority",
+        "conflict_confirm_record"
+      ],
+      "pattern_ids": [
+        "p_conflict_state_facts",
+        "p_conflict_express_concern",
+        "p_conflict_propose_escalation"
+      ],
+      "drill_ids": [
+        "d_conflict_target_1",
+        "d_conflict_fact_1",
+        "d_conflict_concern_1",
+        "d_conflict_option_1",
+        "d_conflict_authority_1",
+        "d_conflict_record_1"
+      ],
+      "conversation_ids": [
+        "c_professional_workplace_disagreement"
+      ],
+      "prerequisites": [
+        "starter_37"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_professional_workplace_disagreement"
+        ]
+      }
     }
   ]
 }
