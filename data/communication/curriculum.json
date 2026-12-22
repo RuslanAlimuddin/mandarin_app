@@ -1520,6 +1520,46 @@
           "c_professional_workplace_disagreement"
         ]
       }
+    },
+    {
+      "stage_id": "starter_39",
+      "title": "Menegosiasikan target, waktu, dan kapasitas kerja secara realistis",
+      "objective": "Melaporkan progres berdasarkan data, menjelaskan keterbatasan waktu atau sumber daya, memperkirakan konsekuensi tanpa kepastian palsu, menawarkan pilihan prioritas atau penyesuaian tenggat, dan meminta keputusan yang jelas.",
+      "order": 39,
+      "chunk_ids": [
+        "capacity_report_progress",
+        "capacity_state_limit",
+        "capacity_estimate_time",
+        "capacity_offer_priority",
+        "capacity_request_tradeoff",
+        "capacity_confirm_decision"
+      ],
+      "pattern_ids": [
+        "p_capacity_report_gap",
+        "p_capacity_estimate_options",
+        "p_capacity_negotiate_priority"
+      ],
+      "drill_ids": [
+        "d_capacity_progress_1",
+        "d_capacity_limit_1",
+        "d_capacity_estimate_1",
+        "d_capacity_options_1",
+        "d_capacity_priority_1",
+        "d_capacity_confirm_1"
+      ],
+      "conversation_ids": [
+        "c_negotiate_unrealistic_work_target"
+      ],
+      "prerequisites": [
+        "starter_38"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_negotiate_unrealistic_work_target"
+        ]
+      }
     }
   ]
 }
