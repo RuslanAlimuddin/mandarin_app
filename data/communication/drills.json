@@ -6447,6 +6447,150 @@
       "difficulty": 8,
       "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
       "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
+    },
+    {
+      "id": "d_data_difference_1",
+      "prompt_hanzi": "两个部门的报告有什么问题？",
+      "prompt_pinyin": "Liǎng ge bùmén de bàogào yǒu shénme wèntí?",
+      "prompt_meaning": "Jawab berdasarkan konteks rekonsiliasi laporan.",
+      "expected_answers": [
+        {
+          "text": "两个部门的报告数据不一致。",
+          "normalized": "两个部门的报告数据不一致",
+          "note": "Gunakan langkah verifikasi yang tepat."
+        }
+      ],
+      "hint": "Periksa sumber, dasar pengukuran, dan status konfirmasi.",
+      "pattern_ids": [
+        "p_data_reconcile_difference"
+      ],
+      "chunk_ids": [
+        "data_identify_difference"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
+      "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
+    },
+    {
+      "id": "d_data_source_1",
+      "prompt_hanzi": "应该先检查什么？",
+      "prompt_pinyin": "Yīnggāi xiān jiǎnchá shénme?",
+      "prompt_meaning": "Jawab berdasarkan konteks rekonsiliasi laporan.",
+      "expected_answers": [
+        {
+          "text": "请提供原始记录和数据来源。",
+          "normalized": "请提供原始记录和数据来源",
+          "note": "Gunakan langkah verifikasi yang tepat."
+        }
+      ],
+      "hint": "Periksa sumber, dasar pengukuran, dan status konfirmasi.",
+      "pattern_ids": [
+        "p_data_verify_basis"
+      ],
+      "chunk_ids": [
+        "data_check_source"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
+      "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
+    },
+    {
+      "id": "d_data_basis_1",
+      "prompt_hanzi": "比较报告时要确认什么？",
+      "prompt_pinyin": "Bǐjiào bàogào shí yào quèrèn shénme?",
+      "prompt_meaning": "Jawab berdasarkan konteks rekonsiliasi laporan.",
+      "expected_answers": [
+        {
+          "text": "请确认日期、期间和单位是否一致。",
+          "normalized": "请确认日期期间和单位是否一致",
+          "note": "Gunakan langkah verifikasi yang tepat."
+        }
+      ],
+      "hint": "Periksa sumber, dasar pengukuran, dan status konfirmasi.",
+      "pattern_ids": [
+        "p_data_verify_basis"
+      ],
+      "chunk_ids": [
+        "data_compare_basis"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
+      "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
+    },
+    {
+      "id": "d_data_verify_1",
+      "prompt_hanzi": "谁应该核实数据？",
+      "prompt_pinyin": "Shéi yīnggāi héshí shùjù?",
+      "prompt_meaning": "Jawab berdasarkan konteks rekonsiliasi laporan.",
+      "expected_answers": [
+        {
+          "text": "请负责部门核实数据。",
+          "normalized": "请负责部门核实数据",
+          "note": "Gunakan langkah verifikasi yang tepat."
+        }
+      ],
+      "hint": "Periksa sumber, dasar pengukuran, dan status konfirmasi.",
+      "pattern_ids": [
+        "p_data_confirm_revision"
+      ],
+      "chunk_ids": [
+        "data_request_verification"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
+      "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
+    },
+    {
+      "id": "d_data_unverified_1",
+      "prompt_hanzi": "数据还没有核实，可以采用吗？",
+      "prompt_pinyin": "Shùjù hái méiyǒu héshí, kěyǐ cǎiyòng ma?",
+      "prompt_meaning": "Jawab berdasarkan konteks rekonsiliasi laporan.",
+      "expected_answers": [
+        {
+          "text": "数据还没有核实，暂时不要采用。",
+          "normalized": "数据还没有核实暂时不要采用",
+          "note": "Gunakan langkah verifikasi yang tepat."
+        }
+      ],
+      "hint": "Periksa sumber, dasar pengukuran, dan status konfirmasi.",
+      "pattern_ids": [
+        "p_data_confirm_revision"
+      ],
+      "chunk_ids": [
+        "data_mark_unverified"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
+      "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
+    },
+    {
+      "id": "d_data_revision_1",
+      "prompt_hanzi": "核实以后怎样更新报告？",
+      "prompt_pinyin": "Héshí yǐhòu zěnyàng gēngxīn bàogào?",
+      "prompt_meaning": "Jawab berdasarkan konteks rekonsiliasi laporan.",
+      "expected_answers": [
+        {
+          "text": "请更正记录，确认后发送最新版本。",
+          "normalized": "请更正记录确认后发送最新版本",
+          "note": "Gunakan langkah verifikasi yang tepat."
+        }
+      ],
+      "hint": "Periksa sumber, dasar pengukuran, dan status konfirmasi.",
+      "pattern_ids": [
+        "p_data_confirm_revision"
+      ],
+      "chunk_ids": [
+        "data_publish_correction"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Gunakan data yang dapat diverifikasi.",
+      "feedback_incorrect": "Jangan menyimpulkan sebelum sumber dan dasar pengukuran diperiksa."
     }
   ]
 }
