@@ -6015,6 +6015,150 @@
       "difficulty": 8,
       "feedback_correct": "Tepat. Sampaikan fakta, alasan, dan tindak lanjut secara profesional.",
       "feedback_incorrect": "Pisahkan fakta dari dugaan, sampaikan kekhawatiran tanpa menyerang pribadi, dan minta penilaian penanggung jawab."
+    },
+    {
+      "id": "d_capacity_progress_1",
+      "prompt_hanzi": "目前完成了多少项任务？",
+      "prompt_pinyin": "Mùqián wánchéng le duōshǎo xiàng rènwu?",
+      "prompt_meaning": "Berapa tugas yang sudah diselesaikan saat ini?",
+      "expected_answers": [
+        {
+          "text": "目前已经完成了六项任务，还有四项。",
+          "normalized": "目前已经完成了六项任务还有四项",
+          "note": "Laporkan capaian dan sisa pekerjaan dengan angka."
+        }
+      ],
+      "hint": "Laporkan capaian dan sisa pekerjaan dengan angka.",
+      "pattern_ids": [
+        "p_capacity_report_gap"
+      ],
+      "chunk_ids": [
+        "capacity_report_progress"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
+      "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
+    },
+    {
+      "id": "d_capacity_limit_1",
+      "prompt_hanzi": "今天能完成全部任务吗？",
+      "prompt_pinyin": "Jīntiān néng wánchéng quánbù rènwu ma?",
+      "prompt_meaning": "Apakah semua tugas dapat selesai hari ini?",
+      "expected_answers": [
+        {
+          "text": "按照现在的进度，今天可能无法全部完成。",
+          "normalized": "按照现在的进度今天可能无法全部完成",
+          "note": "Hindari janji yang tidak didukung progres."
+        }
+      ],
+      "hint": "Hindari janji yang tidak didukung progres.",
+      "pattern_ids": [
+        "p_capacity_report_gap"
+      ],
+      "chunk_ids": [
+        "capacity_state_limit"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
+      "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
+    },
+    {
+      "id": "d_capacity_estimate_1",
+      "prompt_hanzi": "如果增加两名人员，需要多长时间？",
+      "prompt_pinyin": "Rúguǒ zēngjiā liǎng míng rényuán, xūyào duō cháng shíjiān?",
+      "prompt_meaning": "Jika menambah dua personel, berapa lama waktu yang diperlukan?",
+      "expected_answers": [
+        {
+          "text": "如果增加两名人员，预计还需要四个小时。",
+          "normalized": "如果增加两名人员预计还需要四个小时",
+          "note": "Sampaikan estimasi dengan jelas sebagai perkiraan."
+        }
+      ],
+      "hint": "Sampaikan estimasi dengan jelas sebagai perkiraan.",
+      "pattern_ids": [
+        "p_capacity_estimate_options"
+      ],
+      "chunk_ids": [
+        "capacity_estimate_time"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
+      "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
+    },
+    {
+      "id": "d_capacity_options_1",
+      "prompt_hanzi": "你建议先做什么？",
+      "prompt_pinyin": "Nǐ jiànyì xiān zuò shénme?",
+      "prompt_meaning": "Apa yang kamu sarankan untuk dikerjakan lebih dahulu?",
+      "expected_answers": [
+        {
+          "text": "我建议先完成最重要的任务，然后处理其他工作。",
+          "normalized": "我建议先完成最重要的任务然后处理其他工作",
+          "note": "Tawarkan urutan yang realistis dan alasan prioritas."
+        }
+      ],
+      "hint": "Tawarkan urutan yang realistis dan alasan prioritas.",
+      "pattern_ids": [
+        "p_capacity_negotiate_priority"
+      ],
+      "chunk_ids": [
+        "capacity_offer_priority"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
+      "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
+    },
+    {
+      "id": "d_capacity_priority_1",
+      "prompt_hanzi": "需要主管确认什么？",
+      "prompt_pinyin": "Xūyào zhǔguǎn quèrèn shénme?",
+      "prompt_meaning": "Apa yang perlu dikonfirmasi oleh atasan?",
+      "expected_answers": [
+        {
+          "text": "请确认是否调整交付时间，或者增加人员支持。",
+          "normalized": "请确认是否调整交付时间或者增加人员支持",
+          "note": "Minta keputusan atas tenggat atau sumber daya."
+        }
+      ],
+      "hint": "Minta keputusan atas tenggat atau sumber daya.",
+      "pattern_ids": [
+        "p_capacity_negotiate_priority"
+      ],
+      "chunk_ids": [
+        "capacity_request_tradeoff"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
+      "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
+    },
+    {
+      "id": "d_capacity_confirm_1",
+      "prompt_hanzi": "决定确认以后，你怎么回应？",
+      "prompt_pinyin": "Juédìng quèrèn yǐhòu, nǐ zěnme huíyìng?",
+      "prompt_meaning": "Setelah keputusan dikonfirmasi, bagaimana kamu merespons?",
+      "expected_answers": [
+        {
+          "text": "好的，我会按照确认后的优先顺序安排，并汇报进度。",
+          "normalized": "好的我会按照确认后的优先顺序安排并汇报进度",
+          "note": "Ulangi keputusan dan pastikan pelaporan progres."
+        }
+      ],
+      "hint": "Ulangi keputusan dan pastikan pelaporan progres.",
+      "pattern_ids": [
+        "p_capacity_negotiate_priority"
+      ],
+      "chunk_ids": [
+        "capacity_confirm_decision"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
+      "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
     }
   ]
 }
