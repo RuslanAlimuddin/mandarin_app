@@ -7311,6 +7311,150 @@
       "difficulty": 9,
       "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
       "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
+    },
+    {
+      "id": "d_briefing_audience_1",
+      "prompt_hanzi": "向管理层汇报时，应该先说明什么？",
+      "prompt_pinyin": "Xiàng guǎnlǐcéng huìbào shí, yīnggāi xiān shuōmíng shénme?",
+      "prompt_meaning": "Saat melapor kepada manajemen, apa yang sebaiknya dijelaskan terlebih dahulu?",
+      "expected_answers": [
+        {
+          "text": "针对管理层的需要，我先说明结论和主要风险。",
+          "normalized": "针对管理层的需要我先说明结论和主要风险",
+          "note": "Contoh jawaban; peserta juga perlu mampu merespons dengan susunan sendiri."
+        }
+      ],
+      "hint": "Sesuaikan pembukaan dengan kebutuhan audiens.",
+      "pattern_ids": [
+        "p_briefing_tailor_audience"
+      ],
+      "chunk_ids": [
+        "briefing_frame_audience"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+    },
+    {
+      "id": "d_briefing_evidence_1",
+      "prompt_hanzi": "根据目前的数据，可以确认什么？",
+      "prompt_pinyin": "Gēnjù mùqián de shùjù, kěyǐ quèrèn shénme?",
+      "prompt_meaning": "Apa yang dapat dipastikan berdasarkan data saat ini?",
+      "expected_answers": [
+        {
+          "text": "根据目前的数据，我们可以确认成本有所增加。",
+          "normalized": "根据目前的数据我们可以确认成本有所增加",
+          "note": "Contoh jawaban; peserta juga perlu mampu merespons dengan susunan sendiri."
+        }
+      ],
+      "hint": "Nyatakan hanya hal yang benar-benar didukung data.",
+      "pattern_ids": [
+        "p_briefing_evidence_caveat"
+      ],
+      "chunk_ids": [
+        "briefing_present_key_evidence"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+    },
+    {
+      "id": "d_briefing_assumption_1",
+      "prompt_hanzi": "如果原因还没有核实，应该怎样说明？",
+      "prompt_pinyin": "Rúguǒ yuányīn hái méiyǒu héshí, yīnggāi zěnyàng shuōmíng?",
+      "prompt_meaning": "Jika penyebab belum diverifikasi, bagaimana menjelaskannya?",
+      "expected_answers": [
+        {
+          "text": "但是，增加的主要原因还需要进一步核实。",
+          "normalized": "但是增加的主要原因还需要进一步核实",
+          "note": "Contoh jawaban; peserta juga perlu mampu merespons dengan susunan sendiri."
+        }
+      ],
+      "hint": "Pisahkan fakta dari dugaan penyebab.",
+      "pattern_ids": [
+        "p_briefing_evidence_caveat"
+      ],
+      "chunk_ids": [
+        "briefing_state_assumptions"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+    },
+    {
+      "id": "d_briefing_challenge_1",
+      "prompt_hanzi": "面对管理层的质疑，怎样回应？",
+      "prompt_pinyin": "Miànduì guǎnlǐcéng de zhíyí, zěnyàng huíyìng?",
+      "prompt_meaning": "Bagaimana menanggapi pertanyaan kritis dari manajemen?",
+      "expected_answers": [
+        {
+          "text": "您提出的问题很重要。我会说明目前的依据和限制。",
+          "normalized": "您提出的问题很重要我会说明目前的依据和限制",
+          "note": "Contoh jawaban; peserta juga perlu mampu merespons dengan susunan sendiri."
+        }
+      ],
+      "hint": "Akui pertanyaan, lalu jelaskan bukti dan batas informasi.",
+      "pattern_ids": [
+        "p_briefing_handle_challenge"
+      ],
+      "chunk_ids": [
+        "briefing_answer_challenge"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+    },
+    {
+      "id": "d_briefing_adapt_1",
+      "prompt_hanzi": "听众需要更多细节时，怎么办？",
+      "prompt_pinyin": "Tīngzhòng xūyào gèng duō xìjié shí, zěnme bàn?",
+      "prompt_meaning": "Apa yang dilakukan jika pendengar memerlukan rincian tambahan?",
+      "expected_answers": [
+        {
+          "text": "如果需要，我可以再补充具体数据。",
+          "normalized": "如果需要我可以再补充具体数据",
+          "note": "Contoh jawaban; peserta juga perlu mampu merespons dengan susunan sendiri."
+        }
+      ],
+      "hint": "Tawarkan rincian yang relevan, bukan mengarang angka.",
+      "pattern_ids": [
+        "p_briefing_tailor_audience"
+      ],
+      "chunk_ids": [
+        "briefing_adapt_detail"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+    },
+    {
+      "id": "d_briefing_decision_1",
+      "prompt_hanzi": "怎样提出建议并请求管理层决定？",
+      "prompt_pinyin": "Zěnyàng tíchū jiànyì bìng qǐng guǎnlǐcéng juédìng?",
+      "prompt_meaning": "Bagaimana mengajukan rekomendasi dan meminta keputusan manajemen?",
+      "expected_answers": [
+        {
+          "text": "我建议先比较两个方案，再请管理层决定。",
+          "normalized": "我建议先比较两个方案再请管理层决定",
+          "note": "Contoh jawaban; peserta juga perlu mampu merespons dengan susunan sendiri."
+        }
+      ],
+      "hint": "Rekomendasi bukan keputusan; minta persetujuan pihak berwenang.",
+      "pattern_ids": [
+        "p_briefing_handle_challenge"
+      ],
+      "chunk_ids": [
+        "briefing_request_decision"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
     }
   ]
 }
