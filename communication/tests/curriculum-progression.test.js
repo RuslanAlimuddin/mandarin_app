@@ -796,3 +796,28 @@ for (const id of capacityStage.pattern_ids) assert.ok(maps.patterns.has(id));
 for (const id of capacityStage.drill_ids) assert.ok(maps.drills.has(id));
 assert.ok(capacityConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
 console.log('PASS: starter_39 realistic target negotiation, progress reporting, estimates, and priority confirmation.');
+
+
+const workplanChangeStage = stage('starter_40');
+assert.ok(workplanChangeStage && workplanChangeStage.prerequisites.includes('starter_39'));
+assert.equal(workplanChangeStage.pattern_ids.length, 3);
+assert.equal(workplanChangeStage.chunk_ids.length, 6);
+assert.equal(workplanChangeStage.drill_ids.length, 6);
+assert.equal(workplanChangeStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(workplanChangeStage.completion_criteria.required_conversation_ids.includes('c_coordinate_sudden_workplan_change'));
+const workplanChange = maps.conversations.get('c_coordinate_sudden_workplan_change');
+assert.equal(workplanChange.turns.length, 6);
+assert.ok(workplanChange.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('具体调整哪些工作')));
+assert.ok(workplanChange.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('可能影响交付时间')));
+assert.ok(workplanChange.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('新的工作顺序和完成时间')));
+assert.ok(workplanChange.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('通知相关部门')));
+assert.ok(workplanChange.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('记录这次调整')));
+assert.ok(workplanChange.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('安全或质量问题')));
+assert.ok(/SOP|prosedur keselamatan|izin kerja/i.test(workplanChange.safety_note));
+for (const id of workplanChangeStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of workplanChangeStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of workplanChangeStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(workplanChange.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const workplanChangeWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["计划","变化","现在","工作","已经","开始","任务","需要","调整","顺序","影响","时间","材料","设备","人员","客户","确认","要求","原来","安排","继续","暂停","检查","风险","质量","安全","负责人","通知","相关","部门","说明","原因","决定","记录","完成","以后","根据","信息","请","问","是否","可以","今天","明天","先","再","然后","如果","可能","按照","执行","收到","理解","具体","什么","哪些","部分","全部","剩余","日期","预计","负责","谁","何时","地点","交付","生产","现场","报告","更新","会议","讨论","建议","方案","结果","工作量","优先","联系","大家","一起","重新","分配","资源","尚未","处理","之前","之后","同时","明确","内容","主管","实施","避免","误解","错误","操作","程序","标准","必须","遵守","改变","立即","停止","恢复","实际","状态","项目","步骤","同意","正在","取消","增加","减少","机器","沟通","清楚","哪里","为什么","怎么","出现","延误","向","来","等","到","告诉","做","要","有","问题","及时"]) assert.ok(workplanChangeWords.some(word => word.id === term), 'starter_40 dictionary term missing: ' + term);
+console.log('PASS: starter_40 clarify changes, assess impact, coordinate stakeholders, and confirm updated workplan.');
