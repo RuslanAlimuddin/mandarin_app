@@ -6663,6 +6663,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Latihan komunikasi profesional, bukan dasar keputusan operasional nyata. Gunakan bukti dan catatan resmi; jangan menyatakan data cukup atau hasil pasti tanpa verifikasi. Tanggapi keberatan dengan hormat, jelaskan kompromi antara sumber daya, waktu, biaya, dan target. Uji coba harus memiliki cakupan, durasi, ukuran evaluasi, dan penanggung jawab yang disetujui. Jangan menjanjikan penambahan personel, anggaran, hasil, atau tenggat tanpa kewenangan; keputusan akhir berada pada manajemen."
+    },
+    {
+      "id": "c_crosscultural_workplace_misunderstanding",
+      "situation_id": "crosscultural_workplace_misunderstanding",
+      "title": "Memperbaiki salah paham dalam komunikasi kerja",
+      "objective": "Mengklarifikasi maksud, membedakan gaya komunikasi dari niat, mendengarkan keberatan, mengakui penyampaian yang kurang jelas, dan menyepakati prosedur komunikasi yang eksplisit.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Rekan kerja"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "你刚才说得太直接了，你知道吗？",
+          "pinyin": "Nǐ gāngcái shuō de tài zhíjiē le, nǐ zhīdào ma?",
+          "meaning": "Kamu tadi berbicara terlalu langsung, kamu sadar?",
+          "audio_text": "你刚才说得太直接了你知道吗",
+          "response_input": {
+            "instruction": "Jangan langsung membalas kritik; minta penjelasan dengan tenang.",
+            "placeholder": "Contoh：我想确认你的意思。",
+            "hints": [
+              "我想确认你的意思。"
+            ],
+            "feedback_incorrect": "Jangan menebak niat atau menggeneralisasi budaya. Klarifikasi maksud, dengarkan sampai selesai, dan sepakati langkah konkret.",
+            "accepted_answers": [
+              {
+                "hanzi": "我想确认你的意思。",
+                "pinyin": "Wǒ xiǎng quèrèn nǐ de yìsi.",
+                "meaning": "Saya ingin memastikan maksudmu.",
+                "followup": {
+                  "hanzi": "请再说一次，我想听完再解释。",
+                  "pinyin": "Qǐng zài shuō yí cì, wǒ xiǎng tīng wán zài jiěshì.",
+                  "meaning": "Tolong katakan sekali lagi. Saya ingin mendengarkan sampai selesai sebelum menjelaskan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我只是想把工作要求说清楚。",
+          "pinyin": "Wǒ zhǐshì xiǎng bǎ gōngzuò yāoqiú shuō qīngchu.",
+          "meaning": "Saya hanya ingin menjelaskan persyaratan kerja dengan jelas.",
+          "audio_text": "我只是想把工作要求说清楚",
+          "response_input": {
+            "instruction": "Pisahkan maksud, cara penyampaian, dan dampak yang dirasakan.",
+            "placeholder": "Contoh：可能是沟通方式不同，不一定是谁做错了。",
+            "hints": [
+              "可能是沟通方式不同，不一定是谁做错了。"
+            ],
+            "feedback_incorrect": "Jangan menebak niat atau menggeneralisasi budaya. Klarifikasi maksud, dengarkan sampai selesai, dan sepakati langkah konkret.",
+            "accepted_answers": [
+              {
+                "hanzi": "可能是沟通方式不同，不一定是谁做错了。",
+                "pinyin": "Kěnéng shì gōutōng fāngshì bù tóng, bù yídìng shì shéi zuò cuò le.",
+                "meaning": "Mungkin cara komunikasinya berbeda; belum tentu ada pihak yang bersalah.",
+                "followup": {
+                  "hanzi": "我们可以先听对方的看法，再讨论解决办法。",
+                  "pinyin": "Wǒmen kěyǐ xiān tīng duìfāng de kànfǎ, zài tǎolùn jiějué bànfǎ.",
+                  "meaning": "Kita dapat mendengarkan pandangan pihak lain terlebih dahulu, lalu membahas solusinya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你觉得我没有尊重你吗？",
+          "pinyin": "Nǐ juéde wǒ méiyǒu zūnzhòng nǐ ma?",
+          "meaning": "Apakah kamu merasa saya tidak menghormatimu?",
+          "audio_text": "你觉得我没有尊重你吗",
+          "response_input": {
+            "instruction": "Tanyakan pengalaman pihak lain tanpa menebak perasaannya.",
+            "placeholder": "Contoh：我想先了解你的看法。",
+            "hints": [
+              "我想先了解你的看法。"
+            ],
+            "feedback_incorrect": "Jangan menebak niat atau menggeneralisasi budaya. Klarifikasi maksud, dengarkan sampai selesai, dan sepakati langkah konkret.",
+            "accepted_answers": [
+              {
+                "hanzi": "我想先了解你的看法。",
+                "pinyin": "Wǒ xiǎng xiān liǎojiě nǐ de kànfǎ.",
+                "meaning": "Saya ingin memahami pandanganmu terlebih dahulu.",
+                "followup": {
+                  "hanzi": "请你说明具体情况，我们一起解决问题。",
+                  "pinyin": "Qǐng nǐ shuōmíng jùtǐ qíngkuàng, wǒmen yìqǐ jiějué wèntí.",
+                  "meaning": "Tolong jelaskan situasi konkretnya, kita selesaikan masalah bersama."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "刚才我没有听完就回答了。",
+          "pinyin": "Gāngcái wǒ méiyǒu tīng wán jiù huídá le.",
+          "meaning": "Tadi saya menjawab sebelum mendengarkan sampai selesai.",
+          "audio_text": "刚才我没有听完就回答了",
+          "response_input": {
+            "instruction": "Akui tindakan yang spesifik dan tawarkan perbaikan.",
+            "placeholder": "Contoh：我刚才表达得不够清楚，抱歉。",
+            "hints": [
+              "我刚才表达得不够清楚，抱歉。"
+            ],
+            "feedback_incorrect": "Jangan menebak niat atau menggeneralisasi budaya. Klarifikasi maksud, dengarkan sampai selesai, dan sepakati langkah konkret.",
+            "accepted_answers": [
+              {
+                "hanzi": "我刚才表达得不够清楚，抱歉。",
+                "pinyin": "Wǒ gāngcái biǎodá de bú gòu qīngchu, bàoqiàn.",
+                "meaning": "Penjelasan saya tadi kurang jelas. Maaf.",
+                "followup": {
+                  "hanzi": "我们可以再讨论一次，把问题说清楚。",
+                  "pinyin": "Wǒmen kěyǐ zài tǎolùn yí cì, bǎ wèntí shuō qīngchu.",
+                  "meaning": "Kita dapat membahasnya sekali lagi dan memperjelas masalahnya."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那以后我们怎么沟通，才不会再误会？",
+          "pinyin": "Nà yǐhòu wǒmen zěnme gōutōng, cái bú huì zài wùhuì?",
+          "meaning": "Bagaimana kita berkomunikasi ke depannya agar tidak salah paham lagi?",
+          "audio_text": "那以后我们怎么沟通才不会再误会",
+          "response_input": {
+            "instruction": "Sepakati perilaku konkret dari kedua pihak.",
+            "placeholder": "Contoh：以后请把时间和工作要求说得更明确。",
+            "hints": [
+              "以后请把时间和工作要求说得更明确。"
+            ],
+            "feedback_incorrect": "Jangan menebak niat atau menggeneralisasi budaya. Klarifikasi maksud, dengarkan sampai selesai, dan sepakati langkah konkret.",
+            "accepted_answers": [
+              {
+                "hanzi": "以后请把时间和工作要求说得更明确。",
+                "pinyin": "Yǐhòu qǐng bǎ shíjiān hé gōngzuò yāoqiú shuō de gèng míngquè.",
+                "meaning": "Ke depannya, mohon sampaikan waktu dan persyaratan kerja dengan lebih jelas.",
+                "followup": {
+                  "hanzi": "我们也会先确认，再开始工作。",
+                  "pinyin": "Wǒmen yě huì xiān quèrèn, zài kāishǐ gōngzuò.",
+                  "meaning": "Kami juga akan memastikan terlebih dahulu sebelum mulai bekerja."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，我们先确认安排，再开始。",
+          "pinyin": "Hǎo, wǒmen xiān quèrèn ānpái, zài kāishǐ.",
+          "meaning": "Baik, kita pastikan pengaturannya terlebih dahulu, baru mulai.",
+          "audio_text": "好我们先确认安排再开始",
+          "response_input": {
+            "instruction": "Tutup dengan kesepakatan yang dapat dilakukan dan dikonfirmasi.",
+            "placeholder": "Contoh：谢谢你的提醒。",
+            "hints": [
+              "谢谢你的提醒。"
+            ],
+            "feedback_incorrect": "Jangan menebak niat atau menggeneralisasi budaya. Klarifikasi maksud, dengarkan sampai selesai, dan sepakati langkah konkret.",
+            "accepted_answers": [
+              {
+                "hanzi": "谢谢你的提醒。",
+                "pinyin": "Xièxie nǐ de tíxǐng.",
+                "meaning": "Terima kasih atas pengingatmu.",
+                "followup": {
+                  "hanzi": "如果有问题，我们及时讨论。",
+                  "pinyin": "Rúguǒ yǒu wèntí, wǒmen jíshí tǎolùn.",
+                  "meaning": "Jika ada masalah, kita segera membahasnya."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 8,
+      "pattern_ids": [
+        "p_crosscultural_clarify_meaning",
+        "p_crosscultural_repair_misunderstanding",
+        "p_crosscultural_agree_norms"
+      ],
+      "chunk_ids": [
+        "crosscultural_clarify_intent",
+        "crosscultural_request_repeat",
+        "crosscultural_separate_tone_intent",
+        "crosscultural_acknowledge_misunderstanding",
+        "crosscultural_listen_first",
+        "crosscultural_agree_communication"
+      ],
+      "estimated_duration": 25,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Latihan komunikasi lintas budaya dan jabatan, bukan klaim bahwa semua anggota kelompok memiliki gaya yang sama. Jangan menganggap perbedaan nada atau gaya sebagai bukti niat buruk; klarifikasi fakta dan maksud terlebih dahulu. Hormati kedua pihak, akui kesalahan komunikasi yang benar-benar terjadi, dan sepakati instruksi, waktu, penanggung jawab, serta tindak lanjut yang jelas. Dalam situasi keselamatan kerja, instruksi resmi dan prosedur perusahaan tetap menjadi acuan."
     }
   ]
 }
