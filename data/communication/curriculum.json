@@ -1800,6 +1800,46 @@
           "c_monitor_corrective_actions"
         ]
       }
+    },
+    {
+      "stage_id": "starter_46",
+      "title": "Menangani tindakan korektif yang gagal dan mengeskalasi masalah berulang",
+      "objective": "Membuka kembali masalah ketika tindakan korektif tidak efektif atau penyimpangan berulang, mengumpulkan bukti tambahan, menilai risiko tersisa, menyusun pilihan tindak lanjut, dan meminta keputusan melalui jalur eskalasi yang berwenang. Mengonfirmasi keputusan, penanggung jawab, tenggat, serta kriteria pemeriksaan ulang tanpa melampaui kewenangan atau prosedur.",
+      "order": 46,
+      "chunk_ids": [
+        "escalation_reopen_case",
+        "escalation_report_recurrence",
+        "escalation_assess_residual_risk",
+        "escalation_prepare_evidence",
+        "escalation_request_decision",
+        "escalation_confirm_followup"
+      ],
+      "pattern_ids": [
+        "p_escalation_reopen_failed_action",
+        "p_escalation_present_risk_options",
+        "p_escalation_confirm_authorized_decision"
+      ],
+      "drill_ids": [
+        "d_escalation_reopen_1",
+        "d_escalation_recurrence_1",
+        "d_escalation_risk_1",
+        "d_escalation_evidence_1",
+        "d_escalation_request_1",
+        "d_escalation_followup_1"
+      ],
+      "conversation_ids": [
+        "c_escalate_failed_corrective_action"
+      ],
+      "prerequisites": [
+        "starter_45"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_escalate_failed_corrective_action"
+        ]
+      }
     }
   ]
 }
