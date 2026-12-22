@@ -6735,6 +6735,150 @@
       "difficulty": 9,
       "feedback_correct": "Tepat. Kesimpulan harus sebanding dengan bukti.",
       "feedback_incorrect": "Pisahkan fakta terukur dari dugaan dan rekomendasi."
+    },
+    {
+      "id": "d_improvement_baseline_1",
+      "prompt_hanzi": "制定改进目标以前，应该先确认什么？",
+      "prompt_pinyin": "Zhìdìng gǎijìn mùbiāo yǐqián, yīnggāi xiān quèrèn shénme?",
+      "prompt_meaning": "Sebelum menetapkan target perbaikan, apa yang harus dipastikan terlebih dahulu?",
+      "expected_answers": [
+        {
+          "text": "目前的基准。",
+          "normalized": "目前的基准",
+          "note": "Target harus memiliki kondisi awal yang dapat dibandingkan."
+        }
+      ],
+      "hint": "Sebutkan kondisi awal yang terukur.",
+      "pattern_ids": [
+        "p_improvement_define_target"
+      ],
+      "chunk_ids": [
+        "improvement_state_baseline"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Kondisi awal diperlukan untuk menilai perubahan.",
+      "feedback_incorrect": "Pastikan kondisi awal dan indikator pengukuran sebelum menentukan target."
+    },
+    {
+      "id": "d_improvement_target_1",
+      "prompt_hanzi": "我们的改进目标是什么？",
+      "prompt_pinyin": "Wǒmen de gǎijìn mùbiāo shì shénme?",
+      "prompt_meaning": "Apa target perbaikan kita?",
+      "expected_answers": [
+        {
+          "text": "我们的目标是在月底前减少延误。",
+          "normalized": "我们的目标是在月底前减少延误",
+          "note": "Sampaikan hasil yang dituju dan batas waktunya."
+        }
+      ],
+      "hint": "Nyatakan target dan batas waktu, bukan hasil yang sudah tercapai.",
+      "pattern_ids": [
+        "p_improvement_define_target"
+      ],
+      "chunk_ids": [
+        "improvement_set_target"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Benar. Target dinyatakan sebagai tujuan yang akan diukur.",
+      "feedback_incorrect": "Nyatakan target yang terukur dan batas waktunya."
+    },
+    {
+      "id": "d_improvement_priority_1",
+      "prompt_hanzi": "有几个问题需要处理，应该怎么安排？",
+      "prompt_pinyin": "Yǒu jǐ ge wèntí xūyào chǔlǐ, yīnggāi zěnme ānpái?",
+      "prompt_meaning": "Ada beberapa masalah yang perlu ditangani; bagaimana mengaturnya?",
+      "expected_answers": [
+        {
+          "text": "我们应该先处理最重要的问题。",
+          "normalized": "我们应该先处理最重要的问题",
+          "note": "Urutkan tindakan menurut prioritas dan dampaknya."
+        }
+      ],
+      "hint": "Mulai dari masalah yang paling penting.",
+      "pattern_ids": [
+        "p_improvement_assign_actions"
+      ],
+      "chunk_ids": [
+        "improvement_prioritize_action"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Prioritas harus dinyatakan dengan jelas.",
+      "feedback_incorrect": "Jelaskan tindakan mana yang harus didahulukan."
+    },
+    {
+      "id": "d_improvement_owner_1",
+      "prompt_hanzi": "谁负责这项行动，什么时候完成？",
+      "prompt_pinyin": "Shéi fùzé zhè xiàng xíngdòng, shénme shíhou wánchéng?",
+      "prompt_meaning": "Siapa yang bertanggung jawab atas tindakan ini dan kapan selesai?",
+      "expected_answers": [
+        {
+          "text": "请确认负责人和完成期限。",
+          "normalized": "请确认负责人和完成期限",
+          "note": "Konfirmasi pemilik tindakan dan tenggat yang disepakati."
+        }
+      ],
+      "hint": "Jangan menetapkan nama atau tenggat tanpa persetujuan.",
+      "pattern_ids": [
+        "p_improvement_assign_actions"
+      ],
+      "chunk_ids": [
+        "improvement_confirm_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Benar. Tanggung jawab dan tenggat perlu dikonfirmasi.",
+      "feedback_incorrect": "Minta konfirmasi penanggung jawab dan tenggat."
+    },
+    {
+      "id": "d_improvement_resources_1",
+      "prompt_hanzi": "实施计划以前，还需要检查什么？",
+      "prompt_pinyin": "Shíshī jìhuà yǐqián, hái xūyào jiǎnchá shénme?",
+      "prompt_meaning": "Sebelum menjalankan rencana, apa lagi yang perlu diperiksa?",
+      "expected_answers": [
+        {
+          "text": "我们需要确认资源和风险。",
+          "normalized": "我们需要确认资源和风险",
+          "note": "Periksa ketersediaan sumber daya dan risiko."
+        }
+      ],
+      "hint": "Pastikan sumber daya dan risiko sebelum pelaksanaan.",
+      "pattern_ids": [
+        "p_improvement_review_risk"
+      ],
+      "chunk_ids": [
+        "improvement_check_resources"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Rencana harus layak dan risikonya dinilai.",
+      "feedback_incorrect": "Periksa sumber daya dan risiko sebelum pelaksanaan."
+    },
+    {
+      "id": "d_improvement_review_1",
+      "prompt_hanzi": "行动完成以后，怎样判断有没有效果？",
+      "prompt_pinyin": "Xíngdòng wánchéng yǐhòu, zěnyàng pànduàn yǒu méiyǒu xiàoguǒ?",
+      "prompt_meaning": "Setelah tindakan selesai, bagaimana menilai apakah tindakan itu efektif?",
+      "expected_answers": [
+        {
+          "text": "我们要根据结果评估效果。",
+          "normalized": "我们要根据结果评估效果",
+          "note": "Bandingkan hasil aktual dengan kondisi awal dan target."
+        }
+      ],
+      "hint": "Gunakan hasil terukur, bukan kesan saja.",
+      "pattern_ids": [
+        "p_improvement_review_risk"
+      ],
+      "chunk_ids": [
+        "improvement_review_result"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Benar. Efektivitas harus dievaluasi berdasarkan hasil.",
+      "feedback_incorrect": "Bandingkan hasil terukur dengan kondisi awal dan target."
     }
   ]
 }
