@@ -726,3 +726,26 @@ const criticalWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words
 for (const term of ['现有','资料','说明','措施','效果','样本','不','够','需要','进一步','核实','理解','您','对','成本','担心','人员','没有','增加','调整','时间','或','目标','目前','能','保证','结果','我们','可以','先','试行','一','个','月','再','根据','决定','请','确认','范围','负责','人','评估']) assert.ok(criticalWords.some(word => word.id === term), 'starter_36 dictionary term missing: ' + term);
 assert.ok(criticalReview.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 36 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_36 critical management Q&A, evidence limits, objections, resource tradeoffs, and bounded trial.');
+
+
+const crossCulturalStage = stage('starter_37');
+assert.ok(crossCulturalStage && crossCulturalStage.prerequisites.includes('starter_36'), 'starter_37 must follow critical management communication');
+assert.equal(crossCulturalStage.pattern_ids.length, 3);
+assert.equal(crossCulturalStage.chunk_ids.length, 6);
+assert.equal(crossCulturalStage.drill_ids.length, 6);
+assert.equal(crossCulturalStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(crossCulturalStage.completion_criteria.required_conversation_ids.includes('c_crosscultural_workplace_misunderstanding'));
+const crossCultural = maps.conversations.get('c_crosscultural_workplace_misunderstanding');
+assert.equal(crossCultural.turns.length, 6);
+assert.ok(crossCultural.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('确认你的意思')));
+assert.ok(crossCultural.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('沟通方式不同')));
+assert.ok(crossCultural.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('表达得不够清楚')));
+assert.ok(crossCultural.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('工作要求说得更明确')));
+assert.ok(crossCultural.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+assert.ok(/jangan menganggap perbedaan nada|jangan menggeneralisasi budaya|instruksi resmi/i.test(crossCultural.safety_note));
+for (const id of crossCulturalStage.chunk_ids) assert.ok(maps.chunks.has(id), 'starter_37 chunk missing: ' + id);
+for (const id of crossCulturalStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_37 pattern missing: ' + id);
+for (const id of crossCulturalStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_37 drill missing: ' + id);
+const crossWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["我","想","确认","你","的","意思","请","再","说","一次","听","完","解释","可能","沟通","方式","不同","不","一定","是","谁","做","错","了","刚才","表达","得","够","清楚","抱歉","我们","可以","先","对方","看法","讨论","解决","办法","以后","把","时间","和","工作","要求","更","明确","如果","有","问题","及时","提醒","没有","了解","具体","情况","一起","尊重","觉得","只是","安排","开始"]) assert.ok(crossWords.some(word => word.id === term), 'starter_37 dictionary term missing: ' + term);
+console.log('PASS: starter_37 cross-cultural clarification, misunderstanding repair, and explicit coordination.');
