@@ -5474,6 +5474,111 @@
       "prerequisites": [
         "p_data_verify_basis"
       ]
+    },
+    {
+      "id": "p_trend_compare_evidence",
+      "title": "Membandingkan tren berdasarkan periode dan indikator",
+      "function": "Menyampaikan perubahan dengan menyebut indikator dan periode pembanding yang jelas.",
+      "formula": "与上个月相比，产量有所增加。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "与上个月相比，产量有所增加。",
+          "pinyin": "Yǔ shàng ge yuè bǐjiào, chǎnliàng yǒusuǒ zēngjiā.",
+          "meaning": "Dibandingkan bulan lalu, produksi meningkat."
+        },
+        {
+          "hanzi": "成本也有所上升。",
+          "pinyin": "Chéngběn yě yǒusuǒ shàngshēng.",
+          "meaning": "Biaya juga mengalami kenaikan."
+        }
+      ],
+      "common_mistakes": [
+        "Sebutkan indikator dan periode pembanding.",
+        "Pastikan definisi indikator dan satuan tetap sama."
+      ],
+      "chunk_ids": [
+        "trend_state_change",
+        "trend_compare_period"
+      ],
+      "drill_ids": [
+        "d_trend_change_1",
+        "d_trend_compare_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_data_confirm_revision"
+      ]
+    },
+    {
+      "id": "p_trend_separate_fact_inference",
+      "title": "Memisahkan fakta, interpretasi, dan dugaan penyebab",
+      "function": "Membedakan hal yang tercatat dari penafsiran dan penyebab yang masih perlu diuji.",
+      "formula": "数据表明……，但原因还需要进一步检查。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "数据表明产量有所增加。",
+          "pinyin": "Shùjù biǎomíng chǎnliàng yǒusuǒ zēngjiā.",
+          "meaning": "Data menunjukkan produksi mengalami peningkatan."
+        },
+        {
+          "hanzi": "增加的原因还需要进一步检查。",
+          "pinyin": "Zēngjiā de yuányīn hái xūyào jìnyíbù jiǎnchá.",
+          "meaning": "Penyebab peningkatan masih perlu diperiksa lebih lanjut."
+        }
+      ],
+      "common_mistakes": [
+        "Perubahan bersamaan bukan bukti sebab-akibat.",
+        "Jangan menyajikan dugaan sebagai fakta."
+      ],
+      "chunk_ids": [
+        "trend_separate_fact_opinion",
+        "trend_explain_uncertain_cause"
+      ],
+      "drill_ids": [
+        "d_trend_fact_1",
+        "d_trend_cause_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_compare_evidence"
+      ]
+    },
+    {
+      "id": "p_trend_recommend_with_limits",
+      "title": "Menjelaskan dampak dan rekomendasi secara proporsional",
+      "function": "Menghubungkan tren terverifikasi dengan dampak operasional dan tindakan yang dapat diuji.",
+      "formula": "根据目前的数据，我建议……",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "这可能影响生产目标。",
+          "pinyin": "Zhè kěnéng yǐngxiǎng shēngchǎn mùbiāo.",
+          "meaning": "Hal ini mungkin memengaruhi target produksi."
+        },
+        {
+          "hanzi": "我建议进一步检查成本变化。",
+          "pinyin": "Wǒ jiànyì jìnyíbù jiǎnchá chéngběn biànhuà.",
+          "meaning": "Saya menyarankan pemeriksaan lebih lanjut terhadap perubahan biaya."
+        }
+      ],
+      "common_mistakes": [
+        "Nyatakan ketidakpastian jika dampak belum terukur.",
+        "Rekomendasi bukan keputusan final."
+      ],
+      "chunk_ids": [
+        "trend_assess_operational_impact",
+        "trend_present_recommendation"
+      ],
+      "drill_ids": [
+        "d_trend_impact_1",
+        "d_trend_recommend_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_separate_fact_inference"
+      ]
     }
   ]
 }
