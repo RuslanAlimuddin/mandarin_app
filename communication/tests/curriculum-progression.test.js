@@ -984,3 +984,27 @@ assert.ok(caseClosure.turns.every(turn => turn.pinyin && turn.response_input.acc
 const caseClosureWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["问题","处理","结果","检查","记录","报告","说明","实际","相关","证据","只有","符合","要求","才能","关闭","还有","完成","事项","暂时","为了","避免","同样","再次","发生","需要","更新","操作","程序","改进","措施","负责人","日期","最终","验收","风险","剩余","期限","总结","经验","事实","已经","核实","不要","未经","证实","原因","结论","防止","安排","培训","定期","是否","有效","后续","工作","可以","确认","真的","解决","如果","我们","怎么","怎样","谁","负责","和","附","在","中","把","成","要","根据","必须","提交","批准","安全","质量","生产","现场","数据","目标","计划","责任","部门","主管","决定","反馈","持续","预防","评估","资源","时间","支持","复查","跟踪","之前","之后","同时","可能","按照","规定","执行","必要","行动","审查","变化","通知","交接","教训","过程","标准","指标","合格","项目","客户","员工","管理","文件","签字","保持","监测","频率","周期","稳定","控制","沟通","清楚","准确","完整","保存","依据","条件","改善","流程","版本","发布","生效","所有","人员","参加","会议","分享","验证","确定","学习"]) assert.ok(caseClosureWords.some(word => word.id === term), 'starter_47 dictionary term missing: ' + term);
 console.log('PASS: starter_47 requires evidence-based acceptance, transparent open items, and assigned recurrence-prevention actions.');
+
+
+const executiveBriefingStage = stage('starter_48');
+assert.ok(executiveBriefingStage && executiveBriefingStage.prerequisites.includes('starter_47'));
+assert.equal(executiveBriefingStage.pattern_ids.length, 3);
+assert.equal(executiveBriefingStage.chunk_ids.length, 6);
+assert.equal(executiveBriefingStage.drill_ids.length, 6);
+assert.equal(executiveBriefingStage.completion_criteria.minimum_drills_completed, 6);
+const executiveBriefing = maps.conversations.get('c_present_briefing_defend_recommendation');
+assert.equal(executiveBriefing.turns.length, 6);
+assert.ok(executiveBriefing.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('结论') && x.hanzi.includes('主要风险')));
+assert.ok(executiveBriefing.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('目前的数据') && x.hanzi.includes('成本')));
+assert.ok(executiveBriefing.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('还需要进一步核实')));
+assert.ok(executiveBriefing.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('依据和限制')));
+assert.ok(executiveBriefing.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('补充具体数据')));
+assert.ok(executiveBriefing.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('比较两个方案') && x.hanzi.includes('管理层决定')));
+assert.ok(/bukti|asumsi|estimasi|kewenangan|rahasia|persetujuan/i.test(executiveBriefing.safety_note));
+for (const id of executiveBriefingStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of executiveBriefingStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of executiveBriefingStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(executiveBriefing.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const executiveBriefingWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["汇报","重点","听众","观点","依据","数据","事实","假设","估计","建议","反对","问题","解释","补充","决定","批准","管理","风险","资源","方案","结论","影响","确认","时间","目标","目前","可能","支持","说明","我们","如果","但是","因此","根据","实际","结果","比较","不同","需要","可以","负责","会议","项目","成本","生产","质量","效率","合同","合作","部门","主管","报告","分析","证明","显示","预计","确定","提供","材料","要求","计划","回应","理解","简要","详细","调整","安全","同意","理由","考虑","限制","预算","您","先","再","什么","主要","已经","没有","还","两","个","请","写","进","中"]) assert.ok(executiveBriefingWords.some(word => word.id === term), 'starter_48 dictionary term missing: ' + term);
+console.log('PASS: starter_48 tailors professional briefings, distinguishes evidence from assumptions, answers critical questions, and requests authorized decisions.');
