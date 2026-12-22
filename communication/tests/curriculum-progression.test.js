@@ -913,3 +913,25 @@ assert.ok(operationalImprovement.turns.every(turn => turn.pinyin && turn.respons
 const operationalImprovementWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
 for (const term of ["基准","优先","目标","负责人","期限","资源","风险","计划","检查","结果","改善","措施","完成","确认","安排","数据","成本","生产","质量","安全","批准","报告","变化","时间","需要","影响","进一步","目前","根据","可能","如果","先","再","是否","我们","请","说明","负责","具体","之前","之后","评估","阶段","行动","步骤","标准","实际","记录","比较","减少","增加","效果","支持","决定","管理","预算","申请","提出","建议","调整","定期","验证"]) assert.ok(operationalImprovementWords.some(word => word.id === term), 'starter_44 dictionary term missing: ' + term);
 console.log('PASS: starter_44 converts evidence-based analysis into measurable, approved, risk-aware improvement plans and outcome reviews.');
+
+
+const actionMonitoringStage = stage('starter_45');
+assert.ok(actionMonitoringStage && actionMonitoringStage.prerequisites.includes('starter_44'));
+assert.equal(actionMonitoringStage.pattern_ids.length, 3);
+assert.equal(actionMonitoringStage.chunk_ids.length, 6);
+assert.equal(actionMonitoringStage.drill_ids.length, 6);
+assert.equal(actionMonitoringStage.completion_criteria.minimum_drills_completed, 6);
+const actionMonitoring = maps.conversations.get('c_monitor_corrective_actions');
+assert.equal(actionMonitoring.turns.length, 6);
+assert.ok(actionMonitoring.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('执行记录') && x.hanzi.includes('数据')));
+assert.ok(actionMonitoring.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('实际结果与目标有差异')));
+assert.ok(actionMonitoring.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('核实原因') && x.hanzi.includes('纠正措施')));
+assert.ok(actionMonitoring.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('检查结果是否有效')));
+assert.ok(/verifikasi|SOP|keselamatan|efektivitas/i.test(actionMonitoring.safety_note));
+for (const id of actionMonitoringStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of actionMonitoringStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of actionMonitoringStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(actionMonitoring.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+const actionMonitoringWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
+for (const term of ["进度","执行","偏差","报告","原因","措施","纠正","跟踪","检查","证据","记录","状态","完成","计划","目标","实际","比较","确认","责任","负责人","期限","风险","安全","质量","影响","调整","更新","通知","部门","支持","资源","申请","批准","结果","评估","有效","改善","问题","发现","处理","解决","重新","核实","说明","及时","已经","尚未","正在","由于","因此","可能","必须","需要","安排","下次","日期","标准","数据","现场","设备","生产","成本","会议","主管","联系","反馈","持续","审查","变化","恢复","正常","如果","那么","是否","为什么","怎么办","先","再","之后","同时","目前","按照","差异","超过","低于","符合","暂停","提交","采取","行动"]) assert.ok(actionMonitoringWords.some(word => word.id === term), 'starter_45 dictionary term missing: ' + term);
+console.log('PASS: starter_45 monitors evidence-based progress, verifies deviations, tracks corrective action, and checks effectiveness.');
