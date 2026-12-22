@@ -1560,6 +1560,46 @@
           "c_negotiate_unrealistic_work_target"
         ]
       }
+    },
+    {
+      "stage_id": "starter_40",
+      "title": "Menangani perubahan rencana kerja secara terkoordinasi",
+      "objective": "Mengklarifikasi perubahan instruksi, membandingkan rencana lama dan baru, menilai dampak pada pekerjaan berjalan, keselamatan, mutu, waktu, dan pihak terkait, lalu mengonfirmasi pembagian tugas serta mencatat dan menyampaikan rencana terbaru.",
+      "order": 40,
+      "chunk_ids": [
+        "change_clarify_update",
+        "change_compare_plan",
+        "change_assess_impact",
+        "change_confirm_priority",
+        "change_notify_team",
+        "change_record_followup"
+      ],
+      "pattern_ids": [
+        "p_change_clarify_scope",
+        "p_change_assess_impact",
+        "p_change_confirm_execution"
+      ],
+      "drill_ids": [
+        "d_change_clarify_1",
+        "d_change_compare_1",
+        "d_change_impact_stage40",
+        "d_change_priority_1",
+        "d_change_notify_1",
+        "d_change_record_1"
+      ],
+      "conversation_ids": [
+        "c_coordinate_sudden_workplan_change"
+      ],
+      "prerequisites": [
+        "starter_39"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_coordinate_sudden_workplan_change"
+        ]
+      }
     }
   ]
 }
