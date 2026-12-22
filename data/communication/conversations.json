@@ -7059,6 +7059,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Ini latihan bahasa, bukan pengganti SOP, penilaian teknis, atau kewenangan perusahaan. Jangan menganggap diri sendiri berwenang menghentikan, mengizinkan, atau mengubah operasi jika kewenangan itu tidak diberikan. Nyatakan fakta yang benar-benar diamati dan risiko sebagai hal yang perlu dinilai oleh penanggung jawab yang kompeten. Jika ada bahaya langsung, ikuti prosedur keselamatan dan eskalasi resmi di lokasi, termasuk tindakan darurat yang diwajibkan. Jangan menunda pelaporan bahaya demi menyelesaikan percakapan atau latihan bahasa."
+    },
+    {
+      "id": "c_negotiate_unrealistic_work_target",
+      "situation_id": "capacity_target_negotiation",
+      "title": "Menegosiasikan target kerja ketika waktu dan personel terbatas",
+      "objective": "Melaporkan progres aktual, menjelaskan kesenjangan tenggat, memberi estimasi dengan asumsi, menawarkan prioritas, meminta keputusan sumber daya atau tenggat, dan mengonfirmasi pengaturan.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Atasan atau penanggung jawab"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "今天下班前，所有任务都必须完成。",
+          "pinyin": "Jīntiān xiàbān qián, suǒyǒu rènwu dōu bìxū wánchéng.",
+          "meaning": "Semua tugas harus selesai sebelum pulang hari ini.",
+          "audio_text": "今天下班前所有任务都必须完成",
+          "response_input": {
+            "instruction": "Laporkan progres aktual dengan jumlah yang jelas。",
+            "placeholder": "目前已经完成了六项任务，还有四项。",
+            "hints": [
+              "目前已经完成了六项任务，还有四项。"
+            ],
+            "feedback_incorrect": "Gunakan angka aktual dan estimasi yang jujur. Jangan menjanjikan target yang belum realistis atau mengubah tenggat dan prioritas sepihak.",
+            "accepted_answers": [
+              {
+                "hanzi": "目前已经完成了六项任务，还有四项。",
+                "pinyin": "Mùqián yǐjīng wánchéng le liù xiàng rènwu, hái yǒu sì xiàng.",
+                "meaning": "Saat ini enam tugas sudah selesai dan masih ada empat.",
+                "followup": {
+                  "hanzi": "我会继续报告实际进度。",
+                  "pinyin": "Wǒ huì jìxù bàogào shíjì jìndù.",
+                  "meaning": "Saya akan terus melaporkan progres aktual."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "为什么还没有全部完成？",
+          "pinyin": "Wèishénme hái méiyǒu quánbù wánchéng?",
+          "meaning": "Mengapa semuanya belum selesai?",
+          "audio_text": "为什么还没有全部完成",
+          "response_input": {
+            "instruction": "Jelaskan kesenjangan tenggat tanpa menyalahkan orang atau menyembunyikan fakta.",
+            "placeholder": "按照现在的进度，今天可能无法全部完成。",
+            "hints": [
+              "按照现在的进度，今天可能无法全部完成。"
+            ],
+            "feedback_incorrect": "Gunakan angka aktual dan estimasi yang jujur. Jangan menjanjikan target yang belum realistis atau mengubah tenggat dan prioritas sepihak.",
+            "accepted_answers": [
+              {
+                "hanzi": "按照现在的进度，今天可能无法全部完成。",
+                "pinyin": "Ànzhào xiànzài de jìndù, jīntiān kěnéng wúfǎ quánbù wánchéng.",
+                "meaning": "Dengan progres saat ini, semuanya mungkin tidak dapat diselesaikan hari ini.",
+                "followup": {
+                  "hanzi": "我想说明目前的人手和时间有限。",
+                  "pinyin": "Wǒ xiǎng shuōmíng mùqián de rénshǒu hé shíjiān yǒuxiàn.",
+                  "meaning": "Saya ingin menjelaskan bahwa personel dan waktu saat ini terbatas."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果增加两个人，情况会怎么样？",
+          "pinyin": "Rúguǒ zēngjiā liǎng ge rén, qíngkuàng huì zěnmeyàng?",
+          "meaning": "Bagaimana jika dua orang ditambahkan?",
+          "audio_text": "如果增加两个人情况会怎么样",
+          "response_input": {
+            "instruction": "Berikan estimasi dan tandai sebagai perkiraan, bukan jaminan.",
+            "placeholder": "如果增加两名人员，预计还需要四个小时。",
+            "hints": [
+              "如果增加两名人员，预计还需要四个小时。"
+            ],
+            "feedback_incorrect": "Gunakan angka aktual dan estimasi yang jujur. Jangan menjanjikan target yang belum realistis atau mengubah tenggat dan prioritas sepihak.",
+            "accepted_answers": [
+              {
+                "hanzi": "如果增加两名人员，预计还需要四个小时。",
+                "pinyin": "Rúguǒ zēngjiā liǎng míng rényuán, yùjì hái xūyào sì ge xiǎoshí.",
+                "meaning": "Jika menambah dua personel, diperkirakan masih memerlukan empat jam.",
+                "followup": {
+                  "hanzi": "这个时间还需要根据实际情况确认。",
+                  "pinyin": "Zhège shíjiān hái xūyào gēnjù shíjì qíngkuàng quèrèn.",
+                  "meaning": "Waktu ini masih perlu dikonfirmasi berdasarkan kondisi aktual."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果不能增加人员，你有什么建议？",
+          "pinyin": "Rúguǒ bù néng zēngjiā rényuán, nǐ yǒu shénme jiànyì?",
+          "meaning": "Jika personel tidak dapat ditambah, apa usulanmu?",
+          "audio_text": "如果不能增加人员你有什么建议",
+          "response_input": {
+            "instruction": "Tawarkan urutan kerja berdasarkan kepentingan, bukan menjanjikan semua selesai.",
+            "placeholder": "我建议先完成最重要的任务，然后处理其他工作。",
+            "hints": [
+              "我建议先完成最重要的任务，然后处理其他工作。"
+            ],
+            "feedback_incorrect": "Gunakan angka aktual dan estimasi yang jujur. Jangan menjanjikan target yang belum realistis atau mengubah tenggat dan prioritas sepihak.",
+            "accepted_answers": [
+              {
+                "hanzi": "我建议先完成最重要的任务，然后处理其他工作。",
+                "pinyin": "Wǒ jiànyì xiān wánchéng zuì zhòngyào de rènwu, ránhòu chǔlǐ qítā gōngzuò.",
+                "meaning": "Saya menyarankan menyelesaikan tugas paling penting terlebih dahulu, kemudian menangani pekerjaan lainnya.",
+                "followup": {
+                  "hanzi": "请确认哪些任务应该优先完成。",
+                  "pinyin": "Qǐng quèrèn nǎxiē rènwu yīnggāi yōuxiān wánchéng.",
+                  "meaning": "Mohon konfirmasi tugas mana yang harus diprioritaskan."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那交付时间需要怎么调整？",
+          "pinyin": "Nà jiāofù shíjiān xūyào zěnme tiáozhěng?",
+          "meaning": "Lalu bagaimana waktu penyerahan perlu disesuaikan?",
+          "audio_text": "那交付时间需要怎么调整",
+          "response_input": {
+            "instruction": "Minta keputusan antara perubahan tenggat atau penambahan sumber daya.",
+            "placeholder": "请确认是否调整交付时间，或者增加人员支持。",
+            "hints": [
+              "请确认是否调整交付时间，或者增加人员支持。"
+            ],
+            "feedback_incorrect": "Gunakan angka aktual dan estimasi yang jujur. Jangan menjanjikan target yang belum realistis atau mengubah tenggat dan prioritas sepihak.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认是否调整交付时间，或者增加人员支持。",
+                "pinyin": "Qǐng quèrèn shìfǒu tiáozhěng jiāofù shíjiān, huòzhě zēngjiā rényuán zhīchí.",
+                "meaning": "Mohon konfirmasi apakah waktu penyerahan disesuaikan atau dukungan personel ditambah.",
+                "followup": {
+                  "hanzi": "我会按照确认后的安排执行。",
+                  "pinyin": "Wǒ huì ànzhào quèrèn hòu de ānpái zhíxíng.",
+                  "meaning": "Saya akan menjalankan pengaturan setelah dikonfirmasi."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，先完成最重要的任务，其他工作明天继续。",
+          "pinyin": "Hǎo, xiān wánchéng zuì zhòngyào de rènwu, qítā gōngzuò míngtiān jìxù.",
+          "meaning": "Baik, selesaikan tugas paling penting dahulu; pekerjaan lainnya dilanjutkan besok.",
+          "audio_text": "好先完成最重要的任务其他工作明天继续",
+          "response_input": {
+            "instruction": "Konfirmasi prioritas dan komitmen pelaporan.",
+            "placeholder": "好的，我会按照确认后的优先顺序安排，并汇报进度。",
+            "hints": [
+              "好的，我会按照确认后的优先顺序安排，并汇报进度。"
+            ],
+            "feedback_incorrect": "Gunakan angka aktual dan estimasi yang jujur. Jangan menjanjikan target yang belum realistis atau mengubah tenggat dan prioritas sepihak.",
+            "accepted_answers": [
+              {
+                "hanzi": "好的，我会按照确认后的优先顺序安排，并汇报进度。",
+                "pinyin": "Hǎo de, wǒ huì ànzhào quèrèn hòu de yōuxiān shùnxù ānpái, bìng huìbào jìndù.",
+                "meaning": "Baik, saya akan mengatur pekerjaan sesuai urutan prioritas yang telah dikonfirmasi dan melaporkan progres.",
+                "followup": {
+                  "hanzi": "我会记录决定和后续安排。",
+                  "pinyin": "Wǒ huì jìlù juédìng hé hòuxù ānpái.",
+                  "meaning": "Saya akan mencatat keputusan dan pengaturan selanjutnya."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_capacity_report_gap",
+        "p_capacity_estimate_options",
+        "p_capacity_negotiate_priority"
+      ],
+      "chunk_ids": [
+        "capacity_report_progress",
+        "capacity_state_limit",
+        "capacity_estimate_time",
+        "capacity_offer_priority",
+        "capacity_request_tradeoff",
+        "capacity_confirm_decision"
+      ],
+      "estimated_duration": 30,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Angka dalam dialog adalah contoh latihan, bukan standar produktivitas. Dalam pekerjaan nyata, gunakan data aktual dan aturan perusahaan. Estimasi bukan jaminan; perhitungkan kompetensi personel, ketersediaan alat, waktu kerja, mutu, dan keselamatan. Jangan mengurangi pemeriksaan mutu atau prosedur keselamatan untuk mengejar target. Perubahan tenggat, prioritas, atau sumber daya harus dikonfirmasi oleh pihak yang berwenang."
     }
   ]
 }
