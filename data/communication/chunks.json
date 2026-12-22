@@ -5013,6 +5013,132 @@
         "negosiasi prioritas",
         "pelaporan"
       ]
+    },
+    {
+      "id": "change_clarify_update",
+      "situation_id": "sudden_workplan_change",
+      "function": "meminta rincian perubahan instruksi",
+      "hanzi": "请问这次具体调整哪些工作？",
+      "pinyin": "Qǐngwèn zhè cì jùtǐ tiáozhěng nǎxiē gōngzuò?",
+      "meaning": "Pekerjaan apa saja yang disesuaikan kali ini?",
+      "context": "Memastikan ruang lingkup perubahan sebelum bertindak.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_change_clarify_scope"
+      ],
+      "audio_text": "请问这次具体调整哪些工作",
+      "level_estimate": 8,
+      "tags": [
+        "perubahan rencana",
+        "koordinasi kerja",
+        "konfirmasi instruksi"
+      ]
+    },
+    {
+      "id": "change_compare_plan",
+      "situation_id": "sudden_workplan_change",
+      "function": "memastikan pekerjaan lain tetap sesuai rencana semula",
+      "hanzi": "其他工作还按照原来的计划进行吗？",
+      "pinyin": "Qítā gōngzuò hái ànzhào yuánlái de jìhuà jìnxíng ma?",
+      "meaning": "Apakah pekerjaan lainnya tetap sesuai rencana semula?",
+      "context": "Mencegah salah tafsir bahwa semua pekerjaan ikut berubah.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_change_clarify_scope"
+      ],
+      "audio_text": "其他工作还按照原来的计划进行吗",
+      "level_estimate": 8,
+      "tags": [
+        "perubahan rencana",
+        "koordinasi kerja",
+        "konfirmasi instruksi"
+      ]
+    },
+    {
+      "id": "change_assess_impact",
+      "situation_id": "sudden_workplan_change",
+      "function": "menyampaikan kemungkinan dampak pada penyerahan",
+      "hanzi": "这项调整可能影响交付时间。",
+      "pinyin": "Zhè xiàng tiáozhěng kěnéng yǐngxiǎng jiāofù shíjiān.",
+      "meaning": "Penyesuaian ini mungkin memengaruhi waktu penyerahan.",
+      "context": "Menyampaikan risiko sebagai kemungkinan yang perlu dievaluasi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_change_assess_impact"
+      ],
+      "audio_text": "这项调整可能影响交付时间",
+      "level_estimate": 8,
+      "tags": [
+        "perubahan rencana",
+        "koordinasi kerja",
+        "konfirmasi instruksi"
+      ]
+    },
+    {
+      "id": "change_confirm_priority",
+      "situation_id": "sudden_workplan_change",
+      "function": "memeriksa kondisi alat dan material",
+      "hanzi": "我们需要先检查设备和材料的情况。",
+      "pinyin": "Wǒmen xūyào xiān jiǎnchá shèbèi hé cáiliào de qíngkuàng.",
+      "meaning": "Kita perlu memeriksa kondisi peralatan dan material terlebih dahulu.",
+      "context": "Memastikan kesiapan sebelum menjalankan perubahan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_change_assess_impact"
+      ],
+      "audio_text": "我们需要先检查设备和材料的情况",
+      "level_estimate": 8,
+      "tags": [
+        "perubahan rencana",
+        "koordinasi kerja",
+        "konfirmasi instruksi"
+      ]
+    },
+    {
+      "id": "change_notify_team",
+      "situation_id": "sudden_workplan_change",
+      "function": "memberi tahu departemen terdampak",
+      "hanzi": "我会通知相关部门，并说明调整内容。",
+      "pinyin": "Wǒ huì tōngzhī xiāngguān bùmén, bìng shuōmíng tiáozhěng nèiróng.",
+      "meaning": "Saya akan memberi tahu departemen terkait dan menjelaskan penyesuaian.",
+      "context": "Menyampaikan versi instruksi yang sama kepada pihak terkait.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_change_confirm_execution"
+      ],
+      "audio_text": "我会通知相关部门并说明调整内容",
+      "level_estimate": 8,
+      "tags": [
+        "perubahan rencana",
+        "koordinasi kerja",
+        "konfirmasi instruksi"
+      ]
+    },
+    {
+      "id": "change_record_followup",
+      "situation_id": "sudden_workplan_change",
+      "function": "mencatat perubahan dan tindak lanjut",
+      "hanzi": "我会记录这次调整和后续安排。",
+      "pinyin": "Wǒ huì jìlù zhè cì tiáozhěng hé hòuxù ānpái.",
+      "meaning": "Saya akan mencatat penyesuaian ini dan pengaturan selanjutnya.",
+      "context": "Membuat jejak perubahan yang dapat diperiksa.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_change_confirm_execution"
+      ],
+      "audio_text": "我会记录这次调整和后续安排",
+      "level_estimate": 8,
+      "tags": [
+        "perubahan rencana",
+        "koordinasi kerja",
+        "konfirmasi instruksi"
+      ]
     }
   ]
 }
