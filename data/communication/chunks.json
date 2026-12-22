@@ -5997,6 +5997,132 @@
         "penutupan-kasus",
         "pencegahan"
       ]
+    },
+    {
+      "id": "briefing_frame_audience",
+      "situation_id": "executive_briefing_and_challenge",
+      "function": "Menyampaikan paparan profesional dan menjawab pertanyaan kritis.",
+      "hanzi": "针对管理层的需要，我先说明结论和主要风险。",
+      "pinyin": "Zhēnduì guǎnlǐcéng de xūyào, wǒ xiān shuōmíng jiélùn hé zhǔyào fēngxiǎn.",
+      "meaning": "Sesuai kebutuhan manajemen, saya jelaskan kesimpulan dan risiko utama.",
+      "context": "Pembukaan paparan untuk manajemen.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_briefing_tailor_audience"
+      ],
+      "audio_text": "针对管理层的需要我先说明结论和主要风险",
+      "level_estimate": 9,
+      "tags": [
+        "presentasi-profesional",
+        "bukti",
+        "tanya-jawab-kritis"
+      ]
+    },
+    {
+      "id": "briefing_present_key_evidence",
+      "situation_id": "executive_briefing_and_challenge",
+      "function": "Menyampaikan paparan profesional dan menjawab pertanyaan kritis.",
+      "hanzi": "根据目前的数据，我们可以确认成本有所增加。",
+      "pinyin": "Gēnjù mùqián de shùjù, wǒmen kěyǐ quèrèn chéngběn yǒusuǒ zēngjiā.",
+      "meaning": "Berdasarkan data saat ini, kita dapat memastikan biaya meningkat.",
+      "context": "Menyampaikan bukti utama dalam paparan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_briefing_evidence_caveat"
+      ],
+      "audio_text": "根据目前的数据我们可以确认成本有所增加",
+      "level_estimate": 9,
+      "tags": [
+        "presentasi-profesional",
+        "bukti",
+        "tanya-jawab-kritis"
+      ]
+    },
+    {
+      "id": "briefing_state_assumptions",
+      "situation_id": "executive_briefing_and_challenge",
+      "function": "Menyampaikan paparan profesional dan menjawab pertanyaan kritis.",
+      "hanzi": "但是，增加的主要原因还需要进一步核实。",
+      "pinyin": "Dànshì, zēngjiā de zhǔyào yuányīn hái xūyào jìnyíbù héshí.",
+      "meaning": "Namun, penyebab utama kenaikan masih perlu diverifikasi.",
+      "context": "Menjelaskan batas kesimpulan dan asumsi.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_briefing_evidence_caveat"
+      ],
+      "audio_text": "但是增加的主要原因还需要进一步核实",
+      "level_estimate": 9,
+      "tags": [
+        "presentasi-profesional",
+        "bukti",
+        "tanya-jawab-kritis"
+      ]
+    },
+    {
+      "id": "briefing_answer_challenge",
+      "situation_id": "executive_briefing_and_challenge",
+      "function": "Menyampaikan paparan profesional dan menjawab pertanyaan kritis.",
+      "hanzi": "您提出的问题很重要。我会说明目前的依据和限制。",
+      "pinyin": "Nín tíchū de wèntí hěn zhòngyào. Wǒ huì shuōmíng mùqián de yījù hé xiànzhì.",
+      "meaning": "Pertanyaan Anda penting. Saya akan menjelaskan dasar dan keterbatasan saat ini.",
+      "context": "Menanggapi pertanyaan kritis secara profesional.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_briefing_handle_challenge"
+      ],
+      "audio_text": "您提出的问题很重要我会说明目前的依据和限制",
+      "level_estimate": 9,
+      "tags": [
+        "presentasi-profesional",
+        "bukti",
+        "tanya-jawab-kritis"
+      ]
+    },
+    {
+      "id": "briefing_adapt_detail",
+      "situation_id": "executive_briefing_and_challenge",
+      "function": "Menyampaikan paparan profesional dan menjawab pertanyaan kritis.",
+      "hanzi": "如果需要，我可以再补充具体数据。",
+      "pinyin": "Rúguǒ xūyào, wǒ kěyǐ zài bǔchōng jùtǐ shùjù.",
+      "meaning": "Jika diperlukan, saya dapat menambahkan data terperinci.",
+      "context": "Menyesuaikan tingkat detail dengan kebutuhan audiens.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_briefing_tailor_audience"
+      ],
+      "audio_text": "如果需要我可以再补充具体数据",
+      "level_estimate": 9,
+      "tags": [
+        "presentasi-profesional",
+        "bukti",
+        "tanya-jawab-kritis"
+      ]
+    },
+    {
+      "id": "briefing_request_decision",
+      "situation_id": "executive_briefing_and_challenge",
+      "function": "Menyampaikan paparan profesional dan menjawab pertanyaan kritis.",
+      "hanzi": "我建议先比较两个方案，再请管理层决定。",
+      "pinyin": "Wǒ jiànyì xiān bǐjiào liǎng ge fāng'àn, zài qǐng guǎnlǐcéng juédìng.",
+      "meaning": "Saya menyarankan membandingkan dua opsi dahulu, lalu meminta manajemen memutuskan.",
+      "context": "Menutup paparan dengan rekomendasi dan permintaan keputusan.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_briefing_handle_challenge"
+      ],
+      "audio_text": "我建议先比较两个方案再请管理层决定",
+      "level_estimate": 9,
+      "tags": [
+        "presentasi-profesional",
+        "bukti",
+        "tanya-jawab-kritis"
+      ]
     }
   ]
 }
