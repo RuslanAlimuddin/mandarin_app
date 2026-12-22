@@ -7167,6 +7167,150 @@
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan status dan tindak lanjut berdasarkan bukti.",
       "feedback_incorrect": "Periksa bukti, jelaskan masalah atau risiko yang tersisa, lalu ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "d_closure_summary_1",
+      "prompt_hanzi": "怎样简要说明问题处理的情况？",
+      "prompt_pinyin": "Zěnyàng jiǎnyào shuōmíng wèntí chǔlǐ de qíngkuàng?",
+      "prompt_meaning": "Bagaimana menjelaskan secara ringkas status penanganan masalah?",
+      "expected_answers": [
+        {
+          "text": "本次问题已经处理，检查结果有记录。",
+          "normalized": "本次问题已经处理检查结果有记录",
+          "note": "Jawaban model berdasarkan bukti dan kriteria penutupan."
+        }
+      ],
+      "hint": "Rangkum hasil yang dapat diverifikasi, sebutkan pekerjaan terbuka, dan tetapkan tindak pencegahan.",
+      "pattern_ids": [
+        "p_closure_report_evidence"
+      ],
+      "chunk_ids": [
+        "closure_summarize_case"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
+      "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
+    },
+    {
+      "id": "d_closure_evidence_1",
+      "prompt_hanzi": "最终报告应该包括什么？",
+      "prompt_pinyin": "Zuìzhōng bàogào yīnggāi bāokuò shénme?",
+      "prompt_meaning": "Apa yang harus dimuat dalam laporan akhir?",
+      "expected_answers": [
+        {
+          "text": "报告中要说明实际结果和相关证据。",
+          "normalized": "报告中要说明实际结果和相关证据",
+          "note": "Jawaban model berdasarkan bukti dan kriteria penutupan."
+        }
+      ],
+      "hint": "Rangkum hasil yang dapat diverifikasi, sebutkan pekerjaan terbuka, dan tetapkan tindak pencegahan.",
+      "pattern_ids": [
+        "p_closure_report_evidence"
+      ],
+      "chunk_ids": [
+        "closure_report_verified_result"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
+      "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
+    },
+    {
+      "id": "d_closure_acceptance_1",
+      "prompt_hanzi": "什么条件下才能关闭问题？",
+      "prompt_pinyin": "Shénme tiáojiàn xià cái néng guānbì wèntí?",
+      "prompt_meaning": "Dalam kondisi apa masalah boleh ditutup?",
+      "expected_answers": [
+        {
+          "text": "只有检查结果符合要求，才能关闭问题。",
+          "normalized": "只有检查结果符合要求才能关闭问题",
+          "note": "Jawaban model berdasarkan bukti dan kriteria penutupan."
+        }
+      ],
+      "hint": "Rangkum hasil yang dapat diverifikasi, sebutkan pekerjaan terbuka, dan tetapkan tindak pencegahan.",
+      "pattern_ids": [
+        "p_closure_confirm_acceptance"
+      ],
+      "chunk_ids": [
+        "closure_check_acceptance"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
+      "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
+    },
+    {
+      "id": "d_closure_open_items_1",
+      "prompt_hanzi": "还有未完成的工作，可以关闭问题吗？",
+      "prompt_pinyin": "Hái yǒu wèi wánchéng de gōngzuò, kěyǐ guānbì wèntí ma?",
+      "prompt_meaning": "Jika masih ada pekerjaan yang belum selesai, bolehkah masalah ditutup?",
+      "expected_answers": [
+        {
+          "text": "还有未完成的事项，暂时不能关闭。",
+          "normalized": "还有未完成的事项暂时不能关闭",
+          "note": "Jawaban model berdasarkan bukti dan kriteria penutupan."
+        }
+      ],
+      "hint": "Rangkum hasil yang dapat diverifikasi, sebutkan pekerjaan terbuka, dan tetapkan tindak pencegahan.",
+      "pattern_ids": [
+        "p_closure_confirm_acceptance"
+      ],
+      "chunk_ids": [
+        "closure_disclose_open_risk"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
+      "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
+    },
+    {
+      "id": "d_closure_lessons_1",
+      "prompt_hanzi": "怎样减少同样的问题再次发生？",
+      "prompt_pinyin": "Zěnyàng jiǎnshǎo tóngyàng de wèntí zàicì fāshēng?",
+      "prompt_meaning": "Bagaimana mengurangi kemungkinan masalah yang sama terulang?",
+      "expected_answers": [
+        {
+          "text": "为了避免同样的问题再次发生，我们需要更新操作程序。",
+          "normalized": "为了避免同样的问题再次发生我们需要更新操作程序",
+          "note": "Jawaban model berdasarkan bukti dan kriteria penutupan."
+        }
+      ],
+      "hint": "Rangkum hasil yang dapat diverifikasi, sebutkan pekerjaan terbuka, dan tetapkan tindak pencegahan.",
+      "pattern_ids": [
+        "p_closure_apply_lessons"
+      ],
+      "chunk_ids": [
+        "closure_capture_lessons"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
+      "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
+    },
+    {
+      "id": "d_closure_prevention_1",
+      "prompt_hanzi": "怎样落实后续的预防措施？",
+      "prompt_pinyin": "Zěnyàng luòshí hòuxù de yùfáng cuòshī?",
+      "prompt_meaning": "Bagaimana memastikan tindakan pencegahan berikutnya terlaksana?",
+      "expected_answers": [
+        {
+          "text": "请明确改进措施的负责人和检查日期。",
+          "normalized": "请明确改进措施的负责人和检查日期",
+          "note": "Jawaban model berdasarkan bukti dan kriteria penutupan."
+        }
+      ],
+      "hint": "Rangkum hasil yang dapat diverifikasi, sebutkan pekerjaan terbuka, dan tetapkan tindak pencegahan.",
+      "pattern_ids": [
+        "p_closure_apply_lessons"
+      ],
+      "chunk_ids": [
+        "closure_assign_prevention"
+      ],
+      "response_type": "text",
+      "difficulty": 9,
+      "feedback_correct": "Tepat. Penutupan harus didukung bukti dan kriteria yang disepakati.",
+      "feedback_incorrect": "Bedakan tindakan yang selesai dari hasil yang memenuhi kriteria. Jangan menutup kasus jika masih ada persyaratan wajib yang belum terpenuhi."
     }
   ]
 }
