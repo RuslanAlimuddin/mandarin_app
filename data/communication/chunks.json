@@ -5265,6 +5265,126 @@
         "hambatan operasional",
         "tindak lanjut"
       ]
+    },
+    {
+      "id": "data_identify_difference",
+      "situation_id": "reconcile_department_reports",
+      "function": "menyebutkan perbedaan data",
+      "hanzi": "两个部门的报告数据不一致。",
+      "pinyin": "Liǎng ge bùmén de bàogào shùjù bù yízhì.",
+      "meaning": "Data laporan kedua departemen tidak selaras.",
+      "context": "Rekonsiliasi laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_data_reconcile_difference"
+      ],
+      "audio_text": "两个部门的报告数据不一致",
+      "level_estimate": 9,
+      "tags": [
+        "rekonsiliasi data",
+        "verifikasi laporan"
+      ]
+    },
+    {
+      "id": "data_check_source",
+      "situation_id": "reconcile_department_reports",
+      "function": "meminta sumber asli",
+      "hanzi": "请提供原始记录和数据来源。",
+      "pinyin": "Qǐng tígōng yuánshǐ jìlù hé shùjù láiyuán.",
+      "meaning": "Mohon berikan catatan asli dan sumber data.",
+      "context": "Rekonsiliasi laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_data_verify_basis"
+      ],
+      "audio_text": "请提供原始记录和数据来源",
+      "level_estimate": 9,
+      "tags": [
+        "rekonsiliasi data",
+        "verifikasi laporan"
+      ]
+    },
+    {
+      "id": "data_compare_basis",
+      "situation_id": "reconcile_department_reports",
+      "function": "memastikan dasar perbandingan",
+      "hanzi": "请确认日期、期间和单位是否一致。",
+      "pinyin": "Qǐng quèrèn rìqī, qījiān hé dānwèi shìfǒu yízhì.",
+      "meaning": "Mohon pastikan tanggal, periode, dan satuan sama.",
+      "context": "Rekonsiliasi laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_data_verify_basis"
+      ],
+      "audio_text": "请确认日期期间和单位是否一致",
+      "level_estimate": 9,
+      "tags": [
+        "rekonsiliasi data",
+        "verifikasi laporan"
+      ]
+    },
+    {
+      "id": "data_request_verification",
+      "situation_id": "reconcile_department_reports",
+      "function": "meminta verifikasi pemilik data",
+      "hanzi": "请负责部门核实数据。",
+      "pinyin": "Qǐng fùzé bùmén héshí shùjù.",
+      "meaning": "Mohon departemen penanggung jawab memverifikasi data.",
+      "context": "Rekonsiliasi laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_data_confirm_revision"
+      ],
+      "audio_text": "请负责部门核实数据",
+      "level_estimate": 9,
+      "tags": [
+        "rekonsiliasi data",
+        "verifikasi laporan"
+      ]
+    },
+    {
+      "id": "data_mark_unverified",
+      "situation_id": "reconcile_department_reports",
+      "function": "menandai data belum terverifikasi",
+      "hanzi": "数据还没有核实，暂时不要采用。",
+      "pinyin": "Shùjù hái méiyǒu héshí, zànshí bú yào cǎiyòng.",
+      "meaning": "Data belum diverifikasi, untuk sementara jangan digunakan.",
+      "context": "Rekonsiliasi laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_data_confirm_revision"
+      ],
+      "audio_text": "数据还没有核实暂时不要采用",
+      "level_estimate": 9,
+      "tags": [
+        "rekonsiliasi data",
+        "verifikasi laporan"
+      ]
+    },
+    {
+      "id": "data_publish_correction",
+      "situation_id": "reconcile_department_reports",
+      "function": "meminta koreksi dan versi terbaru",
+      "hanzi": "请更正记录，确认后发送最新版本。",
+      "pinyin": "Qǐng gēngzhèng jìlù, quèrèn hòu fāsòng zuìxīn bǎnběn.",
+      "meaning": "Mohon koreksi catatan dan kirim versi terbaru setelah dikonfirmasi.",
+      "context": "Rekonsiliasi laporan lintas departemen berdasarkan bukti.",
+      "politeness": "formal-profesional",
+      "variants": [],
+      "pattern_ids": [
+        "p_data_confirm_revision"
+      ],
+      "audio_text": "请更正记录确认后发送最新版本",
+      "level_estimate": 9,
+      "tags": [
+        "rekonsiliasi data",
+        "verifikasi laporan"
+      ]
     }
   ]
 }
