@@ -6303,6 +6303,150 @@
       "difficulty": 8,
       "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
       "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
+    },
+    {
+      "id": "d_coordination_blocker_1",
+      "prompt_hanzi": "目前工作有什么问题？",
+      "prompt_pinyin": "Mùqián gōngzuò yǒu shénme wèntí?",
+      "prompt_meaning": "Apa hambatan pekerjaan saat ini?",
+      "expected_answers": [
+        {
+          "text": "目前材料还没有到现场。",
+          "normalized": "目前材料还没有到现场",
+          "note": "Laporkan hambatan yang diketahui tanpa menyimpulkan penyebab."
+        }
+      ],
+      "hint": "Laporkan hambatan yang diketahui tanpa menyimpulkan penyebab.",
+      "pattern_ids": [
+        "p_coordination_identify_blocker"
+      ],
+      "chunk_ids": [
+        "coordination_state_blocker"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
+      "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
+    },
+    {
+      "id": "d_coordination_info_1",
+      "prompt_hanzi": "你需要向设备部门了解什么？",
+      "prompt_pinyin": "Nǐ xūyào xiàng shèbèi bùmén liǎojiě shénme?",
+      "prompt_meaning": "Apa yang perlu ditanyakan kepada departemen peralatan?",
+      "expected_answers": [
+        {
+          "text": "请问设备检查的情况怎么样？",
+          "normalized": "请问设备检查的情况怎么样",
+          "note": "Minta informasi yang relevan untuk tindakan berikutnya."
+        }
+      ],
+      "hint": "Minta informasi yang relevan untuk tindakan berikutnya.",
+      "pattern_ids": [
+        "p_coordination_identify_blocker"
+      ],
+      "chunk_ids": [
+        "coordination_request_information"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
+      "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
+    },
+    {
+      "id": "d_coordination_owner_1",
+      "prompt_hanzi": "怎样明确这项工作的责任？",
+      "prompt_pinyin": "Zěnyàng míngquè zhè xiàng gōngzuò de zérèn?",
+      "prompt_meaning": "Bagaimana memperjelas tanggung jawab pekerjaan ini?",
+      "expected_answers": [
+        {
+          "text": "请确认这项工作由谁负责。",
+          "normalized": "请确认这项工作由谁负责",
+          "note": "Pastikan penanggung jawab disepakati."
+        }
+      ],
+      "hint": "Pastikan penanggung jawab disepakati.",
+      "pattern_ids": [
+        "p_coordination_assign_actions"
+      ],
+      "chunk_ids": [
+        "coordination_assign_owner"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
+      "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
+    },
+    {
+      "id": "d_coordination_deadline_1",
+      "prompt_hanzi": "还需要确认什么安排？",
+      "prompt_pinyin": "Hái xūyào quèrèn shénme ānpái?",
+      "prompt_meaning": "Pengaturan apa lagi yang perlu dikonfirmasi?",
+      "expected_answers": [
+        {
+          "text": "我们先确定完成时间和工作安排。",
+          "normalized": "我们先确定完成时间和工作安排",
+          "note": "Tetapkan batas waktu dan rencana pelaksanaan."
+        }
+      ],
+      "hint": "Tetapkan batas waktu dan rencana pelaksanaan.",
+      "pattern_ids": [
+        "p_coordination_assign_actions"
+      ],
+      "chunk_ids": [
+        "coordination_agree_deadline"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
+      "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
+    },
+    {
+      "id": "d_coordination_support_1",
+      "prompt_hanzi": "你怎样请求其他部门协助？",
+      "prompt_pinyin": "Nǐ zěnyàng qǐngqiú qítā bùmén xiézhù?",
+      "prompt_meaning": "Bagaimana meminta departemen lain membantu?",
+      "expected_answers": [
+        {
+          "text": "请相关部门提供必要的支持。",
+          "normalized": "请相关部门提供必要的支持",
+          "note": "Minta dukungan secara jelas dan terarah."
+        }
+      ],
+      "hint": "Minta dukungan secara jelas dan terarah.",
+      "pattern_ids": [
+        "p_coordination_track_resolution"
+      ],
+      "chunk_ids": [
+        "coordination_confirm_support"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
+      "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
+    },
+    {
+      "id": "d_coordination_feedback_1",
+      "prompt_hanzi": "怎样确保问题得到持续处理？",
+      "prompt_pinyin": "Zěnyàng quèbǎo wèntí dédào chíxù chǔlǐ?",
+      "prompt_meaning": "Bagaimana memastikan masalah terus ditangani?",
+      "expected_answers": [
+        {
+          "text": "有情况，请及时告诉我们。",
+          "normalized": "有情况请及时告诉我们",
+          "note": "Minta pembaruan, bukan menganggap masalah sudah selesai."
+        }
+      ],
+      "hint": "Minta pembaruan, bukan menganggap masalah sudah selesai.",
+      "pattern_ids": [
+        "p_coordination_track_resolution"
+      ],
+      "chunk_ids": [
+        "coordination_track_feedback"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Gunakan informasi yang terverifikasi, tetapkan penanggung jawab dan waktu, lalu minta pembaruan sampai hambatan ditangani.",
+      "feedback_incorrect": "Jangan menyalahkan pihak lain atau menganggap masalah selesai tanpa bukti. Klarifikasi fakta, tanggung jawab, batas waktu, dan tindak lanjut."
     }
   ]
 }
