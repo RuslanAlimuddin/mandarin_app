@@ -773,3 +773,26 @@ const professionalConflictWords = JSON.parse(fs.readFileSync(path.join(root, 'da
 for (const term of ["目前","检查","结果","还","没有","确认","根据","情况","继续","工作","可能","有","风险","我","担心","现在","安全","建议","先","安排","已经","同时","联系","负责人","评估","请","由","哪","位","并","按照","现场","程序","处理","记录","决定","时间","再","向","您","汇报","理解","今天","要","完成","任务","提出","问题","是","希望","事实","也","能够","顺利","其他","如果","发现","危险","立即","报告","谢谢","具体","做","什么","谁","应该","来","件","事","告诉","对","反","方","的","很","紧","必须","原","计划","那","怎么","好","吗","主管","意见","不同","同意","说明","清楚","请问","是否","可以","信息","合作","执行","调整","优先","部分","人员","需要","这","项","按","想","把","等","到","之前","负责","目标","收到","影响","尊重","沟通","原因","明确","不","反对"]) assert.ok(professionalConflictWords.some(word => word.id === term), 'starter_38 dictionary term missing: ' + term);
 assert.ok(professionalConflict.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
 console.log('PASS: starter_38 respectful disagreement, evidence-based concerns, authority-aware escalation, and documented follow-up.');
+
+
+const capacityStage = stage('starter_39');
+assert.ok(capacityStage && capacityStage.prerequisites.includes('starter_38'));
+assert.equal(capacityStage.pattern_ids.length, 3);
+assert.equal(capacityStage.chunk_ids.length, 6);
+assert.equal(capacityStage.drill_ids.length, 6);
+assert.equal(capacityStage.completion_criteria.minimum_drills_completed, 6);
+assert.ok(capacityStage.completion_criteria.required_conversation_ids.includes('c_negotiate_unrealistic_work_target'));
+const capacityConversation = maps.conversations.get('c_negotiate_unrealistic_work_target');
+assert.equal(capacityConversation.turns.length, 6);
+assert.ok(capacityConversation.turns[0].response_input.accepted_answers.some(x => x.hanzi.includes('已经完成了六项任务')));
+assert.ok(capacityConversation.turns[1].response_input.accepted_answers.some(x => x.hanzi.includes('可能无法全部完成')));
+assert.ok(capacityConversation.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('预计还需要四个小时')));
+assert.ok(capacityConversation.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('最重要的任务')));
+assert.ok(capacityConversation.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('调整交付时间') && x.hanzi.includes('增加人员')));
+assert.ok(capacityConversation.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('确认后的优先顺序')));
+assert.ok(/bukan standar produktivitas|estimasi bukan jaminan|jangan mengurangi pemeriksaan mutu/i.test(capacityConversation.safety_note));
+for (const id of capacityStage.chunk_ids) assert.ok(maps.chunks.has(id));
+for (const id of capacityStage.pattern_ids) assert.ok(maps.patterns.has(id));
+for (const id of capacityStage.drill_ids) assert.ok(maps.drills.has(id));
+assert.ok(capacityConversation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)));
+console.log('PASS: starter_39 realistic target negotiation, progress reporting, estimates, and priority confirmation.');
