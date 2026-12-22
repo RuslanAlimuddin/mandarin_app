@@ -7653,6 +7653,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Gunakan fakta yang telah dikonfirmasi dan jangan menyalahkan departemen sebelum penyebab diketahui. Penanggung jawab, batas waktu, dan dukungan harus disepakati oleh pihak yang berwenang. Dialog ini tidak menggantikan SOP, prosedur keselamatan, standar mutu, atau jalur eskalasi perusahaan. Jangan menjanjikan waktu penyelesaian tanpa data; laporkan risiko keselamatan atau mutu melalui jalur resmi."
+    },
+    {
+      "id": "c_reconcile_department_reports",
+      "situation_id": "reconcile_department_reports",
+      "title": "Menyelaraskan laporan produksi dari dua departemen",
+      "objective": "Menemukan perbedaan, memeriksa sumber dan dasar pengukuran, meminta verifikasi, menahan data yang belum pasti, serta mengonfirmasi versi laporan yang benar.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Koordinator laporan"
+        },
+        {
+          "id": "B",
+          "label": "Kamu"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "生产部门和仓库部门的报告数据不一致。",
+          "pinyin": "Shēngchǎn bùmén hé cāngkù bùmén de bàogào shùjù bù yízhì.",
+          "meaning": "Data laporan produksi dan gudang tidak selaras",
+          "audio_text": "生产部门和仓库部门的报告数据不一致",
+          "response_input": {
+            "instruction": "Tanggapi dengan langkah verifikasi yang sesuai.",
+            "placeholder": "两个部门的报告数据不一致。",
+            "hints": [
+              "两个部门的报告数据不一致。"
+            ],
+            "feedback_incorrect": "Periksa sumber asli dan dasar pengukuran. Jangan memilih angka tanpa verifikasi; tandai data yang belum pasti dan catat koreksi yang disetujui.",
+            "accepted_answers": [
+              {
+                "hanzi": "两个部门的报告数据不一致。",
+                "pinyin": "Liǎng ge bùmén de bàogào shùjù bù yízhì.",
+                "meaning": "Data laporan kedua departemen tidak selaras",
+                "followup": {
+                  "hanzi": "我们需要先核实数据。",
+                  "pinyin": "Wǒmen xūyào xiān héshí shùjù.",
+                  "meaning": "Kita perlu memverifikasi data terlebih dahulu"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "应该先检查什么？",
+          "pinyin": "Yīnggāi xiān jiǎnchá shénme?",
+          "meaning": "Apa yang harus diperiksa terlebih dahulu",
+          "audio_text": "应该先检查什么",
+          "response_input": {
+            "instruction": "Tanggapi dengan langkah verifikasi yang sesuai.",
+            "placeholder": "请提供原始记录和数据来源。",
+            "hints": [
+              "请提供原始记录和数据来源。"
+            ],
+            "feedback_incorrect": "Periksa sumber asli dan dasar pengukuran. Jangan memilih angka tanpa verifikasi; tandai data yang belum pasti dan catat koreksi yang disetujui.",
+            "accepted_answers": [
+              {
+                "hanzi": "请提供原始记录和数据来源。",
+                "pinyin": "Qǐng tígōng yuánshǐ jìlù hé shùjù láiyuán.",
+                "meaning": "Mohon berikan catatan asli dan sumber data",
+                "followup": {
+                  "hanzi": "我们要确认记录是否准确。",
+                  "pinyin": "Wǒmen yào quèrèn jìlù shìfǒu zhǔnquè.",
+                  "meaning": "Kita perlu memastikan catatan akurat"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "两个报告的日期和单位可能不同。",
+          "pinyin": "Liǎng ge bàogào de rìqī hé dānwèi kěnéng bùtóng.",
+          "meaning": "Tanggal dan satuan kedua laporan mungkin berbeda",
+          "audio_text": "两个报告的日期和单位可能不同",
+          "response_input": {
+            "instruction": "Tanggapi dengan langkah verifikasi yang sesuai.",
+            "placeholder": "请确认日期、期间和单位是否一致。",
+            "hints": [
+              "请确认日期、期间和单位是否一致。"
+            ],
+            "feedback_incorrect": "Periksa sumber asli dan dasar pengukuran. Jangan memilih angka tanpa verifikasi; tandai data yang belum pasti dan catat koreksi yang disetujui.",
+            "accepted_answers": [
+              {
+                "hanzi": "请确认日期、期间和单位是否一致。",
+                "pinyin": "Qǐng quèrèn rìqī, qījiān hé dānwèi shìfǒu yízhì.",
+                "meaning": "Mohon pastikan tanggal, periode, dan satuan sama",
+                "followup": {
+                  "hanzi": "统计口径也需要一致。",
+                  "pinyin": "Tǒngjì kǒujìng yě xūyào yízhì.",
+                  "meaning": "Definisi statistik juga harus sama"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "仓库部门还没有确认数字。",
+          "pinyin": "Cāngkù bùmén hái méiyǒu quèrèn shùzì.",
+          "meaning": "Departemen gudang belum mengonfirmasi angka",
+          "audio_text": "仓库部门还没有确认数字",
+          "response_input": {
+            "instruction": "Tanggapi dengan langkah verifikasi yang sesuai.",
+            "placeholder": "请负责部门核实数据。",
+            "hints": [
+              "请负责部门核实数据。"
+            ],
+            "feedback_incorrect": "Periksa sumber asli dan dasar pengukuran. Jangan memilih angka tanpa verifikasi; tandai data yang belum pasti dan catat koreksi yang disetujui.",
+            "accepted_answers": [
+              {
+                "hanzi": "请负责部门核实数据。",
+                "pinyin": "Qǐng fùzé bùmén héshí shùjù.",
+                "meaning": "Mohon departemen penanggung jawab memverifikasi data",
+                "followup": {
+                  "hanzi": "核实以前，先不要采用这个数字。",
+                  "pinyin": "Héshí yǐqián, xiān bú yào cǎiyòng zhège shùzì.",
+                  "meaning": "Sebelum diverifikasi, jangan gunakan angka ini dahulu"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果数据还没有核实，怎么办？",
+          "pinyin": "Rúguǒ shùjù hái méiyǒu héshí, zěnme bàn?",
+          "meaning": "Jika data belum diverifikasi, bagaimana",
+          "audio_text": "如果数据还没有核实怎么办",
+          "response_input": {
+            "instruction": "Tanggapi dengan langkah verifikasi yang sesuai.",
+            "placeholder": "数据还没有核实，暂时不要采用。",
+            "hints": [
+              "数据还没有核实，暂时不要采用。"
+            ],
+            "feedback_incorrect": "Periksa sumber asli dan dasar pengukuran. Jangan memilih angka tanpa verifikasi; tandai data yang belum pasti dan catat koreksi yang disetujui.",
+            "accepted_answers": [
+              {
+                "hanzi": "数据还没有核实，暂时不要采用。",
+                "pinyin": "Shùjù hái méiyǒu héshí, zànshí bú yào cǎiyòng.",
+                "meaning": "Data belum diverifikasi, untuk sementara jangan digunakan",
+                "followup": {
+                  "hanzi": "我们会说明目前还没有确认。",
+                  "pinyin": "Wǒmen huì shuōmíng mùqián hái méiyǒu quèrèn.",
+                  "meaning": "Kita akan menjelaskan bahwa belum ada konfirmasi"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "两个部门确认以后，怎样更新报告？",
+          "pinyin": "Liǎng ge bùmén quèrèn yǐhòu, zěnyàng gēngxīn bàogào?",
+          "meaning": "Setelah kedua departemen mengonfirmasi, bagaimana memperbarui laporan",
+          "audio_text": "两个部门确认以后怎样更新报告",
+          "response_input": {
+            "instruction": "Tanggapi dengan langkah verifikasi yang sesuai.",
+            "placeholder": "请更正记录，确认后发送最新版本。",
+            "hints": [
+              "请更正记录，确认后发送最新版本。"
+            ],
+            "feedback_incorrect": "Periksa sumber asli dan dasar pengukuran. Jangan memilih angka tanpa verifikasi; tandai data yang belum pasti dan catat koreksi yang disetujui.",
+            "accepted_answers": [
+              {
+                "hanzi": "请更正记录，确认后发送最新版本。",
+                "pinyin": "Qǐng gēngzhèng jìlù, quèrèn hòu fāsòng zuìxīn bǎnběn.",
+                "meaning": "Mohon koreksi catatan dan kirim versi terbaru setelah dikonfirmasi",
+                "followup": {
+                  "hanzi": "我们会记录来源和更正内容。",
+                  "pinyin": "Wǒmen huì jìlù láiyuán hé gēngzhèng nèiróng.",
+                  "meaning": "Kita akan mencatat sumber dan isi koreksinya"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_data_reconcile_difference",
+        "p_data_verify_basis",
+        "p_data_confirm_revision"
+      ],
+      "chunk_ids": [
+        "data_identify_difference",
+        "data_check_source",
+        "data_compare_basis",
+        "data_request_verification",
+        "data_mark_unverified",
+        "data_publish_correction"
+      ],
+      "estimated_duration": 35,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Jangan memilih angka berdasarkan perkiraan, merata-ratakan data dengan periode atau satuan berbeda, atau mengubah catatan tanpa persetujuan pemilik data. Periksa sumber asli, tanggal, periode, satuan, dan definisi indikator. Tandai data yang belum terverifikasi; catat sumber, alasan koreksi, penanggung jawab, dan versi yang disetujui. Ikuti tata kelola data dan jalur persetujuan resmi perusahaan."
     }
   ]
 }
