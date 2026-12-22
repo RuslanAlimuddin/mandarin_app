@@ -8445,6 +8445,204 @@
       "completion_revision": 1,
       "session_revision": 1,
       "safety_note": "Gunakan catatan dan data yang dapat diverifikasi; bedakan pekerjaan selesai, sedang berjalan, dan belum dimulai. Bandingkan periode, indikator, dan satuan yang sama. Jangan menyimpulkan penyebab sebelum pemeriksaan. Tindakan korektif harus disetujui pihak berwenang dan mengikuti SOP, izin kerja, ketentuan keselamatan, serta standar kualitas. Jangan menutup tindakan hanya karena status dilaporkan selesai; periksa bukti dan efektivitas hasilnya. Jika risiko keselamatan atau kualitas kritis muncul, ikuti jalur eskalasi resmi."
+    },
+    {
+      "id": "c_escalate_failed_corrective_action",
+      "situation_id": "failed_corrective_action_escalation",
+      "title": "Mengeskalasi tindakan korektif yang tidak efektif",
+      "objective": "Membuka kembali kasus berulang, menilai risiko tersisa, menyampaikan bukti dan opsi, meminta keputusan berwenang, serta mengonfirmasi tindak lanjut.",
+      "roles": [
+        {
+          "id": "A",
+          "label": "Manajer operasional"
+        },
+        {
+          "id": "B",
+          "label": "Koordinator pelaksanaan"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "hanzi": "上次的纠正措施已经完成了吗？",
+          "pinyin": "Shàng cì de jiūzhèng cuòshī yǐjīng wánchéng le ma?",
+          "meaning": "Apakah tindakan korektif sebelumnya sudah selesai?",
+          "audio_text": "上次的纠正措施已经完成了吗",
+          "response_input": {
+            "instruction": "Jawab berdasarkan bukti dan kewenangan.",
+            "placeholder": "措施已经完成，但问题仍然存在。",
+            "hints": [
+              "措施已经完成，但问题仍然存在。"
+            ],
+            "feedback_incorrect": "Pisahkan pelaksanaan dari efektivitas. Gunakan bukti dan jalur eskalasi resmi; jangan mengasumsikan kewenangan.",
+            "accepted_answers": [
+              {
+                "hanzi": "措施已经完成，但问题仍然存在。",
+                "pinyin": "Cuòshī yǐjīng wánchéng, dàn wèntí réngrán cúnzài.",
+                "meaning": "Tindakan sudah selesai, tetapi masalah masih ada.",
+                "followup": {
+                  "hanzi": "同样的问题再次发生了。",
+                  "pinyin": "Tóngyàng de wèntí zàicì fāshēng le.",
+                  "meaning": "Masalah yang sama terjadi lagi。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们应该怎样处理这个重复的问题？",
+          "pinyin": "Wǒmen yīnggāi zěnyàng chǔlǐ zhège chóngfù de wèntí?",
+          "meaning": "Bagaimana menangani masalah yang berulang ini?",
+          "audio_text": "我们应该怎样处理这个重复的问题",
+          "response_input": {
+            "instruction": "Jawab berdasarkan bukti dan kewenangan.",
+            "placeholder": "我们需要重新检查原因。",
+            "hints": [
+              "我们需要重新检查原因。"
+            ],
+            "feedback_incorrect": "Pisahkan pelaksanaan dari efektivitas. Gunakan bukti dan jalur eskalasi resmi; jangan mengasumsikan kewenangan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们需要重新检查原因。",
+                "pinyin": "Wǒmen xūyào chóngxīn jiǎnchá yuányīn.",
+                "meaning": "Kita perlu memeriksa kembali penyebabnya.",
+                "followup": {
+                  "hanzi": "请提供相关数据和检查记录。",
+                  "pinyin": "Qǐng tígōng xiāngguān shùjù hé jiǎnchá jìlù.",
+                  "meaning": "Mohon berikan data terkait dan catatan pemeriksaan。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "目前还有什么风险？",
+          "pinyin": "Mùqián hái yǒu shénme fēngxiǎn?",
+          "meaning": "Risiko apa yang masih ada saat ini?",
+          "audio_text": "目前还有什么风险",
+          "response_input": {
+            "instruction": "Jawab berdasarkan bukti dan kewenangan.",
+            "placeholder": "根据现场记录，目前仍有安全风险。",
+            "hints": [
+              "根据现场记录，目前仍有安全风险。"
+            ],
+            "feedback_incorrect": "Pisahkan pelaksanaan dari efektivitas. Gunakan bukti dan jalur eskalasi resmi; jangan mengasumsikan kewenangan.",
+            "accepted_answers": [
+              {
+                "hanzi": "根据现场记录，目前仍有安全风险。",
+                "pinyin": "Gēnjù xiànchǎng jìlù, mùqián réng yǒu ānquán fēngxiǎn.",
+                "meaning": "Berdasarkan catatan lapangan, saat ini masih ada risiko keselamatan.",
+                "followup": {
+                  "hanzi": "我们需要按照规定报告。",
+                  "pinyin": "Wǒmen xūyào ànzhào guīdìng bàogào.",
+                  "meaning": "Kita perlu melaporkannya sesuai ketentuan。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你建议下一步怎么做？",
+          "pinyin": "Nǐ jiànyì xià yí bù zěnme zuò?",
+          "meaning": "Apa saranmu untuk langkah berikutnya?",
+          "audio_text": "你建议下一步怎么做",
+          "response_input": {
+            "instruction": "Jawab berdasarkan bukti dan kewenangan.",
+            "placeholder": "我们可以提出两个方案，请主管决定。",
+            "hints": [
+              "我们可以提出两个方案，请主管决定。"
+            ],
+            "feedback_incorrect": "Pisahkan pelaksanaan dari efektivitas. Gunakan bukti dan jalur eskalasi resmi; jangan mengasumsikan kewenangan.",
+            "accepted_answers": [
+              {
+                "hanzi": "我们可以提出两个方案，请主管决定。",
+                "pinyin": "Wǒmen kěyǐ tíchū liǎng ge fāng'àn, qǐng zhǔguǎn juédìng.",
+                "meaning": "Kita dapat mengajukan dua opsi; mohon atasan mengambil keputusan.",
+                "followup": {
+                  "hanzi": "请先评估每个方案的风险和资源。",
+                  "pinyin": "Qǐng xiān pínggū měi ge fāng'àn de fēngxiǎn hé zīyuán.",
+                  "meaning": "Mohon nilai dahulu risiko dan sumber daya setiap opsi。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谁可以批准新的处理方案？",
+          "pinyin": "Shéi kěyǐ pīzhǔn xīn de chǔlǐ fāng'àn?",
+          "meaning": "Siapa yang dapat menyetujui rencana penanganan baru?",
+          "audio_text": "谁可以批准新的处理方案",
+          "response_input": {
+            "instruction": "Jawab berdasarkan bukti dan kewenangan.",
+            "placeholder": "请主管按照程序批准方案。",
+            "hints": [
+              "请主管按照程序批准方案。"
+            ],
+            "feedback_incorrect": "Pisahkan pelaksanaan dari efektivitas. Gunakan bukti dan jalur eskalasi resmi; jangan mengasumsikan kewenangan.",
+            "accepted_answers": [
+              {
+                "hanzi": "请主管按照程序批准方案。",
+                "pinyin": "Qǐng zhǔguǎn ànzhào chéngxù pīzhǔn fāng'àn.",
+                "meaning": "Mohon atasan menyetujui rencana sesuai prosedur.",
+                "followup": {
+                  "hanzi": "批准以后，再安排负责人。",
+                  "pinyin": "Pīzhǔn yǐhòu, zài ānpái fùzérén.",
+                  "meaning": "Setelah disetujui, baru tetapkan penanggung jawab。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "A",
+          "hanzi": "决定以后，还需要确认什么？",
+          "pinyin": "Juédìng yǐhòu, hái xūyào quèrèn shénme?",
+          "meaning": "Setelah keputusan dibuat, apa lagi yang perlu dikonfirmasi?",
+          "audio_text": "决定以后还需要确认什么",
+          "response_input": {
+            "instruction": "Jawab berdasarkan bukti dan kewenangan.",
+            "placeholder": "请明确负责人和完成时间。",
+            "hints": [
+              "请明确负责人和完成时间。"
+            ],
+            "feedback_incorrect": "Pisahkan pelaksanaan dari efektivitas. Gunakan bukti dan jalur eskalasi resmi; jangan mengasumsikan kewenangan.",
+            "accepted_answers": [
+              {
+                "hanzi": "请明确负责人和完成时间。",
+                "pinyin": "Qǐng míngquè fùzérén hé wánchéng shíjiān.",
+                "meaning": "Mohon tetapkan penanggung jawab dan waktu penyelesaian.",
+                "followup": {
+                  "hanzi": "完成以后，我们要再次检查结果。",
+                  "pinyin": "Wánchéng yǐhòu, wǒmen yào zàicì jiǎnchá jiéguǒ.",
+                  "meaning": "Setelah selesai, kita perlu memeriksa hasilnya kembali。"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "support_level": 9,
+      "pattern_ids": [
+        "p_escalation_reopen_failed_action",
+        "p_escalation_present_risk_options",
+        "p_escalation_confirm_authorized_decision"
+      ],
+      "chunk_ids": [
+        "escalation_reopen_case",
+        "escalation_report_recurrence",
+        "escalation_assess_residual_risk",
+        "escalation_prepare_evidence",
+        "escalation_request_decision",
+        "escalation_confirm_followup"
+      ],
+      "estimated_duration": 50,
+      "completion_revision": 1,
+      "session_revision": 1,
+      "safety_note": "Jangan menutup kasus hanya karena tindakan telah dilaksanakan; periksa apakah masalah masih ada atau berulang. Pisahkan bukti, dugaan penyebab, dan risiko yang belum dinilai. Gunakan jalur eskalasi serta matriks kewenangan resmi; usulan bukan persetujuan. Jangan mengubah SOP, izin kerja, anggaran, atau sumber daya tanpa persetujuan. Jika ada bahaya segera atau risiko keselamatan/kualitas kritis, ikuti prosedur darurat, pengendalian risiko, dan pelaporan resmi; jangan menunggu rapat rutin. Tetapkan pemilik, tenggat, bukti verifikasi, dan kriteria penutupan setelah keputusan disetujui."
     }
   ]
 }
