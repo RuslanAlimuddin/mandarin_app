@@ -1640,6 +1640,46 @@
           "c_cross_department_blocker_coordination"
         ]
       }
+    },
+    {
+      "stage_id": "starter_42",
+      "title": "Menyelaraskan perbedaan data dan laporan antar-departemen",
+      "objective": "Mengidentifikasi perbedaan laporan, memeriksa sumber asli, tanggal, periode, satuan dan definisi pengukuran, meminta verifikasi pemilik data, menandai informasi yang belum pasti, serta mencatat koreksi dan versi laporan yang disetujui.",
+      "order": 42,
+      "chunk_ids": [
+        "data_identify_difference",
+        "data_check_source",
+        "data_compare_basis",
+        "data_request_verification",
+        "data_mark_unverified",
+        "data_publish_correction"
+      ],
+      "pattern_ids": [
+        "p_data_reconcile_difference",
+        "p_data_verify_basis",
+        "p_data_confirm_revision"
+      ],
+      "drill_ids": [
+        "d_data_difference_1",
+        "d_data_source_1",
+        "d_data_basis_1",
+        "d_data_verify_1",
+        "d_data_unverified_1",
+        "d_data_revision_1"
+      ],
+      "conversation_ids": [
+        "c_reconcile_department_reports"
+      ],
+      "prerequisites": [
+        "starter_41"
+      ],
+      "completion_criteria": {
+        "minimum_drills_completed": 6,
+        "conversation_completed": true,
+        "required_conversation_ids": [
+          "c_reconcile_department_reports"
+        ]
+      }
     }
   ]
 }
