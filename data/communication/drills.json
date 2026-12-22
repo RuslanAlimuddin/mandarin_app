@@ -6159,6 +6159,150 @@
       "difficulty": 8,
       "feedback_correct": "Tepat. Gunakan data progres, jelaskan asumsi estimasi, dan minta keputusan prioritas secara eksplisit.",
       "feedback_incorrect": "Laporkan capaian aktual, jangan menjanjikan hasil yang belum pasti, dan minta keputusan mengenai tenggat atau sumber daya."
+    },
+    {
+      "id": "d_change_clarify_1",
+      "prompt_hanzi": "这次具体调整哪些工作？",
+      "prompt_pinyin": "Zhè cì jùtǐ tiáozhěng nǎxiē gōngzuò?",
+      "prompt_meaning": "Pekerjaan apa saja yang disesuaikan?",
+      "expected_answers": [
+        {
+          "text": "请问这次具体调整哪些工作？",
+          "normalized": "请问这次具体调整哪些工作",
+          "note": "Pastikan ruang lingkup perubahan."
+        }
+      ],
+      "hint": "Pastikan ruang lingkup perubahan.",
+      "pattern_ids": [
+        "p_change_clarify_scope"
+      ],
+      "chunk_ids": [
+        "change_clarify_update"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
+      "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
+    },
+    {
+      "id": "d_change_compare_1",
+      "prompt_hanzi": "其他工作还按照原来的计划进行吗？",
+      "prompt_pinyin": "Qítā gōngzuò hái ànzhào yuánlái de jìhuà jìnxíng ma?",
+      "prompt_meaning": "Apakah pekerjaan lainnya tetap sesuai rencana?",
+      "expected_answers": [
+        {
+          "text": "其他工作还按照原来的计划进行吗？",
+          "normalized": "其他工作还按照原来的计划进行吗",
+          "note": "Pisahkan bagian yang berubah dan yang tidak."
+        }
+      ],
+      "hint": "Pisahkan bagian yang berubah dan yang tidak.",
+      "pattern_ids": [
+        "p_change_clarify_scope"
+      ],
+      "chunk_ids": [
+        "change_compare_plan"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
+      "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
+    },
+    {
+      "id": "d_change_impact_stage40",
+      "prompt_hanzi": "这项调整可能有什么影响？",
+      "prompt_pinyin": "Zhè xiàng tiáozhěng kěnéng yǒu shénme yǐngxiǎng?",
+      "prompt_meaning": "Apa kemungkinan dampak penyesuaian ini?",
+      "expected_answers": [
+        {
+          "text": "这项调整可能影响交付时间。",
+          "normalized": "这项调整可能影响交付时间",
+          "note": "Sebutkan dampak sebagai kemungkinan yang perlu diperiksa."
+        }
+      ],
+      "hint": "Sebutkan dampak sebagai kemungkinan yang perlu diperiksa.",
+      "pattern_ids": [
+        "p_change_assess_impact"
+      ],
+      "chunk_ids": [
+        "change_assess_impact"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
+      "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
+    },
+    {
+      "id": "d_change_priority_1",
+      "prompt_hanzi": "执行之前需要先检查什么？",
+      "prompt_pinyin": "Zhíxíng zhīqián xūyào xiān jiǎnchá shénme?",
+      "prompt_meaning": "Apa yang perlu diperiksa sebelum pelaksanaan?",
+      "expected_answers": [
+        {
+          "text": "我们需要先检查设备和材料的情况。",
+          "normalized": "我们需要先检查设备和材料的情况",
+          "note": "Periksa kesiapan sumber daya."
+        }
+      ],
+      "hint": "Periksa kesiapan sumber daya.",
+      "pattern_ids": [
+        "p_change_assess_impact"
+      ],
+      "chunk_ids": [
+        "change_confirm_priority"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
+      "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
+    },
+    {
+      "id": "d_change_notify_1",
+      "prompt_hanzi": "谁需要知道这次调整？",
+      "prompt_pinyin": "Shéi xūyào zhīdào zhè cì tiáozhěng?",
+      "prompt_meaning": "Siapa yang perlu mengetahui perubahan ini?",
+      "expected_answers": [
+        {
+          "text": "我会通知相关部门，并说明调整内容。",
+          "normalized": "我会通知相关部门并说明调整内容",
+          "note": "Pastikan departemen terdampak menerima informasi sama."
+        }
+      ],
+      "hint": "Pastikan departemen terdampak menerima informasi sama.",
+      "pattern_ids": [
+        "p_change_confirm_execution"
+      ],
+      "chunk_ids": [
+        "change_notify_team"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
+      "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
+    },
+    {
+      "id": "d_change_record_1",
+      "prompt_hanzi": "你会怎样避免大家使用不同的安排？",
+      "prompt_pinyin": "Nǐ huì zěnyàng bìmiǎn dàjiā shǐyòng bùtóng de ānpái?",
+      "prompt_meaning": "Bagaimana mencegah orang menggunakan pengaturan berbeda?",
+      "expected_answers": [
+        {
+          "text": "我会记录这次调整和后续安排。",
+          "normalized": "我会记录这次调整和后续安排",
+          "note": "Catat perubahan dan tindak lanjutnya."
+        }
+      ],
+      "hint": "Catat perubahan dan tindak lanjutnya.",
+      "pattern_ids": [
+        "p_change_confirm_execution"
+      ],
+      "chunk_ids": [
+        "change_record_followup"
+      ],
+      "response_type": "text",
+      "difficulty": 8,
+      "feedback_correct": "Tepat. Klarifikasi ruang lingkup, nilai dampak, lalu sebarkan dan catat instruksi yang telah dikonfirmasi.",
+      "feedback_incorrect": "Jangan langsung menjalankan instruksi yang belum jelas. Pastikan bagian yang berubah, dampaknya, dan siapa yang perlu diberi tahu."
     }
   ]
 }
