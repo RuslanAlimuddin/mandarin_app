@@ -6002,6 +6002,111 @@
       "prerequisites": [
         "p_escalation_reopen_failed_action"
       ]
+    },
+    {
+      "id": "p_briefing_tailor_audience",
+      "title": "Menyesuaikan ringkasan dengan kebutuhan audiens",
+      "function": "Membuka paparan dengan tujuan, kebutuhan pendengar, dan tingkat detail yang relevan.",
+      "formula": "针对……，我先说明……，重点是……。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "针对管理层的需要，我先说明结论和主要风险。",
+          "pinyin": "Zhēnduì guǎnlǐcéng de xūyào, wǒ xiān shuōmíng jiélùn hé zhǔyào fēngxiǎn.",
+          "meaning": "Sesuai kebutuhan manajemen, saya akan menjelaskan kesimpulan dan risiko utama terlebih dahulu."
+        },
+        {
+          "hanzi": "如果需要，我可以再补充具体数据。",
+          "pinyin": "Rúguǒ xūyào, wǒ kěyǐ zài bǔchōng jùtǐ shùjù.",
+          "meaning": "Jika diperlukan, saya dapat menambahkan data terperinci."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan mengubah fakta demi menyenangkan audiens.",
+        "Jangan memenuhi paparan dengan detail yang tidak relevan; simpan rincian untuk pertanyaan lanjutan."
+      ],
+      "chunk_ids": [
+        "briefing_frame_audience",
+        "briefing_adapt_detail"
+      ],
+      "drill_ids": [
+        "d_briefing_audience_1",
+        "d_briefing_adapt_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_separate_fact_inference"
+      ]
+    },
+    {
+      "id": "p_briefing_evidence_caveat",
+      "title": "Memisahkan bukti, asumsi, dan batas kesimpulan",
+      "function": "Menyatakan apa yang didukung data dan apa yang masih perlu diperiksa.",
+      "formula": "根据……，我们可以确认……；但是……还需要进一步核实。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "根据目前的数据，我们可以确认成本有所增加。",
+          "pinyin": "Gēnjù mùqián de shùjù, wǒmen kěyǐ quèrèn chéngběn yǒusuǒ zēngjiā.",
+          "meaning": "Berdasarkan data saat ini, kita dapat memastikan biaya meningkat."
+        },
+        {
+          "hanzi": "但是，增加的主要原因还需要进一步核实。",
+          "pinyin": "Dànshì, zēngjiā de zhǔyào yuányīn hái xūyào jìnyíbù héshí.",
+          "meaning": "Namun, penyebab utama kenaikan itu masih perlu diverifikasi lebih lanjut."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menyebut korelasi sebagai sebab-akibat.",
+        "Jangan menyajikan perkiraan atau asumsi sebagai hasil aktual."
+      ],
+      "chunk_ids": [
+        "briefing_present_key_evidence",
+        "briefing_state_assumptions"
+      ],
+      "drill_ids": [
+        "d_briefing_evidence_1",
+        "d_briefing_assumption_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_trend_separate_fact_inference"
+      ]
+    },
+    {
+      "id": "p_briefing_handle_challenge",
+      "title": "Menanggapi pertanyaan kritis dan meminta keputusan",
+      "function": "Menjawab keberatan dengan alasan, batas informasi, opsi, dan permintaan keputusan yang jelas.",
+      "formula": "您提出的问题很重要。根据……，我建议……；是否……，请您决定。",
+      "slots": [],
+      "examples": [
+        {
+          "hanzi": "您提出的问题很重要。我会说明目前的依据和限制。",
+          "pinyin": "Nín tíchū de wèntí hěn zhòngyào. Wǒ huì shuōmíng mùqián de yījù hé xiànzhì.",
+          "meaning": "Pertanyaan yang Anda ajukan sangat penting. Saya akan menjelaskan dasar dan keterbatasan saat ini."
+        },
+        {
+          "hanzi": "我建议先比较两个方案，再请管理层决定。",
+          "pinyin": "Wǒ jiànyì xiān bǐjiào liǎng ge fāng'àn, zài qǐng guǎnlǐcéng juédìng.",
+          "meaning": "Saya menyarankan membandingkan dua opsi terlebih dahulu, lalu meminta manajemen memutuskan."
+        }
+      ],
+      "common_mistakes": [
+        "Jangan menganggap pertanyaan kritis sebagai persetujuan atau penolakan.",
+        "Jangan menjanjikan biaya, waktu, atau sumber daya tanpa persetujuan berwenang."
+      ],
+      "chunk_ids": [
+        "briefing_answer_challenge",
+        "briefing_request_decision"
+      ],
+      "drill_ids": [
+        "d_briefing_challenge_1",
+        "d_briefing_decision_1"
+      ],
+      "difficulty": 9,
+      "prerequisites": [
+        "p_escalation_present_risk_options"
+      ]
     }
   ]
 }
