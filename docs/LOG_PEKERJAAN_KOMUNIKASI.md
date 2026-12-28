@@ -1,0 +1,35 @@
+# Log Pekerjaan — Mandarin Interaktif / Komunikasi
+
+## 28 Desember 2026 — Serah-terima aman setelah Tahap 48
+
+**Branch:** `audit-pengembangan`
+
+### Perubahan yang menjadi dasar checkpoint
+
+Pekerjaan Tahap 48 sebelumnya telah commit ke branch:
+- `data/communication/curriculum.json` — menambahkan `starter_48`.
+- `data/communication/patterns.json` — menambahkan 3 pola.
+- `data/communication/chunks.json` — menambahkan 6 chunks.
+- `data/communication/drills.json` — menambahkan 6 drills.
+- `data/communication/conversations.json` — menambahkan `c_present_briefing_defend_recommendation` dengan 6 giliran.
+- `communication/tests/curriculum-progression.test.js` — menambahkan assertion Tahap 48.
+
+Commit data/tes terakhir sebelum dokumen serah-terima: `ee57b294f41c182db9c1b82b94d217e92e5bbfba`.
+
+### Validasi yang dilakukan
+
+- Jumlah data: 48 tahap, 147 pola, 285 chunks, 284 drills, 51 percakapan.
+- Referensi antardata: tidak ditemukan referensi hilang.
+- ID: tidak ditemukan duplikasi pada ID tahap, pola, chunks, drills, atau percakapan.
+- Percakapan Tahap 48: 6 giliran; semua giliran memiliki Pinyin dan jawaban contoh ber-Pinyin.
+- Kamus: 90 istilah Hanzi yang dipakai Tahap 48 ditemukan di `data/app_words.json`.
+- Assertion khusus Tahap 48 ada di file tes.
+- Branch `main` tetap pada SHA `d7ef61d9e0481803316998ca3014b1a161008ee2` pada pemeriksaan terakhir sebelum commit dokumen.
+
+### Batas validasi
+
+Tes Node, seluruh suite, browser, TTS, mikrofon, dan uji offline belum dijalankan untuk checkpoint ini. Pemeriksaan yang disebut lulus di atas adalah validasi struktur/referensi, bukan uji runtime.
+
+### Pekerjaan pada serah-terima ini
+
+Membuat/memperbarui dokumen status, log, checkpoint, dan addendum blueprint komunikasi. Tidak menambahkan unit kurikulum, batch konten, kategori, fitur, atau perubahan skema/prompt.
