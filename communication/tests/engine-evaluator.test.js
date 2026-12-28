@@ -38,5 +38,5 @@ for(const [name,drill,answer,expected] of cases){
  assert.ok(actual&&typeof actual==='object',name+': evaluator must always return a result object');
  assert.equal(actual.status,expected,name);
 }
-assert.match(source,/advance\(input\.value\.trim\(\),neutralFollowup\)/,'semantic fallback must advance with neutral follow-up');
+assert.match(source,/advance\(input\.value\.trim\(\),neutralFollowup,\{meaning:result\.meaning\|\|''\}\)/,'semantic fallback must advance with neutral follow-up');
 console.log(`PASS: ${cases.length} production evaluator cases + conversation fallback contract.`);

@@ -364,7 +364,7 @@ assert.match(engineSource, /Jangan ganti — pertahankan sesi lama/);
 {
   const engine = fs.readFileSync(require.resolve('../engine.js'), 'utf8');
   assert.match(engine, /if\(activeSession&&activeSession\.conversation_id===c\.id&&!sessionReplacementAuthorized\)\{resumeConversation\(\);return\}/);
-  assert.match(engine, /if\(activeSession&&!confirm\('Ada percakapan lain yang belum selesai/);
+  assert.match(engine, /if\(activeSession&&!sessionReplacementAuthorized&&!confirm\('Ada percakapan lain yang belum selesai/);
   assert.match(engine, /responseCount:Object\.keys\(x\.responses\|\|\{\}\)\.length/);
   assert.match(engine, /saved\.responseCount\+' jawaban/);
 }

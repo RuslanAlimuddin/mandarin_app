@@ -8,7 +8,7 @@ const end=source.indexOf('\nconst evaluateAnswer=',start);
 assert.ok(start>=0&&end>start,'production answer helpers must exist');
 const helpers=source.slice(start,end);
 const S={data:{semantic_categories:{categories:[
-{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶',meaning_id:'teh',classifiers:['杯','壶']},{hanzi:'水',meaning_id:'air',classifiers:['杯','瓶']},{hanzi:'柠檬水',meaning_id:'air lemon',classifiers:['杯','瓶']}]},
+{id:'drink_ready_to_consume',status:'curated',terms:[{hanzi:'茶',meaning_id:'teh',classifiers:['杯','壶']},{hanzi:'水',meaning_id:'air',classifiers:['杯','瓶']},{hanzi:'柠檬水',meaning_id:'air lemon',classifiers:['杯','瓶']},{hanzi:'牛奶',meaning_id:'susu',classifiers:['杯','瓶']}]},
 {id:'drink_base_or_ingredient',status:'curated',terms:[{hanzi:'蜂蜜'}]},
 {id:'ambiguous_food_drink',status:'review_required',terms:[{hanzi:'汤'}]},
 {id:'food_not_drink',status:'curated',terms:[{hanzi:'米饭',meaning_id:'nasi',classifiers:['碗','份']},{hanzi:'香蕉',meaning_id:'pisang',classifiers:['根','个']},{hanzi:'苹果',meaning_id:'apel',classifiers:['个','颗']}]}

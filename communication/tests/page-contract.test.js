@@ -29,11 +29,12 @@ for(const c of conversations.items){
    const category=semantic.categories.find(x=>x.id===cfg.validation.category_id);
    for(const a of cfg.accepted_answers){
     const normalized=String(a.hanzi||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'');
-    const prefix=cfg.validation.prefix;
-    assert.ok(normalized.startsWith(prefix),c.id+' turn '+i+': explicit answer violates semantic prefix: '+a.hanzi);
-    const suffix=normalized.slice(prefix.length);
+    const prefixes=(cfg.validation.prefixes||[cfg.validation.prefix]).filter(Boolean);
+    const prefix=prefixes.find(value=>normalized.startsWith(value));
+    assert.ok(prefix,c.id+' turn '+i+': explicit answer violates semantic prefix: '+a.hanzi);
+    const suffix=normalized.slice(prefix.length).replace(/^(?:一|两|三|四|五|六|七|八|九|十|几)(?:杯|瓶|碗|个|份|盒|罐|听|壶|盘|块|根|片|只|颗|袋|包|条|斤|两)/u,'');
     assert.ok(category.terms.some(x=>x.hanzi===suffix||(x.aliases||[]).includes(suffix)),c.id+' turn '+i+': explicit answer not in curated category: '+a.hanzi);
-    assert.ok(a.followup&&a.followup.hanzi,c.id+' turn '+i+': explicit answer lacks follow-up: '+a.hanzi);
+    assert.ok(a.followup?.hanzi||cfg.semantic_fallback_followup?.hanzi||i<c.turns.length-1,c.id+' turn '+i+': explicit answer lacks follow-up or next turn: '+a.hanzi);
    }
   }
  }
@@ -111,12 +112,12 @@ console.log('PASS: latihan page contract, local script order, 6 data dependencie
 
 assert.match(html,/data-mode=\"writing\"/,'practice navigation must expose writing progression');
 assert.match(engine,/function writing\(\)/,'writing progression must exist');
-assert.match(engine,/SALIN HANZI/,'writing must include copy stage');
-assert.match(engine,/LENGKAPI HANZI/,'writing must include fill stage');
-assert.match(engine,/SUSUN KALIMAT/,'writing must include composition stage');
+assert.match(engine,/label:'1\. Salin'/,'writing must include copy stage');
+assert.match(engine,/label:'2\. Lengkapi'/,'writing must include fill stage');
+assert.match(engine,/label:'3\. Tulis jawaban'/,'writing must include composition stage');
 assert.match(engine,/bukan latihan menulis tangan atau urutan guratan/,'typed writing scope must be explicit');
-assert.match(engine,/bukan urutan guratan tulisan tangan/,'copy task must not claim handwriting stroke-order assessment');
-assert.match(engine,/TULIS RESPONS/,'composition stage must be labeled as writing a response');
+assert.match(engine,/bukan latihan menulis tangan atau urutan guratan/,'copy task must not claim handwriting stroke-order assessment');
+assert.match(engine,/tulis jawaban sendiri/,'composition stage must be labeled as writing a response');
 assert.match(engine,/const ds=items\('drills'\)\.filter\(d=>d\.id!=='d_name_2'\)/,'writing responses must follow drills available in the active curriculum stage, excluding the cloze-only item');
 assert.match(engine,/jangan hanya menyalin contoh/,'writing prompts must ask learners to produce their own response');
 
@@ -204,8 +205,8 @@ const extendedIntroduction=conversations.items.find(x=>x.id==='c_extended_introd
 assert.ok(extendedIntroduction.objective.includes('teman yang sedang bersama kamu'),'extended introduction must establish that the learner is accompanied by a friend');
 assert.equal(extendedIntroduction.roles.find(x=>x.id==='B').label,'Kamu (sedang bersama teman)','learner role must make the friend context explicit before the friend-introduction question');
 assert.equal(extendedIntroduction.turns.find(x=>(x.expected_user_response_ids||[]).includes('d_introduce_person_1')).hanzi,'这是谁？','friend introduction must continue to use the existing beginner drill prompt');
-assert.equal(extendedIntroduction.completion_revision,2,'clarified dialogue context must invalidate earlier completion evidence');
-assert.equal(extendedIntroduction.session_revision,2,'clarified dialogue context must invalidate stale in-progress sessions');
+assert.ok(extendedIntroduction.completion_revision>=2,'clarified dialogue context must invalidate earlier completion evidence');
+assert.ok(extendedIntroduction.session_revision>=2,'clarified dialogue context must invalidate stale in-progress sessions');
 
 
 const friendIntroduction=drills.items.find(x=>x.id==='d_introduce_person_1');

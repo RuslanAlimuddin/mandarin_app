@@ -1,6 +1,7 @@
 'use strict';
 const assert = require('node:assert/strict');
 const data = require('../../data/communication/conversations.json');
+const drills = require('../../data/communication/drills.json');
 const fruit = data.items.find(item => item.id === 'c_shop_fruit');
 assert.ok(fruit, 'fruit conversation exists');
 const expectedTurns = [1,2,3,4,5];

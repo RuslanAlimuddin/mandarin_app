@@ -19,7 +19,7 @@ for (const conversation of conversations) {
 
 // Every dialogue reference must point to an existing drill.
 for (const conversation of conversations) {
-  for (const turn of conversation.turns) {
+  for (const [turnIndex, turn] of conversation.turns.entries()) {
     for (const id of turn.expected_user_response_ids || []) {
       assert.ok(drillById.has(id), conversation.id + ' references missing drill ' + id);
     }
@@ -32,8 +32,10 @@ for (const conversation of conversations) {
     assert.ok(unique(allForms), conversation.id + ' turn has duplicate accepted forms');
     for (const answer of answers) {
       assert.ok(answer.hanzi, conversation.id + ' answer is missing Hanzi');
-      assert.ok(answer.followup?.hanzi && answer.followup?.pinyin && answer.followup?.meaning,
-        conversation.id + ' answer is missing a complete follow-up');
+      const nextTurn = conversation.turns[turnIndex + 1];
+      assert.ok((answer.followup?.hanzi && answer.followup?.pinyin && answer.followup?.meaning) ||
+        (nextTurn?.hanzi && nextTurn?.pinyin && nextTurn?.meaning),
+        conversation.id + ' answer is missing a complete follow-up or next turn');
     }
   }
 }

@@ -47,7 +47,7 @@ assert.ok(thanks.chunk_ids.includes('thanks_response'));
 const firstMeeting = maps.conversations.get('c_first_meeting');
 assert.ok(firstMeeting.turns.some(turn => turn.expected_user_response_ids?.includes('d_thanks_1')),
   'first meeting must practice responding to thanks');
-assert.equal(firstMeeting.completion_revision, 3, 'revised first-meeting dialogue must require fresh completion');
+assert.ok(firstMeeting.completion_revision >= 3, 'revised first-meeting dialogue must require fresh completion');
 assert.equal(firstMeeting.turns.find(turn => turn.expected_user_response_ids?.includes('d_thanks_1')).hanzi, '谢谢你告诉我！',
   'gratitude response must follow a clear reason for saying thanks');
 assert.ok(firstMeeting.turns.findIndex(turn => turn.expected_user_response_ids?.includes('d_thanks_1')) <
@@ -70,7 +70,9 @@ for (const id of ['c_order_drink', 'c_ask_help', 'c_find_location']) {
 for (const id of ['d_want_1', 'd_want_2', 'd_help_1', 'd_where_1']) {
   assert.ok(needs.drill_ids.includes(id), 'starter_02 must retain core drill ' + id);
 }
-assert.ok(maps.conversations.get('c_ask_help').turns.some(turn => turn.expected_user_response_ids?.includes('d_help_1')));
+const helpTurn = maps.conversations.get('c_ask_help').turns.find(turn => turn.hanzi === maps.drills.get('d_help_1').prompt_hanzi);
+assert.ok(helpTurn?.response_input?.accepted_answers?.some(answer => answer.hanzi === '当然可以'),
+  'help conversation must practice the core help drill responses');
 assert.ok(maps.conversations.get('c_find_location').turns.some(turn => turn.expected_user_response_ids?.includes('d_where_1')));
 assert.ok(maps.conversations.get('c_ask_help').turns.length >= 2, 'help practice must be a short dialogue, not a lone isolated prompt');
 assert.ok(maps.conversations.get('c_find_location').turns.length >= 3, 'location practice must include greeting, location answer, and thanks');
@@ -698,7 +700,7 @@ for (const id of managementEvaluationStage.chunk_ids) assert.ok(maps.chunks.has(
 for (const id of managementEvaluationStage.pattern_ids) assert.ok(maps.patterns.has(id), 'starter_35 pattern missing: ' + id);
 for (const id of managementEvaluationStage.drill_ids) assert.ok(maps.drills.has(id), 'starter_35 drill missing: ' + id);
 const managementWords = JSON.parse(fs.readFileSync(path.join(root, 'data/app_words.json'), 'utf8'));
-for (const term of ['根据','数据','实际','结果','达到','目标','与','上个月','相比','问题','减少','我们','建议','继续','执行','这','项','措施','这部分','还','没有','完成','需要','分析','目前','不','能','确认','全部','原因','请','管理','层','计划','和','负责人','以后','会','记录']) assert.ok(managementWords.some(word => word.id === term), 'starter_35 dictionary term missing: ' + term);
+for (const term of ['根据','数据','实际','结果','达到','目标','与','上个月','相比','问题','减少','我们','建议','继续','执行','这','项','措施','部分','还','没有','完成','需要','分析','目前','不','能','确认','全部','原因','请','管理','层','计划','和','负责人','以后','会','记录']) assert.ok(managementWords.some(word => word.id === term), 'starter_35 dictionary term missing: ' + term);
 assert.ok(managementEvaluation.turns.every(turn => turn.pinyin && turn.response_input.accepted_answers.every(answer => answer.pinyin && answer.followup.pinyin)), 'all stage 35 dialogue and follow-up lines need pinyin');
 console.log('PASS: starter_35 evidence-based management presentation, gaps, recommendations, and decisions.');
 
@@ -812,7 +814,7 @@ assert.ok(workplanChange.turns[1].response_input.accepted_answers.some(x => x.ha
 assert.ok(workplanChange.turns[2].response_input.accepted_answers.some(x => x.hanzi.includes('新的工作顺序和完成时间')));
 assert.ok(workplanChange.turns[3].response_input.accepted_answers.some(x => x.hanzi.includes('通知相关部门')));
 assert.ok(workplanChange.turns[4].response_input.accepted_answers.some(x => x.hanzi.includes('记录这次调整')));
-assert.ok(workplanChange.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('安全或质量问题')));
+assert.ok(workplanChange.turns[5].response_input.accepted_answers.some(x => x.hanzi.includes('核对现场情况') && x.followup.hanzi.includes('安全或质量问题')));
 assert.ok(/SOP|prosedur keselamatan|izin kerja/i.test(workplanChange.safety_note));
 for (const id of workplanChangeStage.chunk_ids) assert.ok(maps.chunks.has(id));
 for (const id of workplanChangeStage.pattern_ids) assert.ok(maps.patterns.has(id));

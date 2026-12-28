@@ -47,6 +47,6 @@ const callIndex=source.indexOf('followup=resolveFruitSettlement(c.id,S.turn,S.re
 const storeIndex=source.indexOf('if(response)S.responses[S.turn]=',callIndex);
 assert.ok(callIndex>=0&&storeIndex>callIndex,'settlement must be resolved before the response is saved for display');
 assert.ok(source.includes('skip_next_turn:skipFruitConfirmation'),'branch choice must persist in the saved response for resume');
-assert.ok(source.includes('if(i===4&&S.responses[3]&&S.responses[3].skip_next_turn)return'),'skipped confirmation must not reappear in conversation history');
+assert.ok(source.includes('if(i>0&&S.responses[i-1]?.skip_next_turn)return'),'skipped confirmation must not reappear in conversation history');
 assert.ok(source.includes('S.turn+=skipFruitConfirmation?2:1'),'accepted initial price must move directly to payment turn');
 console.log('PASS: six negotiated-price settlements and three accepted-price settlements are returned before dialog response storage; missing data and other conversations remain unchanged.');

@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const source=fs.readFileSync(require.resolve('../engine.js'),'utf8');
 const start=source.indexOf('const getFinalExchange=');
-const end=source.indexOf(';const resolveFruitSettlement=',start);
+const end=source.indexOf(';const shouldSkipFruitConfirmation=',start);
 assert.ok(start>=0&&end>start,'production final exchange helper must exist');
 const expression=source.slice(start+'const getFinalExchange='.length,end);
 const getFinalExchange=new Function(`return (${expression});`)();

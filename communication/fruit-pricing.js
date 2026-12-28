@@ -38,9 +38,11 @@
     }
     return settlement;
   }
-  global.MandarinFruitPricing = {
+  var api = {
     calculateTotal: calculateTotal,
     createSettlement: createSettlement,
     resolveConversationFollowup: resolveConversationFollowup
   };
+  global.MandarinFruitPricing = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
 }(typeof window !== 'undefined' ? window : globalThis));
