@@ -154,3 +154,14 @@ Sebelum batch materi diterima:
 ## 12. Hal yang belum boleh diklaim
 
 Jumlah materi besar belum berarti kurikulum lengkap. Fitur popup belum selesai sebelum indeks lokal nyata diuji. Listening belum dianggap efektif hanya karena soal bertambah; kualitasnya harus mengukur pemahaman dan respons. Pengujian statis tidak sama dengan pengujian browser.
+
+
+---
+
+## Addendum checkpoint — 28 Desember 2026
+
+Status aktual data komunikasi pada branch `audit-pengembangan` telah mencapai `starter_48`. Angka aktual pada checkpoint ini: **48 tahap, 147 pola, 285 chunks, 284 drills, dan 51 percakapan**. Tahap 48 berisi 3 pola, 6 chunks, 6 drills, serta satu percakapan enam giliran untuk presentasi profesional dan tanya-jawab kritis.
+
+Perubahan Tahap 48 dan assertion tesnya sudah tersimpan pada commit `ee57b294f41c182db9c1b82b94d217e92e5bbfba`. Pemeriksaan struktur menemukan nol referensi hilang dan nol ID duplikat; enam giliran dan jawaban contoh memiliki Pinyin; 90 istilah Hanzi diperiksa terhadap kamus aplikasi. **Tes Node dan uji browser/runtime belum dijalankan**, sehingga kelulusan runtime belum dapat diklaim.
+
+Batas serah-terima: jangan memulai tahap, batch, kategori, atau fitur baru; jangan mengubah prompt resmi, skema, atau arah proyek; jangan mengubah `main`. Langkah berikutnya hanya menjalankan tes dan uji manual Tahap 48, lalu mencatat hasilnya. Rincian ada pada `docs/STATUS_PROYEK_KOMUNIKASI.md`, `docs/LOG_PEKERJAAN_KOMUNIKASI.md`, dan `docs/CHECKPOINT_SERAH_TERIMA_KOMUNIKASI.md`.
