@@ -59,6 +59,27 @@ Versi lite dibuat seminimal mungkin, hanya memuat hal yang dites.
   wadah tes yang sah.
 - Suara tombol Dengarkan pada halaman lite terpisah: terdengar.
 
+### Lite gabungan 9 menu — 29 Desember 2026
+
+Halaman lite terpisah dibuat dengan contoh kecil interaktif dari sembilan
+menu untuk membuktikan menu dan fasilitas dasar berfungsi dalam versi
+gabungan, terutama menu yang belum dites bersama. Pengguna mengetesnya di
+HP Android dan menandai progres **9/9 menu berfungsi**:
+
+1. Beranda — berfungsi.
+2. Latihan Komunikasi — berfungsi.
+3. Kamus — berfungsi.
+4. Flashcard — berfungsi.
+5. Word Builder — berfungsi.
+6. Tata Bahasa — berfungsi.
+7. Peta Bahasa — berfungsi.
+8. Bacaan Bertingkat — berfungsi.
+9. Latihan Nada — berfungsi.
+
+Batas bukti: lite ini hanya membuktikan menu/fasilitas dasar dengan contoh
+kecil. Hasil 9/9 belum membuktikan aplikasi utama dengan seluruh data
+aslinya dan belum membuktikan penggunaan offline materi inti.
+
 ## Temuan evaluasi Tahap 48
 
 Tes lite awal menunjukkan drill 0/6 dan percakapan 1/6 karena hanya jawaban
@@ -99,7 +120,9 @@ ini.
 ## Belum terverifikasi
 
 - Alur interaktif Tahap 48 secara penuh pada aplikasi utama di PC/Android.
-- Penggunaan offline aplikasi utama.
+- Aplikasi utama dengan seluruh data aslinya (lite gabungan 9 menu baru
+  membuktikan menu/fasilitas dasar dengan contoh kecil).
+- Penggunaan offline materi inti aplikasi utama.
 - Pemulihan sesi/progres aplikasi utama pada perangkat nyata.
 - Kualitas pedagogis seluruh materi oleh penutur ahli.
 - Working tree lokal pengguna di PC.

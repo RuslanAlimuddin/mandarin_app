@@ -48,3 +48,9 @@ Membuat/memperbarui dokumen status, log, checkpoint, dan addendum blueprint komu
   yang dicoba diterima benar.
 - Detail dan batas pengujian dicatat di
   `docs/LAPORAN_FASE4_PENGUJIAN_EVALUASI.md`.
+- Lite gabungan 9 menu (29 Desember 2026): halaman lite terpisah dengan
+  contoh kecil interaktif dites pengguna di HP Android; hasil 9/9 menu
+  ditandai berfungsi (Beranda, Latihan Komunikasi, Kamus, Flashcard, Word
+  Builder, Tata Bahasa, Peta Bahasa, Bacaan Bertingkat, Latihan Nada).
+  Batas: belum membuktikan aplikasi utama dengan seluruh data aslinya
+  maupun penggunaan offline materi inti; v1 belum dinyatakan rampung.

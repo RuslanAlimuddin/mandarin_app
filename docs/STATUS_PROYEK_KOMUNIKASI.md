@@ -79,3 +79,11 @@ dan penerimaan jawaban berbasis rubrik pada contoh yang dicoba. Laporan
 lengkap ada di `docs/LAPORAN_FASE4_PENGUJIAN_EVALUASI.md`. Alur penuh aplikasi
 utama dan penggunaan offline masih belum terverifikasi; v1 belum dinyatakan
 rampung.
+
+Pembaruan 29 Desember 2026: pengguna mengetes halaman lite gabungan 9 menu
+di HP Android dan menandai 9/9 menu berfungsi (Beranda, Latihan Komunikasi,
+Kamus, Flashcard, Word Builder, Tata Bahasa, Peta Bahasa, Bacaan
+Bertingkat, dan Latihan Nada). Hasil ini membuktikan menu/fasilitas dasar
+dengan contoh kecil dalam versi gabungan; aplikasi utama dengan seluruh
+data aslinya dan penggunaan offline materi inti masih belum terverifikasi,
+sehingga v1 belum dinyatakan rampung.
