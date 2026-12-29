@@ -8859,8 +8859,86 @@
                   "pinyin": "Nín néng xiān jiǎnyào shuōmíng zhǔyào shùjù ma?",
                   "meaning": "Bisakah Anda menjelaskan data utama secara singkat terlebih dahulu?"
                 }
+              },
+              {
+                "hanzi": "管理层最关心结论、成本和主要风险。",
+                "pinyin": "Guǎnlǐcéng zuì guānxīn jiélùn, chéngběn hé zhǔyào fēngxiǎn.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "您能先简要说明主要数据吗？",
+                  "pinyin": "Nín néng xiān jiǎnyào shuōmíng zhǔyào shùjù ma?",
+                  "meaning": "Bisakah Anda menjelaskan data utama secara singkat terlebih dahulu?"
+                }
+              },
+              {
+                "hanzi": "他们最关心项目的结果和风险。",
+                "pinyin": "Tāmen zuì guānxīn xiàngmù de jiéguǒ hé fēngxiǎn.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "您能先简要说明主要数据吗？",
+                  "pinyin": "Nín néng xiān jiǎnyào shuōmíng zhǔyào shùjù ma?",
+                  "meaning": "Bisakah Anda menjelaskan data utama secara singkat terlebih dahulu?"
+                }
+              },
+              {
+                "hanzi": "主要是结论、数据和需要决定的事项。",
+                "pinyin": "Zhǔyào shì jiélùn, shùjù hé xūyào juédìng de shìxiàng.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "您能先简要说明主要数据吗？",
+                  "pinyin": "Nín néng xiān jiǎnyào shuōmíng zhǔyào shùjù ma?",
+                  "meaning": "Bisakah Anda menjelaskan data utama secara singkat terlebih dahulu?"
+                }
               }
-            ]
+            ],
+            "review_keywords": [
+              [
+                "结论",
+                "结果",
+                "数据"
+              ],
+              [
+                "风险",
+                "成本",
+                "决定"
+              ]
+            ],
+            "hint_guide": {
+              "pattern": "针对……的需要，我先说明……和……。",
+              "pattern_meaning": "Sesuai kebutuhan …, saya jelaskan dulu … dan ….",
+              "required_elements": [
+                {
+                  "label": "kebutuhan manajemen/audiens",
+                  "keywords": [
+                    "管理层",
+                    "听众",
+                    "您"
+                  ],
+                  "constraint": "Sebut pihak yang kebutuhannya menjadi fokus paparan."
+                },
+                {
+                  "label": "kesimpulan atau data pendukung",
+                  "keywords": [
+                    "结论",
+                    "数据",
+                    "结果"
+                  ],
+                  "constraint": "Isi slot ini dengan kesimpulan utama atau data yang mendukungnya."
+                },
+                {
+                  "label": "risiko utama",
+                  "keywords": [
+                    "风险"
+                  ],
+                  "constraint": "Sebut risiko utama; jangan hanya memberi saran umum tentang data."
+                }
+              ],
+              "constraints": [
+                "Jangan mengubah fakta demi menyenangkan audiens.",
+                "Simpan rincian tambahan untuk pertanyaan lanjutan."
+              ],
+              "example": "针对管理层的需要，我先说明结论和主要风险。"
+            }
           }
         },
         {
@@ -8886,8 +8964,86 @@
                   "pinyin": "Zhège biànhuà de zhǔyào yuányīn yǐjīng quèdìng le ma?",
                   "meaning": "Apakah penyebab utama perubahan ini sudah dipastikan?"
                 }
+              },
+              {
+                "hanzi": "数据显示成本已经增加。",
+                "pinyin": "Shùjù xiǎnshì chéngběn yǐjīng zēngjiā.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "这个变化的主要原因已经确定了吗？",
+                  "pinyin": "Zhège biànhuà de zhǔyào yuányīn yǐjīng quèdìng le ma?",
+                  "meaning": "Apakah penyebab utama perubahan ini sudah dipastikan?"
+                }
+              },
+              {
+                "hanzi": "目前的数据表明，成本有所上升。",
+                "pinyin": "Mùqián de shùjù biǎomíng, chéngběn yǒusuǒ shàngshēng.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "这个变化的主要原因已经确定了吗？",
+                  "pinyin": "Zhège biànhuà de zhǔyào yuányīn yǐjīng quèdìng le ma?",
+                  "meaning": "Apakah penyebab utama perubahan ini sudah dipastikan?"
+                }
+              },
+              {
+                "hanzi": "根据数据，我们确认成本增加了。",
+                "pinyin": "Gēnjù shùjù, wǒmen quèrèn chéngběn zēngjiā le.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "这个变化的主要原因已经确定了吗？",
+                  "pinyin": "Zhège biànhuà de zhǔyào yuányīn yǐjīng quèdìng le ma?",
+                  "meaning": "Apakah penyebab utama perubahan ini sudah dipastikan?"
+                }
               }
-            ]
+            ],
+            "review_keywords": [
+              [
+                "数据"
+              ],
+              [
+                "成本"
+              ],
+              [
+                "增加",
+                "上升"
+              ]
+            ],
+            "hint_guide": {
+              "pattern": "根据目前的数据，我们可以确认……。",
+              "pattern_meaning": "Berdasarkan data saat ini, kita dapat memastikan ….",
+              "required_elements": [
+                {
+                  "label": "bukti/data",
+                  "keywords": [
+                    "数据",
+                    "证据"
+                  ],
+                  "constraint": "Dasarkan kesimpulan pada data atau bukti yang tersedia."
+                },
+                {
+                  "label": "hal yang terkonfirmasi",
+                  "keywords": [
+                    "成本",
+                    "费用"
+                  ],
+                  "constraint": "Sebut hal spesifik yang didukung data, misalnya biaya."
+                },
+                {
+                  "label": "perubahan yang teramati",
+                  "keywords": [
+                    "增加",
+                    "上升",
+                    "提高"
+                  ],
+                  "constraint": "Nyatakan perubahan yang benar-benar teramati, bukan penyebabnya."
+                }
+              ],
+              "constraints": [
+                "Jangan menyebut korelasi sebagai sebab-akibat.",
+                "Jangan menyajikan asumsi sebagai hasil aktual."
+              ],
+              "example": "根据目前的数据，我们可以确认成本有所增加。"
+            }
           }
         },
         {
@@ -8913,8 +9069,87 @@
                   "pinyin": "Nàme, nǐ de jiànyì yǒu nǎxiē yījù hé xiànzhì?",
                   "meaning": "Lalu, apa dasar dan keterbatasan rekomendasi Anda?"
                 }
+              },
+              {
+                "hanzi": "虽然原因还不清楚，但数据已经显示成本增加，所以我提出这个建议。",
+                "pinyin": "Suīrán yuányīn hái bù qīngchu, dàn shùjù yǐjīng xiǎnshì chéngběn zēngjiā, suǒyǐ wǒ tíchū zhège jiànyì.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "那么，你的建议有哪些依据和限制？",
+                  "pinyin": "Nàme, nǐ de jiànyì yǒu nǎxiē yījù hé xiànzhì?",
+                  "meaning": "Lalu, apa dasar dan keterbatasan rekomendasi Anda?"
+                }
+              },
+              {
+                "hanzi": "建议是根据现有数据提出的，原因还需要核实。",
+                "pinyin": "Jiànyì shì gēnjù xiànyǒu shùjù tíchū de, yuányīn hái xūyào héshí.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "那么，你的建议有哪些依据和限制？",
+                  "pinyin": "Nàme, nǐ de jiànyì yǒu nǎxiē yījù hé xiànzhì?",
+                  "meaning": "Lalu, apa dasar dan keterbatasan rekomendasi Anda?"
+                }
+              },
+              {
+                "hanzi": "我们先根据已确认的事实采取行动，同时继续核实原因。",
+                "pinyin": "Wǒmen xiān gēnjù yǐ quèrèn de shìshí cǎiqǔ xíngdòng, tóngshí jìxù héshí yuányīn.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "那么，你的建议有哪些依据和限制？",
+                  "pinyin": "Nàme, nǐ de jiànyì yǒu nǎxiē yījù hé xiànzhì?",
+                  "meaning": "Lalu, apa dasar dan keterbatasan rekomendasi Anda?"
+                }
               }
-            ]
+            ],
+            "review_keywords": [
+              [
+                "数据",
+                "事实"
+              ],
+              [
+                "原因"
+              ],
+              [
+                "核实",
+                "建议"
+              ]
+            ],
+            "hint_guide": {
+              "pattern": "虽然原因还不清楚，但根据数据……，所以我建议……；还需要核实。",
+              "pattern_meaning": "Meskipun penyebab belum jelas, berdasarkan data … saya menyarankan …; hal itu masih perlu diverifikasi.",
+              "required_elements": [
+                {
+                  "label": "data/fakta pendukung",
+                  "keywords": [
+                    "数据",
+                    "事实",
+                    "成本"
+                  ],
+                  "constraint": "Dasarkan rekomendasi pada fakta yang tersedia."
+                },
+                {
+                  "label": "penyebab yang belum jelas",
+                  "keywords": [
+                    "原因还不清楚",
+                    "原因不确定",
+                    "尚未核实"
+                  ],
+                  "constraint": "Akui penyebab belum terverifikasi."
+                },
+                {
+                  "label": "rekomendasi atau verifikasi lanjutan",
+                  "keywords": [
+                    "建议",
+                    "核实"
+                  ],
+                  "constraint": "Hubungkan rekomendasi dengan batas informasinya."
+                }
+              ],
+              "constraints": [
+                "Jangan menyatakan dugaan penyebab sebagai fakta."
+              ],
+              "example": "虽然原因还不清楚，但数据已经显示成本增加，所以我提出这个建议。"
+            }
           }
         },
         {
@@ -8940,8 +9175,87 @@
                   "pinyin": "Nǐ kěyǐ tígōng gèng xiángxì de shùjù ma?",
                   "meaning": "Bisakah Anda memberikan data yang lebih terperinci?"
                 }
+              },
+              {
+                "hanzi": "谢谢您的意见，我来说明依据和限制。",
+                "pinyin": "Xièxie nín de yìjiàn, wǒ lái shuōmíng yījù hé xiànzhì.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "你可以提供更详细的数据吗？",
+                  "pinyin": "Nǐ kěyǐ tígōng gèng xiángxì de shùjù ma?",
+                  "meaning": "Bisakah Anda memberikan data yang lebih terperinci?"
+                }
+              },
+              {
+                "hanzi": "您的问题很合理，我会解释证据和不确定之处。",
+                "pinyin": "Nín de wèntí hěn hélǐ, wǒ huì jiěshì zhèngjù hé bù quèdìng zhī chù.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "你可以提供更详细的数据吗？",
+                  "pinyin": "Nǐ kěyǐ tígōng gèng xiángxì de shùjù ma?",
+                  "meaning": "Bisakah Anda memberikan data yang lebih terperinci?"
+                }
+              },
+              {
+                "hanzi": "我理解您的不同意见，先看一下目前的数据和限制。",
+                "pinyin": "Wǒ lǐjiě nín de bùtóng yìjiàn, xiān kàn yíxià mùqián de shùjù hé xiànzhì.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "你可以提供更详细的数据吗？",
+                  "pinyin": "Nǐ kěyǐ tígōng gèng xiángxì de shùjù ma?",
+                  "meaning": "Bisakah Anda memberikan data yang lebih terperinci?"
+                }
               }
-            ]
+            ],
+            "review_keywords": [
+              [
+                "依据",
+                "证据",
+                "数据"
+              ],
+              [
+                "限制",
+                "不确定"
+              ]
+            ],
+            "hint_guide": {
+              "pattern": "您提出的问题很重要。我会说明目前的依据和限制。",
+              "pattern_meaning": "Pertanyaan Anda penting. Saya akan menjelaskan dasar dan keterbatasan saat ini.",
+              "required_elements": [
+                {
+                  "label": "pengakuan atas pertanyaan/keberatan",
+                  "keywords": [
+                    "问题很重要",
+                    "谢谢您的意见",
+                    "您的意见",
+                    "我理解"
+                  ],
+                  "constraint": "Akui pertanyaan atau keberatan dengan tenang."
+                },
+                {
+                  "label": "dasar/bukti",
+                  "keywords": [
+                    "依据",
+                    "证据",
+                    "数据"
+                  ],
+                  "constraint": "Jelaskan dasar kesimpulan Anda."
+                },
+                {
+                  "label": "batas informasi",
+                  "keywords": [
+                    "限制",
+                    "不确定",
+                    "还需要核实"
+                  ],
+                  "constraint": "Sebut keterbatasan informasi yang ada."
+                }
+              ],
+              "constraints": [
+                "Jangan menganggap pertanyaan kritis sebagai persetujuan atau penolakan."
+              ],
+              "example": "您提出的问题很重要。我会说明目前的依据和限制。"
+            }
           }
         },
         {
@@ -8967,8 +9281,78 @@
                   "pinyin": "Qǐng shuōmíng liǎng ge fāng'àn de chābié hé fēngxiǎn.",
                   "meaning": "Mohon jelaskan perbedaan dan risiko kedua opsi."
                 }
+              },
+              {
+                "hanzi": "我可以补充成本变化的具体数据。",
+                "pinyin": "Wǒ kěyǐ bǔchōng chéngběn biànhuà de jùtǐ shùjù.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "请说明两个方案的差别和风险。",
+                  "pinyin": "Qǐng shuōmíng liǎng ge fāng'àn de chābié hé fēngxiǎn.",
+                  "meaning": "Mohon jelaskan perbedaan dan risiko kedua opsi."
+                }
+              },
+              {
+                "hanzi": "如果需要，我再提供更详细的数据。",
+                "pinyin": "Rúguǒ xūyào, wǒ zài tígōng gèng xiángxì de shùjù.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "请说明两个方案的差别和风险。",
+                  "pinyin": "Qǐng shuōmíng liǎng ge fāng'àn de chābié hé fēngxiǎn.",
+                  "meaning": "Mohon jelaskan perbedaan dan risiko kedua opsi."
+                }
+              },
+              {
+                "hanzi": "我可以把详细数据发给您参考。",
+                "pinyin": "Wǒ kěyǐ bǎ xiángxì shùjù fā gěi nín cānkǎo.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "请说明两个方案的差别和风险。",
+                  "pinyin": "Qǐng shuōmíng liǎng ge fāng'àn de chābié hé fēngxiǎn.",
+                  "meaning": "Mohon jelaskan perbedaan dan risiko kedua opsi."
+                }
               }
-            ]
+            ],
+            "review_keywords": [
+              [
+                "数据"
+              ],
+              [
+                "详细",
+                "具体",
+                "补充",
+                "提供"
+              ]
+            ],
+            "hint_guide": {
+              "pattern": "我可以补充……的具体数据。",
+              "pattern_meaning": "Saya dapat menambahkan data terperinci tentang ….",
+              "required_elements": [
+                {
+                  "label": "kesediaan menyesuaikan detail",
+                  "keywords": [
+                    "如果需要",
+                    "可以",
+                    "我再"
+                  ],
+                  "constraint": "Tawarkan rincian sesuai kebutuhan pendengar."
+                },
+                {
+                  "label": "rincian/data spesifik",
+                  "keywords": [
+                    "具体数据",
+                    "详细数据",
+                    "具体数字",
+                    "详细"
+                  ],
+                  "constraint": "Rincian harus spesifik dan relevan, bukan angka karangan."
+                }
+              ],
+              "constraints": [
+                "Jangan mengarang angka atau detail yang belum tersedia."
+              ],
+              "example": "如果需要，我可以再补充具体数据。"
+            }
           }
         },
         {
@@ -8994,8 +9378,84 @@
                   "pinyin": "Qǐng bǎ bǐjiào jiéguǒ hé xūyào pīzhǔn de shìxiàng xiě jìn bàogào.",
                   "meaning": "Mohon masukkan hasil perbandingan dan hal yang perlu disetujui ke dalam laporan."
                 }
+              },
+              {
+                "hanzi": "我建议比较两个方案，请管理层批准下一步。",
+                "pinyin": "Wǒ jiànyì bǐjiào liǎng ge fāng’àn, qǐng guǎnlǐcéng pīzhǔn xià yí bù.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "请把比较结果和需要批准的事项写进报告。",
+                  "pinyin": "Qǐng bǎ bǐjiào jiéguǒ hé xūyào pīzhǔn de shìxiàng xiě jìn bàogào.",
+                  "meaning": "Mohon masukkan hasil perbandingan dan hal yang perlu disetujui ke dalam laporan."
+                }
+              },
+              {
+                "hanzi": "请管理层在比较两个方案后作出决定。",
+                "pinyin": "Qǐng guǎnlǐcéng zài bǐjiào liǎng ge fāng’àn hòu zuòchū juédìng.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "请把比较结果和需要批准的事项写进报告。",
+                  "pinyin": "Qǐng bǎ bǐjiào jiéguǒ hé xūyào pīzhǔn de shìxiàng xiě jìn bàogào.",
+                  "meaning": "Mohon masukkan hasil perbandingan dan hal yang perlu disetujui ke dalam laporan."
+                }
+              },
+              {
+                "hanzi": "下一步先比较方案，再由管理层决定。",
+                "pinyin": "Xià yí bù xiān bǐjiào fāng’àn, zài yóu guǎnlǐcéng juédìng.",
+                "meaning": "Variasi jawaban masuk akal yang diterima pada Fase 4.",
+                "followup": {
+                  "hanzi": "请把比较结果和需要批准的事项写进报告。",
+                  "pinyin": "Qǐng bǎ bǐjiào jiéguǒ hé xūyào pīzhǔn de shìxiàng xiě jìn bàogào.",
+                  "meaning": "Mohon masukkan hasil perbandingan dan hal yang perlu disetujui ke dalam laporan."
+                }
               }
-            ]
+            ],
+            "review_keywords": [
+              [
+                "方案"
+              ],
+              [
+                "管理层"
+              ],
+              [
+                "决定",
+                "批准"
+              ]
+            ],
+            "hint_guide": {
+              "pattern": "我建议先……，再请……决定/批准。",
+              "pattern_meaning": "Saya menyarankan … terlebih dahulu, lalu meminta … memutuskan/menyetujui.",
+              "required_elements": [
+                {
+                  "label": "rekomendasi/opsi",
+                  "keywords": [
+                    "建议",
+                    "方案"
+                  ],
+                  "constraint": "Sampaikan rekomendasi atau opsi yang dibandingkan."
+                },
+                {
+                  "label": "pihak berwenang",
+                  "keywords": [
+                    "管理层",
+                    "您"
+                  ],
+                  "constraint": "Minta keputusan dari pihak yang berwenang."
+                },
+                {
+                  "label": "keputusan/persetujuan",
+                  "keywords": [
+                    "决定",
+                    "批准"
+                  ],
+                  "constraint": "Rekomendasi bukan keputusan; minta persetujuan secara eksplisit."
+                }
+              ],
+              "constraints": [
+                "Jangan menjanjikan biaya, waktu, atau sumber daya tanpa persetujuan berwenang."
+              ],
+              "example": "我建议先比较两个方案，再请管理层决定。"
+            }
           }
         }
       ],

@@ -7334,7 +7334,68 @@
       "response_type": "text",
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
-      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu.",
+      "accepted_answers": [
+        {
+          "text": "我先汇报结论和主要风险。",
+          "normalized": "我先汇报结论和主要风险",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "先说明管理层最关心的结论和风险。",
+          "normalized": "先说明管理层最关心的结论和风险",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "我会先讲结论，然后说明主要风险。",
+          "normalized": "我会先讲结论然后说明主要风险",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        }
+      ],
+      "review_keywords": [
+        [
+          "结论"
+        ],
+        [
+          "风险"
+        ]
+      ],
+      "hint_guide": {
+        "pattern": "针对……的需要，我先说明……和……。",
+        "pattern_meaning": "Sesuai kebutuhan …, saya jelaskan dulu … dan ….",
+        "required_elements": [
+          {
+            "label": "kebutuhan manajemen/audiens",
+            "keywords": [
+              "管理层",
+              "听众",
+              "您"
+            ],
+            "constraint": "Sebut pihak yang kebutuhannya menjadi fokus paparan."
+          },
+          {
+            "label": "kesimpulan atau data pendukung",
+            "keywords": [
+              "结论",
+              "数据",
+              "结果"
+            ],
+            "constraint": "Isi slot ini dengan kesimpulan utama atau data yang mendukungnya."
+          },
+          {
+            "label": "risiko utama",
+            "keywords": [
+              "风险"
+            ],
+            "constraint": "Sebut risiko utama; jangan hanya memberi saran umum tentang data."
+          }
+        ],
+        "constraints": [
+          "Jangan mengubah fakta demi menyenangkan audiens.",
+          "Simpan rincian tambahan untuk pertanyaan lanjutan."
+        ],
+        "example": "针对管理层的需要，我先说明结论和主要风险。"
+      }
     },
     {
       "id": "d_briefing_evidence_1",
@@ -7358,7 +7419,72 @@
       "response_type": "text",
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
-      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu.",
+      "accepted_answers": [
+        {
+          "text": "数据显示成本已经增加。",
+          "normalized": "数据显示成本已经增加",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "目前的数据表明，成本有所上升。",
+          "normalized": "目前的数据表明成本有所上升",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "根据数据，我们确认成本增加了。",
+          "normalized": "根据数据我们确认成本增加了",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        }
+      ],
+      "review_keywords": [
+        [
+          "数据"
+        ],
+        [
+          "成本"
+        ],
+        [
+          "增加",
+          "上升"
+        ]
+      ],
+      "hint_guide": {
+        "pattern": "根据目前的数据，我们可以确认……。",
+        "pattern_meaning": "Berdasarkan data saat ini, kita dapat memastikan ….",
+        "required_elements": [
+          {
+            "label": "bukti/data",
+            "keywords": [
+              "数据",
+              "证据"
+            ],
+            "constraint": "Dasarkan kesimpulan pada data atau bukti yang tersedia."
+          },
+          {
+            "label": "hal yang terkonfirmasi",
+            "keywords": [
+              "成本",
+              "费用"
+            ],
+            "constraint": "Sebut hal spesifik yang didukung data, misalnya biaya."
+          },
+          {
+            "label": "perubahan yang teramati",
+            "keywords": [
+              "增加",
+              "上升",
+              "提高"
+            ],
+            "constraint": "Nyatakan perubahan yang benar-benar teramati, bukan penyebabnya."
+          }
+        ],
+        "constraints": [
+          "Jangan menyebut korelasi sebagai sebab-akibat.",
+          "Jangan menyajikan asumsi sebagai hasil aktual."
+        ],
+        "example": "根据目前的数据，我们可以确认成本有所增加。"
+      }
     },
     {
       "id": "d_briefing_assumption_1",
@@ -7382,7 +7508,73 @@
       "response_type": "text",
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
-      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu.",
+      "accepted_answers": [
+        {
+          "text": "原因还不确定，需要继续核实。",
+          "normalized": "原因还不确定需要继续核实",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "主要原因尚未确认，我们会进一步调查。",
+          "normalized": "主要原因尚未确认我们会进一步调查",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "现在还不能确定原因，需要更多证据。",
+          "normalized": "现在还不能确定原因需要更多证据",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        }
+      ],
+      "review_keywords": [
+        [
+          "原因"
+        ],
+        [
+          "核实",
+          "调查",
+          "证据",
+          "不确定",
+          "尚未确认"
+        ]
+      ],
+      "hint_guide": {
+        "pattern": "虽然……还不确定，但是……还需要进一步核实。",
+        "pattern_meaning": "Meskipun … belum pasti, … masih perlu diverifikasi lebih lanjut.",
+        "required_elements": [
+          {
+            "label": "penyebab/asumsi",
+            "keywords": [
+              "原因",
+              "假设"
+            ],
+            "constraint": "Bedakan penyebab yang diduga dari fakta yang sudah terkonfirmasi."
+          },
+          {
+            "label": "ketidakpastian",
+            "keywords": [
+              "不确定",
+              "不清楚",
+              "尚未",
+              "还没有"
+            ],
+            "constraint": "Akui secara eksplisit bahwa hal itu belum pasti."
+          },
+          {
+            "label": "kebutuhan verifikasi",
+            "keywords": [
+              "核实",
+              "调查",
+              "确认"
+            ],
+            "constraint": "Sebut langkah pemeriksaan lanjutan."
+          }
+        ],
+        "constraints": [
+          "Jangan menyatakan dugaan penyebab sebagai fakta."
+        ],
+        "example": "但是，增加的主要原因还需要进一步核实。"
+      }
     },
     {
       "id": "d_briefing_challenge_1",
@@ -7406,7 +7598,73 @@
       "response_type": "text",
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
-      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu.",
+      "accepted_answers": [
+        {
+          "text": "谢谢您的意见，我来说明依据和限制。",
+          "normalized": "谢谢您的意见我来说明依据和限制",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "您的问题很合理，我会解释证据和不确定之处。",
+          "normalized": "您的问题很合理我会解释证据和不确定之处",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "我理解您的不同意见，先看一下目前的数据和限制。",
+          "normalized": "我理解您的不同意见先看一下目前的数据和限制",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        }
+      ],
+      "review_keywords": [
+        [
+          "依据",
+          "证据",
+          "数据"
+        ],
+        [
+          "限制",
+          "不确定"
+        ]
+      ],
+      "hint_guide": {
+        "pattern": "您提出的问题很重要。我会说明目前的依据和限制。",
+        "pattern_meaning": "Pertanyaan Anda penting. Saya akan menjelaskan dasar dan keterbatasan saat ini.",
+        "required_elements": [
+          {
+            "label": "pengakuan atas pertanyaan/keberatan",
+            "keywords": [
+              "问题很重要",
+              "谢谢您的意见",
+              "您的意见",
+              "我理解"
+            ],
+            "constraint": "Akui pertanyaan atau keberatan dengan tenang."
+          },
+          {
+            "label": "dasar/bukti",
+            "keywords": [
+              "依据",
+              "证据",
+              "数据"
+            ],
+            "constraint": "Jelaskan dasar kesimpulan Anda."
+          },
+          {
+            "label": "batas informasi",
+            "keywords": [
+              "限制",
+              "不确定",
+              "还需要核实"
+            ],
+            "constraint": "Sebut keterbatasan informasi yang ada."
+          }
+        ],
+        "constraints": [
+          "Jangan menganggap pertanyaan kritis sebagai persetujuan atau penolakan."
+        ],
+        "example": "您提出的问题很重要。我会说明目前的依据和限制。"
+      }
     },
     {
       "id": "d_briefing_adapt_1",
@@ -7430,7 +7688,65 @@
       "response_type": "text",
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
-      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu.",
+      "accepted_answers": [
+        {
+          "text": "可以，我再提供更详细的数据。",
+          "normalized": "可以我再提供更详细的数据",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "需要的话，我可以补充具体数字。",
+          "normalized": "需要的话我可以补充具体数字",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "我可以把详细数据发给您参考。",
+          "normalized": "我可以把详细数据发给您参考",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        }
+      ],
+      "review_keywords": [
+        [
+          "数据",
+          "数字"
+        ],
+        [
+          "详细",
+          "具体",
+          "补充",
+          "提供"
+        ]
+      ],
+      "hint_guide": {
+        "pattern": "如果需要，我可以再补充……具体数据。",
+        "pattern_meaning": "Jika diperlukan, saya dapat menambahkan data terperinci tentang ….",
+        "required_elements": [
+          {
+            "label": "kesediaan menyesuaikan detail",
+            "keywords": [
+              "如果需要",
+              "可以",
+              "我再"
+            ],
+            "constraint": "Tawarkan rincian sesuai kebutuhan pendengar."
+          },
+          {
+            "label": "rincian/data spesifik",
+            "keywords": [
+              "具体数据",
+              "详细数据",
+              "具体数字",
+              "详细"
+            ],
+            "constraint": "Rincian harus spesifik dan relevan, bukan angka karangan."
+          }
+        ],
+        "constraints": [
+          "Jangan mengarang angka atau detail yang belum tersedia."
+        ],
+        "example": "如果需要，我可以再补充具体数据。"
+      }
     },
     {
       "id": "d_briefing_decision_1",
@@ -7454,7 +7770,70 @@
       "response_type": "text",
       "difficulty": 9,
       "feedback_correct": "Tepat. Sampaikan dasar yang relevan dan nyatakan batas informasi dengan jelas.",
-      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu."
+      "feedback_incorrect": "Periksa kembali bukti, kebutuhan audiens, dan kewenangan sebelum menyimpulkan atau menjanjikan sesuatu.",
+      "accepted_answers": [
+        {
+          "text": "我建议比较两个方案，请管理层批准下一步。",
+          "normalized": "我建议比较两个方案请管理层批准下一步",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "请管理层在比较两个方案后作出决定。",
+          "normalized": "请管理层在比较两个方案后作出决定",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        },
+        {
+          "text": "下一步先比较方案，再由管理层决定。",
+          "normalized": "下一步先比较方案再由管理层决定",
+          "note": "Variasi jawaban masuk akal yang diterima pada Fase 4."
+        }
+      ],
+      "review_keywords": [
+        [
+          "方案"
+        ],
+        [
+          "管理层"
+        ],
+        [
+          "决定",
+          "批准"
+        ]
+      ],
+      "hint_guide": {
+        "pattern": "我建议先……，再请……决定/批准。",
+        "pattern_meaning": "Saya menyarankan … terlebih dahulu, lalu meminta … memutuskan/menyetujui.",
+        "required_elements": [
+          {
+            "label": "rekomendasi/opsi",
+            "keywords": [
+              "建议",
+              "方案"
+            ],
+            "constraint": "Sampaikan rekomendasi atau opsi yang dibandingkan."
+          },
+          {
+            "label": "pihak berwenang",
+            "keywords": [
+              "管理层",
+              "您"
+            ],
+            "constraint": "Minta keputusan dari pihak yang berwenang."
+          },
+          {
+            "label": "keputusan/persetujuan",
+            "keywords": [
+              "决定",
+              "批准"
+            ],
+            "constraint": "Rekomendasi bukan keputusan; minta persetujuan secara eksplisit."
+          }
+        ],
+        "constraints": [
+          "Jangan menjanjikan biaya, waktu, atau sumber daya tanpa persetujuan berwenang."
+        ],
+        "example": "我建议先比较两个方案，再请管理层决定。"
+      }
     }
   ]
 }

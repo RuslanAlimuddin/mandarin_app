@@ -22,7 +22,13 @@ const evaluatorEnd=source.indexOf(';const correct=',evaluatorStart);
 assert.ok(evaluatorStart>=0&&evaluatorEnd>evaluatorStart,'production answer evaluator must exist');
 const evaluatorExpression=source.slice(evaluatorStart+'const evaluateAnswer='.length,evaluatorEnd);
 const normalizeAnswer=x=>String(x||'').normalize('NFKC').replace(/[。！？!?，,、；;：:]/g,'').replace(/\s/g,'').toLowerCase();
-const evaluateAnswer=new Function('normalizeAnswer','evaluateSemanticResponse',`return (${evaluatorExpression});`)(normalizeAnswer,evaluateSemanticResponse);
+const diagnoseStart=source.indexOf('const diagnoseRequiredElements=');
+const diagnoseEnd=source.indexOf(';\nconst requiredElementsFeedback=',diagnoseStart);
+const diagnoseRequiredElements=new Function('normalizeAnswer',`return (${source.slice(diagnoseStart+'const diagnoseRequiredElements='.length,diagnoseEnd)});`)(normalizeAnswer);
+const requiredStart=source.indexOf('const requiredElementsFeedback=');
+const requiredEnd=source.indexOf(';\nconst hintLevels=',requiredStart);
+const requiredElementsFeedback=new Function('diagnoseRequiredElements',`return (${source.slice(requiredStart+'const requiredElementsFeedback='.length,requiredEnd)});`)(diagnoseRequiredElements);
+const evaluateAnswer=new Function('normalizeAnswer','evaluateSemanticResponse','requiredElementsFeedback',`return (${evaluatorExpression});`)(normalizeAnswer,evaluateSemanticResponse,requiredElementsFeedback);
 
 const cases=[
  ['exact accepted answer', {expected_answers:[{text:'你好'}]}, '你好', 'correct'],
