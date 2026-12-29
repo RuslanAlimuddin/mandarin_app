@@ -80,6 +80,35 @@ Batas bukti: lite ini hanya membuktikan menu/fasilitas dasar dengan contoh
 kecil. Hasil 9/9 belum membuktikan aplikasi utama dengan seluruh data
 aslinya dan belum membuktikan penggunaan offline materi inti.
 
+### Tes offline Tahap 1 Android — 29 Desember 2026
+
+Tes offline materi inti disepakati dua tahap. Pemeriksaan rancangan
+menemukan aplikasi utama tidak memakai service worker/PWA; jalur offline
+resmi PC adalah `Buka_Mandarin_Offline.bat` (server lokal PowerShell
+`127.0.0.1:8765` dan Microsoft Huihui), halaman latihan memuat enam JSON
+komunikasi lewat `fetch` sehingga memerlukan server lokal, dan data
+goresan hanzi-writer diambil dari CDN sehingga bukan bagian offline.
+Materi inti yang diusulkan: latihan komunikasi sampai Tahap 48, kamus,
+dan flashcard; mikrofon/pengenalan suara dan data goresan CDN bukan syarat
+offline, tetapi fallback-nya tidak boleh memacetkan aplikasi.
+
+Tahap 1: lite gabungan 9 menu diekspor sebagai satu file HTML bersih
+tanpa rujukan internet dan dites pengguna di HP Android dalam mode
+pesawat. Hasilnya lulus untuk fasilitas offline lite:
+
+- Progres 9/9 menu ditandai berfungsi.
+- Suara tombol Dengarkan (TTS Mandarin) terdengar jelas saat offline.
+- Penanda progres tetap ada setelah file ditutup dan dibuka lagi.
+- Catatan kualitas: bunyi Putar Nada tidak jelas, menurut pengguna mirip
+  orang berbicara dalam air. Bunyi itu kontur nada sintetis, bukan suara
+  ucapan, sehingga membuktikan fasilitas audio dan interaksi tetapi
+  kejelasan belajar nadanya lemah; latihan nada aplikasi utama sebaiknya
+  memakai suara ucapan asli.
+
+Batas bukti: Tahap 1 belum membuktikan aplikasi utama dengan data aslinya
+offline. Tahap 2 di PC melalui `Buka_Mandarin_Offline.bat` adalah bukti
+penentu syarat offline v1.
+
 ## Temuan evaluasi Tahap 48
 
 Tes lite awal menunjukkan drill 0/6 dan percakapan 1/6 karena hanya jawaban
@@ -122,7 +151,8 @@ ini.
 - Alur interaktif Tahap 48 secara penuh pada aplikasi utama di PC/Android.
 - Aplikasi utama dengan seluruh data aslinya (lite gabungan 9 menu baru
   membuktikan menu/fasilitas dasar dengan contoh kecil).
-- Penggunaan offline materi inti aplikasi utama.
+- Penggunaan offline materi inti aplikasi utama dengan data aslinya
+  (Tahap 1 lite Android lulus; Tahap 2 PC belum dijalankan).
 - Pemulihan sesi/progres aplikasi utama pada perangkat nyata.
 - Kualitas pedagogis seluruh materi oleh penutur ahli.
 - Working tree lokal pengguna di PC.

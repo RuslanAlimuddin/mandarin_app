@@ -54,3 +54,8 @@ Membuat/memperbarui dokumen status, log, checkpoint, dan addendum blueprint komu
   Builder, Tata Bahasa, Peta Bahasa, Bacaan Bertingkat, Latihan Nada).
   Batas: belum membuktikan aplikasi utama dengan seluruh data aslinya
   maupun penggunaan offline materi inti; v1 belum dinyatakan rampung.
+- Tes offline Tahap 1 Android (29 Desember 2026): rancangan dua tahap
+  disetujui. Lite gabungan 9 menu satu file HTML bersih tanpa rujukan
+  internet dites dalam mode pesawat; hasil 9/9 berfungsi, suara Dengarkan
+  jelas, penanda progres persisten. Bunyi Putar Nada dinilai tidak jelas
+  (kontur sintetis, bukan ucapan). Tahap 2 PC data asli belum dijalankan.

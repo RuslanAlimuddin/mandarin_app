@@ -87,3 +87,12 @@ Bertingkat, dan Latihan Nada). Hasil ini membuktikan menu/fasilitas dasar
 dengan contoh kecil dalam versi gabungan; aplikasi utama dengan seluruh
 data aslinya dan penggunaan offline materi inti masih belum terverifikasi,
 sehingga v1 belum dinyatakan rampung.
+
+Pembaruan tes offline Tahap 1 — 29 Desember 2026: lite gabungan 9 menu
+sebagai satu file HTML bersih tanpa rujukan internet dites pengguna dalam
+mode pesawat di HP Android dan lulus untuk fasilitas offline lite (9/9
+menu berfungsi, suara Dengarkan jelas, penanda progres tetap ada setelah
+file ditutup-dibuka lagi). Catatan: bunyi Putar Nada tidak jelas karena
+kontur nada sintetis, bukan suara ucapan. Tahap 2 offline PC dengan data
+asli melalui `Buka_Mandarin_Offline.bat` belum dijalankan; v1 belum
+dinyatakan rampung.
