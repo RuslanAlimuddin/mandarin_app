@@ -33,3 +33,18 @@ Tes Node, seluruh suite, browser, TTS, mikrofon, dan uji offline belum dijalanka
 ### Pekerjaan pada serah-terima ini
 
 Membuat/memperbarui dokumen status, log, checkpoint, dan addendum blueprint komunikasi. Tidak menambahkan unit kurikulum, batch konten, kategori, fitur, atau perubahan skema/prompt.
+
+## Fase 4 — 28–29 Desember 2026
+
+- Baseline tes komunikasi: 3/16 lulus; setelah triase/perbaikan: 16/16.
+- Branch `fase4-pengujian-evaluasi` dibuat dari checkpoint Tahap 48 dan
+  di-push untuk uji perangkat; `audit-pengembangan` dan `main` tidak diubah.
+- Tes lite Android: tampilan, TTS, progres lokal, dan mikrofon HTTPS lulus.
+- Temuan: penerimaan jawaban Tahap 48 terlalu sempit. Diterapkan variasi
+  jawaban masuk akal, petunjuk bertingkat pola → unsur/batasan → contoh,
+  umpan balik diagnostik, dan penerimaan rubrik bila semua unsur terpenuhi.
+- Hasil terakhir: 17/17 tes komunikasi lulus; tes ulang lite pengguna
+  menunjukkan suara dan petunjuk berfungsi serta contoh drill/percakapan
+  yang dicoba diterima benar.
+- Detail dan batas pengujian dicatat di
+  `docs/LAPORAN_FASE4_PENGUJIAN_EVALUASI.md`.
